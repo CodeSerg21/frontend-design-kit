@@ -1,0 +1,14 @@
+{
+  "slug": "flowbase",
+  "url": "https://www.flowbase.co/",
+  "title": "Flowbase | Webflow Components, Templates &amp; Boosts",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.flowbase.co/style.css"
+  ],
+  "navbarHtmlSize": 3349
+}

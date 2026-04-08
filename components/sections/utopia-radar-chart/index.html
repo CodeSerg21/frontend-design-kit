@@ -1,0 +1,162 @@
+<!-- Source: utopiatokyo.com | Extracted: 2026-04-08 -->
+<!-- Hexagonal radar/stats chart with 6 attributes, animated stroke, skill points -->
+<!-- Used per-mask to show: Strength, Agility, Vitality, Intellect, Spirit, Ferocity -->
+<!-- Font: Zpix (pixel monospace) for labels, system mono for values -->
+<!-- Colors: #FF1919 red accent on dark #14171F -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #14171F;
+    color: #e2e2e2;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  .radar {
+    position: relative;
+    width: 320px;
+    height: 320px;
+  }
+
+  .radar__svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .radar__grid {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.08);
+    stroke-width: 1;
+  }
+
+  .radar__axis {
+    stroke: rgba(255, 255, 255, 0.06);
+    stroke-width: 1;
+  }
+
+  .radar__shape {
+    fill: rgba(255, 25, 25, 0.1);
+    stroke: #FF1919;
+    stroke-width: 2;
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: radar-travel 1.5s cubic-bezier(0.625, 0.05, 0, 1) forwards;
+  }
+
+  @keyframes radar-travel {
+    to { stroke-dashoffset: 0; }
+  }
+
+  .radar__dot {
+    fill: #FF1919;
+    r: 3;
+  }
+
+  .radar__label {
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    fill: #817f7f;
+    text-anchor: middle;
+  }
+
+  .radar__value {
+    font-size: 0.55rem;
+    fill: #FF1919;
+    text-anchor: middle;
+  }
+
+  .radar__center-ring {
+    fill: none;
+    stroke: rgba(255, 25, 25, 0.3);
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+    animation: spin 20s linear infinite;
+    transform-origin: center;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .radar__info {
+    position: absolute;
+    bottom: -2rem;
+    left: 0;
+    right: 0;
+    text-align: center;
+  }
+
+  .radar__points {
+    font-size: 0.7rem;
+    color: #817f7f;
+    letter-spacing: 0.1em;
+  }
+
+  .radar__points span {
+    color: #FF1919;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<div class="radar">
+  <svg class="radar__svg" viewBox="0 0 320 320">
+    <!-- Grid rings (3 levels) -->
+    <polygon class="radar__grid" points="160,60 247,110 247,210 160,260 73,210 73,110" />
+    <polygon class="radar__grid" points="160,93 220,127 220,193 160,227 100,193 100,127" />
+    <polygon class="radar__grid" points="160,127 193,143 193,177 160,193 127,177 127,143" />
+
+    <!-- Axes -->
+    <line class="radar__axis" x1="160" y1="60" x2="160" y2="260" />
+    <line class="radar__axis" x1="73" y1="110" x2="247" y2="210" />
+    <line class="radar__axis" x1="247" y1="110" x2="73" y2="210" />
+
+    <!-- Data shape (example: Samurai mask stats) -->
+    <polygon class="radar__shape" points="160,75 235,120 230,205 160,245 95,190 90,115" />
+
+    <!-- Data dots -->
+    <circle class="radar__dot" cx="160" cy="75" />
+    <circle class="radar__dot" cx="235" cy="120" />
+    <circle class="radar__dot" cx="230" cy="205" />
+    <circle class="radar__dot" cx="160" cy="245" />
+    <circle class="radar__dot" cx="95" cy="190" />
+    <circle class="radar__dot" cx="90" cy="115" />
+
+    <!-- Center dashed ring -->
+    <circle class="radar__center-ring" cx="160" cy="160" r="15" />
+
+    <!-- Labels -->
+    <text class="radar__label" x="160" y="48">Strength</text>
+    <text class="radar__label" x="262" y="108">Agility</text>
+    <text class="radar__label" x="262" y="218">Vitality</text>
+    <text class="radar__label" x="160" y="280">Intellect</text>
+    <text class="radar__label" x="55" y="218">Spirit</text>
+    <text class="radar__label" x="55" y="108">Ferocity</text>
+
+    <!-- Values -->
+    <text class="radar__value" x="160" y="68">14</text>
+    <text class="radar__value" x="242" y="118">12</text>
+    <text class="radar__value" x="237" y="212">11</text>
+    <text class="radar__value" x="160" y="255">8</text>
+    <text class="radar__value" x="88" y="198">9</text>
+    <text class="radar__value" x="83" y="118">6</text>
+  </svg>
+
+  <div class="radar__info">
+    <div class="radar__points">Skill Points: <span>60</span></div>
+  </div>
+</div>
+
+</body>
+</html>

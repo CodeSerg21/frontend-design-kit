@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fruitful - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+
+  
+  html, body {
+  	width: 100%;
+		height: auto !important;
+  	min-height: 100%;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  html.lenis {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis.lenis-scrolling iframe {
+     pointer-events: none;
+  } 
+  
+  .w-editor .load-w{
+	display: none;
+  }	 
+  
+  .nav-dd{height:unset;}
+  .load-w{display:flex;}
+  
+  [data-flow-fade], [data-flow-bounce]{opacity: 0;}
+ 	
+  .flow-bottom{transform:translate(0px, 150%)}
+ 	.flow-bottom.is--visible{transform:translate(0px, 0%)}
+  
+
+
+
+  ::-webkit-scrollbar {width:0px; display: none !important;}
+
+  ::selection{
+    background: var(--color--green-900);
+    color: var(--color--white);
+  }
+
+  :root{
+    --shadow-main: 0 25px 16px 0 hsla(0, 0.00%, 0.00%, 0.05), 0 10px 10px 0 hsla(0, 0.00%, 0.00%, 0.10), 0 3px 6px 0 hsla(0, 0.00%, 0.00%, 0.10);
+    --shadow-light: 0 40px 24px rgba(0,0,0,.02),0 18px 18px rgba(0,0,0,.03),0 4px 10px rgba(0,0,0,.03);
+    --swiper-pagination-bullet-inactive-color: #D9D9D9 !important;
+    --swiper-pagination-color: #000000 !important;
+    --swiper-pagination-bullet-size: 10px !important;
+    --swiper-pagination-bullet-width: 10px !important;
+    --swiper-pagination-bullet-height: 10px !important;
+    --swiper-wrapper-transition-timing-function: cubic-bezier(0.7, 0, 0.3, 1);
+  }
+
+  .swiper-pagination-bullet-active{width:18px;}
+  .swiper-pagination-bullet {
+    transition: width 0.45s cubic-bezier(0.7, 0, 0.3, 1);
+    border-radius:2rem;
+    opacity: 1 !important;
+  }
+
+  img::selection{
+    background: none;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 1.0491803278688525vw;
+  }
+
+  @media screen and (min-width:1520px) {
+    body {font-size: 0.9999999999999999rem;}
+  }
+
+  @media screen and (max-width:1280px) {
+    .h-small {font-size: 1.75rem}
+    .stuff-item .h-small {font-size: 1.75em}
+  }
+
+  @media screen and (max-width:991px) {
+    body {font-size: 16px !important;}
+  }
+
+  @media screen and (max-width:479px) {
+    .stuff-item .h-small {font-size: 1.25em}
+  }  
+
+  a{
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .pointer-off{
+    pointer-events: none;
+  } 
+
+  .field-area {
+    resize: none;
+  }
+
+  .clip--x{
+    overflow-x:clip;
+    overflow-y:visible;
+  }
+  .text-link::after{
+    content:"";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: currentColor;
+    height: 1px;
+    width:100%;
+    transform-origin: center left;
+    transform: scale(0,1);
+    transition-property: transform;
+    transition-duration: 250ms;
+    transition-timing-function:cubic-bezier(.164,.84,.44,1);
+  }
+
+  .button[button-width="wide"]{
+    width: 15rem;
+  }
+  .button[button-theme="white"]{
+    background: white;
+    color: black;
+  }  
+
+
+  @media screen and (max-width:767px){
+    [button-mobile="full"]{
+      width: 100% !important;
+    } 
+  }
+
+  .quote-heading{
+    font-size: clamp(2rem, 5vw, 5.5rem)
+  }
+
+  a.p-reg,
+  .dd-toggle{
+    transition-property: opacity;
+    transition-duration: 200ms;
+    transition-timing-function: cubic-bezier(.215, .61, .355, 1);
+  }
+
+  .sticky-cards__title .h-display{
+    color: rgba(0,0,0,0.4);
+  }
+
+  [data-track-fade]{
+    opacity: 0;
+    transform:translate3d(0px, 1rem, 0px);
+    transition-property: opacity, transform;
+    transition-duration: 400ms;
+    transition-timing-function: cubic-bezier(.215, .61, .355, 1);
+    transition-delay: 0ms;
+  }
+  .track-text__item li[data-track-fade]:nth-of-type(1){transition-delay: 50ms;}
+  .track-text__item li[data-track-fade]:nth-of-type(2){transition-delay: 100ms;}
+  .track-text__item li[data-track-fade]:nth-of-type(3){opacity: 150ms;}  
+
+
+  .track-text__item.active [data-track-fade]{
+    transition-delay: 50ms;
+    opacity: 1;
+    transform:translate3d(0px, 0rem, 0px);
+  }
+  .track-text__item.active li[data-track-fade]:nth-of-type(1){transition-delay: 100ms;}
+  .track-text__item.active li[data-track-fade]:nth-of-type(2){transition-delay: 150ms;}
+  .track-text__item.active li[data-track-fade]:nth-of-type(3){transition-delay: 200ms;}
+
+  [data-pricing-heading]{
+    white-space: no-wrap;
+  }
+
+  [data-t-fade]{
+    opacity:0;
+    transform:translate3d(0px, 0.5rem, 0px);
+    transition-duration: 350ms;
+    transition-timing-function: cubic-bezier( 0.175,  0.885,  0.320,  1.275 );
+  }
+  [data-t-fade]:nth-of-type(1){transition-delay: 300ms;}
+  [data-t-fade]:nth-of-type(2){transition-delay: 400ms;}
+  [data-t-fade]:nth-of-type(3){transition-delay: 500ms;}
+
+  .swiper-slide-active [data-t-fade]{
+    opacity:1;
+    transform:translate3d(0px, 0rem, 0px);
+  }
+
+  .logo-path__wrap{
+    overflow: visible !important;
+  }
+
+  .button-bg{
+    transform: scale(1,0);
+  }
+  .swiper-slide.is--guides{
+    overflow: visible !important;
+  }
+  .p-card.is--active .eyebrow{
+    color: var(--color-green-100) !important;
+  }
+
+  @media (hover: hover) {
+    .text-link:hover::after{
+      transform: scale(1,1);
+      transition-duration: 350ms;
+    }
+    .p-card.is--center:hover .p-card__pill{
+      opacity: 1;
+      transform: translate(0px, 0%);
+    }  
+    .button.is--green:hover{
+      transition-duration:450ms;
+    }
+    a.p-reg:hover,
+    .dd-toggle:hover{
+      opacity: 0.6;
+    }
+    .button:hover .button-bg{
+      transform: scale(1.2, 1.4);
+    }
+  }
+  @media screen and (max-width:1360px){
+    .invest-left{
+      bottom: -5vw;
+    }
+    .invest-right{
+      right: -5vw;
+      top: -5vw;
+    }
+  }
+  @media screen and (max-width:1080px){
+    .invest-left{
+      bottom: -15vw;
+    }
+    .invest-right{
+      top: -10vw;
+    }
+  }
+  @media screen and (max-width:992px){
+    .invest-left{
+      bottom: 2rem;
+    }
+    .invest-right{
+      top: initial;
+      right: 0;
+    }
+  }  
+  @media screen and (max-width:992px){
+    .invest-left{
+      bottom: 3rem;
+    }
+  }
+
+  .sound-button-icon.muted .svg-icon.play{display:none;}
+  .sound-button-icon.muted .svg-icon.mute{display:inline-block;}
+
+  @media screen and (max-width:410px){
+    .home-hero__inner.pointer-off:not(#illu-hero){
+      padding-bottom:7rem;
+    }
+  }
+
+  [data-font-weight="semi"] h4,
+  [data-font-weight="semi"] h3{font-weight:600;}
+
+  #guide-collage .g-card{position:absolute;backface-visibility:hidden;}
+  #guide-collage .g-card:nth-of-type(1){top: -5%; left: 0%; transform:rotate(-12deg);}
+  #guide-collage .g-card:nth-of-type(2){top: 0%; left: 30%; transform:rotate(5deg);z-index:2;}
+  #guide-collage .g-card:nth-of-type(3){top: -1%; left: 60%; transform:rotate(12deg);}
+  #guide-collage .g-card:nth-of-type(4){top: 60%; left: 0%; transform:rotate(-25deg);}
+  #guide-collage .g-card:nth-of-type(5){top: 68%; left: 30%; transform:rotate(4deg);z-index:3;}
+  #guide-collage .g-card:nth-of-type(6){top: 80%; left: 58%; transform:rotate(14deg);}
+
+  #guide-hero .g-card{position:absolute;backface-visibility:hidden;}
+  #guide-hero .g-card:nth-of-type(1){top: 10%; left: 0%; transform:rotate(-8deg);}
+  #guide-hero .g-card:nth-of-type(2){top: 0%; left: 30%; transform:rotate(2deg);z-index:2;}
+  #guide-hero .g-card:nth-of-type(3){top: 20%; left: 65%; transform:rotate(6deg);}
+
+  @media screen and (max-width:479px){
+    .nav-w[theme="dark"] .nav-inner{color:var(--color--black)}
+    #guide-collage .g-card{width:30.5vw; height:auto; aspect-ratio:1 / 1.33}
+
+    #guide-hero .g-card:nth-of-type(1){top: -40%; left:-5%;}
+    #guide-hero .g-card:nth-of-type(2){top: 15%; left: 20%; transform:rotate(-3deg)}
+    #guide-hero .g-card:nth-of-type(3){top: -30%; left: 50%;}
+  }  
+
+  [data-cash-scroll]{margin-bottom:-100vh;}
+
+
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type=number] {
+    -moz-appearance:textfield;
+  }
+
+  @media screen and (max-width:479px) and (max-height: 850px){
+    .cash-inner__list{transform:scale(0.8)}
+  }
+
+  @media screen and (min-width:992px) and (max-height: 820px){
+    .stacking-card__iphone{max-width:12rem}
+    .stacking-card__card{max-width:11rem}
+  }
+
+  @media screen and (max-width:1500px){
+    .benefits-container{max-width:50rem;}
+  }
+
+  .table-cell svg{width:1.75rem;}
+  .table-row.main:nth-child(even) .table-cell{background-color:var(--color--grey-100)}
+  .table-row.main:nth-child(even) .table-cell:nth-child(1){border-radius: 1.5rem 0px 0px 1.5rem}
+  .table-row.main:nth-child(even) .table-cell:nth-child(7){border-radius: 0px 1.5rem 1.5rem 0px}
+
+  .select-w{ -webkit-appearance:none; }
+
+  [data-grid-card] .cover-img {transition: transform 0.45s cubic-bezier(0.7, 0, 0.3, 1) }
+  [data-grid-card]:hover .blog-post__cta{ transform: translate(0px, 0%)}
+  [data-grid-card]:hover .cover-img {transform: scale(1.05) }
+
+  .blog-grid.highlight-second .blog-grid__item:nth-of-type(2){ grid-column: span 2}
+  .blog-grid.highlight-second .blog-grid__item:nth-of-type(2) .blog__img-wrap{aspect-ratio: 2.34;}
+
+  .blog-grid.highlight-first .blog-grid__item:nth-of-type(1){ grid-column: span 2}
+  .blog-grid.highlight-first .blog-grid__item:nth-of-type(1) .blog__img-wrap{aspect-ratio: 2.34;}
+
+
+  .promo-popup .p-small{ max-width: 18.75rem; }
+
+
+  .clamp-3{
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  .clamp-4{
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+  }
+
+  @media screen and (max-width: 991px){
+
+    .home-hero__inner:has(.promo-popup) #homeHeroButton{ display: none !important;}
+
+    [data-hero-videos]:has(.promo-popup) .banner{ display: none; }
+    [data-hero-videos]:has(.promo-popup) .banner{ display: none; }
+    [data-hero-videos]:has(.promo-popup) .home-hero__inner{padding-bottom: 2rem}
+
+  }
+
+  @media screen and (max-width: 767px){
+    [data-hero-videos]:has(.promo-popup) .home-hero__inner{padding-bottom: 1.25rem}
+  }
+
+  /*
+  @media screen and (min-width: 991px){
+  .wf-design-mode .moneyflow-visual-item{position:relative;}
+  .wf-design-mode .moneyflow-visual-list{height:100vh; overflow:scroll; display:flex; justify-content: start; align-items:start;flex-direction:column;}
+  }
+  */
+  /*
+  @media screen and (max-width: 479px){
+  .moneyflow-visual-item .flow-guide__item:nth-of-type(4),
+  .moneyflow-visual-item .flow-guide__item:nth-of-type(5){display: none;}
+  }
+  */
+
+  [data-scrolling-started="false"] .nav-w{ top: 2rem; }
+  [data-scrolling-started="false"] .nav-w.is--with-banner{ top: 0rem; }
+
+  @media screen and (max-width: 480px) {
+    [data-scrolling-started="false"] .nav-w{ top: 1.75rem; }
+    [data-scrolling-started="false"] .nav-w.is--with-banner{ top: 0rem; }
+    [data-scrolling-started="false"] .nav:has(.banner.is--bigger) .nav-w.is--with-banner {
+      top: 0rem;
+    }
+  }
+
+  [data-underline-link] {
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+  }
+
+  [data-underline-link]::before{
+    content: "";
+    position: absolute;
+    bottom: -0.0625em;
+    left: 0;
+    width: 100%;
+    height: 0.0625em;
+    background-color: currentColor;
+    transition: transform 0.735s cubic-bezier(0.625, 0.05, 0, 1);
+    transform-origin: right;
+    transition-delay: 1.5s;
+    transform: scaleX(1) rotate(0.001deg);
+  }
+
+
+  .seo-title {
+    position: absolute;
+    clip: rect(1px,1px,1px,1px);
+    clip-path: inset(0px 0px 99.9% 99.9%);
+    overflow: hidden;
+    height: 1px;
+    width: 1px;
+    padding: 0;
+    border: 0;
+  }
+  .wf-design-mode {
+    & .seo-title {
+      position: static;
+      clip: unset;
+      clip-path: inset(0%);
+      overflow: hidden;
+      height: auto;
+      width: auto;
+    }
+    & .seo-title::after {
+      content: " (this title is only for SEO, not visible on live site)";
+      display: block;
+      font-size: 11px;
+    }
+  }
+
+  .nav-w[theme="dark"]{
+    color: var(--color--black);
+  }
+  .nav-w:not(.is--full)[theme="dark"] .nav-center{
+    background-color: rgba(255,255,255,0.2);
+    backdrop-filter: blur(24px);
+  }
+  .nav-w:not(.is--full)[theme="dark"][theme-white="true"] .nav-center{
+    background-color: var(--color--grey-100);
+    backdrop-filter: blur(24px);
+  } 
+  .nav-w[theme="dark"] .nav-button.is--secondary{
+    background-color: rgba(255,255,255,0.2);
+    backdrop-filter: blur(24px);
+    color: black !important;
+  }
+  .nav-w[theme="dark"] .nav-button.is--secondary:hover{
+    color: #D9FFE0 !important;
+  }  
+  .nav-w[theme="dark"] .nav-button.is--primary:hover{
+    color: #0F5426 !important;
+  }
+  .nav-w[theme="dark"] .nav-button.is--primary{
+    color:#D9FFE0 !important;
+  }
+
+
+
+
+  .button[button-theme="dark"]{
+    background-color: var(--color--black);
+    color: #fff;
+  }
+
+  .button[button-theme="peach"]{
+    background-color: #FFDCB4;
+    color: black;
+  }
+  .button[button-theme="peach"] .button-bg {
+    background-color: white;
+  }
+
+  .button[button-theme="green-light"]{
+    background-color: var(--color--green-100);
+    color: black;
+  }
+  .button[button-theme="green-light"] .button-bg {
+    background-color: white;
+  }
+
+  .button[button-theme="grey"]{
+    background-color: var(--color--grey-200);
+    color: black;
+  }
+  .button[button-theme="grey"] .button-bg {
+    background-color: var(--color--light);
+  }
+  
+    .button[button-theme="blue-light"]{
+    background-color: var(--color--droplet-400);
+    color: black;
+  }
+  .button[button-theme="blue-light"] .button-bg {
+    background-color: var(--color--light);
+  }
+
+  @keyframes translateX { 
+    to {
+      transform: translateX(-100%);
+    }
+  }
+
+  [data-marquee-loop-el="all"] {
+    animation: translateX 60s linear;
+    animation-iteration-count: infinite;
+  }
+
+  [data-marquee-loop-el="mobile"] {
+    animation-play-state: paused;
+  }
+
+  @media screen and (max-width: 767px){
+
+    [data-marquee-loop-el="mobile"] {
+      animation: translateX 40s linear;
+      animation-iteration-count: infinite;
+      animation-play-state: running;
+    }
+
+  }
+
+  /* PRICING COMP */
+  .price-card__top-h .h-reg,
+  .price-card__top-p .eyebrow{ transition: transform 0.5s cubic-bezier(0.625, 0.05, 0, 1); }
+
+  [data-price-status="monthly"] .price-card__top-h .h-reg,
+  [data-price-status="monthly"] .price-card__top-p .eyebrow{ transform: translate(0px, 0%) }
+
+  [data-price-status="quarterly"] .price-card__top-h .h-reg,
+  [data-price-status="quarterly"] .price-card__top-p .eyebrow{ transform: translate(0px, -100%) }
+
+  [data-price-status="yearly"] .price-card__top-h .h-reg,
+  [data-price-status="yearly"] .price-card__top-p .eyebrow{ transform: translate(0px, -200%) }
+
+
+  .plus-c__bottom {
+    transition: grid-template-rows 0.6s cubic-bezier(0.625, 0.05, 0, 1);
+  }
+
+  .plus-c:hover .plus-c__bottom {
+    grid-template-rows: 1fr;
+  }
+
+  .plus-c__top-icon {
+    transition: all 0.6s cubic-bezier(0.625, 0.05, 0, 1);
+  }
+
+  .plus-c:hover .plus-c__top-icon {
+    transform: rotate(360deg);
+    color: #fff;
+    background: var(--color--green-800);
+  }
+
+
+
+  .wf-design-mode .sidebar-cta {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+
+
+[data-theme="u-theme-light"], [data-theme="u-theme-dark"] {}
+
+
+  /* Tooltip - Icon Types */
+  [data-css-tooltip-icon] > svg path:not(:first-child) {
+    display: none;
+  }
+
+  [data-css-tooltip-icon="question"] > svg path:nth-child(2),
+  [data-css-tooltip-icon="question"] > svg path:nth-child(3){
+    display: block;
+  }
+
+  [data-css-tooltip-icon="alert"] > svg path:nth-child(4),
+  [data-css-tooltip-icon="alert"] > svg path:nth-child(5){
+    display: block;
+  }
+
+  [data-css-tooltip-icon="info"] > svg path:nth-child(6),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(7),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(8),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(9){
+    display: block;
+  }
+
+  /* Tooltip - Hover Element */
+  [data-css-tooltip-hover] {
+
+  }
+
+  /* Tooltip - Hover Element */
+  [data-css-tooltip-hover="true"] {
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+  }
+
+  /* Tooltip - Animation */
+  [data-css-tooltip-y] {
+    transition: all 0.4s cubic-bezier(0.625, 0.05, 0, 1);
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  [data-css-tooltip-hover]:hover [data-css-tooltip-y] {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .css-tooltip__box-inner {
+    transition: transform 0.4s cubic-bezier(0.625, 0.05, 0, 1);
+    transform: translateY(1em) scale(0.9) rotate(0.001deg);
+  }
+
+  [data-css-tooltip-hover]:hover [data-css-tooltip-y] .css-tooltip__box-inner {
+    transform: translateY(0em) scale(1) rotate(0.001deg);
+  }
+
+  /* Tooltip - Bottom */
+  [data-css-tooltip-y="bottom"] {
+    top: 100%;
+    bottom: unset;
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tooltip__card {
+    order: 2;
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tootlip__tip {
+    transform: scaleY(-1);
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tooltip__box-inner {
+    transform: translateY(-1em) scale(0.9) rotate(0.001deg);
+  }
+
+  /* Tooltip - Left */
+  [data-css-tooltip-x="left"] {
+    align-items: flex-start;
+    left: -1em;
+    transform: translateX(0%);
+  }
+
+  [data-css-tooltip-x="left"] .css-tooltip__box-inner {
+    align-items: flex-start;
+  }
+
+  /* Tooltip - Right */
+  [data-css-tooltip-x="right"],
+  [data-css-tooltip-x="right--center-xs"] {
+    align-items: flex-end;
+    left: unset;
+    right: -1em;
+		transform: translateX(0%);
+  }
+
+  [data-css-tooltip-x="right"] .css-tooltip__box-inner,
+  [data-css-tooltip-x="right--center-xs"] .css-tooltip__box-inner{
+    align-items: flex-end;
+  }
+
+  @media screen and (max-width: 480px) {
+    /* Tooltip - Right (Center on portrait Mobile) */
+    [data-css-tooltip-x="right--center-xs"] {
+      align-items: unset;
+      left: auto;
+      right: auto;
+      transform: translateX(-50%);
+    }
+
+    [data-css-tooltip-x="right--center-xs"] .css-tooltip__box-inner {
+      align-items: unset;
+    }
+  }
+
+
+  /* Tooltip - Icon Types */
+  [data-css-tooltip-icon] > svg path:not(:first-child) {
+    display: none;
+  }
+
+  [data-css-tooltip-icon="question"] > svg path:nth-child(2),
+  [data-css-tooltip-icon="question"] > svg path:nth-child(3){
+    display: block;
+  }
+
+  [data-css-tooltip-icon="alert"] > svg path:nth-child(4),
+  [data-css-tooltip-icon="alert"] > svg path:nth-child(5){
+    display: block;
+  }
+
+  [data-css-tooltip-icon="info"] > svg path:nth-child(6),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(7),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(8),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(9){
+    display: block;
+  }
+
+  /* Tooltip - Hover Element */
+  [data-css-tooltip-hover] {
+
+  }
+
+  /* Tooltip - Hover Element */
+  [data-css-tooltip-hover="true"] {
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+  }
+
+  /* Tooltip - Animation */
+  [data-css-tooltip-y] {
+    transition: all 0.4s cubic-bezier(0.625, 0.05, 0, 1);
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  [data-css-tooltip-hover]:hover [data-css-tooltip-y] {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .css-tooltip__box-inner {
+    transition: transform 0.4s cubic-bezier(0.625, 0.05, 0, 1);
+    transform: translateY(1em) scale(0.9) rotate(0.001deg);
+  }
+
+  [data-css-tooltip-hover]:hover [data-css-tooltip-y] .css-tooltip__box-inner {
+    transform: translateY(0em) scale(1) rotate(0.001deg);
+  }
+
+  /* Tooltip - Bottom */
+  [data-css-tooltip-y="bottom"] {
+    top: 100%;
+    bottom: unset;
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tooltip__card {
+    order: 2;
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tootlip__tip {
+    transform: scaleY(-1);
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tooltip__box-inner {
+    transform: translateY(-1em) scale(0.9) rotate(0.001deg);
+  }
+
+  /* Tooltip - Left */
+  [data-css-tooltip-x="left"] {
+    align-items: flex-start;
+    left: -1em;
+    transform: translateX(0%);
+  }
+
+  [data-css-tooltip-x="left"] .css-tooltip__box-inner {
+    align-items: flex-start;
+  }
+
+  /* Tooltip - Right */
+  [data-css-tooltip-x="right"],
+  [data-css-tooltip-x="right--center-xs"] {
+    align-items: flex-end;
+    left: unset;
+    right: -1em;
+		transform: translateX(0%);
+  }
+
+  [data-css-tooltip-x="right"] .css-tooltip__box-inner,
+  [data-css-tooltip-x="right--center-xs"] .css-tooltip__box-inner{
+    align-items: flex-end;
+  }
+
+  @media screen and (max-width: 480px) {
+    /* Tooltip - Right (Center on portrait Mobile) */
+    [data-css-tooltip-x="right--center-xs"] {
+      align-items: unset;
+      left: auto;
+      right: auto;
+      transform: translateX(-50%);
+    }
+
+    [data-css-tooltip-x="right--center-xs"] .css-tooltip__box-inner {
+      align-items: unset;
+    }
+  }
+
+
+  /* Animation */
+  [data-bunny-player-init] :is(.bunny-player__placeholder, .bunny-player__dark, .bunny-player__playpause, .bunny-player__loading) {
+    transition: opacity 0.3s linear, visibility 0.3s linear;
+  }
+
+  .bunny-player__playpause {
+    pointer-events: auto;
+  }
+
+  /* Placeholder */
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__placeholder,
+  [data-bunny-player-init][data-player-status="paused"] .bunny-player__placeholder,
+  [data-bunny-player-init][data-player-activated="true"][data-player-status="ready"] .bunny-player__placeholder {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  /* Dark Overlay */
+  [data-bunny-player-init][data-player-status="paused"] .bunny-player__dark,
+  [data-bunny-player-init][data-player-status="playing"][data-player-hover="active"] .bunny-player__dark{
+    opacity: 0.3;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__dark {
+    opacity: 0;
+  }
+
+  /* Play/Pause */
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__playpause,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__playpause {
+    opacity: 0;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"][data-player-hover="active"] .bunny-player__playpause {
+    opacity: 1;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__play-svg,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__play-svg {
+    display: none;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__pause-svg,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__pause-svg{
+    display: block;
+  }
+
+  /* Loading */
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__loading {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* Interface */
+  .bunny-player__interface {
+    transition: all 0.6s cubic-bezier(0.625, 0.05, 0, 1);
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__interface,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__interface{
+    opacity: 0;
+    transform: translateY(1em) rotate(0.001deg);
+  }
+
+  [data-bunny-player-init][data-player-status="playing"][data-player-hover="active"] .bunny-player__interface,
+  [data-bunny-player-init][data-player-status="loading"][data-player-hover="active"] .bunny-player__interface {
+    opacity: 1;
+    transform: translateY(0em) rotate(0.001deg);
+  }
+
+  /* Timeline */
+  [data-bunny-player-init][data-player-status="idle"][data-player-activated="false"] .bunny-player__timeline,
+  [data-bunny-player-init][data-player-status="ready"][data-player-activated="false"] .bunny-player__timeline {
+    pointer-events: none;
+  }
+
+  /* Timeline Handle */
+  [data-bunny-player-init] .bunny-player__timeline-handle {
+    transition: transform 0.15s ease-in-out;
+  }
+
+  [data-bunny-player-init][data-timeline-drag="true"] .bunny-player__timeline-handle {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  /* Fullscreen */
+  [data-bunny-player-init][data-player-fullscreen="true"] .bunny-player__fullscreen-shrink-svg {
+    display: block;
+  }
+
+  [data-bunny-player-init][data-player-fullscreen="true"] .bunny-player__fullscreen-scale-svg {
+    display: none;
+  }
+
+  /* Mute */
+  [data-bunny-player-init][data-player-muted="true"] .bunny-player__volume-mute-svg {
+    display: block;
+  }
+
+  [data-bunny-player-init][data-player-muted="true"] .bunny-player__volume-up-svg {
+    display: none;
+  }
+
+  /* Cover Mode */
+  [data-bunny-player-init][data-player-update-size="cover"] {
+    height: 100%;
+  }
+
+  [data-bunny-player-init][data-player-update-size="cover"] [data-player-before] {
+    display: none;
+  }
+
+  [data-bunny-player-init][data-player-update-size="cover"][data-player-fullscreen="false"] .bunny-player__video {
+    object-fit: cover;
+  }
+
+  .bunny-player__big-btn_initial {
+    opacity: 0;
+    transform: scaleY(1rem);
+    transition: all ease-in-out .3s;
+  }
+
+  .wf-design-mode {
+    .bunny-player__big-btn_initial {
+      opacity: 1;
+    }
+  }
+
+  .bunny-player__big-btn_initial {
+    opacity: 0;
+    transform: scaleY(1rem);
+    transition: all ease-in-out .3s;
+  }
+
+  [data-player-status="ready"] .bunny-player__big-btn_initial{
+    opacity: 1;
+    transform: scaleY(0rem);
+  }
+
+  @media screen and (min-width: 480px) {
+    [data-player-status="ready"] .bunny-player__big-btn, [data-player-status="idle"] .bunny-player__big-btn{
+      opacity: 0;
+    }
+  }
+
+
+  :root {
+    --moneyflow-ease: cubic-bezier(.14,.43,.32,1);
+  }
+
+  @media screen and (min-width: 480px) {
+    .moneyflow-text__card {
+      transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+    }
+
+    .moneyflow-text__card.is--active {
+      opacity: 1;
+    }
+  }
+
+  .moneyflow-text__card-progress {
+    transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card-inner {
+    transition: transform .4s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+    transform: translateX(1rem);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-progress {
+    opacity: 1;
+  }
+
+  @media screen and (max-width: 480px) {
+    .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+      transform: translateX(.5rem);
+    }
+  }
+
+
+  :root {
+    --moneyflow-ease: cubic-bezier(.14,.43,.32,1);
+  }
+
+  @media screen and (min-width: 480px) {
+    .moneyflow-text__card {
+      transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+    }
+
+    .moneyflow-text__card.is--active {
+      opacity: 1;
+    }
+  }
+
+  .moneyflow-text__card-progress {
+    transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card-inner {
+    transition: transform .4s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+    transform: translateX(1rem);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-progress {
+    opacity: 1;
+  }
+
+  @media screen and (max-width: 480px) {
+    .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+      transform: translateX(.5rem);
+    }
+  }
+
+
+  :root {
+    --moneyflow-ease: cubic-bezier(.14,.43,.32,1);
+  }
+
+  @media screen and (min-width: 480px) {
+    .moneyflow-text__card {
+      transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+    }
+
+    .moneyflow-text__card.is--active {
+      opacity: 1;
+    }
+  }
+
+  .moneyflow-text__card-progress {
+    transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card-inner {
+    transition: transform .4s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+    transform: translateX(1rem);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-progress {
+    opacity: 1;
+  }
+
+  @media screen and (max-width: 480px) {
+    .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+      transform: translateX(.5rem);
+    }
+  }
+
+
+  :root {
+    --moneyflow-ease: cubic-bezier(.14,.43,.32,1);
+  }
+
+  @media screen and (min-width: 480px) {
+    .moneyflow-text__card {
+      transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+    }
+
+    .moneyflow-text__card.is--active {
+      opacity: 1;
+    }
+  }
+
+  .moneyflow-text__card-progress {
+    transition: opacity .3s var(--moneyflow-ease), top .3s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card-inner {
+    transition: transform .4s var(--moneyflow-ease);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+    transform: translateX(1rem);
+  }
+
+  .moneyflow-text__card.is--active .moneyflow-text__card-progress {
+    opacity: 1;
+  }
+
+  @media screen and (max-width: 480px) {
+    .moneyflow-text__card.is--active .moneyflow-text__card-inner {
+      transform: translateX(.5rem);
+    }
+  }
+
+
+:root {
+	--ease-bounce: ease-in-out;
+}
+
+.heroflow_text .word {
+	visibility: hidden;
+}
+
+.moneyflow_grid_item.is--active .heroflow_grid_text-container {
+	grid-template-rows: 1fr;
+}
+
+.heroflow_grid_text-container {
+	transition: grid-template-rows .5s var(--ease-bounce);
+}
+.stacking-nav__text-container {
+	transition: grid-template-columns .5s var(--ease-bounce);
+}
+.stacking-nav__link.w--current .stacking-nav__text-container {
+	grid-template-columns: 1fr;
+}
+
+.moneyflow_grid_item .heroflow_grid_logo {
+	font-size: 18cqw;
+}
+
+.moneyflow_grid_item .heroflow_grid_text {
+	font-size: 16cqw;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+
+/*
+  .review_item_p-wrap {
+    grid-template-rows: 2rem;
+    transition: grid-template-rows .6s ease-in-out;
+  }
+
+  .review_item_p-wrap.is--show {
+    grid-template-rows: 2fr;
+  }
+  
+  
+  .review_item_p-wrap {
+  transition: max-height .6s cubic-bezier(0.084, 0.61, 0.202, 0.898);
+  }
+  */
+  
+  .review_item_p-wrap.is--show .review_item_fade {
+  	opacity: 0;
+  }
+
+
+
+.disclosures a {
+ text-decoration: underline !important;
+}
+
+
+  /* Tooltip - Icon Types */
+  [data-css-tooltip-icon] > svg path:not(:first-child) {
+    display: none;
+  }
+
+  [data-css-tooltip-icon="question"] > svg path:nth-child(2),
+  [data-css-tooltip-icon="question"] > svg path:nth-child(3){
+    display: block;
+  }
+
+  [data-css-tooltip-icon="alert"] > svg path:nth-child(4),
+  [data-css-tooltip-icon="alert"] > svg path:nth-child(5){
+    display: block;
+  }
+
+  [data-css-tooltip-icon="info"] > svg path:nth-child(6),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(7),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(8),
+  [data-css-tooltip-icon="info"] > svg path:nth-child(9){
+    display: block;
+  }
+
+  /* Tooltip - Hover Element */
+  [data-css-tooltip-hover] {
+
+  }
+
+  /* Tooltip - Hover Element */
+  [data-css-tooltip-hover="true"] {
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+  }
+
+  /* Tooltip - Animation */
+  [data-css-tooltip-y] {
+    transition: all 0.4s cubic-bezier(0.625, 0.05, 0, 1);
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  [data-css-tooltip-hover]:hover [data-css-tooltip-y] {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .css-tooltip__box-inner {
+    transition: transform 0.4s cubic-bezier(0.625, 0.05, 0, 1);
+    transform: translateY(1em) scale(0.9) rotate(0.001deg);
+  }
+
+  [data-css-tooltip-hover]:hover [data-css-tooltip-y] .css-tooltip__box-inner {
+    transform: translateY(0em) scale(1) rotate(0.001deg);
+  }
+
+  /* Tooltip - Bottom */
+  [data-css-tooltip-y="bottom"] {
+    top: 100%;
+    bottom: unset;
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tooltip__card {
+    order: 2;
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tootlip__tip {
+    transform: scaleY(-1);
+  }
+
+  [data-css-tooltip-y="bottom"] .css-tooltip__box-inner {
+    transform: translateY(-1em) scale(0.9) rotate(0.001deg);
+  }
+
+  /* Tooltip - Left */
+  [data-css-tooltip-x="left"] {
+    align-items: flex-start;
+    left: -1em;
+    transform: translateX(0%);
+  }
+
+  [data-css-tooltip-x="left"] .css-tooltip__box-inner {
+    align-items: flex-start;
+  }
+
+  /* Tooltip - Right */
+  [data-css-tooltip-x="right"],
+  [data-css-tooltip-x="right--center-xs"] {
+    align-items: flex-end;
+    left: unset;
+    right: -1em;
+		transform: translateX(0%);
+  }
+
+  [data-css-tooltip-x="right"] .css-tooltip__box-inner,
+  [data-css-tooltip-x="right--center-xs"] .css-tooltip__box-inner{
+    align-items: flex-end;
+  }
+
+  @media screen and (max-width: 480px) {
+    /* Tooltip - Right (Center on portrait Mobile) */
+    [data-css-tooltip-x="right--center-xs"] {
+      align-items: unset;
+      left: auto;
+      right: auto;
+      transform: translateX(-50%);
+    }
+
+    [data-css-tooltip-x="right--center-xs"] .css-tooltip__box-inner {
+      align-items: unset;
+    }
+  }
+
+  </style>
+  
+</head>
+<body>
+<header class="section z--3"><div class="home-hero__inner align-top"><div class="p-pad"><div class="home-hero__centered"><div class="heading--centered_component"><h1 data-header-title="" data-split-lines="" class="h0 is--smaller">Your money, <span class="d--inlineblock">finally figured out.</span></h1><div class="bunny-player__parent"><div data-player-muted="false" class="bunny-player" data-player-fullscreen="false" data-player-activated="false" data-player-autoplay="false" data-bunny-player-init="" data-player-hover="idle" data-player-src="https://vz-77c75278-579.b-cdn.net/e62cf323-ca0b-41f5-983b-534396c4fe76/playlist.m3u8" data-player-status="idle" data-player-update-size="false" data-player-lazy="meta"><div data-player-before="" class="bunny-player__before"></div><video preload="metadata" width="1920" height="1080" playsinline="" class="bunny-player__video"></video><div class="bunny-player__placeholder parallax"><img sizes="(max-width: 1598px) 100vw, 1598px" srcset="https://cdn.prod.website-files.com/659f15a242e58eb40c8cf14b/695bc55f510ee0f329a650a7_hero--preview-p-500.avif 500w, https://cdn.prod.website-files.com/659f15a242e58eb40c8cf14b/695bc55f510ee0f329a650a7_hero--preview-p-800.avif 800w, https://cdn.prod.website-files.com/659f15a242e58eb40c8cf14b/695bc55f510ee0f329a650a7_hero--preview.avif 1598w" alt="" src="https://cdn.prod.website-files.com/659f15a242e58eb40c8cf14b/695bc55f510ee0f329a650a7_hero--preview.avif" loading="eager" class="visual_img"/><div class="visual_video-wrap"><video autoplay="true" loop="" muted="" playsinline="true" src="https://studioloho.b-cdn.net/how-it-work--preview.mp4" class="visual_video"></video></div></div><div class="bunny-player__dark"></div><div data-player-control="playpause" class="bunny-player__playpause"><div class="bunny-player__big-btn_wrap"><div class="bunny-player__big-btn"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__pause-svg"><path d="M16 5V19" stroke="currentColor" stroke-width="3" stroke-miterlimit="10"></path><path d="M8 5V19" stroke="currentColor" stroke-width="3" stroke-miterlimit="10"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__play-svg"><path d="M6 12V5.01109C6 4.05131 7.03685 3.4496 7.87017 3.92579L14 7.42855L20.1007 10.9147C20.9405 11.3945 20.9405 12.6054 20.1007 13.0853L14 16.5714L7.87017 20.0742C7.03685 20.5503 6 19.9486 6 18.9889V12Z" fill="currentColor"></path></svg></div><div data-optibase-click-conversion-id="see_how_fruitful_works_video_cta_click" class="bunny-player__big-btn_initial"><div class="bunny-player__big-btn_initial-svg"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__play-svg"><path d="M6 12V5.01109C6 4.05131 7.03685 3.4496 7.87017 3.92579L14 7.42855L20.1007 10.9147C20.9405 11.3945 20.9405 12.6054 20.1007 13.0853L14 16.5714L7.87017 20.0742C7.03685 20.5503 6 19.9486 6 18.9889V12Z" fill="currentColor"></path></svg></div><div>Watch how Fruitful works <span class="o--50">~1 min</span></div></div></div></div><div class="bunny-player__interface"><div class="bunny-player__interface-fade"></div><div class="bunny-player__interface-bottom"><div data-player-control="playpause" class="bunny-player__toggle-playpause"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__pause-svg"><path d="M16 5V19" stroke="currentColor" stroke-width="3" stroke-miterlimit="10"></path><path d="M8 5V19" stroke="currentColor" stroke-width="3" stroke-miterlimit="10"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__play-svg"><path d="M6 12V5.01109C6 4.05131 7.03685 3.4496 7.87017 3.92579L14 7.42855L20.1007 10.9147C20.9405 11.3945 20.9405 12.6054 20.1007 13.0853L14 16.5714L7.87017 20.0742C7.03685 20.5503 6 19.9486 6 18.9889V12Z" fill="currentColor"></path></svg></div><div class="bunny-player__time"><p data-player-time-progress="" class="bunny-player__text">00:00</p><p class="bunny-player__text is--transparent">/</p><p data-player-time-duration="" class="bunny-player__text is--transparent">00:00</p></div><div data-player-timeline="" class="bunny-player__timeline"><div class="bunny-player__timeline-bar"><div class="bunny-player__timeline-bg"></div><div data-player-buffered="" class="bunny-player__timeline-buffered"></div><div data-player-progress="" class="bunny-player__timeline-progress"></div></div><div data-player-timeline-handle="" class="bunny-player__timeline-handle"></div></div><div class="bunny-player__interface-btns"><div data-player-control="mute" class="bunny-player__toggle-mute"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__volume-up-svg"><path d="M3 8.99998V15H7L12 20V3.99998L7 8.99998H3ZM16.5 12C16.5 10.23 15.48 8.70998 14 7.96998V16.02C15.48 15.29 16.5 13.77 16.5 12ZM14 3.22998V5.28998C16.89 6.14998 19 8.82998 19 12C19 15.17 16.89 17.85 14 18.71V20.77C18.01 19.86 21 16.28 21 12C21 7.71998 18.01 4.13998 14 3.22998Z" fill="currentColor"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__volume-mute-svg"><path d="M16.5 12C16.5 10.23 15.48 8.71 14 7.97V10.18L16.45 12.63C16.48 12.43 16.5 12.22 16.5 12ZM19 12C19 12.94 18.8 13.82 18.46 14.64L19.97 16.15C20.63 14.91 21 13.5 21 12C21 7.72 18.01 4.14 14 3.23V5.29C16.89 6.15 19 8.83 19 12ZM4.27 3L3 4.27L7.73 9H3V15H7L12 20V13.27L16.25 17.52C15.58 18.04 14.83 18.45 14 18.7V20.76C15.38 20.45 16.63 19.81 17.69 18.95L19.73 21L21 19.73L12 10.73L4.27 3ZM12 4L9.91 6.09L12 8.18V4Z" fill="currentColor"></path></svg></div><div data-player-control="fullscreen" class="bunny-player__toggle-fullscreen"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__fullscreen-scale-svg"><rect x="3" y="14" width="2" height="7" fill="currentColor"></rect><rect x="3" y="3" width="2" height="7" fill="currentColor"></rect><rect x="19" y="3" width="2" height="7" fill="currentColor"></rect><rect x="19" y="14" width="2" height="7" fill="currentColor"></rect><rect x="3" y="19" width="7" height="2" fill="currentColor"></rect><rect x="14" y="19" width="7" height="2" fill="currentColor"></rect><rect x="3" y="3" width="7" height="2" fill="currentColor"></rect><rect x="14" y="3" width="7" height="2" fill="currentColor"></rect></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="bunny-player__fullscreen-shrink-svg"><rect x="7" y="2" width="2" height="7" fill="currentColor"></rect><rect x="15" y="2" width="2" height="7" fill="currentColor"></rect><rect x="15" y="15" width="2" height="7" fill="currentColor"></rect><rect x="8" y="15" width="2" height="7" fill="currentColor"></rect><rect x="2" y="7" width="7" height="2" fill="currentColor"></rect><rect x="3" y="15" width="7" height="2" fill="currentColor"></rect><rect x="15" y="7" width="7" height="2" fill="currentColor"></rect><rect x="15" y="15" width="7" height="2" fill="currentColor"></rect></svg></div></div></div></div><div class="bunny-player__loading"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="L9" x="0px" y="0px" viewBox="0 0 100 100" enable-background="new 0 0 0 0" xml:space="preserve" width="100%" class="bunny-player__loading-svg vimeo-player__loading-svg" fill="none"><path fill="currentColor" d="M73,50c0-12.7-10.3-23-23-23S27,37.3,27,50 M30.9,50c0-10.5,8.5-19.1,19.1-19.1S69.1,39.5,69.1,50"><animatetransform attributeName="transform" attributeType="XML" type="rotate" dur="1s" from="0 50 50" to="360 50 50" repeatCount="indefinite"></animatetransform></path></svg></div></div><div class="bunny-player-css u-embed-css w-embed"><!-- CSS Starter -->
+<style>
+  /* Animation */
+  [data-bunny-player-init] :is(.bunny-player__placeholder, .bunny-player__dark, .bunny-player__playpause, .bunny-player__loading) {
+    transition: opacity 0.3s linear, visibility 0.3s linear;
+  }
+
+  .bunny-player__playpause {
+    pointer-events: auto;
+  }
+
+  /* Placeholder */
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__placeholder,
+  [data-bunny-player-init][data-player-status="paused"] .bunny-player__placeholder,
+  [data-bunny-player-init][data-player-activated="true"][data-player-status="ready"] .bunny-player__placeholder {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  /* Dark Overlay */
+  [data-bunny-player-init][data-player-status="paused"] .bunny-player__dark,
+  [data-bunny-player-init][data-player-status="playing"][data-player-hover="active"] .bunny-player__dark{
+    opacity: 0.3;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__dark {
+    opacity: 0;
+  }
+
+  /* Play/Pause */
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__playpause,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__playpause {
+    opacity: 0;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"][data-player-hover="active"] .bunny-player__playpause {
+    opacity: 1;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__play-svg,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__play-svg {
+    display: none;
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__pause-svg,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__pause-svg{
+    display: block;
+  }
+
+  /* Loading */
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__loading {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* Interface */
+  .bunny-player__interface {
+    transition: all 0.6s cubic-bezier(0.625, 0.05, 0, 1);
+  }
+
+  [data-bunny-player-init][data-player-status="playing"] .bunny-player__interface,
+  [data-bunny-player-init][data-player-status="loading"] .bunny-player__interface{
+    opacity: 0;
+    transform: translateY(1em) rotate(0.001deg);
+  }
+
+  [data-bunny-player-init][data-player-status="playing"][data-player-hover="active"] .bunny-player__interface,
+  [data-bunny-player-init][data-player-status="loading"][data-player-hover="active"] .bunny-player__interface {
+    opacity: 1;
+    transform: translateY(0em) rotate(0.001deg);
+  }
+
+  /* Timeline */
+  [data-bunny-player-init][data-player-status="idle"][data-player-activated="false"] .bunny-player__timeline,
+  [data-bunny-player-init][data-player-status="ready"][data-player-activated="false"] .bunny-player__timeline {
+    pointer-events: none;
+  }
+
+  /* Timeline Handle */
+  [data-bunny-player-init] .bunny-player__timeline-handle {
+    transition: transform 0.15s ease-in-out;
+  }
+
+  [data-bunny-player-init][data-timeline-drag="true"] .bunny-player__timeline-handle {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  /* Fullscreen */
+  [data-bunny-player-init][data-player-fullscreen="true"] .bunny-player__fullscreen-shrink-svg {
+    display: block;
+  }
+
+  [data-bunny-player-init][data-player-fullscreen="true"] .bunny-player__fullscreen-scale-svg {
+    display: none;
+  }
+
+  /* Mute */
+  [data-bunny-player-init][data-player-muted="true"] .bunny-player__volume-mute-svg {
+    display: block;
+  }
+
+  [data-bunny-player-init][data-player-muted="true"] .bunny-player__volume-up-svg {
+    display: none;
+  }
+
+  /* Cover Mode */
+  [data-bunny-player-init][data-player-update-size="cover"] {
+    height: 100%;
+  }
+
+  [data-bunny-player-init][data-player-update-size="cover"] [data-player-before] {
+    display: none;
+  }
+
+  [data-bunny-player-init][data-player-update-size="cover"][data-player-fullscreen="false"] .bunny-player__video {
+    object-fit: cover;
+  }
+
+  .bunny-player__big-btn_initial {
+    opacity: 0;
+    transform: scaleY(1rem);
+    transition: all ease-in-out .3s;
+  }
+
+  .wf-design-mode {
+    .bunny-player__big-btn_initial {
+      opacity: 1;
+    }
+  }
+
+  .bunny-player__big-btn_initial {
+    opacity: 0;
+    transform: scaleY(1rem);
+    transition: all ease-in-out .3s;
+  }
+
+  [data-player-status="ready"] .bunny-player__big-btn_initial{
+    opacity: 1;
+    transform: scaleY(0rem);
+  }
+
+  @media screen and (min-width: 480px) {
+    [data-player-status="ready"] .bunny-player__big-btn, [data-player-status="idle"] .bunny-player__big-btn{
+      opacity: 0;
+    }
+  }
+</style></div></div><div class="p-wrap is--xxwide"><p class="p-large xs--p-reg text-wrap-balance">Get a 1-on-1 Fruitful Guide to build and automate your personal money system - income, bills, spending, saving, investing - so progress sticks without the stress.</p></div><div class="button-group is--wrap"><div data-optibase-click-conversion-id="get_started_cta_click" button-mobile="full" data-wf--button--variant="base" class="u--rel sm--fw"><a button-theme="default" button-width="normal" button-mobile="full" href="https://my.fruitful.com/sign-up/why-join" class="button is--green w-inline-block"><div data-wf--button---text-size--variant="base" class="p-reg u--rel">Start your Free Trial</div><div class="button-bg"></div></a></div><div data-optibase-click-conversion-id="get_started_cta_click" button-mobile="full" data-wf--button--variant="outline" class="u--rel sm--fw"><a button-theme="default" button-width="normal" button-mobile="full" href="/guides" class="button is--green w-variant-e700369f-ccee-b98b-585e-8b80b983db11 w-inline-block"><div data-wf--button---text-size--variant="base" class="p-reg u--rel">Meet the Guides</div><div class="button-bg"></div></a></div></div></div><section class="ribbon_component"><h2 class="seo-title">Fruitful has been named best product in multiple categories and rated 4.8 out of 5 by Trustpilot.</h2><div data-bounce-wrap="" class="ribbon_list"><a data-bounce-el="" href="https://www.fruitful.com/press/fruitful-named-best-financial-planning-platform-in-9th-annual-fintech-breakthrough-awards-program" target="_blank" class="ribbon_item w-inline-block"><div data-wf--ribbon-svg--variant="base" class="ribbon_svg w-embed"><svg width="100%" height="100%" viewBox="0 0 33 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.1859 8.00177C19.1859 6.07129 21.4753 2.64445 23.6932 1.25722C26.0057 -0.190633 29.1621 -0.450132 29.1621 0.804921C29.1621 2.7936 26.6702 6.69579 24.6184 7.91688C21.8027 9.59271 19.1859 9.63273 19.1859 8.00177ZM9.59297 8.50015C9.59297 6.48237 10.0659 4.25722 10.6443 3.55391C11.2239 2.8506 11.9636 2.27461 12.285 2.27461C12.6063 2.27461 13.466 3.53815 14.1936 5.08423C15.6475 8.17396 15.3626 12.6473 13.5958 14.4274C12.7251 15.3041 12.3213 15.2071 11.076 13.8199C10.0477 12.6752 9.59297 11.0406 9.59297 8.50015ZM3.89006 13.7762C2.11722 17.117 3.68391 23.887 6.48262 24.9698C7.8844 25.5119 9.20857 23.3267 9.20857 20.4638C9.20857 18.1744 7.57397 14.625 5.86055 13.1905C4.91593 12.4023 4.56306 12.5078 3.89006 13.7762ZM14.5804 16.2463C14.5804 15.8777 15.7033 14.8312 17.0748 13.9205C18.9907 12.6473 20.4204 12.3356 23.2312 12.5721C25.2454 12.7407 27.0667 13.0535 27.2777 13.2681C28.8468 14.8482 23.4749 18.5175 19.5946 18.5175C17.3173 18.5175 14.5804 17.2782 14.5804 16.2463ZM13.4297 22.2633C12.1637 23.043 10.631 24.2859 10.0259 25.0268C9.06912 26.1946 9.06912 26.4626 10.0259 27.0737C12.5905 28.7095 18.3129 27.1137 21.074 23.9913C22.3557 22.5422 22.4127 22.1857 21.4572 21.5757C19.6407 20.4189 15.9034 20.739 13.4297 22.2633ZM0.857318 33.4581C0.385612 32.5293 1.23908e-06 30.7018 1.23908e-06 29.3983C1.23908e-06 26.3898 1.48302 26.311 4.63945 29.1533C6.33226 30.6776 7.12652 32.2115 7.43816 34.5677C7.82013 37.4306 7.68917 37.8526 6.4329 37.8381C4.6637 37.8162 2.01172 35.7318 0.857318 33.4581ZM16.4697 30.2071C13.8347 30.9371 10.4091 34.2839 9.62692 36.8874C9.17098 38.4056 9.38197 38.6287 11.2676 38.6263C12.4572 38.6238 14.4931 37.969 15.7943 37.1711C18.3201 35.6178 20.6399 31.2293 19.4879 30.1841C19.1095 29.8421 17.7526 29.8506 16.4697 30.2071ZM11.515 48.155C11.5174 45.058 14.1863 41.0478 17.0905 39.7746C18.4523 39.178 19.6564 38.676 19.7607 38.659C19.8662 38.6432 19.9523 39.8522 19.9523 41.3474C19.9523 43.3567 19.3036 44.7524 17.4592 46.701C16.0877 48.1513 14.1888 49.5628 13.2381 49.8356C11.7381 50.2685 11.5113 50.0491 11.515 48.155ZM1.23908e-06 42.4266C1.23908e-06 45.9977 4.55821 50.2309 8.4034 50.2309C10.2514 50.2309 10.369 49.3712 8.90299 46.5167C7.37632 43.541 5.26395 41.8178 2.44341 41.2479C0.299518 40.8162 1.23908e-06 40.9617 1.23908e-06 42.4266ZM19.42 51.5903C19.6443 49.9084 20.6229 47.6772 21.5966 46.6319C23.2494 44.8603 23.4325 44.8239 24.3456 46.0838C26.3913 48.9019 24.7991 56.3401 21.9119 57.4581C20.196 58.1202 18.9446 55.1675 19.42 51.5903ZM28.4988 52.3567C27.7591 53.7596 27.3953 56.3668 27.5433 59.2334C27.5893 60.144 28.3181 61.7107 29.1621 62.7136C30.6669 64.507 30.7179 64.5119 31.848 63.0385C32.4798 62.2128 33 60.1938 33 58.5531C33 55.4549 31.1932 51.0046 29.9382 51.0046C29.5416 51.0046 28.8941 51.6121 28.4988 52.3567ZM7.61399 56.7427C6.07033 55.085 5.96605 54.6752 6.92522 54.024C7.54851 53.602 9.55174 53.4068 11.3779 53.5899C13.6686 53.8179 15.3929 54.5927 16.9414 56.0879C18.1758 57.2799 19.1859 58.5094 19.1859 58.8223C19.1859 59.9246 14.5513 60.3951 12.0109 59.5511C10.5934 59.0794 8.6156 57.8158 7.61399 56.7427ZM16.5485 63.6339C15.234 64.604 15.2741 64.7556 17.2749 66.3417C18.7688 67.5264 20.4349 68.0139 22.9353 67.9957C26.1063 67.9739 29.1621 66.7212 29.1621 65.4407C29.1621 65.1812 28.1435 64.4367 26.8981 63.7867C24.1091 62.334 18.4281 62.2479 16.5485 63.6339Z" fill="url(#paint0_linear_4782_45433)"/>
+<defs>
+<linearGradient id="paint0_linear_4782_45433" x1="16.5" y1="0" x2="16.5" y2="67.9962" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-color="#12B76A" stop-opacity="0.4"/>
+</linearGradient>
+</defs>
+</svg></div><div class="ribbon_item_content"><h3 class="ribbon_item_title">Best<br/><span class="ribbon_item_title-small">Planning Platform</span></h3><img src="https://cdn.prod.website-files.com/659f15a242e58eb40c8cf14b/6968bea72056d55c34917125_FinTech.jpg" loading="lazy" alt="" class="ribbon_item_img"/></div><div data-wf--ribbon-svg--variant="reversed" class="ribbon_svg w-variant-a9724740-00cf-072b-5771-4dcaf28a7f0b w-embed"><svg width="100%" height="100%" viewBox="0 0 33 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.1859 8.00177C19.1859 6.07129 21.4753 2.64445 23.6932 1.25722C26.0057 -0.190633 29.1621 -0.450132 29.1621 0.804921C29.1621 2.7936 26.6702 6.69579 24.6184 7.91688C21.8027 9.59271 19.1859 9.63273 19.1859 8.00177ZM9.59297 8.50015C9.59297 6.48237 10.0659 4.25722 10.6443 3.55391C11.2239 2.8506 11.9636 2.27461 12.285 2.27461C12.6063 2.27461 13.466 3.53815 14.1936 5.08423C15.6475 8.17396 15.3626 12.6473 13.5958 14.4274C12.7251 15.3041 12.3213 15.2071 11.076 13.8199C10.0477 12.6752 9.59297 11.0406 9.59297 8.50015ZM3.89006 13.7762C2.11722 17.117 3.68391 23.887 6.48262 24.9698C7.8844 25.5119 9.20857 23.3267 9.20857 20.4638C9.20857 18.1744 7.57397 14.625 5.86055 13.1905C4.91593 12.4023 4.56306 12.5078 3.89006 13.7762ZM14.5804 16.2463C14.5804 15.8777 15.7033 14.8312 17.0748 13.9205C18.9907 12.6473 20.4204 12.3356 23.2312 12.5721C25.2454 12.7407 27.0667 13.0535 27.2777 13.2681C28.8468 14.8482 23.4749 18.5175 19.5946 18.5175C17.3173 18.5175 14.5804 17.2782 14.5804 16.2463ZM13.4297 22.2633C12.1637 23.043 10.631 24.2859 10.0259 25.0268C9.06912 26.1946 9.06912 26.4626 10.0259 27.0737C12.5905 28.7095 18.3129 27.1137 21.074 23.9913C22.3557 22.5422 22.4127 22.1857 21.4572 21.5757C19.6407 20.4189 15.9034 20.739 13.4297 22.2633ZM0.857318 33.4581C0.385612 32.5293 1.23908e-06 30.7018 1.23908e-06 29.3983C1.23908e-06 26.3898 1.48302 26.311 4.63945 29.1533C6.33226 30.6776 7.12652 32.2115 7.43816 34.5677C7.82013 37.4306 7.68917 37.8526 6.4329 37.8381C4.6637 37.8162 2.01172 35.7318 0.857318 33.4581ZM16.4697 30.2071C13.8347 30.9371 10.4091 34.2839 9.62692 36.8874C9.17098 38.4056 9.38197 38.6287 11.2676 38.6263C12.4572 38.6238 14.4931 37.969 15.7943 37.1711C18.3201 35.6178 20.6399 31.2293 19.4879 30.1841C19.1095 29.8421 17.7526 29.8506 16.4697 30.2071ZM11.515 48.155C11.5174 45.058 14.1863 41.0478 17.0905 39.7746C18.4523 39.178 19.6564 38.676 19.7607 38.659C19.8662 38.6432 19.9523 39.8522 19.9523 41.3474C19.9523 43.3567 19.3036 44.7524 17.4592 46.701C16.0877 48.1513 14.1888 49.5628 13.2381 49.8356C11.7381 50.2685 11.5113 50.0491 11.515 48.155ZM1.23908e-06 42.4266C1.23908e-06 45.9977 4.55821 50.2309 8.4034 50.2309C10.2514 50.2309 10.369 49.3712 8.90299 46.5167C7.37632 43.541 5.26395 41.8178 2.44341 41.2479C0.299518 40.8162 1.23908e-06 40.9617 1.23908e-06 42.4266ZM19.42 51.5903C19.6443 49.9084 20.6229 47.6772 21.5966 46.6319C23.2494 44.8603 23.4325 44.8239 24.3456 46.0838C26.3913 48.9019 24.7991 56.3401 21.9119 57.4581C20.196 58.1202 18.9446 55.1675 19.42 51.5903ZM28.4988 52.3567C27.7591 53.7596 27.3953 56.3668 27.5433 59.2334C27.5893 60.144 28.3181 61.7107 29.1621 62.7136C30.6669 64.507 30.7179 64.5119 31.848 63.0385C32.4798 62.2128 33 60.1938 33 58.5531C33 55.4549 31.1932 51.0046 29.9382 51.0046C29.5416 51.0046 28.8941 51.6121 28.4988 52.3567ZM7.61399 56.7427C6.07033 55.085 5.96605 54.6752 6.92522 54.024C7.54851 53.602 9.55174 53.4068 11.3779 53.5899C13.6686 53.8179 15.3929 54.5927 16.9414 56.0879C18.1758 57.2799 19.1859 58.5094 19.1859 58.8223C19.1859 59.9246 14.5513 60.3951 12.0109 59.5511C10.5934 59.0794 8.6156 57.8158 7.61399 56.7427ZM16.5485 63.6339C15.234 64.604 15.2741 64.7556 17.2749 66.3417C18.7688 67.5264 20.4349 68.0139 22.9353 67.9957C26.1063 67.9739 29.1621 66.7212 29.1621 65.4407C29.1621 65.1812 28.1435 64.4367 26.8981 63.7867C24.1091 62.334 18.4281 62.2479 16.5485 63.6339Z" fill="url(#paint0_linear_4782_45433)"/>
+<defs>
+<linearGradient id="paint0_linear_4782_45433" x1="16.5" y1="0" x2="16.5" y2="67.9962" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-color="#12B76A" stop-opacity="0.4"/>
+</linearGradient>
+</defs>
+</svg></div></a><div data-bounce-el="" class="ribbon_item is--trustpilot"><div data-wf--ribbon-svg--variant="base" class="ribbon_svg w-embed"><svg width="100%" height="100%" viewBox="0 0 33 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.1859 8.00177C19.1859 6.07129 21.4753 2.64445 23.6932 1.25722C26.0057 -0.190633 29.1621 -0.450132 29.1621 0.804921C29.1621 2.7936 26.6702 6.69579 24.6184 7.91688C21.8027 9.59271 19.1859 9.63273 19.1859 8.00177ZM9.59297 8.50015C9.59297 6.48237 10.0659 4.25722 10.6443 3.55391C11.2239 2.8506 11.9636 2.27461 12.285 2.27461C12.6063 2.27461 13.466 3.53815 14.1936 5.08423C15.6475 8.17396 15.3626 12.6473 13.5958 14.4274C12.7251 15.3041 12.3213 15.2071 11.076 13.8199C10.0477 12.6752 9.59297 11.0406 9.59297 8.50015ZM3.89006 13.7762C2.11722 17.117 3.68391 23.887 6.48262 24.9698C7.8844 25.5119 9.20857 23.3267 9.20857 20.4638C9.20857 18.1744 7.57397 14.625 5.86055 13.1905C4.91593 12.4023 4.56306 12.5078 3.89006 13.7762ZM14.5804 16.2463C14.5804 15.8777 15.7033 14.8312 17.0748 13.9205C18.9907 12.6473 20.4204 12.3356 23.2312 12.5721C25.2454 12.7407 27.0667 13.0535 27.2777 13.2681C28.8468 14.8482 23.4749 18.5175 19.5946 18.5175C17.3173 18.5175 14.5804 17.2782 14.5804 16.2463ZM13.4297 22.2633C12.1637 23.043 10.631 24.2859 10.0259 25.0268C9.06912 26.1946 9.06912 26.4626 10.0259 27.0737C12.5905 28.7095 18.3129 27.1137 21.074 23.9913C22.3557 22.5422 22.4127 22.1857 21.4572 21.5757C19.6407 20.4189 15.9034 20.739 13.4297 22.2633ZM0.857318 33.4581C0.385612 32.5293 1.23908e-06 30.7018 1.23908e-06 29.3983C1.23908e-06 26.3898 1.48302 26.311 4.63945 29.1533C6.33226 30.6776 7.12652 32.2115 7.43816 34.5677C7.82013 37.4306 7.68917 37.8526 6.4329 37.8381C4.6637 37.8162 2.01172 35.7318 0.857318 33.4581ZM16.4697 30.2071C13.8347 30.9371 10.4091 34.2839 9.62692 36.8874C9.17098 38.4056 9.38197 38.6287 11.2676 38.6263C12.4572 38.6238 14.4931 37.969 15.7943 37.1711C18.3201 35.6178 20.6399 31.2293 19.4879 30.1841C19.1095 29.8421 17.7526 29.8506 16.4697 30.2071ZM11.515 48.155C11.5174 45.058 14.1863 41.0478 17.0905 39.7746C18.4523 39.178 19.6564 38.676 19.7607 38.659C19.8662 38.6432 19.9523 39.8522 19.9523 41.3474C19.9523 43.3567 19.3036 44.7524 17.4592 46.701C16.0877 48.1513 14.1888 49.5628 13.2381 49.8356C11.7381 50.2685 11.5113 50.0491 11.515 48.155ZM1.23908e-06 42.4266C1.23908e-06 45.9977 4.55821 50.2309 8.4034 50.2309C10.2514 50.2309 10.369 49.3712 8.90299 46.5167C7.37632 43.541 5.26395 41.8178 2.44341 41.2479C0.299518 40.8162 1.23908e-06 40.9617 1.23908e-06 42.4266ZM19.42 51.5903C19.6443 49.9084 20.6229 47.6772 21.5966 46.6319C23.2494 44.8603 23.4325 44.8239 24.3456 46.0838C26.3913 48.9019 24.7991 56.3401 21.9119 57.4581C20.196 58.1202 18.9446 55.1675 19.42 51.5903ZM28.4988 52.3567C27.7591 53.7596 27.3953 56.3668 27.5433 59.2334C27.5893 60.144 28.3181 61.7107 29.1621 62.7136C30.6669 64.507 30.7179 64.5119 31.848 63.0385C32.4798 62.2128 33 60.1938 33 58.5531C33 55.4549 31.1932 51.0046 29.9382 51.0046C29.5416 51.0046 28.8941 51.6121 28.4988 52.3567ZM7.61399 56.7427C6.07033 55.085 5.96605 54.6752 6.92522 54.024C7.54851 53.602 9.55174 53.4068 11.3779 53.5899C13.6686 53.8179 15.3929 54.5927 16.9414 56.0879C18.1758 57.2799 19.1859 58.5094 19.1859 58.8223C19.1859 59.9246 14.5513 60.3951 12.0109 59.5511C10.5934 59.0794 8.6156 57.8158 7.61399 56.7427ZM16.5485 63.6339C15.234 64.604 15.2741 64.7556 17.2749 66.3417C18.7688 67.5264 20.4349 68.0139 22.9353 67.9957C26.1063 67.9739 29.1621 66.7212 29.1621 65.4407C29.1621 65.1812 28.1435 64.4367 26.8981 63.7867C24.1091 62.334 18.4281 62.2479 16.5485 63.6339Z" fill="url(#paint0_linear_4782_45433)"/>
+<defs>
+<linearGradient id="paint0_linear_4782_45433" x1="16.5" y1="0" x2="16.5" y2="67.9962" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-color="#12B76A" stop-opacity="0.4"/>
+</linearGradient>
+</defs>
+</svg></div><a href="https://www.trustpilot.com/review/fruitful.com" target="_blank" class="link-cover w-inline-block"></a><div class="ribbon_item_content is--bigger"><h3 class="ribbon_item_title is--big">Excellent<br/><span class="ribbon_item_title-small">Rated 4.8 / 5</span></h3><div class="ribbon_item_img"><div class="trustpilot_component"><div class="trustpilot_link is--padding-0"><div class="trustpilot_svg-wrap"><div class="trustpilot_svg is--small w-embed"><svg width="100%" height="100%" viewBox="0 0 86 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.75 12.6302L12.5521 11.6667L14.1406 16.5625L8.75 12.6302ZM17.5 6.30208H10.8073L8.75 0L6.69271 6.30208H0L5.41667 10.2083L3.35937 16.5104L8.77604 12.6042L12.1094 10.2083L17.5 6.30208Z" fill="#219653"/>
+<path d="M25.7202 3.86719V14.5312H23.5303V3.86719H25.7202ZM29.0015 3.86719V5.58838H20.3003V3.86719H29.0015Z" fill="black"/>
+<path d="M31.7188 8.33496V14.5312H29.6094V6.60645H31.5942L31.7188 8.33496ZM34.1064 6.55518L34.0698 8.51074C33.9673 8.49609 33.8428 8.48389 33.6963 8.47412C33.5547 8.45947 33.4253 8.45215 33.3081 8.45215C33.0103 8.45215 32.7515 8.49121 32.5317 8.56934C32.3169 8.64258 32.1362 8.75244 31.9897 8.89893C31.8481 9.04541 31.7407 9.22363 31.6675 9.43359C31.5991 9.64355 31.5601 9.88281 31.5503 10.1514L31.1255 10.0195C31.1255 9.50684 31.1768 9.03564 31.2793 8.60596C31.3818 8.17139 31.5308 7.79297 31.7261 7.4707C31.9263 7.14844 32.1704 6.89941 32.4585 6.72363C32.7466 6.54785 33.0762 6.45996 33.4473 6.45996C33.5645 6.45996 33.6841 6.46973 33.8062 6.48926C33.9282 6.50391 34.0283 6.52588 34.1064 6.55518Z" fill="black"/>
+<path d="M39.79 12.6343V6.60645H41.8994V14.5312H39.9146L39.79 12.6343ZM40.0244 11.0083L40.647 10.9937C40.647 11.521 40.5859 12.0117 40.4639 12.4658C40.3418 12.915 40.1587 13.3057 39.9146 13.6377C39.6704 13.9648 39.3628 14.2212 38.9917 14.4067C38.6206 14.5874 38.1836 14.6777 37.6807 14.6777C37.2949 14.6777 36.9385 14.624 36.6113 14.5166C36.2891 14.4043 36.0107 14.231 35.7764 13.9966C35.5469 13.7573 35.3662 13.4521 35.2344 13.0811C35.1074 12.7051 35.0439 12.2534 35.0439 11.7261V6.60645H37.1533V11.7407C37.1533 11.9751 37.1802 12.1729 37.2339 12.334C37.2925 12.4951 37.373 12.627 37.4756 12.7295C37.5781 12.832 37.6978 12.9053 37.8345 12.9492C37.9761 12.9932 38.1323 13.0151 38.3032 13.0151C38.7378 13.0151 39.0796 12.9272 39.3286 12.7515C39.5825 12.5757 39.7607 12.3364 39.8633 12.0337C39.9707 11.7261 40.0244 11.3843 40.0244 11.0083Z" fill="black"/>
+<path d="M47.7954 12.3413C47.7954 12.1899 47.7515 12.0532 47.6636 11.9312C47.5757 11.8091 47.4121 11.6968 47.1729 11.5942C46.9385 11.4868 46.5991 11.3892 46.1548 11.3013C45.7544 11.2134 45.3809 11.1035 45.0342 10.9717C44.6924 10.835 44.3945 10.6714 44.1406 10.481C43.8916 10.2905 43.6963 10.0659 43.5547 9.80713C43.4131 9.54346 43.3423 9.24316 43.3423 8.90625C43.3423 8.57422 43.4131 8.26172 43.5547 7.96875C43.7012 7.67578 43.9087 7.41699 44.1772 7.19238C44.4507 6.96289 44.7827 6.78467 45.1733 6.65771C45.5688 6.52588 46.0132 6.45996 46.5063 6.45996C47.1948 6.45996 47.7856 6.56982 48.2788 6.78955C48.7769 7.00928 49.1577 7.31201 49.4214 7.69775C49.6899 8.07861 49.8242 8.51318 49.8242 9.00146H47.7148C47.7148 8.79639 47.6709 8.61328 47.583 8.45215C47.5 8.28613 47.3682 8.15674 47.1875 8.06396C47.0117 7.96631 46.7822 7.91748 46.499 7.91748C46.2646 7.91748 46.062 7.95898 45.8911 8.04199C45.7202 8.12012 45.5884 8.22754 45.4956 8.36426C45.4077 8.49609 45.3638 8.64258 45.3638 8.80371C45.3638 8.92578 45.3882 9.03564 45.437 9.1333C45.4907 9.22607 45.5762 9.31152 45.6934 9.38965C45.8105 9.46777 45.9619 9.54102 46.1475 9.60938C46.3379 9.67285 46.5723 9.73145 46.8506 9.78516C47.4219 9.90234 47.9321 10.0562 48.3813 10.2466C48.8306 10.4321 49.187 10.686 49.4507 11.0083C49.7144 11.3257 49.8462 11.7432 49.8462 12.2607C49.8462 12.6123 49.7681 12.9346 49.6118 13.2275C49.4556 13.5205 49.231 13.7769 48.938 13.9966C48.645 14.2114 48.2935 14.3799 47.8833 14.502C47.478 14.6191 47.0215 14.6777 46.5137 14.6777C45.7764 14.6777 45.1514 14.5459 44.6387 14.2822C44.1309 14.0186 43.7451 13.6841 43.4814 13.2788C43.2227 12.8687 43.0933 12.4487 43.0933 12.019H45.0928C45.1025 12.3071 45.1758 12.5391 45.3125 12.7148C45.4541 12.8906 45.6323 13.0176 45.8472 13.0957C46.0669 13.1738 46.3037 13.2129 46.5576 13.2129C46.8311 13.2129 47.0581 13.1763 47.2388 13.103C47.4194 13.0249 47.5562 12.9224 47.6489 12.7954C47.7466 12.6636 47.7954 12.5122 47.7954 12.3413Z" fill="black"/>
+<path d="M55.0977 6.60645V8.10059H50.4834V6.60645H55.0977ZM51.626 4.65088H53.7354V12.1436C53.7354 12.373 53.7646 12.5488 53.8232 12.6709C53.8867 12.793 53.9795 12.8784 54.1016 12.9272C54.2236 12.9712 54.3774 12.9932 54.563 12.9932C54.6948 12.9932 54.812 12.9883 54.9146 12.9785C55.022 12.9639 55.1123 12.9492 55.1855 12.9346L55.1929 14.4873C55.0122 14.5459 54.8169 14.5923 54.6069 14.6265C54.397 14.6606 54.165 14.6777 53.9111 14.6777C53.4473 14.6777 53.042 14.6021 52.6953 14.4507C52.3535 14.2944 52.0898 14.0454 51.9043 13.7036C51.7188 13.3618 51.626 12.9126 51.626 12.356V4.65088Z" fill="black"/>
+<path d="M58.4082 8.12988V17.5781H56.2988V6.60645H58.2544L58.4082 8.12988ZM63.4253 10.481V10.6348C63.4253 11.2109 63.3569 11.7456 63.2202 12.2388C63.0884 12.7319 62.8931 13.1616 62.6343 13.5278C62.3755 13.8892 62.0532 14.1724 61.6675 14.3774C61.2866 14.5776 60.8472 14.6777 60.3491 14.6777C59.8657 14.6777 59.4458 14.5801 59.0894 14.3848C58.7329 14.1895 58.4326 13.916 58.1885 13.5645C57.9492 13.208 57.7563 12.7954 57.6099 12.3267C57.4634 11.8579 57.3511 11.355 57.2729 10.8179V10.415C57.3511 9.83887 57.4634 9.31152 57.6099 8.83301C57.7563 8.34961 57.9492 7.93213 58.1885 7.58057C58.4326 7.22412 58.7305 6.94824 59.082 6.75293C59.4385 6.55762 59.856 6.45996 60.3345 6.45996C60.8374 6.45996 61.2793 6.55518 61.6602 6.74561C62.0459 6.93604 62.3682 7.20947 62.627 7.56592C62.8906 7.92236 63.0884 8.34717 63.2202 8.84033C63.3569 9.3335 63.4253 9.88037 63.4253 10.481ZM61.3086 10.6348V10.481C61.3086 10.144 61.2793 9.83398 61.2207 9.55078C61.167 9.2627 61.0791 9.01123 60.957 8.79639C60.8398 8.58154 60.6836 8.41553 60.4883 8.29834C60.2979 8.17627 60.0659 8.11523 59.7925 8.11523C59.5044 8.11523 59.2578 8.16162 59.0527 8.25439C58.8525 8.34717 58.689 8.48145 58.562 8.65723C58.4351 8.83301 58.3398 9.04297 58.2764 9.28711C58.2129 9.53125 58.1738 9.80713 58.1592 10.1147V11.1328C58.1836 11.4941 58.252 11.8188 58.3643 12.1069C58.4766 12.3901 58.6499 12.6147 58.8843 12.7808C59.1187 12.9468 59.4263 13.0298 59.8071 13.0298C60.0854 13.0298 60.3198 12.9688 60.5103 12.8467C60.7007 12.7197 60.8545 12.5464 60.9717 12.3267C61.0938 12.1069 61.1792 11.853 61.228 11.5649C61.2817 11.2769 61.3086 10.9668 61.3086 10.6348Z" fill="black"/>
+<path d="M66.9629 6.60645V14.5312H64.8462V6.60645H66.9629ZM64.7144 4.54102C64.7144 4.2334 64.8218 3.97949 65.0366 3.7793C65.2515 3.5791 65.5396 3.479 65.9009 3.479C66.2573 3.479 66.543 3.5791 66.7578 3.7793C66.9775 3.97949 67.0874 4.2334 67.0874 4.54102C67.0874 4.84863 66.9775 5.10254 66.7578 5.30273C66.543 5.50293 66.2573 5.60303 65.9009 5.60303C65.5396 5.60303 65.2515 5.50293 65.0366 5.30273C64.8218 5.10254 64.7144 4.84863 64.7144 4.54102Z" fill="black"/>
+<path d="M70.9326 3.28125V14.5312H68.8159V3.28125H70.9326Z" fill="black"/>
+<path d="M72.3389 10.6494V10.4956C72.3389 9.91455 72.4219 9.37988 72.5879 8.8916C72.7539 8.39844 72.9956 7.97119 73.313 7.60986C73.6304 7.24854 74.021 6.96777 74.4849 6.76758C74.9487 6.5625 75.481 6.45996 76.0815 6.45996C76.6821 6.45996 77.2168 6.5625 77.6855 6.76758C78.1543 6.96777 78.5474 7.24854 78.8647 7.60986C79.187 7.97119 79.4312 8.39844 79.5972 8.8916C79.7632 9.37988 79.8462 9.91455 79.8462 10.4956V10.6494C79.8462 11.2256 79.7632 11.7603 79.5972 12.2534C79.4312 12.7417 79.187 13.1689 78.8647 13.5352C78.5474 13.8965 78.1567 14.1772 77.6929 14.3774C77.229 14.5776 76.6968 14.6777 76.0962 14.6777C75.4956 14.6777 74.9609 14.5776 74.4922 14.3774C74.0283 14.1772 73.6353 13.8965 73.313 13.5352C72.9956 13.1689 72.7539 12.7417 72.5879 12.2534C72.4219 11.7603 72.3389 11.2256 72.3389 10.6494ZM74.4482 10.4956V10.6494C74.4482 10.9814 74.4775 11.2915 74.5361 11.5796C74.5947 11.8677 74.6875 12.1216 74.8145 12.3413C74.9463 12.5562 75.1172 12.7246 75.3271 12.8467C75.5371 12.9688 75.7935 13.0298 76.0962 13.0298C76.3892 13.0298 76.6406 12.9688 76.8506 12.8467C77.0605 12.7246 77.229 12.5562 77.356 12.3413C77.4829 12.1216 77.5757 11.8677 77.6343 11.5796C77.6978 11.2915 77.7295 10.9814 77.7295 10.6494V10.4956C77.7295 10.1733 77.6978 9.87061 77.6343 9.5874C77.5757 9.29932 77.4805 9.04541 77.3486 8.82568C77.2217 8.60107 77.0532 8.42529 76.8433 8.29834C76.6333 8.17139 76.3794 8.10791 76.0815 8.10791C75.7837 8.10791 75.5298 8.17139 75.3198 8.29834C75.1147 8.42529 74.9463 8.60107 74.8145 8.82568C74.6875 9.04541 74.5947 9.29932 74.5361 9.5874C74.4775 9.87061 74.4482 10.1733 74.4482 10.4956Z" fill="black"/>
+<path d="M85.0244 6.60645V8.10059H80.4102V6.60645H85.0244ZM81.5527 4.65088H83.6621V12.1436C83.6621 12.373 83.6914 12.5488 83.75 12.6709C83.8135 12.793 83.9062 12.8784 84.0283 12.9272C84.1504 12.9712 84.3042 12.9932 84.4897 12.9932C84.6216 12.9932 84.7388 12.9883 84.8413 12.9785C84.9487 12.9639 85.0391 12.9492 85.1123 12.9346L85.1196 14.4873C84.939 14.5459 84.7437 14.5923 84.5337 14.6265C84.3237 14.6606 84.0918 14.6777 83.8379 14.6777C83.374 14.6777 82.9688 14.6021 82.6221 14.4507C82.2803 14.2944 82.0166 14.0454 81.8311 13.7036C81.6455 13.3618 81.5527 12.9126 81.5527 12.356V4.65088Z" fill="black"/>
+</svg></div><div class="trustpilot_tooltip"><div class="tooltip-w is-small"><p class="tooltip-text is--em p-med text-color-grey800 u--rel u--rel">ⓘ</p><div class="tooltip is--ribbon"><p class="p-small">Trustpilot rating based on reviews as of <span data-today="">December 1st, 2025</span>. Reviews may not reflect all members experience and are not indicative of future performance. All reviews on Trustpilot can be found at <a href="https://www.trustpilot.com/review/fruitful.com" target="_blank" class="d--link">Trustpilot.com/review/fruitful.com</a>.</p></div></div></div></div><div class="trustpilot_stars is--small w-embed"><svg width="100%" height="100%" viewBox="0 0 173 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3975_14873)">
+<path d="M28.1449 0H0V28.1449H28.1449V0Z" fill="#219653"/>
+<path d="M14.0721 18.9684L18.3524 17.8837L20.1408 23.3954L14.0721 18.9684ZM23.9228 11.8443H16.3882L14.0721 4.74939L11.756 11.8443H4.22134L10.3194 16.2419L8.00332 23.3368L14.1014 18.9391L17.854 16.2419L23.9228 11.8443Z" fill="white"/>
+<path d="M64.2056 0H36.0607V28.1449H64.2056V0Z" fill="#219653"/>
+<path d="M50.1329 18.9684L54.4133 17.8837L56.2017 23.3954L50.1329 18.9684ZM59.9837 11.8443H52.449L50.1329 4.74939L47.8169 11.8443H40.2822L46.3803 16.2419L44.0642 23.3368L50.1623 18.9391L53.9149 16.2419L59.9837 11.8443Z" fill="white"/>
+<path d="M100.266 0H72.1213V28.1449H100.266V0Z" fill="#219653"/>
+<path d="M86.1934 18.9684L90.4738 17.8837L92.2622 23.3954L86.1934 18.9684ZM96.0441 11.8443H88.5095L86.1934 4.74939L83.8773 11.8443H76.3427L82.4408 16.2419L80.1247 23.3368L86.2227 18.9391L89.9754 16.2419L96.0441 11.8443Z" fill="white"/>
+<path d="M136.327 0H108.182V28.1449H136.327V0Z" fill="#219653"/>
+<path d="M122.254 18.9684L126.535 17.8837L128.323 23.3954L122.254 18.9684ZM132.105 11.8443H124.57L122.254 4.74939L119.938 11.8443H112.404L118.502 16.2419L116.185 23.3368L122.284 18.9391L126.036 16.2419L132.105 11.8443Z" fill="white"/>
+<path d="M172.388 0H144.243V28.1449H172.388V0Z" fill="#219653"/>
+<path d="M158.315 18.9684L162.595 17.8837L164.384 23.3954L158.315 18.9684ZM168.166 11.8443H160.631L158.315 4.74939L155.999 11.8443H148.464L154.562 16.2419L152.246 23.3368L158.344 18.9391L162.097 16.2419L168.166 11.8443Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_3975_14873">
+<rect width="172.388" height="28.1449" fill="white"/>
+</clipPath>
+</defs>
+</svg></div><a href="https://www.trustpilot.com/review/fruitful.com" target="_blank" class="link-cover w-inline-block"></a></div></div></div></div><div data-wf--ribbon-svg--variant="reversed" class="ribbon_svg w-variant-a9724740-00cf-072b-5771-4dcaf28a7f0b w-embed"><svg width="100%" height="100%" viewBox="0 0 33 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.1859 8.00177C19.1859 6.07129 21.4753 2.64445 23.6932 1.25722C26.0057 -0.190633 29.1621 -0.450132 29.1621 0.804921C29.1621 2.7936 26.6702 6.69579 24.6184 7.91688C21.8027 9.59271 19.1859 9.63273 19.1859 8.00177ZM9.59297 8.50015C9.59297 6.48237 10.0659 4.25722 10.6443 3.55391C11.2239 2.8506 11.9636 2.27461 12.285 2.27461C12.6063 2.27461 13.466 3.53815 14.1936 5.08423C15.6475 8.17396 15.3626 12.6473 13.5958 14.4274C12.7251 15.3041 12.3213 15.2071 11.076 13.8199C10.0477 12.6752 9.59297 11.0406 9.59297 8.50015ZM3.89006 13.7762C2.11722 17.117 3.68391 23.887 6.48262 24.9698C7.8844 25.5119 9.20857 23.3267 9.20857 20.4638C9.20857 18.1744 7.57397 14.625 5.86055 13.1905C4.91593 12.4023 4.56306 12.5078 3.89006 13.7762ZM14.5804 16.2463C14.5804 15.8777 15.7033 14.8312 17.0748 13.9205C18.9907 12.6473 20.4204 12.3356 23.2312 12.5721C25.2454 12.7407 27.0667 13.0535 27.2777 13.2681C28.8468 14.8482 23.4749 18.5175 19.5946 18.5175C17.3173 18.5175 14.5804 17.2782 14.5804 16.2463ZM13.4297 22.2633C12.1637 23.043 10.631 24.2859 10.0259 25.0268C9.06912 26.1946 9.06912 26.4626 10.0259 27.0737C12.5905 28.7095 18.3129 27.1137 21.074 23.9913C22.3557 22.5422 22.4127 22.1857 21.4572 21.5757C19.6407 20.4189 15.9034 20.739 13.4297 22.2633ZM0.857318 33.4581C0.385612 32.5293 1.23908e-06 30.7018 1.23908e-06 29.3983C1.23908e-06 26.3898 1.48302 26.311 4.63945 29.1533C6.33226 30.6776 7.12652 32.2115 7.43816 34.5677C7.82013 37.4306 7.68917 37.8526 6.4329 37.8381C4.6637 37.8162 2.01172 35.7318 0.857318 33.4581ZM16.4697 30.2071C13.8347 30.9371 10.4091 34.2839 9.62692 36.8874C9.17098 38.4056 9.38197 38.6287 11.2676 38.6263C12.4572 38.6238 14.4931 37.969 15.7943 37.1711C18.3201 35.6178 20.6399 31.2293 19.4879 30.1841C19.1095 29.8421 17.7526 29.8506 16.4697 30.2071ZM11.515 48.155C11.5174 45.058 14.1863 41.0478 17.0905 39.7746C18.4523 39.178 19.6564 38.676 19.7607 38.659C19.8662 38.6432 19.9523 39.8522 19.9523 41.3474C19.9523 43.3567 19.3036 44.7524 17.4592 46.701C16.0877 48.1513 14.1888 49.5628 13.2381 49.8356C11.7381 50.2685 11.5113 50.0491 11.515 48.155ZM1.23908e-06 42.4266C1.23908e-06 45.9977 4.55821 50.2309 8.4034 50.2309C10.2514 50.2309 10.369 49.3712 8.90299 46.5167C7.37632 43.541 5.26395 41.8178 2.44341 41.2479C0.299518 40.8162 1.23908e-06 40.9617 1.23908e-06 42.4266ZM19.42 51.5903C19.6443 49.9084 20.6229 47.6772 21.5966 46.6319C23.2494 44.8603 23.4325 44.8239 24.3456 46.0838C26.3913 48.9019 24.7991 56.3401 21.9119 57.4581C20.196 58.1202 18.9446 55.1675 19.42 51.5903ZM28.4988 52.3567C27.7591 53.7596 27.3953 56.3668 27.5433 59.2334C27.5893 60.144 28.3181 61.7107 29.1621 62.7136C30.6669 64.507 30.7179 64.5119 31.848 63.0385C32.4798 62.2128 33 60.1938 33 58.5531C33 55.4549 31.1932 51.0046 29.9382 51.0046C29.5416 51.0046 28.8941 51.6121 28.4988 52.3567ZM7.61399 56.7427C6.07033 55.085 5.96605 54.6752 6.92522 54.024C7.54851 53.602 9.55174 53.4068 11.3779 53.5899C13.6686 53.8179 15.3929 54.5927 16.9414 56.0879C18.1758 57.2799 19.1859 58.5094 19.1859 58.8223C19.1859 59.9246 14.5513 60.3951 12.0109 59.5511C10.5934 59.0794 8.6156 57.8158 7.61399 56.7427ZM16.5485 63.6339C15.234 64.604 15.2741 64.7556 17.2749 66.3417C18.7688 67.5264 20.4349 68.0139 22.9353 67.9957C26.1063 67.9739 29.1621 66.7212 29.1621 65.4407C29.1621 65.1812 28.1435 64.4367 26.8981 63.7867C24.1091 62.334 18.4281 62.2479 16.5485 63.6339Z" fill="url(#paint0_linear_4782_45433)"/>
+<defs>
+<linearGradient id="paint0_linear_4782_45433" x1="16.5" y1="0" x2="16.5" y2="67.9962" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-color="#12B76A" stop-opacity="0.4"/>
+</linearGradient>
+</defs>
+</svg></div></div><a data-bounce-el="" href="https://www.fruitful.com/press/fruitful-cash-card-named-best-banking-card-product-by-tearsheets-big-bank-theory-awards" target="_blank" class="ribbon_item w-inline-block"><div data-wf--ribbon-svg--variant="base" class="ribbon_svg w-embed"><svg width="100%" height="100%" viewBox="0 0 33 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.1859 8.00177C19.1859 6.07129 21.4753 2.64445 23.6932 1.25722C26.0057 -0.190633 29.1621 -0.450132 29.1621 0.804921C29.1621 2.7936 26.6702 6.69579 24.6184 7.91688C21.8027 9.59271 19.1859 9.63273 19.1859 8.00177ZM9.59297 8.50015C9.59297 6.48237 10.0659 4.25722 10.6443 3.55391C11.2239 2.8506 11.9636 2.27461 12.285 2.27461C12.6063 2.27461 13.466 3.53815 14.1936 5.08423C15.6475 8.17396 15.3626 12.6473 13.5958 14.4274C12.7251 15.3041 12.3213 15.2071 11.076 13.8199C10.0477 12.6752 9.59297 11.0406 9.59297 8.50015ZM3.89006 13.7762C2.11722 17.117 3.68391 23.887 6.48262 24.9698C7.8844 25.5119 9.20857 23.3267 9.20857 20.4638C9.20857 18.1744 7.57397 14.625 5.86055 13.1905C4.91593 12.4023 4.56306 12.5078 3.89006 13.7762ZM14.5804 16.2463C14.5804 15.8777 15.7033 14.8312 17.0748 13.9205C18.9907 12.6473 20.4204 12.3356 23.2312 12.5721C25.2454 12.7407 27.0667 13.0535 27.2777 13.2681C28.8468 14.8482 23.4749 18.5175 19.5946 18.5175C17.3173 18.5175 14.5804 17.2782 14.5804 16.2463ZM13.4297 22.2633C12.1637 23.043 10.631 24.2859 10.0259 25.0268C9.06912 26.1946 9.06912 26.4626 10.0259 27.0737C12.5905 28.7095 18.3129 27.1137 21.074 23.9913C22.3557 22.5422 22.4127 22.1857 21.4572 21.5757C19.6407 20.4189 15.9034 20.739 13.4297 22.2633ZM0.857318 33.4581C0.385612 32.5293 1.23908e-06 30.7018 1.23908e-06 29.3983C1.23908e-06 26.3898 1.48302 26.311 4.63945 29.1533C6.33226 30.6776 7.12652 32.2115 7.43816 34.5677C7.82013 37.4306 7.68917 37.8526 6.4329 37.8381C4.6637 37.8162 2.01172 35.7318 0.857318 33.4581ZM16.4697 30.2071C13.8347 30.9371 10.4091 34.2839 9.62692 36.8874C9.17098 38.4056 9.38197 38.6287 11.2676 38.6263C12.4572 38.6238 14.4931 37.969 15.7943 37.1711C18.3201 35.6178 20.6399 31.2293 19.4879 30.1841C19.1095 29.8421 17.7526 29.8506 16.4697 30.2071ZM11.515 48.155C11.5174 45.058 14.1863 41.0478 17.0905 39.7746C18.4523 39.178 19.6564 38.676 19.7607 38.659C19.8662 38.6432 19.9523 39.8522 19.9523 41.3474C19.9523 43.3567 19.3036 44.7524 17.4592 46.701C16.0877 48.1513 14.1888 49.5628 13.2381 49.8356C11.7381 50.2685 11.5113 50.0491 11.515 48.155ZM1.23908e-06 42.4266C1.23908e-06 45.9977 4.55821 50.2309 8.4034 50.2309C10.2514 50.2309 10.369 49.3712 8.90299 46.5167C7.37632 43.541 5.26395 41.8178 2.44341 41.2479C0.299518 40.8162 1.23908e-06 40.9617 1.23908e-06 42.4266ZM19.42 51.5903C19.6443 49.9084 20.6229 47.6772 21.5966 46.6319C23.2494 44.8603 23.4325 44.8239 24.3456 46.0838C26.3913 48.9019 24.7991 56.3401 21.9119 57.4581C20.196 58.1202 18.9446 55.1675 19.42 51.5903ZM28.4988 52.3567C27.7591 53.7596 27.3953 56.3668 27.5433 59.2334C27.5893 60.144 28.3181 61.7107 29.1621 62.7136C30.6669 64.507 30.7179 64.5119 31.848 63.0385C32.4798 62.2128 33 60.1938 33 58.5531C33 55.4549 31.1932 51.0046 29.9382 51.0046C29.5416 51.0046 28.8941 51.6121 28.4988 52.3567ZM7.61399 56.7427C6.07033 55.085 5.96605 54.6752 6.92522 54.024C7.54851 53.602 9.55174 53.4068 11.3779 53.5899C13.6686 53.8179 15.3929 54.5927 16.9414 56.0879C18.1758 57.2799 19.1859 58.5094 19.1859 58.8223C19.1859 59.9246 14.5513 60.3951 12.0109 59.5511C10.5934 59.0794 8.6156 57.8158 7.61399 56.7427ZM16.5485 63.6339C15.234 64.604 15.2741 64.7556 17.2749 66.3417C18.7688 67.5264 20.4349 68.0139 22.9353 67.9957C26.1063 67.9739 29.1621 66.7212 29.1621 65.4407C29.1621 65.1812 28.1435 64.4367 26.8981 63.7867C24.1091 62.334 18.4281 62.2479 16.5485 63.6339Z" fill="url(#paint0_linear_4782_45433)"/>
+<defs>
+<linearGradient id="paint0_linear_4782_45433" x1="16.5" y1="0" x2="16.5" y2="67.9962" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-color="#12B76A" stop-opacity="0.4"/>
+</linearGradient>
+</defs>
+</svg></div><div class="ribbon_item_content"><h3 class="ribbon_item_title">Best<br/><span class="ribbon_item_title-small">Banking Card</span></h3><img src="https://cdn.prod.website-files.com/659f15a242e58eb40c8cf14b/6968be9f26fc75abf2c1167c_tearsheet.jpg" loading="lazy" alt="" class="ribbon_item_img"/></div><div data-wf--ribbon-svg--variant="reversed" class="ribbon_svg w-variant-a9724740-00cf-072b-5771-4dcaf28a7f0b w-embed"><svg width="100%" height="100%" viewBox="0 0 33 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.1859 8.00177C19.1859 6.07129 21.4753 2.64445 23.6932 1.25722C26.0057 -0.190633 29.1621 -0.450132 29.1621 0.804921C29.1621 2.7936 26.6702 6.69579 24.6184 7.91688C21.8027 9.59271 19.1859 9.63273 19.1859 8.00177ZM9.59297 8.50015C9.59297 6.48237 10.0659 4.25722 10.6443 3.55391C11.2239 2.8506 11.9636 2.27461 12.285 2.27461C12.6063 2.27461 13.466 3.53815 14.1936 5.08423C15.6475 8.17396 15.3626 12.6473 13.5958 14.4274C12.7251 15.3041 12.3213 15.2071 11.076 13.8199C10.0477 12.6752 9.59297 11.0406 9.59297 8.50015ZM3.89006 13.7762C2.11722 17.117 3.68391 23.887 6.48262 24.9698C7.8844 25.5119 9.20857 23.3267 9.20857 20.4638C9.20857 18.1744 7.57397 14.625 5.86055 13.1905C4.91593 12.4023 4.56306 12.5078 3.89006 13.7762ZM14.5804 16.2463C14.5804 15.8777 15.7033 14.8312 17.0748 13.9205C18.9907 12.6473 20.4204 12.3356 23.2312 12.5721C25.2454 12.7407 27.0667 13.0535 27.2777 13.2681C28.8468 14.8482 23.4749 18.5175 19.5946 18.5175C17.3173 18.5175 14.5804 17.2782 14.5804 16.2463ZM13.4297 22.2633C12.1637 23.043 10.631 24.2859 10.0259 25.0268C9.06912 26.1946 9.06912 26.4626 10.0259 27.0737C12.5905 28.7095 18.3129 27.1137 21.074 23.9913C22.3557 22.5422 22.4127 22.1857 21.4572 21.5757C19.6407 20.4189 15.9034 20.739 13.4297 22.2633ZM0.857318 33.4581C0.385612 32.5293 1.23908e-06 30.7018 1.23908e-06 29.3983C1.23908e-06 26.3898 1.48302 26.311 4.63945 29.1533C6.33226 30.6776 7.12652 32.2115 7.43816 34.5677C7.82013 37.4306 7.68917 37.8526 6.4329 37.8381C4.6637 37.8162 2.01172 35.7318 0.857318 33.4581ZM16.4697 30.2071C13.8347 30.9371 10.4091 34.2839 9.62692 36.8874C9.17098 38.4056 9.38197 38.6287 11.2676 38.6263C12.4572 38.6238 14.4931 37.969 15.7943 37.1711C18.3201 35.6178 20.6399 31.2293 19.4879 30.1841C19.1095 29.8421 17.7526 29.8506 16.4697 30.2071ZM11.515 48.155C11.5174 45.058 14.1863 41.0478 17.0905 39.7746C18.4523 39.178 19.6564 38.676 19.7607 38.659C19.8662 38.6432 19.9523 39.8522 19.9523 41.3474C19.9523 43.3567 19.3036 44.7524 17.4592 46.701C16.0877 48.1513 14.1888 49.5628 13.2381 49.8356C11.7381 50.2685 11.5113 50.0491 11.515 48.155ZM1.23908e-06 42.4266C1.23908e-06 45.9977 4.55821 50.2309 8.4034 50.2309C10.2514 50.2309 10.369 49.3712 8.90299 46.5167C7.37632 43.541 5.26395 41.8178 2.44341 41.2479C0.299518 40.8162 1.23908e-06 40.9617 1.23908e-06 42.4266ZM19.42 51.5903C19.6443 49.9084 20.6229 47.6772 21.5966 46.6319C23.2494 44.8603 23.4325 44.8239 24.3456 46.0838C26.3913 48.9019 24.7991 56.3401 21.9119 57.4581C20.196 58.1202 18.9446 55.1675 19.42 51.5903ZM28.4988 52.3567C27.7591 53.7596 27.3953 56.3668 27.5433 59.2334C27.5893 60.144 28.3181 61.7107 29.1621 62.7136C30.6669 64.507 30.7179 64.5119 31.848 63.0385C32.4798 62.2128 33 60.1938 33 58.5531C33 55.4549 31.1932 51.0046 29.9382 51.0046C29.5416 51.0046 28.8941 51.6121 28.4988 52.3567ZM7.61399 56.7427C6.07033 55.085 5.96605 54.6752 6.92522 54.024C7.54851 53.602 9.55174 53.4068 11.3779 53.5899C13.6686 53.8179 15.3929 54.5927 16.9414 56.0879C18.1758 57.2799 19.1859 58.5094 19.1859 58.8223C19.1859 59.9246 14.5513 60.3951 12.0109 59.5511C10.5934 59.0794 8.6156 57.8158 7.61399 56.7427ZM16.5485 63.6339C15.234 64.604 15.2741 64.7556 17.2749 66.3417C18.7688 67.5264 20.4349 68.0139 22.9353 67.9957C26.1063 67.9739 29.1621 66.7212 29.1621 65.4407C29.1621 65.1812 28.1435 64.4367 26.8981 63.7867C24.1091 62.334 18.4281 62.2479 16.5485 63.6339Z" fill="url(#paint0_linear_4782_45433)"/>
+<defs>
+<linearGradient id="paint0_linear_4782_45433" x1="16.5" y1="0" x2="16.5" y2="67.9962" gradientUnits="userSpaceOnUse">
+<stop stop-color="#12B76A"/>
+<stop offset="1" stop-color="#12B76A" stop-opacity="0.4"/>
+</linearGradient>
+</defs>
+</svg></div></a></div><div class="p-wrap is--med"><p class="p-xsmall o--50">Reviews don’t reflect every member’s experience or guarantee future results. Third-party awards use their own criteria and don’t guarantee outcomes.</p></div></section></div></div></div></header>
+</body>
+</html>

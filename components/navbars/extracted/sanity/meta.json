@@ -1,0 +1,29 @@
+{
+  "slug": "sanity",
+  "url": "https://www.sanity.io/",
+  "title": "The Content Operating System for the AI era | Sanity",
+  "description": "Sanity is the back-end built for AI content operations. Power web, mobile, and agentic applications at scale.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--shiki-dark-bg:#0b0b0b",
+    "--shiki-dark:#b9b9b9",
+    "--shiki-dark:#027FFF",
+    "--shiki-dark:#45FF00",
+    "--shiki-dark:#F500FF",
+    "--shiki-dark:#B9B9B9",
+    "--shiki-dark:#FFFFFF",
+    "--shiki-dark:#EDEDED",
+    "--shiki-dark:#797979"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/0ni__xc91ss~q.css?dpl=dpl_8t2sRAvw82Tn1yfDQpiXZMRJuaWo",
+    "/_next/static/chunks/0f8t-3nbh1ux-.css?dpl=dpl_8t2sRAvw82Tn1yfDQpiXZMRJuaWo",
+    "/_next/static/chunks/0_v381yls1oxl.css?dpl=dpl_8t2sRAvw82Tn1yfDQpiXZMRJuaWo",
+    "/_next/static/chunks/0rdqygsn7u67v.css?dpl=dpl_8t2sRAvw82Tn1yfDQpiXZMRJuaWo",
+    "/_next/static/chunks/08gf5q0yk5omu.css?dpl=dpl_8t2sRAvw82Tn1yfDQpiXZMRJuaWo",
+    "/static/styles/cookie-banner.css"
+  ],
+  "navbarHtmlSize": 7027
+}

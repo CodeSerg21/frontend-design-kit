@@ -1,0 +1,14 @@
+{
+  "slug": "arrows",
+  "url": "https://arrows.to/",
+  "title": "AI-powered digital sales rooms for HubSpot and Salesforce teams – Arrows",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+  ],
+  "navbarHtmlSize": 5068
+}

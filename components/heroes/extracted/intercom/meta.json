@@ -1,0 +1,12 @@
+{
+  "slug": "intercom",
+  "url": "https://www.intercom.com/",
+  "title": "Intercom | The only helpdesk designed for the AI Agent era",
+  "heroHtmlSize": 32755,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://vercel.intercom.com/_next/static/css/249d539491eed9a1.css?dpl=dpl_BqD6CWdzuScGtq2YjdPhp6CWM6nM",
+    "https://vercel.intercom.com/_next/static/css/676748a766d7448c.css?dpl=dpl_BqD6CWdzuScGtq2YjdPhp6CWM6nM",
+    "https://vercel.intercom.com/_next/static/css/3b37341195e53b8d.css?dpl=dpl_BqD6CWdzuScGtq2YjdPhp6CWM6nM"
+  ]
+}

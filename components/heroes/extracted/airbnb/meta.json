@@ -1,0 +1,10 @@
+{
+  "slug": "airbnb",
+  "url": "https://www.airbnb.com/",
+  "title": "Airbnb: Vacation Rentals, Cabins, Beach Houses, Unique Homes &amp; Experiences",
+  "heroHtmlSize": 2790,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-loop/apps/core-guest-spa/client.4a5efd9dbf.css"
+  ]
+}

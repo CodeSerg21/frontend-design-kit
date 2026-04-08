@@ -1,0 +1,19 @@
+{
+  "slug": "stripe",
+  "url": "https://stripe.com/en-es",
+  "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+  "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/fef86a199a9ef83c.css",
+    "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/1f7bbd6dca3b6243.css",
+    "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/810e658c7d2ab420.css",
+    "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/05474dfef9fd9eb6.css",
+    "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/fe11168d09cb026f.css",
+    "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/febc3f7fafd6a9b5.css"
+  ],
+  "navbarHtmlSize": 9080
+}

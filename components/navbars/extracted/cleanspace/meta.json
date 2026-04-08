@@ -1,0 +1,16 @@
+{
+  "slug": "cleanspace",
+  "url": "https://www.cleanspaceus.com/",
+  "title": "CleanSpace | Clean Rooms Designed to Deliver, Guaranteed",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.1.20/dist/lenis.css",
+    "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 4666
+}

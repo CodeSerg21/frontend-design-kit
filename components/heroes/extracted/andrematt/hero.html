@@ -1,0 +1,30 @@
+<section
+	class="[ HeroHeader  ]"
+	g-component="HeroHeader"
+	g-options='null'
+>
+	<div class="[ HeroHeader__media ]">
+					<script>
+				outputComponentScripts.push('Video');
+			</script>
+			<section
+	class="Video  Video-landscape-ratio-widescreen Video-portrait-ratio-portrait"
+	g-component="Video"
+	g-options="{&quot;desktopRatio&quot;:&quot;widescreen&quot;,&quot;portraitRatio&quot;:&quot;portrait&quot;,&quot;plyr&quot;:false,&quot;defer&quot;:false,&quot;playInViewport&quot;:false}"
+>
+			<video
+			muted playsinline loop autoplay
+			crossorigin poster="https://i.vimeocdn.com/video/1908802258-6fc3915af58e2a6e9321473ff11dfa438c54bdc47d7ca08de4ef5ef60c50785f-d_1920x1080?r=pad"
+			g-ref="landscapeVideo"
+		>
+			<source g-ref="landscapeSource" data-src="https://player.vimeo.com/external/992887426.m3u8?s=a12dd9b735302d400676d133ed516c279b3c3b37&#038;oauth2_token_id=1711786974" type="application/x-mpegURL"><source g-ref="landscapeBackupSource" data-src="https://player.vimeo.com/progressive_redirect/playback/992887426/rendition/360p/file.mp4?loc=external&#038;oauth2_token_id=1711786974&#038;signature=eece8cbdc64dab827510445910e8adce4051fcbaf69941637db0c2af228d6b89" type="video/mp4">
+		</video>
+	
+			<video
+			muted playsinline loop autoplay
+			crossorigin poster="https://i.vimeocdn.com/video/1677518289-43c95721899c1134ce2df7e21007ee54856a31e9c8e286e5060933d961f27b99-d_1920x1080?r=pad"
+			g-ref="portraitVideo"
+		>
+			<source g-ref="portraitSource" data-src="https://player.vimeo.com/external/831905365.m3u8?s=0343c51b29d847d90aee5562895a620ce4d568f4&#038;oauth2_token_id=1711786974" type="application/x-mpegURL"><source g-ref="portraitBackupSource" data-src="https://player.vimeo.com/progressive_redirect/playback/831905365/rendition/540p/file.mp4?loc=external&#038;oauth2_token_id=1711786974&#038;signature=befd65cdab69c922999f18689000f83a92fbdf3af3621659070405c759681af0" type="video/mp4">
+		</video>
+	</section>

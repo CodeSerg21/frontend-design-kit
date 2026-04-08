@@ -1,0 +1,14 @@
+{
+  "slug": "1x",
+  "url": "https://www.1x.tech/",
+  "title": "1X | Home Robots",
+  "description": "We&#x27;re an AI and robotics company based in Palo Alto, California. We create safe humanoid robots that do your chores and offer personalized assistance.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/042a880e2781e755.css"
+  ],
+  "navbarHtmlSize": 7045
+}

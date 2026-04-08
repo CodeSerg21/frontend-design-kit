@@ -1,0 +1,179 @@
+<!-- Source: moritzpetersen.com | Extracted: 2026-04-08 -->
+<!-- Project cards with dual light/dark hero images + "See it live" CTA -->
+<!-- Font: Calibre (custom sans, woff2) -->
+<!-- Key pattern: Each card shows a full-width screenshot that auto-swaps with theme toggle -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  [data-theme="dark"] {
+    --bg: #0a0a0a;
+    --text-primary: #f5f5f5;
+    --text-secondary: #999;
+    --border: rgba(255,255,255,0.08);
+    --card-bg: rgba(255,255,255,0.03);
+  }
+
+  [data-theme="light"] {
+    --bg: #f5f5f5;
+    --text-primary: #0a0a0a;
+    --text-secondary: #666;
+    --border: rgba(0,0,0,0.08);
+    --card-bg: rgba(0,0,0,0.02);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: 'Calibre', system-ui, sans-serif;
+    padding: 48px;
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  .projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .project {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .project__image-wrap {
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    aspect-ratio: 16/10;
+  }
+
+  .project__image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .project:hover .project__image-wrap img {
+    transform: scale(1.02);
+  }
+
+  /* Theme-aware images */
+  .project__img--light { display: none; }
+  .project__img--dark { display: block; }
+  [data-theme="light"] .project__img--light { display: block; }
+  [data-theme="light"] .project__img--dark { display: none; }
+
+  .project__info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2px;
+  }
+
+  .project__name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  .project__cta {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    transition: all 0.2s ease;
+  }
+
+  .project__cta:hover {
+    color: var(--text-primary);
+    border-color: var(--text-secondary);
+  }
+
+  /* Full-width featured project */
+  .project--featured {
+    grid-column: 1 / -1;
+  }
+
+  .project--featured .project__image-wrap {
+    aspect-ratio: 21/9;
+  }
+
+  @media (max-width: 768px) {
+    .projects { grid-template-columns: 1fr; }
+    body { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="projects">
+  <div class="project project--featured">
+    <div class="project__image-wrap">
+      <img class="project__img--dark" src="https://placehold.co/1080x450/111/222?text=WorkOS.com+Dark" alt="WorkOS dark">
+      <img class="project__img--light" src="https://placehold.co/1080x450/f0f0f0/ccc?text=WorkOS.com+Light" alt="WorkOS light">
+    </div>
+    <div class="project__info">
+      <h3 class="project__name">WorkOS.com</h3>
+      <a href="#" class="project__cta">See it live</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="project__image-wrap">
+      <img class="project__img--dark" src="https://placehold.co/528x330/111/222?text=Launch+Week+Fall" alt="Launch Week dark">
+      <img class="project__img--light" src="https://placehold.co/528x330/f0f0f0/ccc?text=Launch+Week+Fall" alt="Launch Week light">
+    </div>
+    <div class="project__info">
+      <h3 class="project__name">Launch Week Fall 25</h3>
+      <a href="#" class="project__cta">See it live</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="project__image-wrap">
+      <img class="project__img--dark" src="https://placehold.co/528x330/111/222?text=Compound" alt="Compound dark">
+      <img class="project__img--light" src="https://placehold.co/528x330/f0f0f0/ccc?text=Compound" alt="Compound light">
+    </div>
+    <div class="project__info">
+      <h3 class="project__name">Compound</h3>
+      <a href="#" class="project__cta">See it live</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="project__image-wrap">
+      <img class="project__img--dark" src="https://placehold.co/528x330/111/222?text=Enterprise+Ready" alt="Enterprise Ready dark">
+      <img class="project__img--light" src="https://placehold.co/528x330/f0f0f0/ccc?text=Enterprise+Ready" alt="Enterprise Ready light">
+    </div>
+    <div class="project__info">
+      <h3 class="project__name">Enterprise Ready Conf</h3>
+      <a href="#" class="project__cta">See it live</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="project__image-wrap">
+      <img class="project__img--dark" src="https://placehold.co/528x330/111/222?text=Popcorn" alt="Popcorn dark">
+      <img class="project__img--light" src="https://placehold.co/528x330/f0f0f0/ccc?text=Popcorn" alt="Popcorn light">
+    </div>
+    <div class="project__info">
+      <h3 class="project__name">Popcorn</h3>
+      <a href="#" class="project__cta">See it live</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

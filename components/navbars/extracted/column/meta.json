@@ -1,0 +1,14 @@
+{
+  "slug": "column",
+  "url": "https://column.com",
+  "title": "Column | The platform bank built for scale",
+  "description": "The only nationally chartered bank built to enable developers and builders to create new financial services.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--tw-ring-offset-color:#fff"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 41398
+}

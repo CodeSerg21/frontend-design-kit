@@ -1,0 +1,27 @@
+{
+  "slug": "fantasy",
+  "url": "https://fantasy.co/",
+  "title": "Fantasy | Lead by Design",
+  "description": "We are Fantasy, the creative partner behind the world’s biggest digital products— and we’re launching the next generation of intelligent experiences.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--tw-ring-offset-color:#fff",
+    "--tw-ring-color:#3b82f680",
+    "--theme-background:#000",
+    "--theme-text:#fff",
+    "--theme-text:#000",
+    "--background:#000",
+    "--background:#fff",
+    "--theme-background:#fff",
+    "--theme-text:#8a8a8a",
+    "--background:#000000"
+  ],
+  "cssLinks": [
+    "/_nuxt/entry.Cqb0HUwZ.css",
+    "/_nuxt/Dynamic.BXrJvJUw.css",
+    "/_nuxt/SiteFoot.BhqzWa6f.css"
+  ],
+  "navbarHtmlSize": 3985
+}

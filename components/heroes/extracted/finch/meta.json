@@ -1,0 +1,10 @@
+{
+  "slug": "finch",
+  "url": "https://www.tryfinch.com/",
+  "title": "Integrate with HRIS &amp; Payroll Systems | Finch API",
+  "heroHtmlSize": 316,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "crescent",
+  "url": "https://www.getcrescent.com/",
+  "title": "Crescent: High interest business banking with maximum protection",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--nav-background-color: #f8f7f420",
+    "--nav-border-color: #00000010",
+    "--nav-text-color: #242424",
+    "--nav-background-color: #00000010",
+    "--nav-text-color: #fff"
+  ],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 8465
+}

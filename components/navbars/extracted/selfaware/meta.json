@@ -1,0 +1,20 @@
+{
+  "slug": "selfaware",
+  "url": "https://selfaware.studio/",
+  "title": "Self Aware | Design and Technology Studio",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--bg:#FAF6EB",
+    "--fg:#000",
+    "--accent:#5267AB",
+    "--fg:#EE4E2B",
+    "--bg:#F7D9D3",
+    "--fg:#FAF6EB",
+    "--accent:#F3BE22"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 2930
+}

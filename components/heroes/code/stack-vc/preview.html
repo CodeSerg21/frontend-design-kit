@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>stack-vc - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+.transition_wrap {
+	display: flex;
+}
+
+
+.hero_home_trigger_wrap {
+  display: block !important;
+}
+.hero_home_track {
+  position: absolute !important;
+  left: 0%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+}
+.hero_home_intro {
+  position: sticky !important;
+  top: 0px;
+}
+.hero_home_content {
+  position: sticky !important;
+  top: 0px;
+}
+.explainer_wrap {
+  margin-top: -150vh;
+}
+
+
+:root {
+  --site--max-width: min(var(--site--width), 100vw);
+  --container--main: calc(var(--site--max-width) - var(--site--margin) * 2);
+  --container--full: calc(100vw - var(--site--margin) * 2);
+  --container--small: calc(var(--column-width--plus-gutter) * (var(--site--column-count) - 2) - var(--site--gutter));
+  --site--gutter-total: calc(var(--site--gutter) * (var(--site--column-count) - 1));
+  --column-width--1: calc((var(--container--main) - var(--site--gutter-total)) / var(--site--column-count));
+  --column-width--plus-gutter: calc(var(--column-width--1) + var(--site--gutter));
+  --column-width--2: calc(var(--column-width--plus-gutter) * 2 - var(--site--gutter));
+  --column-width--3: calc(var(--column-width--plus-gutter) * 3 - var(--site--gutter));
+  --column-width--4: calc(var(--column-width--plus-gutter) * 4 - var(--site--gutter));
+  --column-width--5: calc(var(--column-width--plus-gutter) * 5 - var(--site--gutter));
+  --column-width--6: calc(var(--column-width--plus-gutter) * 6 - var(--site--gutter));
+  --column-width--7: calc(var(--column-width--plus-gutter) * 7 - var(--site--gutter));
+  --column-width--8: calc(var(--column-width--plus-gutter) * 8 - var(--site--gutter));
+  --column-width--9: calc(var(--column-width--plus-gutter) * 9 - var(--site--gutter));
+  --column-width--10: calc(var(--column-width--plus-gutter) * 10 - var(--site--gutter));
+  --column-width--11: calc(var(--column-width--plus-gutter) * 11 - var(--site--gutter));
+  --column-width--12: calc(var(--column-width--plus-gutter) * 12 - var(--site--gutter));
+  --column-margin--1: calc(var(--column-width--plus-gutter) * 1);
+  --column-margin--2: calc(var(--column-width--plus-gutter) * 2);
+  --column-margin--3: calc(var(--column-width--plus-gutter) * 3);
+  --column-margin--4: calc(var(--column-width--plus-gutter) * 4);
+  --column-margin--5: calc(var(--column-width--plus-gutter) * 5);
+  --column-margin--6: calc(var(--column-width--plus-gutter) * 6);
+  --column-margin--7: calc(var(--column-width--plus-gutter) * 7);
+  --column-margin--8: calc(var(--column-width--plus-gutter) * 8);
+  --column-margin--9: calc(var(--column-width--plus-gutter) * 9);
+  --column-margin--10: calc(var(--column-width--plus-gutter) * 10);
+  --column-margin--11: calc(var(--column-width--plus-gutter) * 11);
+  --column-margin--12: calc(var(--column-width--plus-gutter) * 12);
+  --breakout-start: [full-start] minmax(0, 1fr) [content-start];
+  --breakout-end: [content-end] minmax(0, 1fr) [full-end];
+  --grid-breakout-single: var(--breakout-start) minmax(0, var(--container--main)) var(--breakout-end);
+  --grid-breakout: var(--breakout-start) repeat(var(--site--column-count), minmax(0, var(--column-width--1))) var(--breakout-end);
+  --grid-main: repeat(var(--site--column-count), minmax(0, 1fr));
+  --grid-1: repeat(1, minmax(0, 1fr));
+  --grid-2: repeat(2, minmax(0, 1fr));
+  --grid-3: repeat(3, minmax(0, 1fr));
+  --grid-4: repeat(4, minmax(0, 1fr));
+  --grid-5: repeat(5, minmax(0, 1fr));
+  --grid-6: repeat(6, minmax(0, 1fr));
+  --grid-7: repeat(7, minmax(0, 1fr));
+  --grid-8: repeat(8, minmax(0, 1fr));
+  --grid-9: repeat(9, minmax(0, 1fr));
+  --grid-10: repeat(10, minmax(0, 1fr));
+  --grid-11: repeat(11, minmax(0, 1fr));
+  --grid-12: repeat(12, minmax(0, 1fr));
+	--_typography---text-transform--none: none;
+	--_typography---text-transform--uppercase: uppercase;
+	--_typography---text-transform--captialize: capitalize;
+	--_typography---text-transform--lowercase: lowercase;
+	--align--flex-start: flex-start;
+	--align--flex-center: center;
+	--align--flex-end: flex-end;
+	--align--text-left: left;
+	--align--text-center: center;
+	--align--text-right: right;
+}
+* {
+	vertical-align: bottom;
+}
+::before, ::after {
+	box-sizing: border-box;
+}
+button {
+	background-color: unset;
+	padding: unset;
+	text-align: inherit;
+}
+button:not(:disabled) {
+	cursor: pointer;
+}
+video {
+	width: 100%;
+	object-fit: cover;
+}
+video.wf-empty {
+	padding: 0;
+}
+svg {
+	max-width: 100%;
+}
+section, header, footer {
+	position: relative;
+}
+@media (prefers-color-scheme: light) {
+	option {
+		color: black;
+	}
+}
+img::selection {
+	background: transparent;
+}
+/* Typography */
+body {
+	text-transform: var(--_text-style---text-transform);
+	font-smoothing: antialiased;
+	-webkit-font-smoothing: antialiased;
+}
+a:not([class]) {
+	text-decoration: underline;
+}
+h1,h2,h3,h4,h5,h6,p,blockquote,label {
+	font-family: inherit;
+	font-size: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	text-transform: inherit;
+	text-wrap: inherit;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+:is(.u-margin-trim, .u-alignment-vertical, .u-rich-text) > :not(:not(.w-condition-invisible) ~ :not(.w-condition-invisible)) {
+	margin-top: 0;
+}
+:is(.u-margin-trim, .u-alignment-vertical, .u-rich-text) > :not(:has(~ :not(.w-condition-invisible))) {
+	margin-bottom: 0;
+}
+.w-richtext a {
+	position: relative;
+	z-index: 4;
+}
+:is([class*="u-text-style-"], .u-rich-text :is(h1,h2,h3,h4,h5,h6,p))::before {
+	content: "";
+	display: table;
+	margin-bottom: calc(-0.5lh + var(--_text-style---trim-top));
+}
+:is([class*="u-text-style-"], .u-rich-text :is(h1,h2,h3,h4,h5,h6,p))::after {
+	content: "";
+	display: table;
+	margin-bottom: calc(-0.5lh + var(--_text-style---trim-bottom));
+}
+.u-line-clamp-1, .u-line-clamp-2, .u-line-clamp-3, .u-line-clamp-4 {
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+}
+.u-line-clamp-2 { -webkit-line-clamp: 2; }
+.u-line-clamp-3 { -webkit-line-clamp: 3; }
+.u-line-clamp-4 { -webkit-line-clamp: 4; }
+
+/* Hide */
+.u-hide-if-empty:empty,
+.u-hide-if-empty:not(:has(> :not(.w-condition-invisible))),
+.u-hide-if-empty-cms:not(:has(.w-dyn-item)),
+.w-richtext[class*="u-text-style-"] > :not(h1,h2,h3,h4,h5,h6,p,blockquote,ul,ol,span),
+.u-embed-js,
+.u-embed-css {
+	display: none !important;
+}
+
+/* Focus State */
+a, button, :where([tabindex]),
+.w-checkbox-input--inputType-custom,
+.w-form-formradioinput--inputType-custom {
+	outline-offset: var(--focus--offset-outer);
+}
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible,
+.w-checkbox:has(:focus-visible) .w-checkbox-input--inputType-custom,
+.w-radio:has(:focus-visible) .w-form-formradioinput--inputType-custom {
+	outline-color: var(--_theme---text);
+	outline-width: var(--focus--width);
+	outline-style: solid;
+}
+.w-checkbox-input--inputType-custom.w--redirected-focus,
+.w-form-formradioinput--inputType-custom.w--redirected-focus {
+	box-shadow: none;
+}
+
+/* Global / Clickable Component */
+.wf-design-mode .g_clickable_wrap {
+	z-index: 0;
+}
+.g_clickable_wrap a[href="#"] {
+	display: none;
+}
+.g_clickable_wrap a[href="#"] ~ button {
+	display: block;
+}
+
+
+/* https://fluidbuilder.webflow.io/?design=90&max=160&min=20&f&g=--site--margin,1.25,1_--size--1-75rem,1.75,1.5,t_--size--2rem,2,1.75_--size--2-5rem,2.5,2_--size--3rem,3,2.25_--size--3-5rem,3.5,2.375_--size--4rem,4,2.5_--size--4-5rem,4.5,2.75_--size--5rem,5,3_--size--5-5rem,5.5,3.25_--size--6rem,6,3.5_--size--6-5rem,6.5,3.75_--size--7rem,7,4.25_--size--7-5rem,7.5,4.5_--size--8rem,8,4.75_--size--8-5rem,8.5,5_--size--9rem,9,5.25_--size--9-5rem,9.5,5.5_--size--10rem,10,5.75_--size--11rem,11,6.5_--size--12rem,12,7_--size--13rem,13,7.5_--size--14rem,14,8_--size--15rem,15,8.75_--size--16rem,16,9.25 */
+
+:root {
+	--site--margin: clamp(1rem, 0.928rem + 0.36vw, 1.502rem);
+	--size--1-75rem: clamp(1.5rem, 1.428rem + 0.36vw, 2.002rem);
+	--size--2rem: clamp(1.75rem, 1.678rem + 0.36vw, 2.252rem);
+	--size--2-5rem: clamp(2rem, 1.858rem + 0.71vw, 2.997rem);
+	--size--3rem: clamp(2.25rem, 2.036rem + 1.07vw, 3.749rem);
+	--size--3-5rem: clamp(2.375rem, 2.053rem + 1.61vw, 4.627rem);
+	--size--4rem: clamp(2.5rem, 2.072rem + 2.14vw, 5.498rem);
+	--size--4-5rem: clamp(2.75rem, 2.25rem + 2.5vw, 6.25rem);
+	--size--5rem: clamp(3rem, 2.428rem + 2.86vw, 7.002rem);
+	--size--5-5rem: clamp(3.25rem, 2.608rem + 3.21vw, 7.747rem);
+	--size--6rem: clamp(3.5rem, 2.786rem + 3.57vw, 8.499rem);
+	--size--6-5rem: clamp(3.75rem, 2.964rem + 3.93vw, 9.251rem);
+	--size--7rem: clamp(4.25rem, 3.464rem + 3.93vw, 9.751rem);
+	--size--7-5rem: clamp(4.5rem, 3.642rem + 4.29vw, 10.503rem);
+	--size--8rem: clamp(4.75rem, 3.822rem + 4.64vw, 11.248rem);
+	--size--8-5rem: clamp(5rem, 4rem + 5vw, 12rem);
+	--size--9rem: clamp(5.25rem, 4.178rem + 5.36vw, 12.752rem);
+	--size--9-5rem: clamp(5.5rem, 4.358rem + 5.71vw, 13.497rem);
+	--size--10rem: clamp(5.75rem, 4.536rem + 6.07vw, 14.249rem);
+	--size--11rem: clamp(6.5rem, 5.214rem + 6.43vw, 15.501rem);
+	--size--12rem: clamp(7rem, 5.572rem + 7.14vw, 16.998rem);
+	--size--13rem: clamp(7.5rem, 5.928rem + 7.86vw, 18.502rem);
+	--size--14rem: clamp(8rem, 6.286rem + 8.57vw, 19.999rem);
+	--size--15rem: clamp(8.75rem, 6.964rem + 8.93vw, 21.251rem);
+	--size--16rem: clamp(9.25rem, 7.322rem + 9.64vw, 22.748rem);
+}
+
+
+
+
+:root {--logo--size: clamp(7.5rem, 6.428571428571429rem + 2.857142857142857vw, 9rem);}
+
+html:not(.wf-design-mode) .styleguide_guide_wrap {
+	display: none;
+}
+.styleguide_guide_layout {
+	counter-reset: gridguides;
+}
+.styleguide_guide_layout > div::before {
+  counter-increment: gridguides;
+  content: counter(gridguides);
+}
+
+
+.menu_link {
+    transition: opacity 0.3s ease;
+}
+.menu_link_list:has(.menu_link:hover) .menu_link:not(:hover) {
+	opacity: 0.3;
+}
+
+  </style>
+  
+</head>
+<body>
+<section data-animate-theme-to="brand" data-w-id="f1e05b98-3023-6b10-2e74-25e294cc1f67" class="hero_home_wrap"><div class="u-embed-js w-embed w-script"><script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".hero_home_wrap").forEach((wrap) => {
+    if (wrap.dataset.scriptInitialized) return;
+    wrap.dataset.scriptInitialized = "true";
+
+    const $wrap = $(wrap);
+    const $title = $wrap.find(".hero_home_title");
+    const $triggers = $wrap.find(".hero_home_trigger");
+    const $splitEl = $wrap.find("[data-hero-scrub]");
+    const $swipeEl = $wrap.find(".hero_swipe_wrap");
+    const $swipeSpan = $wrap.find("[data-hero-swipe-span]");
+    const $swipeSpanWrap = $wrap.find(".hero_swipe_text_wrap");
+    const $swipeText = $wrap.find(".hero_swipe_text").eq(0);
+    const $panels = $wrap.find(".hero_home_panel");
+    const $progress = $wrap.find(".progress_fill");
+
+    const mm = gsap.matchMedia();
+
+    // Title Scaling Animation
+    mm.add("(max-width: 991px)", () => {
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: $triggers.eq(0),
+          start: "bottom bottom",
+          end: "bottom top",
+          scrub: true
+        }
+      }).fromTo($title, { scale: 1 }, { scale: 0.5, ease: "none" });
+    });
+
+    mm.add("(min-width: 992px)", () => {
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: $triggers.eq(0),
+          start: "bottom bottom",
+          end: "bottom top",
+          scrub: true
+        }
+      }).fromTo($title, { scale: 1 }, { scale: 0.25, ease: "none" });
+    });
+
+    // Split Text Animation
+    if ($splitEl.length) {
+      const split = new SplitText($splitEl, { type: "words", tag: "span" });
+
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: $triggers.eq(1),
+          start: "bottom bottom",
+          end: "bottom 20%",
+          scrub: true
+        }
+      }).from(split.words, {
+        opacity: 0.3,
+        duration: 0.5,
+        ease: "power2.out",
+        stagger: 0.1
+      });
+    }
+
+    // Swipe Animation
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: $triggers.eq(2),
+        start: "bottom bottom",
+        end: "bottom 20%",
+        scrub: true
+      }
+    })
+      .to($splitEl, { opacity: 0, duration: 1, ease: "power2.inOut" })
+      .from($swipeEl, { opacity: 0, duration: 1, ease: "power2.inOut" }, ">+0.5")
+      .from($swipeText, { y: "0.8em", duration: 1, ease: "power2.inOut" })
+      .from($swipeSpan, { clipPath: "inset(100% 0 0 0)", duration: 1, ease: "power2.inOut" }, "<")
+      .from($swipeSpanWrap, { opacity: 0, duration: 1, ease: "power2.inOut" }, "<0.5");
+
+    // Text Cycle Animation
+    function animateWords(words, index, element) {
+      if (index >= words.length) index = 0;
+
+      const tlWord = gsap.timeline({
+        onComplete: () => gsap.delayedCall(0, () => animateWords(words, index + 1, element))
+      });
+
+      gsap.set(element, { autoAlpha: 0 });
+      element.textContent = words[index];
+
+      const splitInstance = new SplitText(element, { type: "chars", tag: "span" });
+
+      gsap.set(splitInstance.chars, {
+        clipPath: 'inset(0 100% 0 0)',
+        paddingRight: "0.02em",
+        marginLeft: "-0.02em"
+      });
+
+      gsap.set(element, { autoAlpha: 1 });
+
+      tlWord.to(splitInstance.chars, {
+        clipPath: 'inset(0 0% 0 0)',
+        duration: 0.5,
+        ease: "expo.out",
+        stagger: 0.05
+      })
+      .to({}, { duration: 0.5 })
+      .to(splitInstance.chars, {
+        clipPath: 'inset(0 0 0 100%)',
+        duration: 0.5,
+        ease: "expo.in",
+        stagger: 0.05
+      })
+      .call(() => {
+        splitInstance.revert();
+        gsap.set(element, { autoAlpha: 0 });
+      });
+    }
+
+    animateWords(["banking", "payments", "trading", "wealth"], 0, document.querySelector("[data-hero-swipe-span]"));
+
+    // Panel Reveal Transition
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: $triggers.eq(3),
+        endTrigger: $triggers.eq(4),
+        start: "center 20%",
+        end: "bottom bottom",
+        scrub: true
+      }
+    })
+      .to(".hero_home_contain", { autoAlpha: 0, ease: "power2.inOut" })
+      .to($panels.eq(0), { yPercent: -100, ease: "power2.inOut" }, "<0.5")
+      .to($panels.eq(1), { xPercent: -100, ease: "power2.inOut" }, "<")
+      .to($panels.eq(2), { xPercent: 100, ease: "power2.inOut" }, "<")
+      .to(".hero_home_contain", { autoAlpha: 0, ease: "power2.inOut" }, "<");
+
+    // Progress Animation
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: $triggers.eq(0),
+        endTrigger: $triggers.eq(4),
+        start: "top top",
+        end: "bottom bottom",
+        scrub: true
+      }
+    }).fromTo($progress, { scaleY: 0 }, { scaleY: 1, ease: "power2.inOut" });
+
+    // Debounced ScrollTrigger Refresh on Resize
+    let resizeTimer;
+    $(window).on("resize", function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => ScrollTrigger.refresh(), 250);
+    });
+  });
+});
+</script></div>
+</body>
+</html>

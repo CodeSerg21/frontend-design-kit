@@ -1,0 +1,10 @@
+{
+  "slug": "aker",
+  "url": "https://www.akercompanies.com/",
+  "title": "Aker",
+  "heroHtmlSize": 1383,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ]
+}

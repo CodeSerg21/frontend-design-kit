@@ -1,0 +1,15 @@
+{
+  "slug": "lera-business",
+  "url": "https://www.lera.business/",
+  "title": "LERA.BUSINESS — Business Growth Solutions",
+  "description": "Unlock your business’s potential with LERA.BUSINESS. Achieve sustainable growth with our innovative and customized solutions.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/9823d605c438300f.css",
+    "/_next/static/css/7c2f8b7e03d58666.css"
+  ],
+  "navbarHtmlSize": 3810
+}

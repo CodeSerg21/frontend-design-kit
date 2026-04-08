@@ -1,0 +1,26 @@
+{
+  "slug": "umrel",
+  "url": "https://umrel.com/",
+  "title": "White label design system — Vortex Design System",
+  "description": "A comprehensive design system ensures consistent user experiences, streamlines development, and speeds up product shipping.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/19c93441d34b90d2.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/db88d09d1bc57d48.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/82618fab168b481e.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/819a33cc447d5754.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/c47bbb3701865493.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/51c1c898a5b404d3.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/3a828baf15b221ac.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/2e7ef7fa084be27e.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/f3241f2ad240e6ad.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/b7ede63b7d461867.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/ff864434fd405ed0.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/edf2a967af84e97a.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh",
+    "/_next/static/css/66d904e2174c127b.css?dpl=dpl_D41iaA1d6QwvUoUc5rNDaBSHSCzh"
+  ],
+  "navbarHtmlSize": 4588
+}

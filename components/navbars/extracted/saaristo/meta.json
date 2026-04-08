@@ -1,0 +1,22 @@
+{
+  "slug": "saaristo",
+  "url": "https://saaristo.fi/",
+  "title": "A destination like no other creates experiences like no other",
+  "description": "A destination like no other creates experiences like no other.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/6ca646e556024366.css",
+    "/_next/static/css/484919bd2ab0a1e3.css",
+    "/_next/static/css/9b959b92f6022481.css",
+    "/_next/static/css/f1ee192819f20db0.css",
+    "/_next/static/css/c54ee80dc3e80a99.css",
+    "/_next/static/css/0bce7f2353a30062.css",
+    "/_next/static/css/2a8af1cfbc7e7256.css",
+    "/_next/static/css/ee3a0c1053c6522d.css",
+    "/_next/static/css/73d3a3e9ceccdfa0.css"
+  ],
+  "navbarHtmlSize": 34028
+}

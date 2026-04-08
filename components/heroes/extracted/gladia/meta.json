@@ -1,0 +1,10 @@
+{
+  "slug": "gladia",
+  "url": "https://gladia.io/",
+  "title": "Gladia | AI Audio Infrastructure for Voice Products",
+  "heroHtmlSize": 101,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ]
+}

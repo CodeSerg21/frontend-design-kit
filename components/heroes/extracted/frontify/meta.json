@@ -1,0 +1,12 @@
+{
+  "slug": "frontify",
+  "url": "https://www.frontify.com/en",
+  "title": "Frontify: Where Brands Live  - Brand Management Software",
+  "heroHtmlSize": 238,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "http://localhost:6545/app.css"
+  ]
+}

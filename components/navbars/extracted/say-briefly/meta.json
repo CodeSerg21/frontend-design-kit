@@ -1,0 +1,14 @@
+{
+  "slug": "say-briefly",
+  "url": "https://saybriefly.com/",
+  "title": "Home | Say Briefly",
+  "description": "Your meetings in one place - from notes to action items. Built for creative teams who need organized summaries and clear project briefs. Syncs with your calendars and helps keep client work on track. Try it free, no card needed.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/dd4419389194be40.css"
+  ],
+  "navbarHtmlSize": 4063
+}

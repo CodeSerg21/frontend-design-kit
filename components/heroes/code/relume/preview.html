@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>relume - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="c458db87-28a0-afa1-3501-c33e445eb08d"] {display:none;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="c458db87-28a0-afa1-3501-c33e445eb08a"] {display:none;opacity:0;}}@media (max-width:767px) and (min-width:480px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="c458db87-28a0-afa1-3501-c33e445eb08d"] {display:none;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="c458db87-28a0-afa1-3501-c33e445eb08a"] {display:none;opacity:0;}}@media (max-width:479px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="c458db87-28a0-afa1-3501-c33e445eb08d"] {display:none;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="c458db87-28a0-afa1-3501-c33e445eb08a"] {display:none;opacity:0;}}
+
+ ::selection {color: #161616; background: #E0DAFF;}
+ 
+
+  * {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -o-font-smoothing: antialiased;
+}
+
+
+.ms-portal {
+	background-color: #F1F0EE!important;
+  }
+
+
+
+/* Snippet gets rid of top margin on first element in any rich text*/
+.w-richtext>:first-child {
+	margin-top: 0;
+}
+
+/* Snippet gets rid of bottom margin on last element in any rich text*/
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0;
+}
+
+/* Snippet makes all link elements listed below to inherit color from their parent */
+a, 
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link
+{
+color: inherit;
+}
+
+/* Snippet prevents all click and hover interaction with an element */
+.clickable-off {
+  pointer-events: none;
+}
+
+/* Snippet enables all click and hover interaction with an element */
+.clickable-on{
+  pointer-events: auto;
+}
+
+/* Snippet enables you to add class of div-square which creates and maintains a 1:1 dimension of a div.*/
+.div-square::after {
+  content: "";
+  display: block;
+  padding-bottom: 100%;
+}
+
+/*Hide focus outline for main content element*/
+    main:focus-visible {
+    outline: -webkit-focus-ring-color auto 0px;
+}
+
+/* Make sure containers never lose their center alignment*/
+.container-medium, .container-small, .container-large {
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/*Reset selects, buttons, and links styles*/
+.w-input, .w-select, a {
+color: inherit;
+text-decoration: inherit;
+caret-color: #6248FF;
+
+}
+
+/*Apply "..." after 3 lines of text */
+.text-style-3lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+/* Apply "..." after 1 lines of text */
+.text-style-1line {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;  // IE 10+
+    overflow: -moz-scrollbars-none;  // Firefox
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none; // Safari and Chrome
+}
+
+.pointer-none {
+pointer-events: none;
+}
+
+.cursor-wrap {
+pointer-events: none;
+}
+
+textarea {
+resize: none;
+}
+
+
+@media (min-width: 1600px) {
+  .components-list {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  
+  .resources-list {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  
+    .templates-list {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+      .examples-list {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  
+}
+
+select {
+  -webkit-appearance: none;
+}
+
+
+/* This code adjusts the height of the sidebar to work with the topbar and fit within the viewport height */
+.dashboard_sidebar-wrapper {
+  height: calc(100vh - 4rem); /* 4.5rem reflects the height of the topbar */
+}
+@media only screen and (max-width: 991px) {
+  .dashboard_sidebar-wrapper {
+    height: 100%;
+  }
+}
+
+
+/* smooth scrolling on iOS devices */
+.fs-cc-prefs_content{-webkit-overflow-scrolling: touch}
+
+
+  /* Wrapper adds border, radius and crops overflow */
+  .yt-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 1px solid rgba(22,22,22,0.15); /* 15% opacity border */
+  }
+
+  /* LiteYT slightly oversized to eliminate 1px bands */
+  .yt-wrapper lite-youtube {
+    position: absolute;
+    top: -1px;
+    left: 0;
+    width: 100%;
+    height: calc(100% + 2px); /* fix 431→432 visual gap */
+    display: block;
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: inherit;
+    max-width: none !important;
+  }
+
+  /* Remove Lite YouTube overlays */
+  .yt-wrapper lite-youtube::before,
+  .yt-wrapper lite-youtube::after {
+    background: none !important;
+    box-shadow: none !important;
+  }
+
+  .yt-wrapper lite-youtube .lty-title { display: none !important; }
+
+  </style>
+  
+</head>
+<body>
+<div class="w-layout-grid dashboard-hero_tab1-content"><a href="#" class="dashboard-hero_lightbox-link w-inline-block w-lightbox"><img src="https://cdn.prod.website-files.com/6177739448baa66404ce1d9c/64cbdcabb8903f673fd40856_YT%20Thumbnail%20Dashboard.png" loading="eager" sizes="100vw" srcset="https://cdn.prod.website-files.com/6177739448baa66404ce1d9c/64cbdcabb8903f673fd40856_YT%20Thumbnail%20Dashboard-p-500.png 500w, https://cdn.prod.website-files.com/6177739448baa66404ce1d9c/64cbdcabb8903f673fd40856_YT%20Thumbnail%20Dashboard-p-800.png 800w, https://cdn.prod.website-files.com/6177739448baa66404ce1d9c/64cbdcabb8903f673fd40856_YT%20Thumbnail%20Dashboard-p-1080.png 1080w, https://cdn.prod.website-files.com/6177739448baa66404ce1d9c/64cbdcabb8903f673fd40856_YT%20Thumbnail%20Dashboard.png 1280w" alt="" class="home-hero_lightbox-image"/><img src="https://cdn.prod.website-files.com/6177739448baa66404ce1d9c/62c27396c5a0631614d7c54e_play_circle.svg" loading="lazy" alt="" class="home-hero_lightbox-play-button"/><script type="application/json" class="w-json">{
+  "items": [
+    {
+      "url": "https://youtube.com/watch?v=VrBFf71ySGw&autoplay=1",
+      "originalUrl": "https://youtube.com/watch?v=VrBFf71ySGw&autoplay=1",
+      "width": 940,
+      "height": 528,
+      "thumbnailUrl": "http://i.ytimg.com/vi/VrBFf71ySGw/hqdefault.jpg",
+      "html": "<iframe class=\"embedly-embed\" src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FVrBFf71ySGw%3Fautoplay%3D1&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DVrBFf71ySGw&image=http%3A%2F%2Fi.ytimg.com%2Fvi%2FVrBFf71ySGw%2Fhqdefault.jpg&key=96f1f04c5f4143bcb0f2e68c87d65feb&autoplay=1&type=text%2Fhtml&schema=youtube\" width=\"940\" height=\"528\" scrolling=\"no\" title=\"YouTube embed\" frameborder=\"0\" allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture;\" allowfullscreen=\"true\"></iframe>",
+      "type": "video"
+    }
+  ],
+  "group": ""
+}</script></a><div id="w-node-dc480f43-58b7-af7b-51be-b05d0dbcec61-0dbcec5d" class="dashboard-hero_tab-content-item text-align-left"><div class="margin-bottom margin-xsmall"><h3 class="heading-xsmall">Introduction to Site Builder</h3></div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "slug": "flying-papers",
+  "url": "https://www.flyingpapers.com/",
+  "title": "Flying Papers - Home",
+  "description": "A diverse, vivid, and global community, bonded by their interest in cannabis. Whatever’s your reason for lighting up, wherever you&#x27;re gonna roll, Flying Papers is your ticket to get there.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--background:#8584BD",
+    "--primary:#F4ED36"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 19265
+}

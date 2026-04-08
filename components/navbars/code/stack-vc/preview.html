@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>stack-vc - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+.transition_wrap {
+	display: flex;
+}
+
+
+.hero_home_trigger_wrap {
+  display: block !important;
+}
+.hero_home_track {
+  position: absolute !important;
+  left: 0%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+}
+.hero_home_intro {
+  position: sticky !important;
+  top: 0px;
+}
+.hero_home_content {
+  position: sticky !important;
+  top: 0px;
+}
+.explainer_wrap {
+  margin-top: -150vh;
+}
+
+
+:root {
+  --site--max-width: min(var(--site--width), 100vw);
+  --container--main: calc(var(--site--max-width) - var(--site--margin) * 2);
+  --container--full: calc(100vw - var(--site--margin) * 2);
+  --container--small: calc(var(--column-width--plus-gutter) * (var(--site--column-count) - 2) - var(--site--gutter));
+  --site--gutter-total: calc(var(--site--gutter) * (var(--site--column-count) - 1));
+  --column-width--1: calc((var(--container--main) - var(--site--gutter-total)) / var(--site--column-count));
+  --column-width--plus-gutter: calc(var(--column-width--1) + var(--site--gutter));
+  --column-width--2: calc(var(--column-width--plus-gutter) * 2 - var(--site--gutter));
+  --column-width--3: calc(var(--column-width--plus-gutter) * 3 - var(--site--gutter));
+  --column-width--4: calc(var(--column-width--plus-gutter) * 4 - var(--site--gutter));
+  --column-width--5: calc(var(--column-width--plus-gutter) * 5 - var(--site--gutter));
+  --column-width--6: calc(var(--column-width--plus-gutter) * 6 - var(--site--gutter));
+  --column-width--7: calc(var(--column-width--plus-gutter) * 7 - var(--site--gutter));
+  --column-width--8: calc(var(--column-width--plus-gutter) * 8 - var(--site--gutter));
+  --column-width--9: calc(var(--column-width--plus-gutter) * 9 - var(--site--gutter));
+  --column-width--10: calc(var(--column-width--plus-gutter) * 10 - var(--site--gutter));
+  --column-width--11: calc(var(--column-width--plus-gutter) * 11 - var(--site--gutter));
+  --column-width--12: calc(var(--column-width--plus-gutter) * 12 - var(--site--gutter));
+  --column-margin--1: calc(var(--column-width--plus-gutter) * 1);
+  --column-margin--2: calc(var(--column-width--plus-gutter) * 2);
+  --column-margin--3: calc(var(--column-width--plus-gutter) * 3);
+  --column-margin--4: calc(var(--column-width--plus-gutter) * 4);
+  --column-margin--5: calc(var(--column-width--plus-gutter) * 5);
+  --column-margin--6: calc(var(--column-width--plus-gutter) * 6);
+  --column-margin--7: calc(var(--column-width--plus-gutter) * 7);
+  --column-margin--8: calc(var(--column-width--plus-gutter) * 8);
+  --column-margin--9: calc(var(--column-width--plus-gutter) * 9);
+  --column-margin--10: calc(var(--column-width--plus-gutter) * 10);
+  --column-margin--11: calc(var(--column-width--plus-gutter) * 11);
+  --column-margin--12: calc(var(--column-width--plus-gutter) * 12);
+  --breakout-start: [full-start] minmax(0, 1fr) [content-start];
+  --breakout-end: [content-end] minmax(0, 1fr) [full-end];
+  --grid-breakout-single: var(--breakout-start) minmax(0, var(--container--main)) var(--breakout-end);
+  --grid-breakout: var(--breakout-start) repeat(var(--site--column-count), minmax(0, var(--column-width--1))) var(--breakout-end);
+  --grid-main: repeat(var(--site--column-count), minmax(0, 1fr));
+  --grid-1: repeat(1, minmax(0, 1fr));
+  --grid-2: repeat(2, minmax(0, 1fr));
+  --grid-3: repeat(3, minmax(0, 1fr));
+  --grid-4: repeat(4, minmax(0, 1fr));
+  --grid-5: repeat(5, minmax(0, 1fr));
+  --grid-6: repeat(6, minmax(0, 1fr));
+  --grid-7: repeat(7, minmax(0, 1fr));
+  --grid-8: repeat(8, minmax(0, 1fr));
+  --grid-9: repeat(9, minmax(0, 1fr));
+  --grid-10: repeat(10, minmax(0, 1fr));
+  --grid-11: repeat(11, minmax(0, 1fr));
+  --grid-12: repeat(12, minmax(0, 1fr));
+	--_typography---text-transform--none: none;
+	--_typography---text-transform--uppercase: uppercase;
+	--_typography---text-transform--captialize: capitalize;
+	--_typography---text-transform--lowercase: lowercase;
+	--align--flex-start: flex-start;
+	--align--flex-center: center;
+	--align--flex-end: flex-end;
+	--align--text-left: left;
+	--align--text-center: center;
+	--align--text-right: right;
+}
+* {
+	vertical-align: bottom;
+}
+::before, ::after {
+	box-sizing: border-box;
+}
+button {
+	background-color: unset;
+	padding: unset;
+	text-align: inherit;
+}
+button:not(:disabled) {
+	cursor: pointer;
+}
+video {
+	width: 100%;
+	object-fit: cover;
+}
+video.wf-empty {
+	padding: 0;
+}
+svg {
+	max-width: 100%;
+}
+section, header, footer {
+	position: relative;
+}
+@media (prefers-color-scheme: light) {
+	option {
+		color: black;
+	}
+}
+img::selection {
+	background: transparent;
+}
+/* Typography */
+body {
+	text-transform: var(--_text-style---text-transform);
+	font-smoothing: antialiased;
+	-webkit-font-smoothing: antialiased;
+}
+a:not([class]) {
+	text-decoration: underline;
+}
+h1,h2,h3,h4,h5,h6,p,blockquote,label {
+	font-family: inherit;
+	font-size: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	text-transform: inherit;
+	text-wrap: inherit;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+:is(.u-margin-trim, .u-alignment-vertical, .u-rich-text) > :not(:not(.w-condition-invisible) ~ :not(.w-condition-invisible)) {
+	margin-top: 0;
+}
+:is(.u-margin-trim, .u-alignment-vertical, .u-rich-text) > :not(:has(~ :not(.w-condition-invisible))) {
+	margin-bottom: 0;
+}
+.w-richtext a {
+	position: relative;
+	z-index: 4;
+}
+:is([class*="u-text-style-"], .u-rich-text :is(h1,h2,h3,h4,h5,h6,p))::before {
+	content: "";
+	display: table;
+	margin-bottom: calc(-0.5lh + var(--_text-style---trim-top));
+}
+:is([class*="u-text-style-"], .u-rich-text :is(h1,h2,h3,h4,h5,h6,p))::after {
+	content: "";
+	display: table;
+	margin-bottom: calc(-0.5lh + var(--_text-style---trim-bottom));
+}
+.u-line-clamp-1, .u-line-clamp-2, .u-line-clamp-3, .u-line-clamp-4 {
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+}
+.u-line-clamp-2 { -webkit-line-clamp: 2; }
+.u-line-clamp-3 { -webkit-line-clamp: 3; }
+.u-line-clamp-4 { -webkit-line-clamp: 4; }
+
+/* Hide */
+.u-hide-if-empty:empty,
+.u-hide-if-empty:not(:has(> :not(.w-condition-invisible))),
+.u-hide-if-empty-cms:not(:has(.w-dyn-item)),
+.w-richtext[class*="u-text-style-"] > :not(h1,h2,h3,h4,h5,h6,p,blockquote,ul,ol,span),
+.u-embed-js,
+.u-embed-css {
+	display: none !important;
+}
+
+/* Focus State */
+a, button, :where([tabindex]),
+.w-checkbox-input--inputType-custom,
+.w-form-formradioinput--inputType-custom {
+	outline-offset: var(--focus--offset-outer);
+}
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible,
+.w-checkbox:has(:focus-visible) .w-checkbox-input--inputType-custom,
+.w-radio:has(:focus-visible) .w-form-formradioinput--inputType-custom {
+	outline-color: var(--_theme---text);
+	outline-width: var(--focus--width);
+	outline-style: solid;
+}
+.w-checkbox-input--inputType-custom.w--redirected-focus,
+.w-form-formradioinput--inputType-custom.w--redirected-focus {
+	box-shadow: none;
+}
+
+/* Global / Clickable Component */
+.wf-design-mode .g_clickable_wrap {
+	z-index: 0;
+}
+.g_clickable_wrap a[href="#"] {
+	display: none;
+}
+.g_clickable_wrap a[href="#"] ~ button {
+	display: block;
+}
+
+
+/* https://fluidbuilder.webflow.io/?design=90&max=160&min=20&f&g=--site--margin,1.25,1_--size--1-75rem,1.75,1.5,t_--size--2rem,2,1.75_--size--2-5rem,2.5,2_--size--3rem,3,2.25_--size--3-5rem,3.5,2.375_--size--4rem,4,2.5_--size--4-5rem,4.5,2.75_--size--5rem,5,3_--size--5-5rem,5.5,3.25_--size--6rem,6,3.5_--size--6-5rem,6.5,3.75_--size--7rem,7,4.25_--size--7-5rem,7.5,4.5_--size--8rem,8,4.75_--size--8-5rem,8.5,5_--size--9rem,9,5.25_--size--9-5rem,9.5,5.5_--size--10rem,10,5.75_--size--11rem,11,6.5_--size--12rem,12,7_--size--13rem,13,7.5_--size--14rem,14,8_--size--15rem,15,8.75_--size--16rem,16,9.25 */
+
+:root {
+	--site--margin: clamp(1rem, 0.928rem + 0.36vw, 1.502rem);
+	--size--1-75rem: clamp(1.5rem, 1.428rem + 0.36vw, 2.002rem);
+	--size--2rem: clamp(1.75rem, 1.678rem + 0.36vw, 2.252rem);
+	--size--2-5rem: clamp(2rem, 1.858rem + 0.71vw, 2.997rem);
+	--size--3rem: clamp(2.25rem, 2.036rem + 1.07vw, 3.749rem);
+	--size--3-5rem: clamp(2.375rem, 2.053rem + 1.61vw, 4.627rem);
+	--size--4rem: clamp(2.5rem, 2.072rem + 2.14vw, 5.498rem);
+	--size--4-5rem: clamp(2.75rem, 2.25rem + 2.5vw, 6.25rem);
+	--size--5rem: clamp(3rem, 2.428rem + 2.86vw, 7.002rem);
+	--size--5-5rem: clamp(3.25rem, 2.608rem + 3.21vw, 7.747rem);
+	--size--6rem: clamp(3.5rem, 2.786rem + 3.57vw, 8.499rem);
+	--size--6-5rem: clamp(3.75rem, 2.964rem + 3.93vw, 9.251rem);
+	--size--7rem: clamp(4.25rem, 3.464rem + 3.93vw, 9.751rem);
+	--size--7-5rem: clamp(4.5rem, 3.642rem + 4.29vw, 10.503rem);
+	--size--8rem: clamp(4.75rem, 3.822rem + 4.64vw, 11.248rem);
+	--size--8-5rem: clamp(5rem, 4rem + 5vw, 12rem);
+	--size--9rem: clamp(5.25rem, 4.178rem + 5.36vw, 12.752rem);
+	--size--9-5rem: clamp(5.5rem, 4.358rem + 5.71vw, 13.497rem);
+	--size--10rem: clamp(5.75rem, 4.536rem + 6.07vw, 14.249rem);
+	--size--11rem: clamp(6.5rem, 5.214rem + 6.43vw, 15.501rem);
+	--size--12rem: clamp(7rem, 5.572rem + 7.14vw, 16.998rem);
+	--size--13rem: clamp(7.5rem, 5.928rem + 7.86vw, 18.502rem);
+	--size--14rem: clamp(8rem, 6.286rem + 8.57vw, 19.999rem);
+	--size--15rem: clamp(8.75rem, 6.964rem + 8.93vw, 21.251rem);
+	--size--16rem: clamp(9.25rem, 7.322rem + 9.64vw, 22.748rem);
+}
+
+
+
+
+:root {--logo--size: clamp(7.5rem, 6.428571428571429rem + 2.857142857142857vw, 9rem);}
+
+html:not(.wf-design-mode) .styleguide_guide_wrap {
+	display: none;
+}
+.styleguide_guide_layout {
+	counter-reset: gridguides;
+}
+.styleguide_guide_layout > div::before {
+  counter-increment: gridguides;
+  content: counter(gridguides);
+}
+
+
+.menu_link {
+    transition: opacity 0.3s ease;
+}
+.menu_link_list:has(.menu_link:hover) .menu_link:not(:hover) {
+	opacity: 0.3;
+}
+
+  </style>
+  
+</head>
+<body>
+<nav data-wf--global-nav--variant="brand" class="nav_wrap w-variant-870a73b8-0482-0774-31c3-91db3400b425"><div class="nav-theme-js w-variant-870a73b8-0482-0774-31c3-91db3400b425 w-embed w-script"><script>
+// Wait for color themes to be ready before initializing
+document.addEventListener("colorThemesReady", () => {
+  // Initialize the navigation background animation
+  function animateNav() {
+    gsap.to(".nav_bg_wrap", {
+      opacity: 1,
+      scrollTrigger: {
+        trigger: "body",
+        start: "top top",
+        end: "100px top",
+        toggleActions: "play none reverse none",
+        scrub: true
+      }
+    });
+  }
+  
+  // Initialize color theme animations
+  function initThemeAnimations() {
+    $("[data-animate-theme-to]").each(function () {
+      let theme = $(this).attr("data-animate-theme-to");
+      let brand = $(this).attr("data-animate-brand-to");
+      ScrollTrigger.create({
+        trigger: $(this),
+        start: "top 5%",
+        end: "bottom 5%",
+        onToggle: ({ self, isActive }) => {
+          if (isActive) {
+            gsap.to(".nav_wrap", { 
+              ...colorThemes.getTheme(theme, brand) 
+            });
+          }
+        }
+      });
+    });
+  }
+
+  // Execute both animations
+  animateNav();
+  initThemeAnimations();
+});
+</script></div><div class="menu-js w-variant-870a73b8-0482-0774-31c3-91db3400b425 w-embed w-script"><script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".nav_wrap").forEach((element) => {
+    if (element.dataset.scriptInitialized) return;
+    element.dataset.scriptInitialized = "true";
+
+    // Query all required elements
+    const elements = {
+      menuToggle: document.querySelector('.nav_btn_wrap'),
+      menu: document.querySelector('.menu_component'),
+      menuContainer: document.querySelector('.menu_wrap'),
+      mainLink: document.querySelectorAll('.menu_link'),
+      secondaryLink: document.querySelectorAll('.secondary_link'),
+      mainPanel: document.querySelector('.menu_main_inner'),
+      stacksPanel: document.querySelector('.menu_stacks_inner'),
+      overlay: document.querySelector('.menu_overlay'),
+      menuCard: document.querySelectorAll('.menu_stacks_item'),
+      stacksLink: document.querySelector('[data-menu-stacks]'),
+      menuBtn: document.querySelector('.nav_btn_menu'),
+      navBtn: document.querySelector('.nav_btn_main'),
+      burgerTop: document.querySelectorAll('.nav_btn_line.is-top'),
+      burgerMiddle: document.querySelectorAll('.nav_btn_line.is-middle'),
+      burgerBottom: document.querySelectorAll('.nav_btn_line.is-bottom')
+    };
+    // Check if all required elements exist
+    const requiredElements = [
+      'menuToggle', 'menu', 'menuContainer', 'mainPanel', 
+      'stacksPanel', 'overlay', 'stacksLink', 'menuBtn', 'navBtn'
+    ];
+    const missingElements = requiredElements.filter(key => !elements[key]);
+    if (missingElements.length > 0) {
+      console.warn('Missing required elements:', missingElements);
+      return;
+    }
+    let isMenuOpen = false;
+    // =============================
+    // 1. Menu Open and Close Timeline
+    // =============================
+    const menuTl = gsap.timeline({ paused: true, reversed: true });
+    menuTl
+      .set(elements.menu, { display: 'block' })
+      .set(elements.menuContainer, { clipPath: "inset(0 0 0 0)" })
+      .set(elements.stacksPanel, { clipPath: "inset(0 0 0 100%)", autoAlpha: 0 })
+      .set(elements.menuBtn, { visibility: 'visible' })
+      .from(elements.overlay, {
+        opacity: 0,
+        duration: 0.75,
+        ease: 'none'
+      })
+      .from(elements.mainPanel, {
+        clipPath: "inset(0 0 0 100%)",
+        duration: 0.75,
+        ease: 'power2.inOut'
+      }, 0)
+      .addLabel("textAnim", "<+50%");
+    // Only add secondary link animation if elements exist
+    if (elements.secondaryLink.length > 0) {
+      menuTl.from(elements.secondaryLink, {
+        autoAlpha: 0,
+        stagger: 0.2,
+        ease: 'power2.inOut'
+      }, "<");
+    }
+    menuTl
+      .to(elements.navBtn, {
+        autoAlpha: 0,
+        duration: 0.5,
+        ease: 'none'
+      }, "<")
+      .from(elements.menuBtn, {
+        autoAlpha: 0,
+        duration: 0.5,
+        ease: 'none'
+      }, "<");
+    // Only add burger animations if elements exist
+    if (elements.burgerTop.length > 0 && elements.burgerMiddle.length > 0 && elements.burgerBottom.length > 0) {
+      menuTl
+        .to(elements.burgerTop, {
+          y: '0rem',
+          scaleX: 0.6,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, "<+50%")
+        .to(elements.burgerBottom, {
+          y: '0rem',
+          scaleX: 0.6,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, "<")
+        .to(elements.burgerMiddle, {
+          autoAlpha: 0,
+          scaleX: 0.6,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, "<")
+        .to(elements.burgerTop, {
+          rotation: 45,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, ">-25%")
+        .to(elements.burgerBottom, {
+          rotation: -45,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, "<");
+    }
+    const textStaggerBetween = 0.1;
+    const menuLinkTexts = document.querySelectorAll('.menu_link_text');
+    if (menuLinkTexts.length > 0) {
+      menuLinkTexts.forEach((link, index) => {
+        const splitInstance = new SplitText(link, { type: "chars", tag: "span" });
+        menuTl.from(
+          splitInstance.chars,
+          {
+            clipPath: 'inset(0 100% 0 0)',
+            stagger: 0.02,
+            duration: 1,
+            ease: "expo.out"
+          },
+          "textAnim+=" + (index * textStaggerBetween)
+        );
+      });
+    }
+    menuTl.pause(0);
+    // When menuTl reverses, re-enable scrolling and hide container
+    menuTl.eventCallback("onReverseComplete", () => {
+      if (typeof lenis !== "undefined") {
+        lenis.start();
+      }
+      gsap.set(elements.menu, { display: "none" });
+    });
+    // =============================
+    // 2. Stacks Menu Timeline
+    // =============================
+    const stacksTl = gsap.timeline({ paused: true, reversed: true });
+    if (elements.menuCard.length > 0) {
+      stacksTl
+        .set(elements.stacksPanel, { clipPath: "inset(0 0 0 0)", autoAlpha: 1 })
+        .from(elements.menuCard, {
+          xPercent: 110,
+          stagger: 0.1,
+          duration: 0.75,
+          ease: "power2.inOut"
+        }, "<");
+    }
+    // =============================
+    // 3. Close Both Timeline
+    // =============================
+    const closeBothTl = gsap.timeline({ paused: true });
+    closeBothTl
+      .to(elements.menuContainer, {
+        clipPath: "inset(0 0 0 100%)",
+        duration: 0.75,
+        ease: "power2.out"
+      }, 0)
+      .to(elements.overlay, {
+        opacity: 0,
+        duration: 0.75,
+        ease: "none"
+      }, 0);
+    if (elements.burgerTop.length > 0 && elements.burgerBottom.length > 0 && elements.burgerMiddle.length > 0) {
+      closeBothTl
+        .to(elements.burgerTop, {
+          rotation: 0,
+          duration: 0.25,
+          ease: "power2.inOut"
+        }, 0)
+        .to(elements.burgerBottom, {
+          rotation: 0,
+          duration: 0.25,
+          ease: "power2.inOut"
+        }, 0)
+        .to(elements.burgerTop, {
+          y: '0.25rem',
+          scaleX: 1,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, "<+50%")
+        .to(elements.burgerBottom, {
+          y: '-0.25rem',
+          scaleX: 1,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, "<")
+        .to(elements.burgerMiddle, {
+          autoAlpha: 1,
+          scaleX: 1,
+          duration: 0.25,
+          ease: 'power2.inOut'
+        }, "<");
+    }
+    closeBothTl
+      .to(elements.navBtn, {
+        autoAlpha: 1,
+        duration: 0.5,
+        ease: 'none'
+      }, "<+25%")
+      .to(elements.menuBtn, {
+        autoAlpha: 0,
+        duration: 0.5,
+        ease: 'none'
+      }, "<")
+      .set(elements.menu, { display: 'none' });
+    // When closeBothTl completes, re-enable scrolling and reset timelines
+    closeBothTl.eventCallback("onComplete", () => {
+      if (typeof lenis !== "undefined") {
+        lenis.start();
+      }
+      // Reset open timelines to start values
+      menuTl.pause(0).progress(0);
+      stacksTl.pause(0).progress(0);
+      // Reset key properties for correct reopen animation
+      gsap.set(elements.mainPanel, { clipPath: "inset(0 0 0 100%)" });
+      if (elements.menuCard.length > 0) {
+        gsap.set(elements.menuCard, { xPercent: 110 });
+      }
+      gsap.set(elements.overlay, { opacity: 1 });
+      gsap.set(elements.menu, { display: "none" });
+      isMenuOpen = false;
+    });
+    // =============================
+    // 4. Event Handlers
+    // =============================
+    elements.menuToggle.addEventListener('click', () => {
+      if (!isMenuOpen) {
+        gsap.set(elements.menu, { display: "flex" });
+        gsap.set(elements.mainPanel, { clipPath: "inset(0 0 0 100%)" });
+        gsap.set(elements.overlay, { opacity: 1 });
+        menuTl.timeScale(1).restart();
+        isMenuOpen = true;
+      } else {
+        if (!stacksTl.reversed()) {
+          closeBothTl.restart();
+        } else {
+          menuTl.timeScale(2).reverse();
+          isMenuOpen = false;
+        }
+      }
+    });
+    elements.overlay.addEventListener('click', () => {
+      if (isMenuOpen) {
+        if (!stacksTl.reversed()) {
+          closeBothTl.restart();
+        } else {
+          menuTl.timeScale(2).reverse();
+          isMenuOpen = false;
+        }
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === "Escape" && isMenuOpen) {
+        if (!stacksTl.reversed()) {
+          closeBothTl.restart();
+        } else {
+          menuTl.timeScale(2).reverse();
+          isMenuOpen = false;
+        }
+      }
+    });
+    // =============================
+    // 5. Stacks Link Toggle
+    // =============================
+    elements.stacksLink.addEventListener('click', () => {
+      if (stacksTl.reversed() || stacksTl.progress() === 0) {
+        stacksTl.timeScale(1).restart();
+      } else {
+        stacksTl.timeScale(2).reverse();
+      }
+    });
+    // =============================
+    // 6. Lenis Integration 
+    // =============================
+    menuTl.eventCallback("onStart", () => {
+      if (typeof lenis !== "undefined") {
+        lenis.stop();
+      }
+    });
+    // =============================
+    // 7. Stack Links Hover (Desktop Only)
+    // =============================
+    gsap.matchMedia().add("(hover: hover) and (pointer: fine)", () => {
+      const buttons = document.querySelectorAll('.menu_stacks_item');
+      if (!buttons.length) return;
+      buttons.forEach(button => {
+        const textElement = button.querySelectorAll('[data-button-animate-chars]');
+        const background = button.querySelectorAll('.menu_stacks_bg');
+        if (!textElement.length) return;
+        const split = new SplitText(textElement, {
+          type: "chars",
+          tagName: "span",
+          position: "relative"
+        });
+        const iconTl = gsap.timeline({
+          paused: true,
+          repeat: -1,
+          defaults: { duration: 0.2, ease: "none" }
+        });
+        const column1 = button.querySelectorAll('.column-1');
+        const column2 = button.querySelectorAll('.column-2');
+        const column3 = button.querySelectorAll('.column-3');
+        // Add column animations only if they exist
+        if (column1.length) iconTl.to(column1, { opacity: 0.3 });
+        if (column2.length) iconTl.to(column2, { opacity: 0.3 });
+        if (column3.length) iconTl.to(column3, { opacity: 0.3 });
+        if (column1.length) iconTl.to(column1, { opacity: 1 });
+        if (column2.length) iconTl.to(column2, { opacity: 1 });
+        if (column3.length) iconTl.to(column3, { opacity: 1 });
+        const btnTl = gsap.timeline({ paused: true });
+        btnTl
+          .to(split.chars, {
+            y: '-1.3em',
+            duration: 0.85,
+            ease: "expo.out",
+            stagger: 0.01
+          });
+
+        if (background.length) {
+          btnTl.to(background, {
+            opacity: 1,
+            duration: 0.5,
+            ease: "none"
+          }, 0);
+        }
+        button.addEventListener('mouseenter', () => {
+          btnTl.restart();
+          if (iconTl.getChildren().length > 0) {
+            iconTl.restart();
+          }
+        });
+        button.addEventListener('mouseleave', () => {
+          btnTl.reverse();
+          iconTl.pause(0);
+        });
+      });
+    });
+  });
+});
+</script></div><div class="global-effects-js w-variant-870a73b8-0482-0774-31c3-91db3400b425 w-embed w-script"><script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".nav_wrap").forEach((wrap) => {
+    // Use a different initialization flag
+    if (wrap.dataset.parallaxInitialized) return;
+    wrap.dataset.parallaxInitialized = "true";
+
+    // =============================
+    // 1. Parallax Images
+    // =============================
+    document.querySelectorAll("[data-parallax]").forEach((parallaxEl) => {
+      const image = parallaxEl.querySelector(".g_visual_img");
+      if (!image) return; // Prevent errors if no image found
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: parallaxEl,
+          start: "top bottom",
+          end: "bottom top",
+          scrub: true
+        }
+      })
+        .set(image, { height: "120%", top: "-10%" })
+        .fromTo(image, { y: "-8%" }, { y: "8%" });
+    });
+    
+    // =============================
+    // 2. Line Animation
+    // =============================
+    $(".divider_full_wrap").each(function () {
+      let line = $(this).find(".divider_full");
+
+      let tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: $(this),
+          end: "top 80%",
+          toggleActions: "none play none reset"
+        }
+      });
+
+      tl.fromTo(line, { scaleX: 0 }, { scaleX: 1, duration: 1, ease: "power2.out" });
+    });
+
+    // =============================
+    // 3. Scroll Sections Overlap Animation
+    // =============================
+    document.querySelectorAll("[data-scroll-overlap='true']").forEach((section) => {
+      // Use a different initialization flag
+      if (section.dataset.overlapInitialized) return;
+      section.dataset.overlapInitialized = "true";
+
+      const previousSection = section.previousElementSibling;
+      if (!previousSection) {
+        console.warn("No previous section found for", section);
+        return;
+      }
+
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: section,
+          start: () =>
+            section.offsetHeight < window.innerHeight
+              ? `bottom ${window.innerHeight}`
+              : `top ${window.innerHeight}`,
+          end: "top top",
+          scrub: true
+        }
+      }).to(previousSection, { y: "20vh", ease: "none" });
+    });
+
+    // =============================
+    // 4. Split Text Animation
+    // =============================
+    if (!document.querySelector("#split-text-style")) {
+      const style = document.createElement("style");
+      style.id = "split-text-style";
+      style.textContent = `[data-split-text] span { display: inline-block; }`;
+      document.head.appendChild(style);
+    }
+
+    const animations = {
+      "letters-reveal": (element) => {
+        const splitInstance = new SplitText(element, { type: "chars", tag: "span" });
+        gsap.from(splitInstance.chars, {
+          scrollTrigger: {
+            trigger: element,
+            start: "top 90%",
+            end: "top 80%",
+            toggleActions: "play none none reset"
+          },
+          clipPath: "inset(0 100% 0 0)",
+          stagger: 0.02,
+          duration: 1,
+          ease: "expo.out"
+        });
+      },
+      "letters-reveal-early": (element) => {
+        const splitInstance = new SplitText(element, { type: "chars", tag: "span" });
+        gsap.from(splitInstance.chars, {
+          scrollTrigger: {
+            trigger: element,
+            start: "top 95%",
+            end: "top 92%",
+            toggleActions: "play none none reset"
+          },
+          clipPath: "inset(0 100% 0 0)",
+          stagger: 0.02,
+          duration: 1,
+          ease: "expo.out"
+        });
+      }
+    };
+
+    // Add check to prevent double initialization of split text animations
+    document.querySelectorAll("[data-split-text]").forEach((element) => {
+      if (element.dataset.splitInitialized) return;
+      element.dataset.splitInitialized = "true";
+      
+      Object.keys(animations).forEach((animName) => {
+        if (element.hasAttribute(`data-${animName}`)) {
+          animations[animName](element);
+        }
+      });
+    });
+
+    // Ensure ScrollTrigger refreshes after initialization
+    ScrollTrigger.refresh();
+  });
+});
+</script></div><div class="u-embed-css w-embed"><style>
+.menu_link {
+    transition: opacity 0.3s ease;
+}
+.menu_link_list:has(.menu_link:hover) .menu_link:not(:hover) {
+	opacity: 0.3;
+}
+</style></div><div class="u-container"><div class="nav_layout u-hflex-between-center"><div class="nav_logo"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 145 38" fill="none" class="g_svg"><path d="M60.5804 29.3336C58.3396 29.3336 56.1873 28.6693 54.5067 27.4792V23.8536H54.6836C56.2463 26.0401 58.3691 27.0641 60.4625 27.0641C62.4379 27.0641 64.3249 26.1231 64.3249 24.2134C64.3249 22.885 63.4404 22.1377 61.7303 21.4181L59.0178 20.228C56.3052 19.0656 54.9784 17.322 54.9784 15.1356C54.9784 11.8974 57.9858 9.37888 62.1431 9.37888C64.1775 9.37888 66.0645 9.93241 67.2438 10.6797V14.1669H67.0669C65.976 12.5063 64.1185 11.6207 62.202 11.6207C60.0792 11.6207 58.4281 12.6447 58.4281 14.4713C58.4281 15.6614 59.1357 16.5194 60.9342 17.2943L63.7942 18.5398C66.3888 19.6468 67.804 21.169 67.804 23.5492C67.804 26.9811 64.6197 29.3336 60.5804 29.3336Z" fill="currentColor"></path><path d="M75.1529 28.9738V28.8354C76.008 27.8667 76.2144 26.7597 76.2144 24.7393V11.9251H74.1505C71.5559 11.9251 70.1996 12.4233 69.5215 13.3643H69.374V9.73867H86.5633V13.3643H86.3864C85.7082 12.4233 84.3814 11.9251 81.7868 11.9251H79.723V24.7393C79.723 26.7597 79.9588 27.8667 80.7844 28.8354V28.9738H75.1529Z" fill="currentColor"></path><path d="M96.1818 9.73867L102.58 24.6286C103.405 26.5659 103.907 27.839 104.909 28.8354V28.9738H99.3071V28.8354C99.8967 27.8667 99.6019 26.4552 98.8648 24.7116L98.3636 23.5215H90.1375L89.6658 24.7116C88.9287 26.5106 88.6928 27.8944 89.4004 28.8354V28.9738H84.6535V28.8354C85.7149 27.8667 86.1866 26.5106 86.9237 24.767L93.1744 9.73867H96.1818ZM94.1473 13.7241L91.0515 21.3074H97.4496L94.2948 13.7241H94.1473Z" fill="currentColor"></path><path d="M116.349 29.3336C110.452 29.3336 105.469 25.7356 105.469 19.4254C105.469 13.0598 110.776 9.37888 116.467 9.37888C118.737 9.37888 120.771 9.87705 122.481 10.7904V14.3883H122.334C120.948 12.5893 118.943 11.6483 116.732 11.6483C112.457 11.6483 109.331 14.6097 109.331 19.0933C109.331 23.909 112.722 26.6213 117.145 26.6213C119.327 26.6213 121.243 25.957 123.071 24.767L123.543 26.5659C121.508 28.4202 119.179 29.3336 116.349 29.3336Z" fill="currentColor"></path><path d="M139.31 13.7517L135.359 17.6818L145 28.9184V28.9738H140.4L133 20.062L130.582 22.4698V24.7393C130.582 26.7597 130.759 27.8667 131.496 28.8354V28.9738H126.16V28.8354C126.867 27.8667 127.074 26.7597 127.074 24.7393V13.9455C127.074 11.9528 126.867 10.8457 126.16 9.87705V9.73867H131.467V9.87705C130.759 10.8457 130.582 11.9528 130.582 13.9455V19.1763H130.7L136.656 13.0598C138.012 11.676 138.455 10.7627 138.455 9.87705V9.73867H143.998V9.87705C142.199 10.9011 141.049 12.0081 139.31 13.7517Z" fill="currentColor"></path><path d="M0 26.037H12.8386V38H0V26.037Z" fill="currentColor"></path><path d="M15.1042 26.037H40.7813V38H15.1042V26.037Z" fill="currentColor"></path><path d="M0 0H40.7813V23.9259H0V0Z" fill="currentColor"></path></svg><div class="g_clickable_wrap"><a target="" href="/" aria-current="page" class="g_clickable_link w-inline-block w--current"><span class="g_clickable_text u-sr-only">Home</span></a><link rel="prefetch" href="/"/><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Home</span></button></div></div><button class="nav_btn_wrap"><div class="nav_btn_main"><div class="nav_btn_line is-top"></div><div class="nav_btn_line is-middle"></div><div class="nav_btn_line is-bottom"></div></div><div class="nav_btn_menu u-theme-light"><div class="nav_btn_line is-top"></div><div class="nav_btn_line is-middle"></div><div class="nav_btn_line is-bottom"></div></div></button></div><div class="nav_bg_wrap"><div class="nav_bg"></div></div><div class="menu_component u-theme-light w-variant-870a73b8-0482-0774-31c3-91db3400b425"><div class="menu_wrap"><div class="menu_stacks_wrap"><div data-lenis-prevent="" class="menu_stacks_inner"><div class="menu_stacks_list_wrap w-dyn-list"><div role="list" class="menu_stacks_list w-dyn-items"><div data-menu-link="" role="listitem" class="menu_stacks_item w-dyn-item"><div class="menu_stacks_number u-text-style-h6">01</div><div class="menu_text_wrap"><div data-button-animate-chars="" aria-hidden="true" class="menu_text u-text-style-h3">Banking &amp; Payments</div><div data-button-animate-chars="" aria-hidden="true" class="menu_text u-text-style-h3 is-duplicate">Banking &amp; Payments</div></div><div class="g_clickable_wrap"><a target="" href="/stacks/banking-payments" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Banking &amp; Payments</span></a><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Banking &amp; Payments</span></button></div><div style="background-color:#91b9d5" class="menu_stacks_bg u-cover-absolute"></div></div><div data-menu-link="" role="listitem" class="menu_stacks_item w-dyn-item"><div class="menu_stacks_number u-text-style-h6">02</div><div class="menu_text_wrap"><div data-button-animate-chars="" aria-hidden="true" class="menu_text u-text-style-h3">Markets &amp; Wealth</div><div data-button-animate-chars="" aria-hidden="true" class="menu_text u-text-style-h3 is-duplicate">Markets &amp; Wealth</div></div><div class="g_clickable_wrap"><a target="" href="/stacks/markets-wealth" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Markets &amp; Wealth</span></a><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Markets &amp; Wealth</span></button></div><div style="background-color:#e7edef" class="menu_stacks_bg u-cover-absolute"></div></div></div></div><div data-menu-link="" class="menu_stacks_item is-all u-theme-dark"><div class="menu_stacks_item_content"><div class="menu_text_wrap"><div data-button-animate-chars="" aria-hidden="true" class="menu_text u-text-style-h3">All Stacks</div><div data-button-animate-chars="" aria-hidden="true" class="menu_text u-text-style-h3 is-duplicate">All Stacks</div></div><div class="menu_stacks_icon"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 12 13" fill="none" class="g_svg"><rect x="7.71423" y="7.85742" width="2" height="2" transform="rotate(-90 7.71423 7.85742)" fill="currentColor" class="arrow_square column-3"></rect><rect x="5.14282" y="10.4277" width="2" height="2" transform="rotate(-90 5.14282 10.4277)" fill="currentColor" class="arrow_square column-2"></rect><rect x="5.14282" y="5.28516" width="2" height="2" transform="rotate(-90 5.14282 5.28516)" fill="currentColor" class="arrow_square column-2"></rect><rect x="2.57141" y="2.71484" width="2" height="2" transform="rotate(-90 2.57141 2.71484)" fill="currentColor" class="arrow_square column-1"></rect><rect x="2.57141" y="13" width="2" height="2" transform="rotate(-90 2.57141 13)" fill="currentColor" class="arrow_square column-1"></rect></svg></div></div><div class="g_clickable_wrap"><a target="" href="/stacks" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">All Stacks</span></a><link rel="prefetch" href="/stacks"/><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">All Stacks</span></button></div></div></div></div><div class="menu_main_wrap"><div class="menu_main_inner"><ul role="list" class="menu_link_list"><li data-menu-stacks="" class="menu_link"><div class="g_clickable_wrap"><a target="" href="#" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Stacks</span></a><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Stacks</span></button></div><div class="menu_link_text u-text-style-h2">Stacks</div></li><li class="menu_link"><div class="g_clickable_wrap"><a target="" href="/company" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Company</span></a><link rel="prefetch" href="/company"/><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Company</span></button></div><div class="menu_link_text u-text-style-h2">Company</div></li><li class="menu_link"><div class="g_clickable_wrap"><a target="" href="/team" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Team</span></a><link rel="prefetch" href="/team"/><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Team</span></button></div><div class="menu_link_text u-text-style-h2">Team</div></li><li class="menu_link"><div class="g_clickable_wrap"><a target="" href="/contact" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Contact</span></a><link rel="prefetch" href="/contact"/><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Contact</span></button></div><div class="menu_link_text u-text-style-h2">Contact</div></li></ul><ul role="list" class="secondary_link_list"><li class="secondary_link u-color-faded"><div class="g_clickable_wrap"><a target="" href="/privacy" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Privacy</span></a><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Privacy</span></button></div><div class="menu_link_text u-text-style-h6">Privacy</div></li><li class="secondary_link u-color-faded"><div class="g_clickable_wrap"><a target="" href="/terms" class="g_clickable_link w-inline-block"><span class="g_clickable_text u-sr-only">Terms</span></a><button type="button" class="g_clickable_btn"><span class="g_clickable_text u-sr-only">Terms</span></button></div><div class="menu_link_text u-text-style-h6">Terms</div></li></ul></div></div></div><div data-menu-overlay="" class="menu_overlay u-cover-absolute"></div></div></div><div class="transition_wrap"><div class="u-embed-js w-embed w-script"><script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".transition_wrap").forEach((element) => {
+    if (element.dataset.scriptInitialized) return;
+    element.dataset.scriptInitialized = "true";
+    // page load
+let tl = gsap.timeline();
+tl.to(".transition_panel.is-1", { yPercent: -100, duration: 1, ease: "power2.inOut" })
+  .to(".transition_panel.is-2", { xPercent: -100, duration: 1, ease: "power2.inOut" }, 0)
+  .to(".transition_panel.is-3", { xPercent: 100, duration: 1, ease: "power2.inOut" }, 0)
+  .set(".transition_wrap", { display: "none" });
+
+// link click
+$("a:not(.excluded-class)").on("click", function (e) {
+  let currentUrl = $(this).attr("href");
+  if ($(this).prop("hostname") === window.location.host && !currentUrl.includes("#") && $(this)
+    .attr("target") !== "_blank") {
+    e.preventDefault();
+    lenis.stop();
+    let tl = gsap.timeline({ onComplete: () => (window.location.href = currentUrl) });
+    tl.set(".transition_wrap", { display: "flex" })
+      .fromTo(".transition_panel.is-1", { yPercent: -100 }, {
+        yPercent: 0,
+        duration: 1,
+        ease: "power2.inOut"
+      })
+      .fromTo(".transition_panel.is-2", { xPercent: -100 }, {
+        xPercent: 0,
+        duration: 1,
+        ease: "power2.inOut"
+      }, 0)
+      .fromTo(".transition_panel.is-3", { xPercent: 100 }, {
+        xPercent: 0,
+        duration: 1,
+        ease: "power2.inOut"
+      }, 0);
+  }
+});
+
+// On Back Button Tap
+window.onpageshow = function (event) {
+  if (event.persisted) window.location.reload();
+};
+
+  });
+});
+</script></div><div class="transition_panel is-1"></div><div class="transition_panel is-2"></div><div class="transition_panel is-3"></div></div></nav>
+</body>
+</html>

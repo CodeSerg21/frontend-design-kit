@@ -1,0 +1,21 @@
+{
+  "slug": "pollini",
+  "category": "navbars",
+  "url": "https://www.pollini.com/",
+  "title": "Pollini | Scarpe e Borse di Lusso con Stile Unico e Pregiato dal 1953 | Pollini",
+  "type": "mega-menu",
+  "style": "dark",
+  "features": [
+    "dropdown",
+    "mega-menu",
+    "mobile-menu",
+    "logo",
+    "cta-button",
+    "search-bar",
+    "cart",
+    "auth-links"
+  ],
+  "htmlSize": 85129,
+  "codeSize": 15627,
+  "generatedAt": "2026-04-05T16:55:26.595Z"
+}

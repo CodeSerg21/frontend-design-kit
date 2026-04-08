@@ -1,0 +1,1513 @@
+
+  
+  @font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_n4.af8052d517e0c9ffac7b814872cecc27ae1fa132.woff") format("woff");
+}
+
+  @font-face {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.d7101d5e168594dd06f56f290dd759fba5431d97.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.5332a76bbd27da00474c136abb1ca3cbbf259068.woff") format("woff");
+}
+
+  @font-face {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.d7101d5e168594dd06f56f290dd759fba5431d97.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.5332a76bbd27da00474c136abb1ca3cbbf259068.woff") format("woff");
+}
+
+  @font-face {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.d7101d5e168594dd06f56f290dd759fba5431d97.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.5332a76bbd27da00474c136abb1ca3cbbf259068.woff") format("woff");
+}
+
+
+  
+    @font-face {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.d7101d5e168594dd06f56f290dd759fba5431d97.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_n5.5332a76bbd27da00474c136abb1ca3cbbf259068.woff") format("woff");
+}
+
+  
+
+  
+    @font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_i4.feae1981dda792ab80d117249d9c7e0f1017e5b3.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_i4.62773b7113d5e5f02c71486623cf828884c85c6e.woff") format("woff");
+}
+
+  
+
+  
+    @font-face {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_i5.4474f48e6ab2b1e01aa2b6d942dd27fa24f2d99f.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_i5.493dbd6ee8e49f4ad722ebb68d92f201af2c2f56.woff") format("woff");
+}
+
+  
+
+  
+    @font-face {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("//plantstotherescue.co/cdn/fonts/inter/inter_n6.771af0474a71b3797eb38f3487d6fb79d43b6877.woff2") format("woff2"),
+       url("//plantstotherescue.co/cdn/fonts/inter/inter_n6.88c903d8f9e157d48b73b7777d0642925bcecde7.woff") format("woff");
+}
+
+  
+
+  
+
+  
+    :root,
+    .color-scheme-1 {--COLOR-BG-GRADIENT: #eeede7;
+      --COLOR-BG: #eeede7;
+      --COLOR-BG-RGB: 238, 237, 231;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #503217;
+      --COLOR-LINK-A50: rgba(80, 50, 23, 0.5);
+      --COLOR-LINK-A70: rgba(80, 50, 23, 0.7);
+      --COLOR-LINK-HOVER: rgba(80, 50, 23, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #503217;
+      --COLOR-TEXT-HOVER: rgba(80, 50, 23, 0.7);
+      --COLOR-TEXT-LIGHT: #7f6a55;
+      --COLOR-TEXT-DARK: #160d05;
+      --COLOR-TEXT-A5:  rgba(80, 50, 23, 0.05);
+      --COLOR-TEXT-A35: rgba(80, 50, 23, 0.35);
+      --COLOR-TEXT-A50: rgba(80, 50, 23, 0.5);
+      --COLOR-TEXT-A80: rgba(80, 50, 23, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #dddad2;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #e8e6de;
+
+      --overlay-bg: #503217;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #503217;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #503217;
+      --BTN-PRIMARY-BORDER-A70: rgba(80, 50, 23, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #643e1d;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #e3e2d8;
+
+      --COLOR-BG-ALPHA-25: rgba(238, 237, 231, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(238, 237, 231, 0);--COLOR-FOOTER-BG-HAIRLINE: #e8e6de;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-2 {--COLOR-BG-GRADIENT: #a2d0d2;
+      --COLOR-BG: #a2d0d2;
+      --COLOR-BG-RGB: 162, 208, 210;
+
+      --COLOR-BG-ACCENT: #eeede7;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #503217;
+      --COLOR-LINK-A50: rgba(80, 50, 23, 0.5);
+      --COLOR-LINK-A70: rgba(80, 50, 23, 0.7);
+      --COLOR-LINK-HOVER: rgba(80, 50, 23, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #503217;
+      --COLOR-TEXT-HOVER: rgba(80, 50, 23, 0.7);
+      --COLOR-TEXT-LIGHT: #69614f;
+      --COLOR-TEXT-DARK: #160d05;
+      --COLOR-TEXT-A5:  rgba(80, 50, 23, 0.05);
+      --COLOR-TEXT-A35: rgba(80, 50, 23, 0.35);
+      --COLOR-TEXT-A50: rgba(80, 50, 23, 0.5);
+      --COLOR-TEXT-A80: rgba(80, 50, 23, 0.8);
+
+
+      --COLOR-BORDER: rgb(80, 50, 23);
+      --COLOR-BORDER-LIGHT: #717162;
+      --COLOR-BORDER-DARK: #010000;
+      --COLOR-BORDER-HAIRLINE: #98cbcd;
+
+      --overlay-bg: #d3744a;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #d3744a;
+      --COLOR-ACCENT-HOVER: #b24c1f;
+      --COLOR-ACCENT-FADE: rgba(211, 116, 74, 0.05);
+      --COLOR-ACCENT-LIGHT: #f8d0bf;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #503217;
+      --BTN-PRIMARY-TEXT: #eeede7;
+      --BTN-PRIMARY-BORDER: #503217;
+      --BTN-PRIMARY-BORDER-A70: rgba(80, 50, 23, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #643e1d;
+      
+
+      --BTN-SECONDARY-BG: #a2d0d2;
+      --BTN-SECONDARY-TEXT: #503217;
+      --BTN-SECONDARY-BORDER: #503217;
+      --BTN-SECONDARY-BORDER-A70: rgba(80, 50, 23, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #91c7ca;
+      
+
+      
+--COLOR-BG-BRIGHTER: #91c7ca;
+
+      --COLOR-BG-ALPHA-25: rgba(162, 208, 210, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(162, 208, 210, 0);--COLOR-FOOTER-BG-HAIRLINE: #98cbcd;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-3 {--COLOR-BG-GRADIENT: #503217;
+      --COLOR-BG: #503217;
+      --COLOR-BG-RGB: 80, 50, 23;
+
+      --COLOR-BG-ACCENT: #eeede7;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #eeede7;
+      --COLOR-TEXT-HOVER: rgba(238, 237, 231, 0.7);
+      --COLOR-TEXT-LIGHT: #bfb5a9;
+      --COLOR-TEXT-DARK: #d4ceb4;
+      --COLOR-TEXT-A5:  rgba(238, 237, 231, 0.05);
+      --COLOR-TEXT-A35: rgba(238, 237, 231, 0.35);
+      --COLOR-TEXT-A50: rgba(238, 237, 231, 0.5);
+      --COLOR-TEXT-A80: rgba(238, 237, 231, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #9d8f7f;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #442b14;
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #eeede7;
+      --BTN-PRIMARY-TEXT: #503217;
+      --BTN-PRIMARY-BORDER: #503217;
+      --BTN-PRIMARY-BORDER-A70: rgba(80, 50, 23, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #e3e2d8;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #eeede7;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #643e1d;
+
+      --COLOR-BG-ALPHA-25: rgba(80, 50, 23, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(80, 50, 23, 0);--COLOR-FOOTER-BG-HAIRLINE: #5c391a;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-4 {--COLOR-BG-GRADIENT: #b0a38b;
+      --COLOR-BG: #b0a38b;
+      --COLOR-BG-RGB: 176, 163, 139;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #4c4841;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(243, 243, 243);
+      --COLOR-BORDER-LIGHT: #d8d3c9;
+      --COLOR-BORDER-DARK: #c0c0c0;
+      --COLOR-BORDER-HAIRLINE: #aa9c82;
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #a6977c;
+
+      --COLOR-BG-ALPHA-25: rgba(176, 163, 139, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(176, 163, 139, 0);--COLOR-FOOTER-BG-HAIRLINE: #aa9c82;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-5 {--COLOR-BG-GRADIENT: #868154;
+      --COLOR-BG: #868154;
+      --COLOR-BG-RGB: 134, 129, 84;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #d8d2b3;
+      --COLOR-TEXT-HOVER: rgba(216, 210, 179, 0.7);
+      --COLOR-TEXT-LIGHT: #bfba97;
+      --COLOR-TEXT-DARK: #c8bb76;
+      --COLOR-TEXT-A5:  rgba(216, 210, 179, 0.05);
+      --COLOR-TEXT-A35: rgba(216, 210, 179, 0.35);
+      --COLOR-TEXT-A50: rgba(216, 210, 179, 0.5);
+      --COLOR-TEXT-A80: rgba(216, 210, 179, 0.8);
+
+
+      --COLOR-BORDER: rgb(243, 243, 243);
+      --COLOR-BORDER-LIGHT: #c7c5b3;
+      --COLOR-BORDER-DARK: #c0c0c0;
+      --COLOR-BORDER-HAIRLINE: #7d784e;
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #76724a;
+
+      --COLOR-BG-ALPHA-25: rgba(134, 129, 84, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(134, 129, 84, 0);--COLOR-FOOTER-BG-HAIRLINE: #7d784e;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-6 {--COLOR-BG-GRADIENT: #fcfbf9;
+      --COLOR-BG: #fcfbf9;
+      --COLOR-BG-RGB: 252, 251, 249;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #636262;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 208, 206);
+      --COLOR-BORDER-LIGHT: #e2e1df;
+      --COLOR-BORDER-DARK: #a09e99;
+      --COLOR-BORDER-HAIRLINE: #f7f4ef;
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #ffffff;
+      --BTN-PRIMARY-TEXT: #212121;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #f2f2f2;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #f4f0e8;
+
+      --COLOR-BG-ALPHA-25: rgba(252, 251, 249, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(252, 251, 249, 0);--COLOR-FOOTER-BG-HAIRLINE: #f7f4ef;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-7 {--COLOR-BG-GRADIENT: #f5f2ec;
+      --COLOR-BG: #f5f2ec;
+      --COLOR-BG-RGB: 245, 242, 236;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #685a3f;
+      --COLOR-TEXT-HOVER: rgba(104, 90, 63, 0.7);
+      --COLOR-TEXT-LIGHT: #928873;
+      --COLOR-TEXT-DARK: #3d321e;
+      --COLOR-TEXT-A5:  rgba(104, 90, 63, 0.05);
+      --COLOR-TEXT-A35: rgba(104, 90, 63, 0.35);
+      --COLOR-TEXT-A50: rgba(104, 90, 63, 0.5);
+      --COLOR-TEXT-A80: rgba(104, 90, 63, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #dfdcd4;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #f0ebe2;
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #ece7db;
+
+      --COLOR-BG-ALPHA-25: rgba(245, 242, 236, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(245, 242, 236, 0);--COLOR-FOOTER-BG-HAIRLINE: #f0ebe2;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-8 {--COLOR-BG-GRADIENT: #eae6dd;
+      --COLOR-BG: #eae6dd;
+      --COLOR-BG-RGB: 234, 230, 221;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #5d5c59;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: #dbd7ce;
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: #e4dfd4;
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: #e0dacd;
+
+      --COLOR-BG-ALPHA-25: rgba(234, 230, 221, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(234, 230, 221, 0);--COLOR-FOOTER-BG-HAIRLINE: #e4dfd4;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-9 {--COLOR-BG-GRADIENT: #fcfbf9;
+      --COLOR-BG: #fcfbf9;
+      --COLOR-BG-RGB: 252, 251, 249;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #212121;
+      --COLOR-TEXT-HOVER: rgba(33, 33, 33, 0.7);
+      --COLOR-TEXT-LIGHT: #636262;
+      --COLOR-TEXT-DARK: #000000;
+      --COLOR-TEXT-A5:  rgba(33, 33, 33, 0.05);
+      --COLOR-TEXT-A35: rgba(33, 33, 33, 0.35);
+      --COLOR-TEXT-A50: rgba(33, 33, 33, 0.5);
+      --COLOR-TEXT-A80: rgba(33, 33, 33, 0.8);
+
+
+      --COLOR-BORDER: rgb(234, 234, 234);
+      --COLOR-BORDER-LIGHT: #f1f1f0;
+      --COLOR-BORDER-DARK: #b7b7b7;
+      --COLOR-BORDER-HAIRLINE: #f7f4ef;
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #212121;
+      --BTN-PRIMARY-BORDER-A70: rgba(33, 33, 33, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #f5f2ec;
+      --BTN-SECONDARY-TEXT: #212121;
+      --BTN-SECONDARY-BORDER: #f5f2ec;
+      --BTN-SECONDARY-BORDER-A70: rgba(245, 242, 236, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #ece7db;
+      
+
+      
+--COLOR-BG-BRIGHTER: #f4f0e8;
+
+      --COLOR-BG-ALPHA-25: rgba(252, 251, 249, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(252, 251, 249, 0);--COLOR-FOOTER-BG-HAIRLINE: #f7f4ef;
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-10 {--COLOR-BG-GRADIENT: rgba(0,0,0,0);
+      --COLOR-BG: rgba(0,0,0,0);
+      --COLOR-BG-RGB: 0, 0, 0;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #ffffff;
+      --COLOR-TEXT-HOVER: rgba(255, 255, 255, 0.7);
+      --COLOR-TEXT-LIGHT: rgba(179, 179, 179, 0.7);
+      --COLOR-TEXT-DARK: #d9d9d9;
+      --COLOR-TEXT-A5:  rgba(255, 255, 255, 0.05);
+      --COLOR-TEXT-A35: rgba(255, 255, 255, 0.35);
+      --COLOR-TEXT-A50: rgba(255, 255, 255, 0.5);
+      --COLOR-TEXT-A80: rgba(255, 255, 255, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: rgba(125, 123, 118, 0.6);
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: rgba(0, 0, 0, 0.0);
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: rgba(26, 26, 26, 0.0);
+
+      --COLOR-BG-ALPHA-25: rgba(0, 0, 0, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(0, 0, 0, 0);--COLOR-FOOTER-BG-HAIRLINE: rgba(8, 8, 8, 0.0);
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+    
+    .color-scheme-11 {--COLOR-BG-GRADIENT: rgba(0,0,0,0);
+      --COLOR-BG: rgba(0,0,0,0);
+      --COLOR-BG-RGB: 0, 0, 0;
+
+      --COLOR-BG-ACCENT: #f5f2ec;
+      --COLOR-BG-ACCENT-LIGHTEN: #ffffff;
+
+      /* === Link Color ===*/
+
+      --COLOR-LINK: #282c2e;
+      --COLOR-LINK-A50: rgba(40, 44, 46, 0.5);
+      --COLOR-LINK-A70: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-HOVER: rgba(40, 44, 46, 0.7);
+      --COLOR-LINK-OPPOSITE: #ffffff;
+
+      --COLOR-TEXT: #ffffff;
+      --COLOR-TEXT-HOVER: rgba(255, 255, 255, 0.7);
+      --COLOR-TEXT-LIGHT: rgba(179, 179, 179, 0.7);
+      --COLOR-TEXT-DARK: #d9d9d9;
+      --COLOR-TEXT-A5:  rgba(255, 255, 255, 0.05);
+      --COLOR-TEXT-A35: rgba(255, 255, 255, 0.35);
+      --COLOR-TEXT-A50: rgba(255, 255, 255, 0.5);
+      --COLOR-TEXT-A80: rgba(255, 255, 255, 0.8);
+
+
+      --COLOR-BORDER: rgb(209, 205, 196);
+      --COLOR-BORDER-LIGHT: rgba(125, 123, 118, 0.6);
+      --COLOR-BORDER-DARK: #a49c8b;
+      --COLOR-BORDER-HAIRLINE: rgba(0, 0, 0, 0.0);
+
+      --overlay-bg: #000000;
+
+      /* === Bright color ===*/
+      --COLOR-ACCENT: #ab8c52;
+      --COLOR-ACCENT-HOVER: #806430;
+      --COLOR-ACCENT-FADE: rgba(171, 140, 82, 0.05);
+      --COLOR-ACCENT-LIGHT: #e8d4ae;
+
+      /* === Default Cart Gradient ===*/
+
+      --FREE-SHIPPING-GRADIENT: linear-gradient(to right, var(--COLOR-ACCENT-LIGHT) 0%, var(--accent) 100%);
+
+      /* === Buttons ===*/
+      --BTN-PRIMARY-BG: #212121;
+      --BTN-PRIMARY-TEXT: #ffffff;
+      --BTN-PRIMARY-BORDER: #ffffff;
+      --BTN-PRIMARY-BORDER-A70: rgba(255, 255, 255, 0.7);
+
+      
+      
+        --BTN-PRIMARY-BG-BRIGHTER: #2e2e2e;
+      
+
+      --BTN-SECONDARY-BG: #ab8c52;
+      --BTN-SECONDARY-TEXT: #ffffff;
+      --BTN-SECONDARY-BORDER: #ab8c52;
+      --BTN-SECONDARY-BORDER-A70: rgba(171, 140, 82, 0.7);
+
+      
+      
+        --BTN-SECONDARY-BG-BRIGHTER: #9a7e4a;
+      
+
+      
+--COLOR-BG-BRIGHTER: rgba(26, 26, 26, 0.0);
+
+      --COLOR-BG-ALPHA-25: rgba(0, 0, 0, 0.25);
+      --COLOR-BG-TRANSPARENT: rgba(0, 0, 0, 0);--COLOR-FOOTER-BG-HAIRLINE: rgba(8, 8, 8, 0.0);
+
+      /* Dynamic color variables */
+      --accent: var(--COLOR-ACCENT);
+      --accent-fade: var(--COLOR-ACCENT-FADE);
+      --accent-hover: var(--COLOR-ACCENT-HOVER);
+      --border: var(--COLOR-BORDER);
+      --border-dark: var(--COLOR-BORDER-DARK);
+      --border-light: var(--COLOR-BORDER-LIGHT);
+      --border-hairline: var(--COLOR-BORDER-HAIRLINE);
+      --bg: var(--COLOR-BG-GRADIENT, var(--COLOR-BG));
+      --bg-accent: var(--COLOR-BG-ACCENT);
+      --bg-accent-lighten: var(--COLOR-BG-ACCENT-LIGHTEN);
+      --icons: var(--COLOR-TEXT);
+      --link: var(--COLOR-LINK);
+      --link-a50: var(--COLOR-LINK-A50);
+      --link-a70: var(--COLOR-LINK-A70);
+      --link-hover: var(--COLOR-LINK-HOVER);
+      --link-opposite: var(--COLOR-LINK-OPPOSITE);
+      --text: var(--COLOR-TEXT);
+      --text-dark: var(--COLOR-TEXT-DARK);
+      --text-light: var(--COLOR-TEXT-LIGHT);
+      --text-hover: var(--COLOR-TEXT-HOVER);
+      --text-a5: var(--COLOR-TEXT-A5);
+      --text-a35: var(--COLOR-TEXT-A35);
+      --text-a50: var(--COLOR-TEXT-A50);
+      --text-a80: var(--COLOR-TEXT-A80);
+    }
+  
+
+  body, .color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5, .color-scheme-6, .color-scheme-7, .color-scheme-8, .color-scheme-9, .color-scheme-10, .color-scheme-11 {
+    color: var(--text);
+    background: var(--bg);
+  }
+
+  :root {
+    --scrollbar-width: 0px;
+
+    /* === Product grid badges ===*/
+    --COLOR-SALE-BG: #d3744a;
+    --COLOR-SALE-TEXT: #503217;
+
+    --COLOR-BADGE-BG: #d3744a;
+    --COLOR-BADGE-TEXT: #503217;
+
+    --COLOR-SOLD-BG: #444444;
+    --COLOR-SOLD-TEXT: #ffffff;
+
+    --COLOR-NEW-BADGE-BG: #444444;
+    --COLOR-NEW-BADGE-TEXT: #ffffff;
+
+    --COLOR-PREORDER-BG: #444444;
+    --COLOR-PREORDER-TEXT: #ffffff;
+
+    /* === Quick Add ===*/
+    --COLOR-QUICK-ADD-BG: #ffffff;
+    --COLOR-QUICK-ADD-BG-BRIGHTER: #f2f2f2;
+    --COLOR-QUICK-ADD-TEXT: #000000;
+
+    /* === Product sale color ===*/
+    --COLOR-SALE: #d3744a;
+
+    /* === Helper colors for form error states ===*/
+    --COLOR-ERROR: #721C24;
+    --COLOR-ERROR-BG: #F8D7DA;
+    --COLOR-ERROR-BORDER: #F5C6CB;
+
+    --COLOR-SUCCESS: #56AD6A;
+    --COLOR-SUCCESS-BG: rgba(86, 173, 106, 0.2);
+
+    
+      --RADIUS: 3px;
+      --RADIUS-SELECT: 3px;
+    
+
+    --COLOR-HEADER-LINK: #503217;
+    --COLOR-HEADER-LINK-HOVER: #503217;
+
+    --COLOR-MENU-BG: #eeede7;
+    --COLOR-SUBMENU-BG: #eeede7;
+    --COLOR-SUBMENU-LINK: #503217;
+    --COLOR-SUBMENU-LINK-HOVER: rgba(80, 50, 23, 0.7);
+    --COLOR-SUBMENU-TEXT-LIGHT: #7f6a55;
+
+    
+      --COLOR-MENU-TRANSPARENT: #503217;
+      --COLOR-MENU-TRANSPARENT-HOVER: #503217;
+    
+
+    --TRANSPARENT: rgba(255, 255, 255, 0);
+
+    /* === Default overlay opacity ===*/
+    --underlay-opacity: 1;
+    --underlay-bg: rgba(0,0,0,0.4);
+    --header-overlay-color: transparent;
+
+    /* === Custom Cursor ===*/
+    --ICON-ZOOM-IN: url( "//plantstotherescue.co/cdn/shop/t/24/assets/icon-zoom-in.svg?v=182473373117644429561760130544" );
+    --ICON-ZOOM-OUT: url( "//plantstotherescue.co/cdn/shop/t/24/assets/icon-zoom-out.svg?v=101497157853986683871760130544" );
+
+    /* === Custom Icons ===*/
+    
+    
+      
+      --ICON-ADD-BAG: url( "//plantstotherescue.co/cdn/shop/t/24/assets/icon-add-bag-medium.svg?v=139170916092727621901760130544" );
+      --ICON-ADD-CART: url( "//plantstotherescue.co/cdn/shop/t/24/assets/icon-add-cart-medium.svg?v=57635405022452982901760130544" );
+      --ICON-ARROW-LEFT: url( "//plantstotherescue.co/cdn/shop/t/24/assets/icon-nav-arrow-left-medium.svg?v=29670655186725301881760130544" );
+      --ICON-ARROW-RIGHT: url( "//plantstotherescue.co/cdn/shop/t/24/assets/icon-nav-arrow-right-medium.svg?v=125681635309630117191760130544" );
+      --ICON-SELECT: url("//plantstotherescue.co/cdn/shop/t/24/assets/icon-select-medium.svg?v=26525384418548854221760130544");
+    
+
+    --PRODUCT-GRID-ASPECT-RATIO: 100%;
+
+    /* === Typography ===*/
+    --FONT-HEADING-MINI: 10px;
+    --FONT-HEADING-X-SMALL: 16px;
+    --FONT-HEADING-SMALL: 20px;
+    --FONT-HEADING-MEDIUM: 26px;
+    --FONT-HEADING-LARGE: 40px;
+    --FONT-HEADING-X-LARGE: 50px;
+
+    --FONT-HEADING-MINI-MOBILE: 10px;
+    --FONT-HEADING-X-SMALL-MOBILE: 12px;
+    --FONT-HEADING-SMALL-MOBILE: 16px;
+    --FONT-HEADING-MEDIUM-MOBILE: 24px;
+    --FONT-HEADING-LARGE-MOBILE: 32px;
+    --FONT-HEADING-X-LARGE-MOBILE: 45px;
+
+    --FONT-STACK-BODY: Inter, sans-serif;
+    --FONT-STYLE-BODY: normal;
+    --FONT-WEIGHT-BODY: 400;
+    --FONT-WEIGHT-BODY-BOLD: 500;
+
+    --LETTER-SPACING-BODY: 0.0em;
+
+    --FONT-STACK-HEADING: Garamond, Baskerville, Caslon, serif;
+    --FONT-WEIGHT-HEADING: 400;
+    --FONT-STYLE-HEADING: normal;
+
+    --FONT-UPPERCASE-HEADING: none;
+    --LETTER-SPACING-HEADING: 0.0em;
+
+    --FONT-STACK-SUBHEADING: Inter, sans-serif;
+    --FONT-WEIGHT-SUBHEADING: 500;
+    --FONT-STYLE-SUBHEADING: normal;
+    --FONT-SIZE-SUBHEADING-DESKTOP: 16px;
+    --FONT-SIZE-SUBHEADING-MOBILE: 14px;
+
+    --FONT-UPPERCASE-SUBHEADING: uppercase;
+    --LETTER-SPACING-SUBHEADING: 0.1em;
+
+    --FONT-STACK-NAV: Inter, sans-serif;
+    --FONT-WEIGHT-NAV: 500;
+    --FONT-WEIGHT-NAV-BOLD: 600;
+    --FONT-STYLE-NAV: normal;
+    --FONT-SIZE-NAV: 16px;
+
+
+    --LETTER-SPACING-NAV: 0.1em;
+
+    --FONT-SIZE-BASE: 16px;
+
+    /* === Parallax ===*/
+    --PARALLAX-STRENGTH-MIN: 125.0%;
+    --PARALLAX-STRENGTH-MAX: 135.0%;--COLUMNS: 4;
+    --COLUMNS-MEDIUM: 3;
+    --COLUMNS-SMALL: 2;
+    --COLUMNS-MOBILE: 1;--LAYOUT-OUTER: 50px;
+      --LAYOUT-GUTTER: 32px;
+      --LAYOUT-OUTER-MEDIUM: 30px;
+      --LAYOUT-GUTTER-MEDIUM: 22px;
+      --LAYOUT-OUTER-SMALL: 16px;
+      --LAYOUT-GUTTER-SMALL: 16px;--base-animation-delay: 0ms;
+    --line-height-normal: 1.375; /* Equals to line-height: normal; */--SIDEBAR-WIDTH: 288px;
+      --SIDEBAR-WIDTH-MEDIUM: 258px;--DRAWER-WIDTH: 380px;--ICON-STROKE-WIDTH: 1.5px;
+
+    /* === Button General ===*/
+    --BTN-FONT-STACK: Inter, sans-serif;
+    --BTN-FONT-WEIGHT: 500;
+    --BTN-FONT-STYLE: normal;
+    --BTN-FONT-SIZE: 14px;
+    --BTN-SIZE-SMALL: 7px;
+    --BTN-SIZE-MEDIUM: 12px;
+    --BTN-SIZE-LARGE: 16px;--BTN-FONT-SIZE-BODY: 0.875rem;
+
+    --BTN-LETTER-SPACING: 0.1em;
+    --BTN-UPPERCASE: uppercase;
+    --BTN-TEXT-ARROW-OFFSET: -1px;
+
+    /* === Button White ===*/
+    --COLOR-TEXT-BTN-BG-WHITE: #fff;
+    --COLOR-TEXT-BTN-BORDER-WHITE: #fff;
+    --COLOR-TEXT-BTN-WHITE: #000;
+    --COLOR-TEXT-BTN-WHITE-A70: rgba(255, 255, 255, 0.7);
+    --COLOR-TEXT-BTN-BG-WHITE-BRIGHTER: #f2f2f2;
+
+    /* === Button Black ===*/
+    --COLOR-TEXT-BTN-BG-BLACK: #000;
+    --COLOR-TEXT-BTN-BORDER-BLACK: #000;
+    --COLOR-TEXT-BTN-BLACK: #fff;
+    --COLOR-TEXT-BTN-BLACK-A70: rgba(0, 0, 0, 0.7);
+    --COLOR-TEXT-BTN-BG-BLACK-BRIGHTER: #0d0d0d;
+
+    /* === Swatch Size ===*/
+    --swatch-size-filters: 1.15rem;
+    --swatch-size-product: 2.2rem;
+  }
+
+  /* === Backdrop ===*/
+  ::backdrop {
+    --underlay-opacity: 1;
+    --underlay-bg: rgba(0,0,0,0.4);
+  }
+
+  /* === Gray background on Product grid items ===*/
+  
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+
+  * { -webkit-font-smoothing: antialiased; }
+
+  html {
+    box-sizing: border-box;
+    font-size: var(--FONT-SIZE-BASE);
+  }
+
+  html,
+  body { min-height: 100%; }
+
+  body {
+    position: relative;
+    min-width: 320px;
+    font-size: var(--FONT-SIZE-BASE);
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+
+.swatches {
+    --black: #000000;--white: #fafafa;--blank: url(//plantstotherescue.co/cdn/shop/files/blank_small.png?v=2026);
+  }
+
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+.jdgm-xx{left:0}:root{--jdgm-primary-color: #503217;--jdgm-secondary-color: rgba(80,50,23,0.1);--jdgm-star-color: #503217;--jdgm-write-review-text-color: white;--jdgm-write-review-bg-color: #503217;--jdgm-paginate-color: #503217;--jdgm-border-radius: 0;--jdgm-reviewer-name-color: #503217}.jdgm-histogram__bar-content{background-color:#503217}.jdgm-rev[data-verified-buyer=true] .jdgm-rev__icon.jdgm-rev__icon:after,.jdgm-rev__buyer-badge.jdgm-rev__buyer-badge{color:white;background-color:#503217}.jdgm-review-widget--small .jdgm-gallery.jdgm-gallery .jdgm-gallery__thumbnail-link:nth-child(8) .jdgm-gallery__thumbnail-wrapper.jdgm-gallery__thumbnail-wrapper:before{content:"See more"}@media only screen and (min-width: 768px){.jdgm-gallery.jdgm-gallery .jdgm-gallery__thumbnail-link:nth-child(8) .jdgm-gallery__thumbnail-wrapper.jdgm-gallery__thumbnail-wrapper:before{content:"See more"}}.jdgm-preview-badge .jdgm-star.jdgm-star{color:#503217}.jdgm-prev-badge[data-average-rating='0.00']{display:none !important}.jdgm-author-all-initials{display:none !important}.jdgm-author-last-initial{display:none !important}.jdgm-rev-widg__title{visibility:hidden}.jdgm-rev-widg__summary-text{visibility:hidden}.jdgm-prev-badge__text{visibility:hidden}.jdgm-rev__prod-link-prefix:before{content:'about'}.jdgm-rev__variant-label:before{content:'Variant: '}.jdgm-rev__out-of-store-text:before{content:'(out of store)'}@media only screen and (min-width: 768px){.jdgm-rev__pics .jdgm-rev_all-rev-page-picture-separator,.jdgm-rev__pics .jdgm-rev__product-picture{display:none}}@media only screen and (max-width: 768px){.jdgm-rev__pics .jdgm-rev_all-rev-page-picture-separator,.jdgm-rev__pics .jdgm-rev__product-picture{display:none}}.jdgm-preview-badge[data-template="product"]{display:none !important}.jdgm-preview-badge[data-template="collection"]{display:none !important}.jdgm-preview-badge[data-template="index"]{display:none !important}.jdgm-review-widget[data-from-snippet="true"]{display:none !important}.jdgm-verified-count-badget[data-from-snippet="true"]{display:none !important}.jdgm-carousel-wrapper[data-from-snippet="true"]{display:none !important}.jdgm-all-reviews-text[data-from-snippet="true"]{display:none !important}.jdgm-medals-section[data-from-snippet="true"]{display:none !important}.jdgm-ugc-media-wrapper[data-from-snippet="true"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_via_store_invitation"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_from_another_provider"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_from_store_visitor"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_written_in_etsy"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_written_in_google_business"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_written_in_shop_app"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_earned_for_future_purchase"]{display:none !important}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__cards-container .jdgm-rev-snippet-card{border-radius:8px;background:#fff}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__cards-container .jdgm-rev-snippet-card__rev-rating .jdgm-star{color:#108474}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__prev-btn,.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__next-btn{border-radius:50%;background:#fff}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__prev-btn>svg,.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__next-btn>svg{fill:#000}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jm-mfp-content,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__icon,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__pic-img,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__reply{border-radius:8px}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev[data-verified-buyer="true"] .jdgm-full-rev__icon::after{border-radius:8px}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-rev__buyer-badge{border-radius:calc( 8px / 2 )}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-full-rev__replier::before{content:'Plants to the Rescue'}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-full-rev__product-button{border-radius:calc( 8px * 6 )}
+
+
+
+  @-webkit-keyframes jdgm-spin{0%{-webkit-transform:rotate(0deg);-ms-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);-ms-transform:rotate(359deg);transform:rotate(359deg)}}@keyframes jdgm-spin{0%{-webkit-transform:rotate(0deg);-ms-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);-ms-transform:rotate(359deg);transform:rotate(359deg)}}@font-face{font-family:'JudgemeStar';src:url("data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAAScAA0AAAAABrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAEgAAAABoAAAAcbyQ+3kdERUYAAARgAAAAHgAAACAAMwAGT1MvMgAAAZgAAABGAAAAVi+vS9xjbWFwAAAB8AAAAEAAAAFKwBMjvmdhc3AAAARYAAAACAAAAAj//wADZ2x5ZgAAAkAAAAEJAAABdH33LXtoZWFkAAABMAAAAC0AAAA2BroQKWhoZWEAAAFgAAAAHAAAACQD5QHQaG10eAAAAeAAAAAPAAAAFAYAAABsb2NhAAACMAAAAA4AAAAOAO4AeG1heHAAAAF8AAAAHAAAACAASgAvbmFtZQAAA0wAAADeAAABkorWfVZwb3N0AAAELAAAACkAAABEp3ubLXgBY2BkYADhPPP4OfH8Nl8ZuJkYQODS2fRrCPr/aSYGxq1ALgcDWBoAO60LkwAAAHgBY2BkYGDc+v80gx4TAwgASaAICmABAFB+Arl4AWNgZGBgYGPQYWBiAAIwyQgWc2AAAwAHVQB6eAFjYGRiYJzAwMrAwejDmMbAwOAOpb8ySDK0MDAwMbByMsCBAAMCBKS5pjA4PGB4wMR44P8BBj3GrQymQGFGkBwAjtgK/gAAeAFjYoAAEA1jAwAAZAAHAHgB3crBCcAwDEPRZydkih567CDdf4ZskmLwFBV8xBfCaC4BXkOUmx4sU0h2ngNb9V0vQCxaRKIAevT7fGWuBrEAAAAAAAAAAAA0AHgAugAAeAF9z79Kw1AUx/FzTm7un6QmJtwmQ5Bg1abgEGr/BAqlU6Gju+Cgg1MkQ/sA7Vj7BOnmO/gUvo2Lo14NqIO6/IazfD8HEODtmQCfoANwNsyp2/GJt3WKQrd1NLiYYWx2PBqOsmJMEOznPOTzfSCrhAtbbLdmeFLJV9eKd63WLrZcIcuaEVdssWCKM6pLCfTVOYbz/0pNSMSZKLIZpvh78sAUH6PlMrreTCabP9r+Z/puPZ2ur/RqpQHgh+MIegCnXeM4MRAPjYN//5tj4ZtTjkFqEdmeMShlEJ7tVAly2TAkx6R68Fl4E/aVvn8JqHFQ4JS1434gXKcuL31dDhzs3YbsEOAd/IU88gAAAHgBfY4xTgMxEEVfkk0AgRCioKFxQYd2ZRtpixxgRU2RfhU5q5VWseQ4JdfgAJyBlmNwAM7ABRhZQ0ORwp7nr+eZAa54YwYg9zm3ynPOeFRe8MCrciXOh/KSS76UV5L/iDmrLiS5AeU519wrL3jmSbkS5115yR2fyivJv9kx0ZMZ2RLZw27q87iNQi8EBo5FSPIMw3HqBboi5lKTGAGDp8FKXWP+t9TU01Lj5His1Ba6uM9dTEMwvrFmbf5GC/q2drW3ruXUhhsCiQOjznFlCzYhHUZp4xp76vsvQh89CQAAeAFjYGJABowM6IANLMrEyMTIzMjCXpyRWJBqZshWXJJYBKOMAFHFBucAAAAAAAAB//8AAngBY2BkYGDgA2IJBhBgAvKZGViBJAuYxwAABJsAOgAAeAFjYGBgZACCk535hiD60tn0azAaAEqpB6wAAA==") format("woff");font-weight:normal;font-style:normal}.jdgm-star{font-family:'JudgemeStar';display:inline !important;text-decoration:none !important;padding:0 4px 0 0 !important;margin:0 !important;font-weight:bold;opacity:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.jdgm-star:hover{opacity:1}.jdgm-star:last-of-type{padding:0 !important}.jdgm-star.jdgm--on:before{content:"\e000"}.jdgm-star.jdgm--off:before{content:"\e001"}.jdgm-star.jdgm--half:before{content:"\e002"}.jdgm-widget *{margin:0;line-height:1.4;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;-webkit-overflow-scrolling:touch}.jdgm-hidden{display:none !important;visibility:hidden !important}.jdgm-temp-hidden{display:none}.jdgm-spinner{width:40px;height:40px;margin:auto;border-radius:50%;border-top:2px solid #eee;border-right:2px solid #eee;border-bottom:2px solid #eee;border-left:2px solid #ccc;-webkit-animation:jdgm-spin 0.8s infinite linear;animation:jdgm-spin 0.8s infinite linear}.jdgm-prev-badge{display:block !important}
+
+
+:root {
+      
+    --ANNOUNCEMENT-HEIGHT-DESKTOP: max(calc(var(--font-body-small) * var(--line-height-normal)), 36px);
+    --ANNOUNCEMENT-HEIGHT-MOBILE: max(calc(var(--font-body-small) * var(--line-height-normal)), 36px);
+    }
+:root {
+    --HEADER-HEIGHT: 87px;
+    --HEADER-HEIGHT-MEDIUM: 74.0px;
+    --HEADER-HEIGHT-MOBILE: 66.0px;
+
+    
+--icon-add-cart: var(--ICON-ADD-BAG);}
+
+  .theme__header {
+    --PT: 25px;
+    --PB: 15px;
+
+    
+  }.header__logo__link {
+      --logo-padding: 14.771953710006809%;
+      --logo-width-desktop: 255px;
+      --logo-width-mobile: 145px;
+    }.main-content > .shopify-section:first-of-type .backdrop--linear:before { display: none; }
+#Popup--large_newsletter_twPtry {}
+#TextProducts--template--25610818748796__90078b7f-2fb3-4014-94f4-9b2335e552d2 {
+    --PT: 50px;
+    --PB: 0px;
+
+    --text-products-font-size-desktop: 80px;
+    --text-products-font-size-mobile: 45px;
+  }
+
+  #TextProducts--template--25610818748796__90078b7f-2fb3-4014-94f4-9b2335e552d2 .inline-image__inner {
+    --radius: 6%;
+  }
+#Collection--template--25610818748796__featured-collection {
+     --PT: 50px;
+     --PB: 0px;--PT-MOBILE: max(50px, calc(var(--gutter) * 2));--COLUMNS: 4;
+     --COLUMNS-MEDIUM: 2;
+     --COLUMNS-SMALL: 2;
+     --COLUMNS-MOBILE: 2;
+   }
+#Rte--template--25610818748796__cf9589d1-abcc-4448-bfec-a848f947d048 {
+    --PT: 100px;
+    --PB: 100px;
+  }
+#SectionColumns--template--25610818748796__icons {
+    --PT: 0px;
+    --PB: 100px;--COLUMNS: 6;
+      --COLUMNS-MEDIUM: 3;
+      --COLUMNS-SMALL: 2;--COLUMNS-MOBILE: 2;
+  }
+#SectionColumns--template--25610818748796__section_columns_3ETTPt {
+    --PT: 100px;
+    --PB: 0px;--COLUMNS: 4;
+      --COLUMNS-MEDIUM: 2;
+      --COLUMNS-SMALL: 2;--COLUMNS-MOBILE: 2;
+  }
+#Newsletter--template--25610818748796__81510034-1da1-49ba-a430-6da8b417ba41 {
+      --PT: 100px;
+      --PB: 0px;
+      --item-count: 2;
+    }
+#TextProducts--template--25610818748796__section_text_with_products_wPBykG {
+    --PT: 100px;
+    --PB: 0px;
+
+    --text-products-font-size-desktop: 40px;
+    --text-products-font-size-mobile: 45px;
+  }
+
+  #TextProducts--template--25610818748796__section_text_with_products_wPBykG .inline-image__inner {
+    --radius: 20%;
+  }
+#Collection--template--25610818748796__bb3be8bb-ba36-41ee-bcd1-aafb7db07c6e {
+     --PT: 0px;
+     --PB: 100px;--COLUMNS: 4;
+     --COLUMNS-MEDIUM: 2;
+     --COLUMNS-SMALL: 2;
+     --COLUMNS-MOBILE: 2;
+   }
+#TextPromo--template--25610818748796__section_text_promo_XfXCgT {
+    --PT: 0px;
+    --PB: 50px;
+
+    --inner: 50px;
+  }
+#AccordionGroup--template--25610818748796__section_accordion_group_hNDbkx {
+    --PT: 50px;
+    --PB: 50px;
+
+    --accordion-columns: 2;
+  }
+#SectionColumns--sections--25610819109244__ca502dff-cfa8-45f0-b706-67994ecfc533 {
+    --PT: 50px;
+    --PB: 0px;--COLUMNS: 4;
+      --COLUMNS-MEDIUM: 2;
+      --COLUMNS-SMALL: 2;--COLUMNS-MOBILE: 2;
+  }
+.site-footer-wrapper {
+    --PT: 36px;
+    --PB: 70px;
+    --item-count: 4;
+  }
+
+  
+    .shopify-section-group-group-footer { --border: #503217; }
+    .shopify-section-group-group-footer .field { --border: #503217; }
+  

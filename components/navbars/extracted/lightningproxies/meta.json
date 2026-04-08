@@ -1,0 +1,16 @@
+{
+  "slug": "lightningproxies",
+  "url": "https://lightningproxies.net/",
+  "title": "LightningProxies - Simplified Proxy Solutions for Web Data Extraction",
+  "description": "Access 20M+ premium Residential, Datacenter, and IPv6 Proxies. Designed for seamless web data extraction, scraping, and monitoring, we provide reliable proxy solutions tailored to your business needs.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/28434dbd6e880c97.css",
+    "/_next/static/css/d139ded617f8a216.css",
+    "/_next/static/css/357a2bc41b6599b5.css"
+  ],
+  "navbarHtmlSize": 91096
+}

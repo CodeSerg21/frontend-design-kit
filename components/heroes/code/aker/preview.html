@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>aker - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="088b7e5f-f353-4ba5-4c8e-a58cc2ace5a7"] {-webkit-transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="088b7e5f-f353-4ba5-4c8e-a58cc2ace5ae"] {-webkit-transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 110%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="088b7e5f-f353-4ba5-4c8e-a58cc2ace5a5"] {-webkit-transform:translate3d(0, 50%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 50%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 50%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 50%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="088b7e5f-f353-4ba5-4c8e-a58cc2ace5b5"] {-webkit-transform:translate3d(0, 5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="088b7e5f-f353-4ba5-4c8e-a58cc2ace5a6"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e16"] {width:1.5rem;}html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e17"] {width:0rem;}}@media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e16"] {width:1.5rem;}html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e17"] {width:0rem;}}@media (max-width:767px) and (min-width:480px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e16"] {width:1.5rem;}html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e17"] {width:0rem;}}@media (max-width:479px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e16"] {width:1.5rem;}html.w-mod-js:not(.w-mod-ix) [data-w-id="d6766eb7-5e14-73b6-d7a5-a4df8afe2e17"] {width:0rem;}}
+
+.page-loader {display: flex;}
+
+
+/* ============================================================
+	Hero dynamic feed styling
+  ============================================================ */
+  
+  /* Remove designer preview styling on live site */
+  .home-hero_feed-item {overflow: hidden;}
+  .swiper-wrapper {justify-content: start !important; display: block;}
+  .designer-preview {margin: 0 !important;}
+
+  /* Animate border radius (desktop only) */
+  @media only screen and (min-width: 992px) {
+    .home-hero_feed-item:hover .home-hero_feed-item-slide-image-wrapper {border-radius: 0.5rem;}
+    .home-hero_feed-item:hover .home-hero_feed-item-slide-background-image {border-radius: 0.5rem;}
+  }
+  
+
+
+
+
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.main-wrapper {
+	transform-style: unset !important;
+}
+
+/* Fluid REM Scaling */
+  html { font-size: 1.125rem; }
+  @media screen and (max-width:1920px) { html { font-size: calc(0.625rem + 0.41666666666666674vw); } }
+  @media screen and (max-width:1440px) { html { font-size: calc(0.8126951092611863rem + 0.20811654526534862vw); } }
+  @media screen and (max-width:479px) { html { font-size: calc(0.7494769874476988rem + 0.8368200836820083vw); } }
+
+/* CTA Buttons */
+[button-color="orange"] {
+    background: linear-gradient(90deg, var(--button-colors--orange), rgba(0,0,0,.5));
+}
+
+[button-color="black"] {
+    background: linear-gradient(90deg, var(--button-colors--black), rgba(0,0,0,.5));
+}
+
+[button-color="grey"] {
+    background: linear-gradient(90deg, var(--button-colors--grey), rgba(0,0,0,.05));
+}
+
+
+/* Animated underline in 'Main Menu' and 'Footer' */
+
+.animated-underline {
+  position: relative;
+  text-decoration: none;
+	color: inherit;
+}
+
+.animated-underline::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: 0;
+  left: 0;
+  background-color: currentColor;
+  transition: width 0.3s ease-in-out;
+}
+
+.animated-underline:hover::after {
+  width: 100%;
+}
+
+@media screen and (min-width: 992px) {
+	.home-list_wrapper {
+		height: calc(20vw + 2rem)
+	}
+}
+
+
+
+/* ============================================================
+  MAP LAYOUT
+  ============================================================ */
+
+  /* Set pointer events on path so it defines what area you can hover */
+ 	.map_state path {
+    pointer-events: auto;
+    transition: 0.3s ease;
+  }
+
+  /* Define colors for 'Target' and 'Current' attributes */
+  [state-color="target"] path {
+    color: #537179;
+    opacity: 0.4;
+    stroke: #537179;
+  }
+
+  [state-color="current"] path {
+    color: #098E60;
+    opacity: 0.55;
+    stroke: #098E60;
+  }
+
+  /* Define the hover animation – using opacity since we can't animate with transition on stroke */
+  [state-color="target"]:hover path {
+    opacity: 1;
+    stroke: rgba(159, 213, 228, 1.0);
+  }
+
+  [state-color="current"]:hover path {
+    opacity: 1;
+    stroke: rgba(61, 230, 172, 1.0);
+  }
+
+	/* This class is neccessary for the 'slider change event' hover effect to work */
+  .map_state_hover
+  {
+    opacity: 1 !important;
+    /*stroke: rgba(255, 255, 255, 0.8) !important;*/
+  }
+  
+
+  /* Fix issue with state parent wrapper – didn't work using Webflow's native pointer events */
+  .map_state-wrapper {
+    pointer-events: none;
+  }
+
+  /* MAP PAGINATION */
+  .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+    top: -1.7rem;
+    right: 0;
+    left: 0;
+    transform: none;
+  }
+
+  .swiper-pagination-bullet {
+    background-color: #697674;
+    height: 1px;
+    width: 0.5rem;
+    border-radius: 0;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: #FFF;
+  }
+
+
+.is-grain {
+    /* position: relative; */
+    pointer-events: none;
+}
+
+.is-grain::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('https://cdn.prod.website-files.com/653129eb7313df59f042834d/6571e3b6259f17e8f231d18c_noise.png');
+    background-repeat: repeat;
+    animation: noiseAnimation 0.25s infinite;
+    opacity: 0.045; /* Adjust for desired intensity of noise */
+}
+
+@keyframes noiseAnimation {
+  0% { background-position: 0 0; }
+  5% { background-position: 5% 2%; }
+  10% { background-position: -5% -10%; }
+  15% { background-position: -3% 10%; }
+  20% { background-position: -10% 5%; }
+  25% { background-position: 8% -8%; }
+  30% { background-position: 7% -25%; }
+  35% { background-position: -6% 15%; }
+  40% { background-position: -20% 20%; }
+  45% { background-position: 10% -10%; }
+  50% { background-position: 15% -15%; }
+  55% { background-position: 0 7%; }
+  60% { background-position: 0 15%; }
+  65% { background-position: -8% 0; }
+  70% { background-position: -25% 10%; }
+  75% { background-position: 5% 5%; }
+  80% { background-position: 20% 0; }
+  85% { background-position: -10% 8%; }
+  90% { background-position: 10% 5%; }
+  95% { background-position: 15% 0; }
+  100% { background-position: 0 0; }
+}
+
+
+/* Landingpage hero dark overlay */
+.home-hero_dark-overlay {
+	pointer-events: none;
+}
+
+/* Feed buttons calculate width to create gap */
+	.feed_button {
+    width: calc(50% - 0.2rem);
+	}
+
+
+/* Menu attribute */
+[show-menu="false"] {
+    transform: translate3d(0px, -100%, 0px);
+}
+
+/* Fix issue with horizontal scrollbar appear on menu open */
+/*.page-wrapper {
+	overflow-x: overlay;
+}*/
+
+::-webkit-scrollbar {
+  height: 0px;              /* height of horizontal scrollbar ← You're missing this */
+ 	width: 0px;              /* width of vertical scrollbar */
+}
+
+.video::-internal-media-controls-overlay-cast-button {
+    display: none;
+}
+
+
+
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.main-wrapper {
+	transform-style: unset !important;
+}
+
+/* Fluid REM Scaling */
+  html { font-size: 1.125rem; }
+  @media screen and (max-width:1920px) { html { font-size: calc(0.625rem + 0.41666666666666674vw); } }
+  @media screen and (max-width:1440px) { html { font-size: calc(0.8126951092611863rem + 0.20811654526534862vw); } }
+  @media screen and (max-width:479px) { html { font-size: calc(0.7494769874476988rem + 0.8368200836820083vw); } }
+
+/* CTA Buttons */
+[button-color="orange"] {
+    background: linear-gradient(90deg, var(--button-colors--orange), rgba(0,0,0,.5));
+}
+
+[button-color="black"] {
+    background: linear-gradient(90deg, var(--button-colors--black), rgba(0,0,0,.5));
+}
+
+[button-color="grey"] {
+    background: linear-gradient(90deg, var(--button-colors--grey), rgba(0,0,0,.05));
+}
+
+
+/* Animated underline in 'Main Menu' and 'Footer' */
+
+.animated-underline {
+  position: relative;
+  text-decoration: none;
+	color: inherit;
+}
+
+.animated-underline::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: 0;
+  left: 0;
+  background-color: currentColor;
+  transition: width 0.3s ease-in-out;
+}
+
+.animated-underline:hover::after {
+  width: 100%;
+}
+
+@media screen and (min-width: 992px) {
+	.home-list_wrapper {
+		height: calc(20vw + 2rem)
+	}
+}
+
+
+
+/* ============================================================
+  MAP LAYOUT
+  ============================================================ */
+
+  /* Set pointer events on path so it defines what area you can hover */
+ 	.map_state path {
+    pointer-events: auto;
+    transition: 0.3s ease;
+  }
+
+  /* Define colors for 'Target' and 'Current' attributes */
+  [state-color="target"] path {
+    color: #537179;
+    opacity: 0.4;
+    stroke: #537179;
+  }
+
+  [state-color="current"] path {
+    color: #098E60;
+    opacity: 0.55;
+    stroke: #098E60;
+  }
+
+  /* Define the hover animation – using opacity since we can't animate with transition on stroke */
+  [state-color="target"]:hover path {
+    opacity: 1;
+    stroke: rgba(159, 213, 228, 1.0);
+  }
+
+  [state-color="current"]:hover path {
+    opacity: 1;
+    stroke: rgba(61, 230, 172, 1.0);
+  }
+
+	/* This class is neccessary for the 'slider change event' hover effect to work */
+  .map_state_hover
+  {
+    opacity: 1 !important;
+    /*stroke: rgba(255, 255, 255, 0.8) !important;*/
+  }
+  
+
+  /* Fix issue with state parent wrapper – didn't work using Webflow's native pointer events */
+  .map_state-wrapper {
+    pointer-events: none;
+  }
+
+  /* MAP PAGINATION */
+  .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+    top: -1.7rem;
+    right: 0;
+    left: 0;
+    transform: none;
+  }
+
+  .swiper-pagination-bullet {
+    background-color: #697674;
+    height: 1px;
+    width: 0.5rem;
+    border-radius: 0;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: #FFF;
+  }
+
+
+.is-grain {
+    /* position: relative; */
+    pointer-events: none;
+}
+
+.is-grain::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('https://cdn.prod.website-files.com/653129eb7313df59f042834d/6571e3b6259f17e8f231d18c_noise.png');
+    background-repeat: repeat;
+    animation: noiseAnimation 0.25s infinite;
+    opacity: 0.045; /* Adjust for desired intensity of noise */
+}
+
+@keyframes noiseAnimation {
+  0% { background-position: 0 0; }
+  5% { background-position: 5% 2%; }
+  10% { background-position: -5% -10%; }
+  15% { background-position: -3% 10%; }
+  20% { background-position: -10% 5%; }
+  25% { background-position: 8% -8%; }
+  30% { background-position: 7% -25%; }
+  35% { background-position: -6% 15%; }
+  40% { background-position: -20% 20%; }
+  45% { background-position: 10% -10%; }
+  50% { background-position: 15% -15%; }
+  55% { background-position: 0 7%; }
+  60% { background-position: 0 15%; }
+  65% { background-position: -8% 0; }
+  70% { background-position: -25% 10%; }
+  75% { background-position: 5% 5%; }
+  80% { background-position: 20% 0; }
+  85% { background-position: -10% 8%; }
+  90% { background-position: 10% 5%; }
+  95% { background-position: 15% 0; }
+  100% { background-position: 0 0; }
+}
+
+
+/* Landingpage hero dark overlay */
+.home-hero_dark-overlay {
+	pointer-events: none;
+}
+
+/* Feed buttons calculate width to create gap */
+	.feed_button {
+    width: calc(50% - 0.2rem);
+	}
+
+
+/* Menu attribute */
+[show-menu="false"] {
+    transform: translate3d(0px, -100%, 0px);
+}
+
+/* Fix issue with horizontal scrollbar appear on menu open */
+/*.page-wrapper {
+	overflow-x: overlay;
+}*/
+
+::-webkit-scrollbar {
+  height: 0px;              /* height of horizontal scrollbar ← You're missing this */
+ 	width: 0px;              /* width of vertical scrollbar */
+}
+
+.video::-internal-media-controls-overlay-cast-button {
+    display: none;
+}
+
+
+  </style>
+  
+</head>
+<body>
+<div class="section_home-hero"><div class="home-hero_component"><div data-poster-url="https://cdn.prod.website-files.com/653129eb7313df59f042834d/65d8c46d59f682a97cb51ccb_New Project - Made with Clipchamp (1)-poster-00001.jpg" data-video-urls="https://cdn.prod.website-files.com/653129eb7313df59f042834d/65d8c46d59f682a97cb51ccb_New Project - Made with Clipchamp (1)-transcode.mp4,https://cdn.prod.website-files.com/653129eb7313df59f042834d/65d8c46d59f682a97cb51ccb_New Project - Made with Clipchamp (1)-transcode.webm" data-autoplay="true" data-loop="true" data-wf-ignore="true" class="home-hero_video-element w-background-video w-background-video-atom"><video id="edee11cb-e9e2-a517-d604-ca37f6be49c1-video" autoplay="" loop="" style="background-image:url(&quot;https://cdn.prod.website-files.com/653129eb7313df59f042834d/65d8c46d59f682a97cb51ccb_New Project - Made with Clipchamp (1)-poster-00001.jpg&quot;)" muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="https://cdn.prod.website-files.com/653129eb7313df59f042834d/65d8c46d59f682a97cb51ccb_New Project - Made with Clipchamp (1)-transcode.mp4" data-wf-ignore="true"/><source src="https://cdn.prod.website-files.com/653129eb7313df59f042834d/65d8c46d59f682a97cb51ccb_New Project - Made with Clipchamp (1)-transcode.webm" data-wf-ignore="true"/></video><div class="home-hero_video-gradient"></div>
+</body>
+</html>

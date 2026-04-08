@@ -1,0 +1,15 @@
+{
+  "slug": "medusa",
+  "url": "https://medusajs.com/",
+  "title": "Medusa - A Commerce Platform for Developers and Agents",
+  "description": "The most flexible commerce platform for developers and agents",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/e42891e88e08e377.css",
+    "/_next/static/css/3c67e1492ad2d65a.css"
+  ],
+  "navbarHtmlSize": 9965
+}

@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hiking-patrol - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+
+  
+
+  
+    
+    
+      /* Logo */
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[aria-label="Logo"] svg,
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[aria-label="Logo"] svg path{
+        
+            fill: #FFFFFF !important;
+        
+      }
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[aria-label="Logo"]:hover svg,
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[aria-label="Logo"]:hover svg path{
+         
+      }
+
+      /* Cart Icon Bubble */
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[cart-icon-bubble] span[data-cart-count]:not(._cart-count-not-zero) {
+        
+            color: #000000 !important;
+            background-color: #FFFFFF !important;
+        
+      }
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[cart-icon-bubble]:hover span[data-cart-count]:not(._cart-count-not-zero) {
+        
+            color: #FFFFFF !important;
+            background-color: #2AB408 !important;
+        
+      }
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[cart-icon-bubble] span[data-cart-count]._cart-count-not-zero {
+        
+            color: #2AB408 !important;
+            background-color: #FFFFFF !important;
+        
+      }
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) a[cart-icon-bubble]:hover span[data-cart-count]._cart-count-not-zero {
+        
+            background-color: #000000 !important;
+        
+      }
+
+      /* Menu Hamburger Icon */
+      div[data-header-scroll-top]:not([data-megamenu-open],[data-open-menu]) button[data-open="mobile-menu"] svg {
+        
+            color: #FFFFFF !important;
+        
+      }
+    
+  
+
+    @media only screen and (min-width: 1024px) {
+      div[data-megamenu-open] header {
+        background-color: rgba(255, 255, 255, 0.75) !important;
+        backdrop-filter: blur(20px) !important;
+      }
+    }
+  
+
+
+  #shopify-section-announcement-bar {
+    pointer-events: none;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 50;
+  }
+
+  
+
+
+  :root {
+    --announcement-height: 36px !important;
+  }
+  ._announcement-bar-pill {
+    height: var(--announcement-height);
+  }
+
+  @media only screen and (min-width: 1087px) {
+    :root {
+      --announcement-height: 0px !important;
+    }
+    ._announcement-bar-pill {
+      height: var(--header-height);
+    }
+  }
+
+
+  :root {
+    --announcement-height: 36px !important;
+  }
+  ._search-bar-pill {
+    height: var(--announcement-height);
+  }
+
+  @media only screen and (min-width: 1087px) {
+    :root {
+      --announcement-height: 0px !important;
+    }
+    ._search-bar-pill {
+      height: var(--header-height);
+    }
+  }
+
+
+  @media only screen and (max-width: 1024px) {
+    #search div[data-predictive-search] {
+      height: calc(100dvh - var(--mt) - 48px - 1px);
+      max-height: calc(100dvh - var(--mt) - 48px - 1px) !important;
+    }
+
+    [data-search-suggestions-products] ._product-card:nth-child(odd) ._product-card-image-container,
+    #predictive-search-results-products-list li:nth-child(odd) ._product-card-image-container {
+      border-top-left-radius: 0px;
+      border-bottom-left-radius: 0px;
+    }
+
+    [data-search-suggestions-products] ._product-card:nth-child(even) ._product-card-image-container,
+    #predictive-search-results-products-list li:nth-child(even) ._product-card-image-container {
+      border-top-right-radius: 0px;
+      border-bottom-right-radius: 0px;
+    }
+  }
+
+
+  localization-form  ._blur {
+    --gradient: linear-gradient(transparent 0%, transparent 0.2rem, black 1rem, black 100%);
+    -webkit-mask-image: var(--gradient);
+    mask-image: var(--gradient);
+  }
+
+  localization-form form {
+    height: calc(100dvh - 81px);
+  }
+
+  @media only screen and (min-width: 1024px) {
+    localization-form form {
+      width: calc((100vw * 3/12) + 1.5rem);
+      max-height: calc(50vh - var(--mt) - 64px);
+    }
+  }
+
+
+  sidebar-content[data-cart-header]._overflow-top {
+    border-bottom: 1px solid #EAEAEA;
+  }
+
+
+  @media only screen and (max-width: 1024px) {  
+    modal-element[data-name="quick-add"] quick-add-content {
+      width: calc(100% - (var(--p) * 2));
+      bottom: var(--p);
+    }
+  }
+  @media only screen and (min-width: 1024px) {
+    modal-element[data-name="quick-add"] quick-add-content {
+      top: calc(var(--mt) + .75rem)
+    }
+  }
+
+
+  timezone-element._timezone_light {
+    color: #FFFFFF;
+  }
+  timezone-element._timezone_dark {
+    color: #092924;
+  }
+  timezone-element._timezone_difference {
+    color: #FFFFFF;
+    mix-blend-mode: difference;
+  }
+
+
+    
+      timezone-element {
+        position: absolute;
+        top: var(--mt);
+      }
+    
+  
+#section-template--15146303094848__hero_ifVtCg {
+    --hero-h: calc(100 / 100);
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+    #section-template--15146303094848__hero_ifVtCg {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+    }
+  
+  #section-template--15146303094848__hero_ifVtCg ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+  }
+
+  #section-template--15146303094848__hero_ifVtCg ._hero__overlay {
+    background: #000000;
+    opacity: 0.0;
+  }
+
+  #section-template--15146303094848__hero_ifVtCg ._hero__content {
+    padding: 1rem 1rem 2.5rem;
+  }
+
+  @media (min-width: 1024px){
+    #section-template--15146303094848__hero_ifVtCg {
+      --hero-h: calc(100 / 100);
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+
+    #section-template--15146303094848__hero_ifVtCg,
+    #section-template--15146303094848__hero_ifVtCg ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));}
+
+    #section-template--15146303094848__hero_ifVtCg ._hero__content {
+      padding: 1.5rem 1.5rem 3.5rem;
+      width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+      transform: translateY(-100%);
+      top: 100%;
+    }
+
+    #section-template--15146303094848__hero_ifVtCg ._hero__inner {padding-top: calc(var(--mt) + var(--timezone-height));}
+     
+  }
+#block-heading_7QzD9L {
+            color: #ffffff;
+            padding: 0px 0px 1.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-heading_7QzD9L {
+              color: #ffffff;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 1.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-paragraph_LQndMh {
+            color: #ffffff;
+            padding: 0px 0px 2.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-paragraph_LQndMh {
+              color: #ffffff;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 2.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-button_Lq7rLx {
+            color: #ffffff;
+            padding: 0px;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-button_Lq7rLx {
+              color: #000000;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#section-template--15146303094848__hero_caYUEL {
+    --hero-h: calc(100 / 100);
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+    #section-template--15146303094848__hero_caYUEL {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+    }
+  
+  #section-template--15146303094848__hero_caYUEL ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+  }
+
+  #section-template--15146303094848__hero_caYUEL ._hero__overlay {
+    background: #000000;
+    opacity: 0.06666666666666667;
+  }
+
+  #section-template--15146303094848__hero_caYUEL ._hero__content {
+    padding: 1rem 1rem 2.5rem;
+  }
+
+  @media (min-width: 1024px){
+    #section-template--15146303094848__hero_caYUEL {
+      --hero-h: calc(100 / 100);
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+
+    #section-template--15146303094848__hero_caYUEL,
+    #section-template--15146303094848__hero_caYUEL ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));}
+
+    #section-template--15146303094848__hero_caYUEL ._hero__content {
+      padding: 1.5rem 1.5rem 3.5rem;
+      width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+      transform: translateY(-100%);
+      top: 90%;
+    }
+
+    #section-template--15146303094848__hero_caYUEL ._hero__inner {padding-top: calc(var(--mt) + var(--timezone-height));}
+     
+  }
+#block-heading_BdFbdB {
+            color: #ffffff;
+            padding: 0px 0px 1.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-heading_BdFbdB {
+              color: #ffffff;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 1.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-paragraph_J4PemL {
+            color: #ffffff;
+            padding: 0px 0px 2.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-paragraph_J4PemL {
+              color: #ffffff;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 2.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-button_Q4Mzf4 {
+            color: #ffffff;
+            padding: 0px;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-button_Q4Mzf4 {
+              color: #000000;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+
+  #section-template--15146303094848__featured_products_b83VjD {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  #section-template--15146303094848__featured_products_b83VjD ._featured-products__content{
+    padding: 0px;
+  }
+
+  @media only screen and (min-width: 768px) {
+    #section-template--15146303094848__featured_products_b83VjD {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+
+    #section-template--15146303094848__featured_products_b83VjD ._featured-products__content{
+      padding: 0px;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    #section-template--15146303094848__featured_products_b83VjD {
+      padding-top: 1.5rem;
+      padding-bottom: 1.5rem;
+    }
+
+    #section-template--15146303094848__featured_products_b83VjD ._featured-products__content{
+      padding: 0px;
+    }
+  }
+
+
+  #Product-Card-Slider-template--15146303094848__featured_products_b83VjD {
+    --slide-width: 75%;
+    --slide-width-difference: calc(100% - 75%);
+  }
+  #Slider-template--15146303094848__featured_products_b83VjD {
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+  #Slider-template--15146303094848__featured_products_b83VjD ._snap-grid{
+    width: calc(var(--slide-width) - var(--slider-margin-left)*2);
+  }
+  #Slider-template--15146303094848__featured_products_b83VjD ._snap-grid:first-of-type {
+    /* padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left)); */
+    padding-left: var(--slider-margin-left);
+  }
+  #Slider-template--15146303094848__featured_products_b83VjD ._snap-grid:last-of-type {
+    /* padding-right: calc(var(--slide-width-difference)/2 + var(--slider-margin-left)); */
+    padding-right: var(--slider-margin-left);
+  }
+
+  @media only screen and (max-width: 1024px) {
+    ._products-grid__grid ._product-card:nth-child(odd) ._product-card-image-container {
+      border-top-left-radius: 0px;
+      border-bottom-left-radius: 0px;
+    }
+    ._products-grid__grid ._product-card:nth-child(even) ._product-card-image-container {
+      border-top-right-radius: 0px;
+      border-bottom-right-radius: 0px;
+    }
+  }
+
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+  #section-template--15146303094848__featured_collection_list_QwX68a {
+    --slide-width: 95%;
+    --slide-width-difference: 5%;
+
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  #section-template--15146303094848__featured_collection_list_QwX68a ._featured-collections__list{
+    padding: 0px;
+  }
+
+  #Slider-template--15146303094848__featured_collection_list_QwX68a {
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+  #Slider-template--15146303094848__featured_collection_list_QwX68a ._snap-grid{
+    width: calc(var(--slide-width) - var(--slider-margin-left)*2);
+  }
+  #Slider-template--15146303094848__featured_collection_list_QwX68a ._snap-grid:first-of-type {
+    padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+  #Slider-template--15146303094848__featured_collection_list_QwX68a ._snap-grid:last-of-type {
+    padding-right: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+
+  @media only screen and (min-width: 768px) {
+    #section-template--15146303094848__featured_collection_list_QwX68a {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+
+    #section-template--15146303094848__featured_collection_list_QwX68a ._featured-collections__list{
+      padding: ;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    #section-template--15146303094848__featured_collection_list_QwX68a {
+      padding-top: 3.5rem;
+      padding-bottom: 1.5rem;
+    }
+
+    #section-template--15146303094848__featured_collection_list_QwX68a ._featured-collections__list{
+      padding: 0px;
+    }
+  }
+
+
+      #section-template--15146303094848__featured_collection_list_QwX68a draggable-reel {
+        --snap-w: 35vw;
+        --snap-m: var(--p);
+      }
+      #section-template--15146303094848__featured_collection_list_QwX68a draggable-reel ._snap{
+        width: var(--snap-w);
+      }
+      #section-template--15146303094848__featured_collection_list_QwX68a draggable-reel ._snap:first-child,
+      #section-template--15146303094848__featured_collection_list_QwX68a draggable-reel ._snap:last-child {
+        width: calc(var(--snap-w) + var(--snap-m));
+      }
+    
+#section-template--15146303094848__hero_DibF9b {
+    --hero-h: calc(100 / 100);
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+    #section-template--15146303094848__hero_DibF9b {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+    }
+  
+  #section-template--15146303094848__hero_DibF9b ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+  }
+
+  #section-template--15146303094848__hero_DibF9b ._hero__overlay {
+    background: #000000;
+    opacity: 0.0;
+  }
+
+  #section-template--15146303094848__hero_DibF9b ._hero__content {
+    padding: 1rem 1rem 2.5rem;
+  }
+
+  @media (min-width: 1024px){
+    #section-template--15146303094848__hero_DibF9b {
+      --hero-h: calc(100 / 100);
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+
+    #section-template--15146303094848__hero_DibF9b,
+    #section-template--15146303094848__hero_DibF9b ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));}
+
+    #section-template--15146303094848__hero_DibF9b ._hero__content {
+      padding: 1.5rem 1.5rem 3.5rem;
+      width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+      transform: translateY(-100%);
+      top: 100%;
+    }
+
+    #section-template--15146303094848__hero_DibF9b ._hero__inner {padding-top: calc(var(--mt) + var(--timezone-height));}
+     
+  }
+#block-heading_RAnJND {
+            color: #ff0000;
+            padding: 0px 0px 1.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-heading_RAnJND {
+              color: #ff0000;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 1.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-button_Y6wCtw {
+            color: #ffffff;
+            padding: 0px;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-button_Y6wCtw {
+              color: #000000;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-paragraph_WF8QbX {
+            color: #ffffff;
+            padding: 0px 0px 2.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-paragraph_WF8QbX {
+              color: #ffffff;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 2.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#section-template--15146303094848__hero_wwLt8Y {
+    --hero-h: calc(100 / 100);
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+    #section-template--15146303094848__hero_wwLt8Y {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+    }
+  
+  #section-template--15146303094848__hero_wwLt8Y ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+  }
+
+  #section-template--15146303094848__hero_wwLt8Y ._hero__overlay {
+    background: #000000;
+    opacity: 0.12;
+  }
+
+  #section-template--15146303094848__hero_wwLt8Y ._hero__content {
+    padding: 1rem 1rem 2.5rem;
+  }
+
+  @media (min-width: 1024px){
+    #section-template--15146303094848__hero_wwLt8Y {
+      --hero-h: calc(100 / 100);
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+
+    #section-template--15146303094848__hero_wwLt8Y,
+    #section-template--15146303094848__hero_wwLt8Y ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));}
+
+    #section-template--15146303094848__hero_wwLt8Y ._hero__content {
+      padding: 1.5rem 1.5rem 3.5rem;
+      width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+      transform: translateY(-100%);
+      top: 100%;
+    }
+
+    #section-template--15146303094848__hero_wwLt8Y ._hero__inner {padding-top: calc(var(--mt) + var(--timezone-height));}
+     
+  }
+#block-heading_Lcfepa {
+            color: #ffffff;
+            padding: 0px 0px 1.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-heading_Lcfepa {
+              color: #ff0000;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 1.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-paragraph_tktCx8 {
+            color: #ffffff;
+            padding: 0px 0px 2.5rem;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-paragraph_tktCx8 {
+              color: #ffffff;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px 0px 2.5rem;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+#block-button_7Jdkrf {
+            color: #ffffff;
+            padding: 0px;
+          }
+          
+          @media only screen and (min-width: 1024px) {
+            #block-button_7Jdkrf {
+              color: #ffffff;
+              width: calc(100% - (1.5rem 1.5rem 3.5rem * 2));
+              padding: 0px;
+              justify-content: start;
+              text-align: start;
+            }
+          }
+
+  #section-template--15146303094848__featured_products_jXYbMf {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  #section-template--15146303094848__featured_products_jXYbMf ._featured-products__content{
+    padding: 0px;
+  }
+
+  @media only screen and (min-width: 768px) {
+    #section-template--15146303094848__featured_products_jXYbMf {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+
+    #section-template--15146303094848__featured_products_jXYbMf ._featured-products__content{
+      padding: 0px;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    #section-template--15146303094848__featured_products_jXYbMf {
+      padding-top: 1.5rem;
+      padding-bottom: 1.5rem;
+    }
+
+    #section-template--15146303094848__featured_products_jXYbMf ._featured-products__content{
+      padding: 0px;
+    }
+  }
+
+
+  #Product-Card-Slider-template--15146303094848__featured_products_jXYbMf {
+    --slide-width: 75%;
+    --slide-width-difference: calc(100% - 75%);
+  }
+  #Slider-template--15146303094848__featured_products_jXYbMf {
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+  #Slider-template--15146303094848__featured_products_jXYbMf ._snap-grid{
+    width: calc(var(--slide-width) - var(--slider-margin-left)*2);
+  }
+  #Slider-template--15146303094848__featured_products_jXYbMf ._snap-grid:first-of-type {
+    /* padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left)); */
+    padding-left: var(--slider-margin-left);
+  }
+  #Slider-template--15146303094848__featured_products_jXYbMf ._snap-grid:last-of-type {
+    /* padding-right: calc(var(--slide-width-difference)/2 + var(--slider-margin-left)); */
+    padding-right: var(--slider-margin-left);
+  }
+
+  @media only screen and (max-width: 1024px) {
+    ._products-grid__grid ._product-card:nth-child(odd) ._product-card-image-container {
+      border-top-left-radius: 0px;
+      border-bottom-left-radius: 0px;
+    }
+    ._products-grid__grid ._product-card:nth-child(even) ._product-card-image-container {
+      border-top-right-radius: 0px;
+      border-bottom-right-radius: 0px;
+    }
+  }
+
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+
+    ._product-card ._product-card__variants thumb-element:nth-child(n+5) {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      ._product-card ._product-card__variants thumb-element:nth-child(n+3) {
+        display: none;
+      }
+
+      ._product-card ._main-informations {
+        width: calc(100% - 98px);
+      }
+    }
+  
+#section-template--15146303094848__shop_the_look_J4wCKb {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+  #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__media{
+    
+      background: rgba(0,0,0,0);
+    
+  }
+  #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__pin,
+  #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__pin span,
+  #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__product ._pinned{
+    border: 1px solid transparent;
+    border-color: #2ab408;
+  }
+  #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__pin span,
+  #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__product ._pinned{
+    background: #2ab408;
+  }
+  #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__pin {
+    color: #2ab408;
+    background: #ffffff;
+  }
+  
+  @media only screen and (min-width: 768px) {
+    #section-template--15146303094848__shop_the_look_J4wCKb {
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+  }
+  @media only screen and (min-width: 1024px){
+    #section-template--15146303094848__shop_the_look_J4wCKb {
+      padding-top: 1.5rem;
+      padding-bottom: 1.5rem;
+    }
+    #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__media{
+      max-height: var(--h-screen);
+    }
+    ._shop-the-look__product:first-child{
+      top: 0;
+      left: 0;
+    }
+    ._shop-the-look__product:nth-child(2){
+      top: 0;
+      right: 0;
+    }
+    ._shop-the-look__product:nth-child(3){
+      bottom: 0;
+      left: 0;
+    }
+    ._shop-the-look__product:last-child{
+      bottom: 0;
+      right: 0;
+    }
+  }
+  @media only screen and (max-width: 1024px) {
+    #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__product:nth-child(odd) ._shop-the-look__product-image {
+      border-top-left-radius: 0px;
+      border-bottom-left-radius: 0px;
+    }
+    #section-template--15146303094848__shop_the_look_J4wCKb ._shop-the-look__product:nth-child(even) ._shop-the-look__product-image {
+      border-top-right-radius: 0px;
+      border-bottom-right-radius: 0px;
+    }
+  }
+
+  deferred-media iframe {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+  }
+
+  @media only screen and (min-width: 750px) {
+    ._product__modal-opener:not(._product__modal-opener--image) {
+      display: none;
+    }
+  }
+
+
+  deferred-media iframe {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+  }
+
+  @media only screen and (min-width: 750px) {
+    ._product__modal-opener:not(._product__modal-opener--image) {
+      display: none;
+    }
+  }
+
+
+  deferred-media iframe {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+  }
+
+  @media only screen and (min-width: 750px) {
+    ._product__modal-opener:not(._product__modal-opener--image) {
+      display: none;
+    }
+  }
+
+
+  deferred-media iframe {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+  }
+
+  @media only screen and (min-width: 750px) {
+    ._product__modal-opener:not(._product__modal-opener--image) {
+      display: none;
+    }
+  }
+
+
+  #section-template--15146303094848__featured_collection_list_iJ3Twz {
+    --slide-width: 95%;
+    --slide-width-difference: 5%;
+
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  #section-template--15146303094848__featured_collection_list_iJ3Twz ._featured-collections__list{
+    padding: 0px;
+  }
+
+  #Slider-template--15146303094848__featured_collection_list_iJ3Twz {
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+  #Slider-template--15146303094848__featured_collection_list_iJ3Twz ._snap-grid{
+    width: calc(var(--slide-width) - var(--slider-margin-left)*2);
+  }
+  #Slider-template--15146303094848__featured_collection_list_iJ3Twz ._snap-grid:first-of-type {
+    padding-left: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+  #Slider-template--15146303094848__featured_collection_list_iJ3Twz ._snap-grid:last-of-type {
+    padding-right: calc(var(--slide-width-difference)/2 + var(--slider-margin-left));
+  }
+
+  @media only screen and (min-width: 768px) {
+    #section-template--15146303094848__featured_collection_list_iJ3Twz {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+
+    #section-template--15146303094848__featured_collection_list_iJ3Twz ._featured-collections__list{
+      padding: ;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    #section-template--15146303094848__featured_collection_list_iJ3Twz {
+      padding-top: 3.5rem;
+      padding-bottom: 1.5rem;
+    }
+
+    #section-template--15146303094848__featured_collection_list_iJ3Twz ._featured-collections__list{
+      padding: 0px;
+    }
+  }
+
+
+      #section-template--15146303094848__featured_collection_list_iJ3Twz draggable-reel {
+        --snap-w: 35vw;
+        --snap-m: var(--p);
+      }
+      #section-template--15146303094848__featured_collection_list_iJ3Twz draggable-reel ._snap{
+        width: var(--snap-w);
+      }
+      #section-template--15146303094848__featured_collection_list_iJ3Twz draggable-reel ._snap:first-child,
+      #section-template--15146303094848__featured_collection_list_iJ3Twz draggable-reel ._snap:last-child {
+        width: calc(var(--snap-w) + var(--snap-m));
+      }
+    
+#section-template--15146303094848__hero_wQJMyb {
+    --hero-h: calc(90 / 100);
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+    #section-template--15146303094848__hero_wQJMyb {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+    }
+  
+  #section-template--15146303094848__hero_wQJMyb ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));height: var(--section-height);
+  }
+
+  #section-template--15146303094848__hero_wQJMyb ._hero__overlay {
+    background: #ffffff;
+    opacity: 0.0;
+  }
+
+  #section-template--15146303094848__hero_wQJMyb ._hero__content {
+    padding: 1rem;
+  }
+
+  @media (min-width: 1024px){
+    #section-template--15146303094848__hero_wQJMyb {
+      --hero-h: calc(100 / 100);
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+
+    #section-template--15146303094848__hero_wQJMyb,
+    #section-template--15146303094848__hero_wQJMyb ._hero__background {--section-height: calc(var(--svh) * var(--hero-h));}
+
+    #section-template--15146303094848__hero_wQJMyb ._hero__content {
+      padding: 1.5rem;
+      width: calc(100% - (1.5rem * 2));
+      transform: translateY(-100%);
+      top: 100%;
+    }
+
+    #section-template--15146303094848__hero_wQJMyb ._hero__inner {padding-top: calc(var(--mt) + var(--timezone-height));}
+     
+  }
+@media screen and (min-width: 1024px) {
+    ._footer-menus div:first-child {
+      grid-column-start: 2;
+    }
+  }
+.qsk-popup__box-content .qsk-popup__box-title {
+    font-size: 24px;
+}
+  </style>
+  
+</head>
+<body>
+<header
+  id="section-header"
+  class="group/header transition-colors bg-white data-[header-scroll-top]:bg-white/0 data-[open-menu]:bg-white data-[open-menu]:menu-lg:bg-white/0 "
+  data-section-id="header"
+  
+  data-header-scroll-top
+  
+    
+      data-naked="light"
+    
+  
+>
+
+  <div class="_desktop-header hidden menu-lg:_grid relative items-center px-head z-20  mb-naked_header"
+    data-naked-header
+  >
+    <div class="flex _desktop-header__logo h-header"><a href="/" class="flex justify-center items-center a11y:[&:focus-visible_svg_path]:!fill-white" data-close="megamenu" alt="Logo" aria-label="Logo">
+          
+            <div class="flex _logo">
+              <svg xmlns="http://www.w3.org/2000/svg" width="54" height="24" class="{{ svgClass }}" viewbox="0 0 54 24"><path id="Union_1" data-name="Union 1" d="M18.36,0h5.368L11.642,16.56h.16a13.183,13.183,0,0,0,1.874-.16,8.419,8.419,0,0,0,5.257-2.888L29.9,0h5.393L16.518,24H11.14l3.8-5.424c-.213,0-.4-.007-.6,0a11.122,11.122,0,0,0-3.582.688,8.036,8.036,0,0,0-3.155,2.183L5.281,24,0,24Zm.415,23.994L37.452,0H54L40.758,18.5l-7.269,0a9.031,9.031,0,0,0-6.026,2.158,7.987,7.987,0,0,0-1.4,1.575L24.82,24Zm11.558-7.5c.39-.024.931-.035,1.319-.076a10,10,0,0,0,3.639-1.1,10.758,10.758,0,0,0,3.566-3.043L46.812,1.5l-4.926,0Z" fill="#092924"></path></svg>
+            </div>
+          
+        </a>
+    </div><div class="flex flex-1 items-center lg:col-span-5 xl:col-span-4 h-header _desktop-header__nav">
+      <nav class="flex items-center m-0 text-left uppercase h-header" tabindex="-1">
+        <ul role="list" class="space-x-4 menu-xl:space-x-8">
+
+          
+            <li class="mb-0 align-middle relative inline-block first:pl-0 ">
+              
+                <a
+                  href="/collections/all"
+                  alt="Shop"
+                  aria-label="Shop"
+                  class="uppercase transition-colors _header_link_light flex items-center group-data-[megamenu-open]/header:!text-accent _desktop-header__link"
+                  
+                  data-open="megamenu"
+                  data-has-dropdown="megamenu-slider"
+                  data-dropdown-key="shop"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                  aria-controls="subnav-shop-0"
+                  id="nav-shop-0"
+                >
+                  <span class="relative">Shop</span>
+                </a><ul
+                  class="hidden open:block"
+                  aria-expanded="false"
+                  aria-labelledby="nav-shop-0"
+                  id="subnav-shop-0"
+                  data-popup
+                >
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/all" alt="Shop All" aria-label="Shop All">Shop All</a>
+                      <ul>
+                        
+                      </ul>
+                    </li>
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/all?filter.p.m.nodnod.product_category=Tops" alt="Tops" aria-label="Tops">Tops</a>
+                      <ul>
+                        
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/down-jacket" alt="Down Jacket" aria-label="Down Jacket" class="relative">Down Jacket</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/fleece-jacket" alt="Fleece & Knitwear" aria-label="Fleece & Knitwear" class="relative">Fleece &amp; Knitwear</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/jacket" alt="Outerwear" aria-label="Outerwear" class="relative">Outerwear</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/shell-jacket" alt="Shell Jackets" aria-label="Shell Jackets" class="relative">Shell Jackets</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/shirt" alt="Shirt" aria-label="Shirt" class="relative">Shirt</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/t-shirt" alt="T-Shirt & Tops" aria-label="T-Shirt & Tops" class="relative">T-Shirt &amp; Tops</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/all?filter.p.m.nodnod.product_category=Tops" alt="View All" aria-label="View All" class="relative">View All</a>
+                            </li>
+                          
+                        
+                      </ul>
+                    </li>
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/all?filter.p.m.nodnod.product_category=Bottoms" alt="Bottoms" aria-label="Bottoms">Bottoms</a>
+                      <ul>
+                        
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/shorts" alt="Shorts" aria-label="Shorts" class="relative">Shorts</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/trousers" alt="Trousers" aria-label="Trousers" class="relative">Trousers</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/all?filter.p.m.nodnod.product_category=Bottoms" alt="View All" aria-label="View All" class="relative">View All</a>
+                            </li>
+                          
+                        
+                      </ul>
+                    </li>
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/all?filter.p.m.nodnod.product_category=Accessories" alt="Accessories" aria-label="Accessories">Accessories</a>
+                      <ul>
+                        
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/beanie" alt="Beanie" aria-label="Beanie" class="relative">Beanie</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/cap" alt="Cap" aria-label="Cap" class="relative">Cap</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/down-hat" alt="Down Hat" aria-label="Down Hat" class="relative">Down Hat</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/socks" alt="Socks" aria-label="Socks" class="relative">Socks</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/all?filter.p.m.nodnod.product_category=Accessories" alt="View All" aria-label="View All" class="relative">View All</a>
+                            </li>
+                          
+                        
+                      </ul>
+                    </li>
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/all?filter.p.m.nodnod.product_category=Footwear" alt="Footwear" aria-label="Footwear">Footwear</a>
+                      <ul>
+                        
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/boots" alt="Boots" aria-label="Boots" class="relative">Boots</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/sandals" alt="Sandals" aria-label="Sandals" class="relative">Sandals</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/trainers" alt="Trainers" aria-label="Trainers" class="relative">Trainers</a>
+                            </li>
+                          
+                            <li class="_desktop-header__link">
+                              <a href="/collections/all?filter.p.m.nodnod.product_category=Footwear" alt="View All" aria-label="View All" class="relative">View All</a>
+                            </li>
+                          
+                        
+                      </ul>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="mb-0 align-middle relative inline-block first:pl-0 ">
+              
+                <a
+                  href="/collections/spring-summer-26"
+                  class="uppercase transition-colors _header_link_light flex items-center _desktop-header__link"
+                  
+                  data-close="megamenu"
+                  aria-label="Latest Season"
+                  alt="Latest Season"
+                >
+                  <span class="relative">Latest Season</span>
+                </a>
+              
+            </li>
+          
+            <li class="mb-0 align-middle relative inline-block first:pl-0 ">
+              
+                <a
+                  href="/blogs/stories"
+                  class="uppercase transition-colors _header_link_light flex items-center _desktop-header__link"
+                  
+                  data-close="megamenu"
+                  aria-label="Stories"
+                  alt="Stories"
+                >
+                  <span class="relative">Stories</span>
+                </a>
+              
+            </li>
+          
+            <li class="mb-0 align-middle relative inline-block first:pl-0 ">
+              
+                <a
+                  href="/pages/ss26-1"
+                  class="uppercase transition-colors _header_link_light flex items-center _desktop-header__link"
+                  
+                  data-close="megamenu"
+                  aria-label="Lookbook"
+                  alt="Lookbook"
+                >
+                  <span class="relative">Lookbook</span>
+                </a>
+              
+            </li>
+          
+            <li class="mb-0 align-middle relative inline-block first:pl-0 ">
+              
+                <a
+                  href="/collections/all-collaborations"
+                  alt="Collaborations"
+                  aria-label="Collaborations"
+                  class="uppercase transition-colors _header_link_light flex items-center group-data-[megamenu-open]/header:!text-accent _desktop-header__link"
+                  
+                  data-open="megamenu"
+                  data-has-dropdown="megamenu-slider"
+                  data-dropdown-key="collaborations"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                  aria-controls="subnav-collaborations-4"
+                  id="nav-collaborations-4"
+                >
+                  <span class="relative">Collaborations</span>
+                </a><ul
+                  class="hidden open:block"
+                  aria-expanded="false"
+                  aria-labelledby="nav-collaborations-4"
+                  id="subnav-collaborations-4"
+                  data-popup
+                >
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/all-collaborations" alt="Shop All" aria-label="Shop All">Shop All</a>
+                      <ul>
+                        
+                      </ul>
+                    </li>
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/hiking-patrol-x-mammut" alt="Hiking Patrol x Mammut" aria-label="Hiking Patrol x Mammut">Hiking Patrol x Mammut</a>
+                      <ul>
+                        
+                      </ul>
+                    </li>
+                  
+                    <li class="_desktop-header__link">
+                      <a href="/collections/hiking-patrol-x-diemme-aw25" alt="Hiking Patrol x Diemme AW25" aria-label="Hiking Patrol x Diemme AW25">Hiking Patrol x Diemme AW25</a>
+                      <ul>
+                        
+                      </ul>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+        </ul>
+      </nav>
+    </div>
+
+    <div class="flex relative flex-1 order-3 justify-between items-center lg:col-span-3 lg:col-start-11 xl:col-start-10 lg:gap-2 xl:gap-0 h-header">
+      <div class="flex items-center text-center uppercase h-header" data-close="megamenu"><button data-open="localization-country" type="button" class="uppercase transition-colors _header_link_light flex justify-center items-center w-max transition-colors open:text-accent hover:text-accent" aria-expanded="false" aria-controls="CountryList">
+
+
+<svg aria-hidden="true" focusable="false" class="w-icon mr-1.5 !w-2" width="100%" height="100%" viewBox="0 0 10 6" title="accordion">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg><span class="uppercase">
+              USD
+            </span>
+            <span class="uppercase">
+              /en
+            </span>
+          </button><a
+          href="https://hikingpatrol.com/customer_authentication/redirect?locale=en&region_country=TH"
+          class="uppercase transition-colors _header_link_light inline-block whitespace-nowrap text-center lg:ml-4 xl:ml-8 _desktop-header__link _effect-focus"
+          
+          data-open="sidebar-account"
+          aria-label="account"
+          alt="account"
+        >Login</a>
+      </div>
+      <div>
+        <a
+          
+            href="/cart"
+          
+          class="uppercase transition-colors _header_link_light text-center !px-0 group flex items-center justify-end cursor-pointer uppercase _desktop-header__link"
+          data-open="sidebar-cart"
+          cart-icon-bubble
+          aria-label="Cart"
+          alt="Cart"
+        >
+
+<span class="mr-2 font-semibold uppercase lg:font-normal">
+  Cart
+</span>
+<span
+  data-cart-count="0"
+  class="_cart-icon-btn transition-colors h-4 w-4 text-white rounded-sm relative flex items-center justify-center group-hover:text-white group-hover:bg-accent data-[loading]:animate-pulse data-[loading]:text-black   bg-dark"
+>0</span>
+</a>
+      </div>
+    </div></div>
+
+  <div class="_mobile-header pt-announcement flex menu-lg:hidden z-20 mb-naked_header">
+    <div class="flex relative items-center w-full h-header px-head">
+    <div class="flex flex-1 order-1 gap-2.5">
+      
+        <button 
+          class="flex items-center w-12 h-12 font-bold uppercase _mobile-header__link group"
+          aria-label="Menu"
+          data-open="mobile-menu"
+          aria-expanded="false"
+        >
+          <span class="group-open:hidden">
+            
+
+
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="9" class="text-dark " viewBox="0 0 22 9">
+  <g id="Group_7207" data-name="Group 7207" transform="translate(4721 12132)">
+    <path id="Path" d="M0,0H16" transform="translate(-4704 -12124) rotate(180)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill-rule="evenodd"/>
+    <path id="Path-2" data-name="Path" d="M0,0H20" transform="translate(-4700 -12131) rotate(180)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill-rule="evenodd"/>
+  </g>
+</svg>
+
+
+          </span>
+          <span class="hidden group-open:block">
+            
+
+
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="9" class="text-dark " viewBox="0 0 22 9">
+  <g id="Group_7207" data-name="Group 7207" transform="translate(4721 12132)">
+    <path id="Path" d="M0,0H16" transform="translate(-4704 -12124) rotate(180)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill-rule="evenodd"/>
+    <path id="Path-2" data-name="Path" d="M0,0H20" transform="translate(-4700 -12131) rotate(180)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill-rule="evenodd"/>
+  </g>
+</svg>
+
+
+          </span>
+        </button>
+      
+
+      
+    </div>
+
+    <div class="flex flex-1 order-2 justify-center _mobile-header__logo">
+      <a href="/" class="flex justify-center items-center a11y:[&:focus-visible_svg_path]:!fill-white" data-close="megamenu" alt="Logo" aria-label="Logo">
+          
+            <div class="flex _logo">
+              <svg xmlns="http://www.w3.org/2000/svg" width="54" height="24" class="{{ svgClass }}" viewbox="0 0 54 24"><path id="Union_1" data-name="Union 1" d="M18.36,0h5.368L11.642,16.56h.16a13.183,13.183,0,0,0,1.874-.16,8.419,8.419,0,0,0,5.257-2.888L29.9,0h5.393L16.518,24H11.14l3.8-5.424c-.213,0-.4-.007-.6,0a11.122,11.122,0,0,0-3.582.688,8.036,8.036,0,0,0-3.155,2.183L5.281,24,0,24Zm.415,23.994L37.452,0H54L40.758,18.5l-7.269,0a9.031,9.031,0,0,0-6.026,2.158,7.987,7.987,0,0,0-1.4,1.575L24.82,24Zm11.558-7.5c.39-.024.931-.035,1.319-.076a10,10,0,0,0,3.639-1.1,10.758,10.758,0,0,0,3.566-3.043L46.812,1.5l-4.926,0Z" fill="#092924"></path></svg>
+            </div>
+          
+        </a>
+    </div>
+
+      <div class="flex flex-1 order-3 justify-end w-full">
+        
+          <a
+            href="/cart"
+            class="_mobile-header__link !px-0 flex items-center uppercase uppercase transition-colors _header_link_light"
+            cart-icon-bubble
+            data-open="sidebar-cart"
+            aria-label="Cart"
+            alt="Cart"
+          >
+
+<span class="mr-2 font-semibold uppercase lg:font-normal">
+  Cart
+</span>
+<span
+  data-cart-count="0"
+  class="_cart-icon-btn transition-colors h-4 w-4 text-white rounded-sm relative flex items-center justify-center group-hover:text-white group-hover:bg-accent data-[loading]:animate-pulse data-[loading]:text-black   bg-dark"
+>0</span>
+</a>
+        
+      </div>
+    </div>
+  </div>
+</header>
+</body>
+</html>

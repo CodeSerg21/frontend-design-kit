@@ -1,0 +1,24 @@
+{
+  "slug": "escape-cafe",
+  "url": "https://escape.cafe/",
+  "title": "Escape Coffee Company",
+  "heroHtmlSize": 1083,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://escape.cafe/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+    "//escape.cafe/cdn/shop/t/13/assets/component-predictive-search.css?v=165644661289088488651768420778",
+    "//escape.cafe/cdn/shop/t/13/assets/component-list-menu.css?v=151968516119678728991768420773",
+    "//escape.cafe/cdn/shop/t/13/assets/component-search.css?v=96455689198851321781768420781",
+    "//escape.cafe/cdn/shop/t/13/assets/component-cart-notification.css?v=119852831333870967341768420770",
+    "//escape.cafe/cdn/shop/t/13/assets/component-cart-items.css?v=121408891061548117941768420769",
+    "//escape.cafe/cdn/shop/t/13/assets/component-price.css?v=112673864592427438181768420779",
+    "//escape.cafe/cdn/shop/t/13/assets/component-loading-overlay.css?v=167310470843593579841768420775",
+    "//escape.cafe/cdn/shop/t/13/assets/component-newsletter.css?v=149849356672483636461768420777",
+    "//escape.cafe/cdn/shop/t/13/assets/component-list-menu.css?v=151968516119678728991768420773",
+    "//escape.cafe/cdn/shop/t/13/assets/component-list-payment.css?v=69253961410771838501768420774",
+    "//escape.cafe/cdn/shop/t/13/assets/component-list-social.css?v=52211663153726659061768420774",
+    "//escape.cafe/cdn/shop/t/13/assets/component-rte.css?v=69919436638515329781768420780",
+    "//escape.cafe/cdn/shop/t/13/assets/disclosure.css?v=646595190999601341768420785",
+    "https://cdn.shopify.com/extensions/019ce143-3aaf-7032-9874-fe78a8add115/ecomsend-134/assets/style.css"
+  ]
+}

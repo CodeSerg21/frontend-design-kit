@@ -1,0 +1,10 @@
+{
+  "slug": "vap",
+  "url": "https://www.vap.studio/",
+  "title": "VAP - Studio de Création Vidéo",
+  "heroHtmlSize": 239,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://vap-webflow.netlify.app/index.css"
+  ]
+}

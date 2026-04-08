@@ -1,0 +1,14 @@
+{
+  "slug": "winden",
+  "url": "https://www.winden.co/",
+  "title": "Winden: The AI-powered business credit card",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+  ],
+  "navbarHtmlSize": 488
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "champion",
+  "url": "https://www.champion.com/",
+  "title": "Champion® Official Site | What Do You Champion?",
+  "description": "Discover authentic, high-quality athletic and lifestyle apparel at Champion.com. Shop classic hoodies, sweatshirts, joggers, and performance gear designed for comfort and durability. Elevate your style with timeless sportswear from the brand that defines authentic athletic heritage.",
+  "hasFooter": true,
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "fontLinks": [
+    "https://fonts.googleapis.com",
+    "https://fonts.gstatic.com"
+  ],
+  "colorVars": [
+    "--COLOR-VIDEO-BG: #f2f2f2",
+    "--COLOR-BG: #ffffff",
+    "--COLOR-BG-ACCENT: #ffffff",
+    "--ATC-BTN-BG-COLOR: #bd161c",
+    "--BODY-BG-COLOR-MOBILE: #fdfdfc",
+    "--BODY-BG-COLOR-DESKTOP: #fdfdfc",
+    "--shimmerColor: rgba(255, 255, 255, 0.6)",
+    "--PLP-PRELOAD-IMAGE-VISIBILITY: 0",
+    "--COLOR-TEXT-DARK: #000000",
+    "--COLOR-TEXT: #000000",
+    "--COLOR-TEXT-LIGHT: #4d4d4d",
+    "--MEMBER-PRICE-TEXT-COLOR: #1560AA",
+    "--COLOR-PRIMARY: #232d64",
+    "--COLOR-PRIMARY-HOVER: #0b1030",
+    "--COLOR-PRIMARY-FADE: rgba(35, 45, 100, 0.05)",
+    "--COLOR-PRIMARY-FADE-HOVER: rgba(35, 45, 100, 0.1)",
+    "--COLOR-PRIMARY-OPPOSITE: #ffffff",
+    "--ATC-BTN-TEXT-COLOR: #ffffff",
+    "--COLOR-SECONDARY: #bd161c",
+    "--COLOR-SECONDARY-HOVER: #830408"
+  ],
+  "cssLinks": [
+    "//www.champion.com/cdn/shop/t/202/assets/theme.css?v=168718944859539594731775145479",
+    "//www.champion.com/cdn/shop/t/202/assets/gm-vendor.css?v=73015562079112742561774635930?v=995ac09c2c57",
+    "//www.champion.com/cdn/shop/t/202/assets/gm-main.css?v=7059888097295306231775145471?v=995ac09c2c57",
+    "https://www.champion.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+    "https://cdn.shopify.com/extensions/019d2ae1-48b3-7fc8-8e8c-3d2d3e299e64/authentic-membership-1109/assets/member-price-block.css",
+    "https://cdn.shopify.com/extensions/019d2ae1-48b3-7fc8-8e8c-3d2d3e299e64/authentic-membership-1109/assets/member-price-popup.css",
+    "https://cdn.shopify.com/extensions/019d0d92-5195-7988-a022-c82f2fc5df45/dual-checkout-buttons-ch-16/assets/membership-checkout.css"
+  ],
+  "footerHtmlSize": 8692
+}

@@ -1,0 +1,24 @@
+[nav-element="dropdown"]:hover svg {
+    transform: rotate(180deg);
+    transition: transform 400ms ease-out;
+}
+
+
+/* Dropdown Actions */
+[nav-element="dd-list"] {
+    display: block;
+    /* Override Webflow's default hidden state */
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 400ms ease-out;
+}
+
+
+[nav-element="dd-toggle"].is-active svg {
+    transform: rotate(180deg);
+    transition: transform 400ms ease-out;
+}
+
+[nav-element="dd-toggle"].is-active [nav-element="dd-list"] {
+    color: var(--bright-blue);
+}

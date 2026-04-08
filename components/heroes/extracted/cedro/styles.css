@@ -1,0 +1,41 @@
+
+  .main-wrapper{opacity:0}
+  .disable-hover,
+.disable-hover * {
+  pointer-events: none !important;
+}
+  
+  .disable-hover .lightbox-link{pointer-events: all !important;}
+  
+  
+ .disable-hover .ml-img {
+    
+    animation-play-state: paused;
+}
+
+  .fps{position:fixed; top:0;left:0; padding:25px; background:black;z-index:99999999999; font-weight:bold;font-size:30px;line-height:30px;color:green}
+  .fps {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 5px 10px;
+    background: #767676;
+    z-index: 99999999999;
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 16px;
+    color: white;
+    width: 5ch;
+}
+  
+  .svgser{width:0;height:0;position:fixed}
+
+
+html{
+font-size:calc(100vw / 1280);
+}
+
+.container{contain:layout}
+
+.loader{pointer-events:none}

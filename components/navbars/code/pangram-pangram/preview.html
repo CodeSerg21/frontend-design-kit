@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pangram-pangram - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+  </style>
+  
+</head>
+<body>
+<header
+  class="header"
+  x-data="headerNav"
+  x-intersect:leave.margin.200px="onLeave"
+  x-intersect:enter.margin.200px="onEnter"
+>
+  <div class="header--top header__inner u-wrapper"><h1 class="header__heading h6"><a href="/" class="header__heading-link link focus-inset ">
+      <span class="header__heading-text header__heading-text--desktop">Pangram Pangram Foundry</span
+      ><span class="header__heading-text header__heading-text--mobile">Pangram Pangram</span>
+    </a></h1><nav class="header__primary-nav">
+      <ul class="header__nav" role="list">
+        
+<li class="header__nav_item  u-delay-1">
+            <a class="header__nav_link link" href="/collections/fonts">
+              <span class="">All fonts</span>
+            </a>
+          </li><li class="header__nav_item  u-delay-2">
+            <a class="header__nav_link link" href="/products/fsp">
+              <span class="">Font starter pack</span>
+            </a>
+          </li><li class="header__nav_item  u-delay-3">
+            <a class="header__nav_link link" href="/blogs/font-in-use">
+              <span class="">Font in use</span>
+            </a>
+          </li><li class="header__nav_item  u-delay-4">
+            <a class="header__nav_link link" href="/blogs/journal">
+              <span class="">Academy</span>
+            </a>
+          </li><li class="header__nav_item  u-delay-5">
+            <a class="header__nav_link link" href="/pages/contact-us">
+              <span class="">Support</span>
+            </a>
+          </li></ul>
+    </nav>
+    <nav class="header__secondary-nav">
+      <ul class="header__nav" role="list">
+        <li class="header__nav_item header__nav_item--search  u-delay-6">
+          <a href="/search" class="header__nav_link link">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="8.5" cy="5.5" r="5" stroke="currentColor"/>
+  <line x1="5.33448" y1="8.87165" x2="0.334483" y2="13.3716" stroke="currentColor"/>
+</svg>
+
+          </a>
+        </li>
+        <li class="header__nav_item header__nav_item--cart  u-delay-7">
+          <a href="/cart" class="header__nav_link link">
+            
+<svg width="14" height="17" viewBox="0 0 14 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="4.5" width="13" height="12" rx="1.5" stroke="currentColor"/>
+  	<path d="M10 4.5C10 3.57174 9.68393 2.6815 9.12132 2.02513C8.55871 1.36875 7.79565 1 7 1C6.20435 1 5.44129 1.36875 4.87868 2.02513C4.31607 2.6815 4 3.57174 4 4.5L7 4.5H10Z" stroke="currentColor"/>
+  
+</svg>
+
+          </a>
+        </li>
+        <li class="header__nav_item  u-delay-8">
+          <span class="u-ib">
+            <button class="header__nav_burger link" x-bind="burgerButton">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1"
+                stroke="currentColor"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+              </svg>
+            </button>
+          </span>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <div
+    class="header--sticky is-fixed"
+    x-cloak
+    x-show="isSticky"
+    x-transition:enter="--transition-enter"
+    x-transition:enter-start="--transition-from"
+    x-transition:enter-end="--transition-to"
+    x-transition:leave="--transition-leave"
+    x-transition:leave-start="--transition-to"
+    x-transition:leave-end="--transition-from"
+  >
+    <div class="header__inner u-wrapper ">
+      <div class="header__heading header__heading--desktop h6">
+        <a href="/" class="header__heading-link link focus-inset">
+          <span class="header__heading-text header__heading-text--desktop">Pangram Pangram Foundry</span
+          ><span class="header__heading-text header__heading-text--mobile">Pangram Pangram</span>
+        </a>
+      </div>
+
+      
+        <nav class="header__primary-nav">
+          <ul class="header__nav" role="list"><li class="header__nav_item">
+                <a class="header__nav_link link" href="/collections/fonts">
+                  <span class="">All fonts</span>
+                </a>
+              </li><li class="header__nav_item">
+                <a class="header__nav_link link" href="/products/fsp">
+                  <span class="">Font starter pack</span>
+                </a>
+              </li><li class="header__nav_item">
+                <a class="header__nav_link link" href="/blogs/font-in-use">
+                  <span class="">Font in use</span>
+                </a>
+              </li><li class="header__nav_item">
+                <a class="header__nav_link link" href="/blogs/journal">
+                  <span class="">Academy</span>
+                </a>
+              </li><li class="header__nav_item">
+                <a class="header__nav_link link" href="/pages/contact-us">
+                  <span class="">Support</span>
+                </a>
+              </li></ul>
+        </nav>
+        <nav class="header__secondary-nav">
+          <ul class="header__nav" role="list">
+            <li class="header__nav_item header__nav_item--search">
+              <a href="/search" class="header__nav_link link">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="8.5" cy="5.5" r="5" stroke="currentColor"/>
+  <line x1="5.33448" y1="8.87165" x2="0.334483" y2="13.3716" stroke="currentColor"/>
+</svg>
+
+              </a>
+            </li>
+            <li class="header__nav_item header__nav_item--cart">
+              <a href="/cart" class="header__nav_link link">
+                
+<svg width="14" height="17" viewBox="0 0 14 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="4.5" width="13" height="12" rx="1.5" stroke="currentColor"/>
+  	<path d="M10 4.5C10 3.57174 9.68393 2.6815 9.12132 2.02513C8.55871 1.36875 7.79565 1 7 1C6.20435 1 5.44129 1.36875 4.87868 2.02513C4.31607 2.6815 4 3.57174 4 4.5L7 4.5H10Z" stroke="currentColor"/>
+  
+</svg>
+
+              </a>
+            </li>
+            <li class="header__nav_item">
+              <span class="u-ib">
+                <button class="header__nav_burger" x-bind="burgerButton">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1"
+                    stroke="currentColor"
+                  >
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                  </svg>
+                </button>
+              </span>
+            </li>
+          </ul>
+        </nav>
+      
+    </div>
+  </div>
+
+  <nav class="nav" x-cloak x-show="isOpened">
+  <div class="nav__backdrop" x-bind="backdrop" x-cloak x-show="isOpened" x-transition.opacity>&nbsp;</div>
+  <div
+    class="nav__container"
+    x-cloak
+    x-show="isOpened"
+    x-transition:enter="--transition-enter"
+    x-transition:enter-start="--transition-from"
+    x-transition:enter-end="--transition-to"
+    x-transition:leave="--transition-leave"
+    x-transition:leave-start="--transition-to"
+    x-transition:leave-end="--transition-from"
+  >
+    <div class="u-wrapper">
+      <div class="nav__box">
+        <div class="nav__close">
+          <button class="button" x-bind="closeButton"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="none"
+  viewBox="0 0 24 24"
+  stroke-width="1.5"
+  stroke="currentColor"
+>
+  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+</svg>
+</button>
+        </div>
+        <div class="nav__box-container p-grid p-grid--4col">
+          <div class="nav__title">
+            <p class="h2"><a href="/">Pangram Pangram</a></p>
+          </div>
+          <div class="nav__section nav__section--main">
+            <ul role="list" class="nav__menu">
+              
+                
+                  <li>
+                    <a
+                      href="/collections/fonts"
+                      
+                    >
+                      <span class="h2">All fonts</span>
+                    </a>
+                  </li>
+                
+              
+                
+                  <li>
+                    <a
+                      href="/collections/early-access"
+                      
+                    >
+                      <span class="h2">Early access</span>
+                    </a>
+                  </li>
+                
+              
+                
+                  <li>
+                    <a
+                      href="/products/fsp"
+                      
+                    >
+                      <span class="h2">Font starter pack</span>
+                    </a>
+                  </li>
+                
+              
+                
+                  <li>
+                    <a
+                      href="/blogs/font-in-use"
+                      
+                    >
+                      <span class="h2">Font in use</span>
+                    </a>
+                  </li>
+                
+              
+                
+                  <li>
+                    <a
+                      href="/blogs/journal"
+                      
+                    >
+                      <span class="h2">Academy</span>
+                    </a>
+                  </li>
+                
+              
+                
+                  <li>
+                    <a
+                      href="/pages/about-us"
+                      
+                    >
+                      <span class="h2">About us</span>
+                    </a>
+                  </li>
+                
+              
+            </ul>
+          </div>
+          <div class="nav__section nav__section--sub1">
+            <p class="nav__subtitle"><a href="/search">Search</a></p>
+            <p class="nav__subtitle">Support</p>
+            <ul role="list" class="nav__menu">
+              
+                <li>
+                  <a
+                    href="/pages/contact-us"
+                    
+                  >
+                    <span>Contact us</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="/pages/faq#font-licensing"
+                    
+                  >
+                    <span>Font licenses</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="/pages/faq"
+                    
+                  >
+                    <span>FAQs</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="/pages/eula"
+                    
+                  >
+                    <span>EULA</span>
+                  </a>
+                </li>
+              
+            </ul>
+            <p class="nav__subtitle">More PP®F</p>
+            <ul role="list" class="nav__menu">
+              
+                <li>
+                  <a
+                    href="https://off-type.com/"
+                    
+                  >
+                    <span>Off Type Foundry</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="https://pangramplayground.com/"
+                    
+                  >
+                    <span>Shop Playground Goods</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="https://instagram.com/lab.pangrampangram"
+                    
+                  >
+                    <span>Discover the Lab</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="https://typetrials.com/"
+                    
+                  >
+                    <span>TypeTrials®</span>
+                  </a>
+                </li>
+              
+            </ul>
+          </div>
+          <div class="nav__section nav__section--sub2">
+            <p class="nav__subtitle">
+              <a href="/cart"">
+                <span class="sup-container"
+                  >Cart<sup class="sup u-small u-color-primary">0</sup></span
+                >
+              </a>
+            </p>
+            <p class="nav__subtitle">
+              <a href="/account">Account</a>
+            </p>
+            <ul role="list" class="nav__menu">
+              
+                
+                  <li>
+                    <a
+                      href="/account/login"
+                      
+                    >
+                      <span>Login</span>
+                    </a>
+                  </li>
+                
+                  <li>
+                    <a
+                      href="/account/register"
+                      
+                    >
+                      <span>Create account</span>
+                    </a>
+                  </li>
+                
+              
+            </ul>
+            <p class="nav__subtitle">Follow us</p>
+            <ul role="list" class="nav__menu">
+              
+                <li>
+                  <a
+                    href="https://www.instagram.com/pangram.pangram/"
+                    
+                  >
+                    <span>Instagram</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="https://x.com/pangrampangram_/"
+                    
+                  >
+                    <span>Twitter</span>
+                  </a>
+                </li>
+              
+                <li>
+                  <a
+                    href="https://www.youtube.com/@pangrampangramfoundry7892"
+                    
+                  >
+                    <span>YouTube</span>
+                  </a>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+        <div class="nav__box-footer p-cluster">
+          <div class="nav__box-footer-logos">
+            <div class="nav__box-logo-payment">
+              <svg role="img">
+                <use xlink:href="#payment_applepay"></use>
+              </svg>
+            </div>
+            <div class="nav__box-logo-payment">
+              <svg role="img">
+                <use xlink:href="#payment_paypal"></use>
+              </svg>
+            </div>
+            <div class="nav__box-logo-payment">
+              <svg role="img">
+                <use xlink:href="#payment_mastercard"></use>
+              </svg>
+            </div>
+            <div class="nav__box-logo-payment">
+              <svg role="img">
+                <use xlink:href="#payment_visa"></use>
+              </svg>
+            </div>
+          </div>
+          
+          <p class="nav__copyright">Copyright © 2018 – 2026. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+</header>
+</body>
+</html>

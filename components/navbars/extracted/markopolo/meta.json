@@ -1,0 +1,33 @@
+{
+  "slug": "markopolo",
+  "url": "https://markopolo.ai/",
+  "title": "Markopolo: Automate Sales &amp; Marketing with Personal AI",
+  "description": "AI automates your sales and marketing by giving every customer personal attention. Predict behavior, send perfect messages, recover 15-43% of abandoned sales.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-aae92d1e-1be4-447e-8038-565c6944f982:#000",
+    "--token-a888adc2-3d05-4d6f-88b7-8dab97418795:#d8fe91",
+    "--token-cd9ad879-0340-4881-8da6-7efa110062d4:#df7afe",
+    "--token-b2fb23d9-6070-4f2d-b3d0-2fe68c4f2aab:#0d0d0dcc",
+    "--token-55fce8bf-ab86-42dc-8b77-6335cf9cf588:#fff",
+    "--token-cfb0af42-62a5-486a-837b-9870b5e7030b:#ffffff0d",
+    "--token-d072d1f5-ef86-4b7c-bae1-6c9f6238e10b:#ccc",
+    "--token-313dd4d6-9859-4bdd-889b-954a849d13e3:#222",
+    "--token-5ca39c84-aa81-4600-807d-fc1e6e718e60:#ffffffe6",
+    "--token-73ebc18b-e0a6-4828-83ca-5395b5fe5857:#ffffffbf",
+    "--token-bad6d7ef-d880-4bf8-8504-e0f905d14890:#000",
+    "--token-fa4dcb27-7179-41c9-bbdc-0fe7fe502e97:#fff",
+    "--token-5d3602f5-d470-4b4b-916d-5b57bbf588f8:#858585",
+    "--token-5f5e41aa-15b3-439f-89f1-3f142f1cf995:#0a0a0a",
+    "--token-e47778e7-c593-4ac9-8a2f-0a4dfd9d7d68:#fafafa00",
+    "--token-6da9d50d-e927-4dcf-93ed-bf3b8039528b:#8aa5ff",
+    "--token-077104a2-d76f-4b61-ba61-73e253fa3923:#2934ff",
+    "--token-c6d9a740-f8af-44c7-ac7a-31b27a79b7f2:#031457",
+    "--token-6d7bfc0f-867f-43f5-837b-f61a13bf9490:#000",
+    "--token-d9bb8886-44df-46e0-9b57-91454ab878c3:#fff"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 15575
+}

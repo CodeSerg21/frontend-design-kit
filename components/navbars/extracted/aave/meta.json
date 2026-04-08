@@ -1,0 +1,17 @@
+{
+  "slug": "aave",
+  "url": "https://aave.com/",
+  "title": "Aave",
+  "description": "Aave is an Open Source Protocol to create Non-Custodial Liquidity Markets to earn interest on supplying and borrowing assets with a variable interest rate. The protocol is designed for easy integration into your products and services.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap"
+  ],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/f36b9cff9b6702ac.css",
+    "/_next/static/css/6e412cc2549a9d75.css"
+  ],
+  "navbarHtmlSize": 22517
+}

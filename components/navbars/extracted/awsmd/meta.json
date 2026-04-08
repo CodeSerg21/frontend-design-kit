@@ -1,0 +1,17 @@
+{
+  "slug": "awsmd",
+  "url": "https://awsmd.com/",
+  "title": "Creative Design and Development Agency",
+  "description": "Using data-science and best UX design and product design practices we deliver measurable business results and solutions that meet user needs and company goals",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/d54fdb852f994050.css",
+    "/_next/static/css/48cd5488ca2f9bf0.css",
+    "/_next/static/css/ac733fec5634b0c4.css",
+    "/_next/static/css/a405f1379a3783df.css"
+  ],
+  "navbarHtmlSize": 859
+}

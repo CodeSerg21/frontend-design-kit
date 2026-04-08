@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cleanspace - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+[wized-cloak] {
+  display: none;
+}
+
+.skeleton-wrapper {
+  position: absolute;
+  inset: 0%;
+  z-index: 10;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(34, 34, 40);
+  opacity: 1;
+  transition-property: all;
+  transition-duration: 350ms;
+  transition-timing-function: ease-in-out;
+}
+
+@media screen and (max-width: 479px) {
+  .skeleton-wrapper {
+    display: none;
+  }
+}
+
+.skeleton-wrapper.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -o-font-smoothing: antialiased;
+}
+.lenis.lenis-stopped {
+	overflow: auto;
+}
+.loading { display: flex; }
+.line-wrapper {
+	display: inline-block;
+	overflow: hidden;
+  margin-bottom: -0.3em;
+}
+.line-wrapper .line {
+	line-height: 1;
+  padding-bottom: 0.1em;
+}
+[stagger-text="words"] strong {
+	display: inline !important;
+}
+.button .line,
+.navbar_link .line{
+	overflow: hidden;
+  line-height: 1.25;
+  height: 1.25em;
+}
+body .loading-wrapper {
+	display: flex;
+}
+/* Custom Scrollbar */
+html {
+  --sb-track-color: var(--brand--light);
+  --sb-thumb-color: var(--brand--blue);
+  --sb-size: 12px;
+  scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
+  scrollbar-width: thin;  
+}
+
+.custom-scrollbar {
+  scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
+  scrollbar-width: thin;  
+}
+
+body::-webkit-scrollbar,
+.custom-scrollbar::-webkit-scrollbar{
+  width: var(--sb-size)
+}
+
+body::-webkit-scrollbar-track,
+.custom-scrollbar::-webkit-scrollbar-track{
+  background: var(--sb-track-color);
+  border-radius: 12px;
+}
+
+body::-webkit-scrollbar-thumb,
+.custom-scrollbar::-webkit-scrollbar-thumb,
+body::-moz-scrollbar-thumb,
+.custom-scrollbar::-moz-scrollbar-thumb{
+  background: var(--sb-thumb-color);
+  border-radius: 12px;
+  border: 2px solid var(--sb-track-color);
+}
+
+.contact-modal_body {
+	--sb-track-color: var(--brand--dark);
+  --sb-thumb-color: var(--brand--cyan);
+  scrollbar-color: var(--brand--cyan) var(--brand--dark);
+  scrollbar-width: thin;  
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body,
+  .custom-scrollbar {
+    scrollbar-color: var(--sb-thumb-color)
+                     var(--sb-track-color);
+  }
+  .contact-modal_body {
+  	scrollbar-color: var(--brand--cyan)
+    								 var(--brand--dark);
+  }
+}
+
+
+  /* Hide the Wized badge */
+  a[href^="https://wized.com"][href*="utm_campaign=badge"] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+
+
+  html { font-size: 1.125rem; }
+  @media screen and (max-width:1920px) { html { font-size: calc(0.625rem + 0.41666666666666674vw); } }
+  @media screen and (max-width:1440px) { html { font-size: calc(0.8126951092611863rem + 0.20811654526534862vw); } }
+  @media screen and (max-width:479px) { html { font-size: 0.875rem; } }
+ 
+h1::selection,
+h2::selection,
+h3::selection,
+p::selection,
+span::selection {
+  /* background-color: var(--brand--dark); */
+  /* color: var(--white); */
+  /* text-shadow: none; */
+}
+
+/* Fix overlapping backgrounds on large text blocks */
+.highlighted-text {
+  background-color: var(--brand--blue);
+  color: var(--white);
+  padding: 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+
+/* Set color style to inherit */
+.inherit-color * {
+    color: inherit;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, 
+.w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, 
+.w-richtext ol li:last-child, 
+.w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+ul li::marker,
+ol li::marker{
+	color: var(--brand--blue);
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+
+
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    overflow: -moz-scrollbars-none; 
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.text-color-dark strong,
+.text-color-gray strong {
+	font-weight: inherit;
+  color: var(--brand--blue);
+}
+.text-color-white strong {
+	font-weight: inherit;
+  color: var(--brand--cyan);
+}
+.navbar_overlay {
+	background: linear-gradient(180deg, var(--brand--light), var(--transparent));
+}
+[data-theme-nav="dark"] .navbar_overlay {
+	background: linear-gradient(180deg, var(--brand--dark), var(--transparent));
+}
+
+[data-theme-nav="dark"] .logo-embed {
+	color: var(--white);
+}
+[data-theme-nav="dark"] .nav_ctas .button {
+	background-color: var(--white);
+  color: var(--brand--dark);
+}
+[data-theme-nav="dark"] .nav_ctas .button .button_bg {
+	background-color: var(--brand--light);
+}
+.team-member_footer .button {
+	border-radius: .5rem;
+}
+.team-member_footer .button .button_icon {
+	border-radius: .25rem;
+}
+
+.drop-shadow {
+    -webkit-filter: drop-shadow(0rem .5rem .5rem rgba(0,0,0,.25));
+    filter: drop-shadow(0rem .5rem .5rem rgba(0,0,0,.25));
+    }
+
+  /* Custom CSS to hide the 4th item of a dynamically generated list in Webflow on desktop */
+  @media screen and (min-width: 992px) {
+    .card_list-wrapper.w-dyn-list > .w-dyn-items > .card-item.w-dyn-item:nth-child(4) {
+      display: none;
+    }
+  }
+  
+  /* LOADER ICON CSS STARTS HERE */
+[class*="loader-icon"] {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  color: inherit;
+  vertical-align: middle;
+  pointer-events: none;
+}
+
+.loader-icon {
+  border: .2rem solid currentcolor;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  animation: 1s loader-icon linear infinite;
+  position: relative;
+}
+
+@keyframes loader-icon {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+/* LOADER ICON CSS ENDS HERE */
+
+.app_navbar-link.is-active {
+  background-color: var(--brand--cyan);
+  color: var(--brand--dark);
+  font-weight: 500;
+}
+
+/* Hide the native dropdown arrow */
+select {
+  -webkit-appearance: none; /* Safari/Chrome */
+  -moz-appearance: none;    /* Firefox */
+  appearance: none;         /* Modern browsers */
+
+  background-image: none;   /* in case a UA adds one */
+}
+
+/* Legacy IE / old Edge */
+select::-ms-expand {
+  display: none;
+}
+
+
+/* SKELETON LOADER CSS STARTS HERE */
+@keyframes pulse {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+.skeleton-object {
+  will-change: opacity; /* Optimizes for changes in opacity */
+  animation: pulse 1.5s ease-in-out infinite;
+  animation-play-state: play; /* Start with the animation paused */
+}
+/* SKELETON LOADER CSS ENDS HERE */
+
+
+/* All paragraph elements inside Hubspot form */
+.hs-form > p {
+  margin-top: 1rem;
+  margin-bottom: 0rem;
+}
+/* Set margin right 0 for input wrapper */
+.hs-form .input {
+  margin-right: 0 !important;
+}
+
+/* Max width of fieldset element inside form */
+.hs-form > fieldset {
+  max-width: 100% !important;
+}
+
+/* Form Input */
+.hs-input {
+  width: 100% !important;
+}
+
+/* Radio Inputs */
+.hs-input[type=radio] {
+  position: absolute;
+  width: auto !important;
+  min-height: auto !important;
+  z-index: -1;
+  opacity: 0;
+}
+
+/* Normal state for radio button labels */
+.hs-form-radio .hs-form-radio-display {
+  padding: 0.25rem;
+  border: 0px solid var(--brand--cyan);
+  color: var(--brand--cyan);
+  background-color: var(--white);
+  border-radius: 100vw;
+  display: contents;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 300ms;
+  transition: background-color 300ms;
+}
+
+/* Normal state for span inside the label */
+.hs-form-radio .hs-form-radio-display span {
+  padding-top: .375rem;
+  padding-bottom: .375rem;
+  padding-left: .5rem;
+  padding-right: .5rem;
+  border-radius: 100vw;
+  border: 1px solid var(--brand--cyan);
+  border-color: var(--brand--cyan);
+  background-color: var(--white);
+  color: var(--brand--cyan);
+  transition: border-color 300ms;
+  transition: background-color 300ms;
+}
+
+/* Hover state for radio button labels */
+.hs-form-radio .hs-form-radio-display:hover {
+  border-color: var(--brand--cyan);
+  background-color: var(--white);
+}
+
+/* Hover state for radio button labels */
+.hs-form-radio .hs-form-radio-display:hover span {
+  border-color: var(--brand--cyan);
+  background-color: var(--white);
+}
+
+/* Checked state for radio button labels */
+.hs-form-radio .hs-input[type="radio"]:checked + .hs-form-radio-display {
+  border-color: var(--brand--cyan);
+  background-color: var(--brand--cyan);
+  color: var(--white);
+}
+
+/* Checked state for the span inside the label */
+.hs-form-radio .hs-input[type="radio"]:checked + span {
+  background: var(--brand--light);
+  color: var(--brand--blue);
+  overflow: hidden;
+  border-radius:.25rem;
+  padding-top: .375rem;
+  padding-bottom: .375rem;
+}
+
+.hs-form-checkbox {
+  margin-top: 0rem!important; /* Keeps consistent spacing */
+  margin-bottom: 0rem!important;
+  list-style: none; /* Ensures no default bullet points appear */
+  display: flex; /* Aligns the label and checkbox properly */
+  align-items: left; /* Vertically centers content */
+  }
+  
+/* Checkbox Labels */
+.hs-form-checkbox > label {
+  display: flex;
+  align-items: center; /* Ensures vertical alignment */
+  flex-direction: row-reverse; /* Places the checkbox on the right */
+  font-weight: 400 !important;
+  font-size: 1rem !important;
+  color: var(--brand--dark) !important;
+  margin-bottom: 0rem !important;
+  position: relative;
+  cursor: pointer;
+  gap: 0.75rem !important;
+  height: 2.5rem !important;
+  padding-left: 0.75rem !important; 
+  padding-right: 2.5rem !important; 
+  text-transform: none !important;
+}
+ 
+ /* Custom Checkbox */
+.hs-input[type=checkbox] {
+  background-color: var(--brand--cyan)!important;
+	-webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 1.5rem !important;
+  min-width: 1.5rem !important;
+  height: 1.5rem !important;
+  min-height: 1.5rem !important;
+  background-image: url('https://cdn.prod.website-files.com/67a6893f6ffd5080e3639b97/67e42c5622f971fb9b41d45e_cs-check.svg') !important;
+  background-position: 50% !important;
+  background-size: 0rem 0rem !important;
+  background-repeat: no-repeat !important;
+  transition: all 300ms ease !important;
+  cursor: pointer !important;
+  outline: none !important;
+  position: absolute;
+  top: 50%;
+  right: 0.75rem;;
+  transform: translateY(-50%);
+}
+
+.hs-input[type=checkbox]:focus {
+  border-color: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+ 
+.hs-input[type=checkbox]:checked {
+    background-color: var(--brand--cyan) !important;
+    border-color: var(--brand--cyan) !important;
+    background-image: url(https://cdn.prod.website-files.com/67a6893f6ffd5080e3639b97/67e42c5622f971fb9b41d45e_cs-check.svg) !important;
+    background-position: 50% !important;
+    background-repeat: no-repeat !important;
+    background-size: 0.75rem 0.75rem !important;
+    transition: all 300ms ease !important;
+    cursor: pointer !important;
+    outline: none !important;
+}
+
+.hs-input[type=checkbox]:hover {
+  border-color: var(--brand--cyan)!important;
+}
+
+.hs-form-booleancheckbox-display {
+  margin-bottom: 0rem !important;
+   text-transform: uppercase !important;
+}
+
+.hs-form-booleancheckbox-display > span {
+  margin-left: 0 !important;
+  font-size: 1.125rem;
+  margin-top: 2rem !important;
+  text-transform: uppercase !important;
+}
+
+.hs-form-required {
+  width: 100%;
+  color: var(--brand--cyan);
+  position: absolute;
+  font-size: .875rem !important;
+  margin-left: 0.125em;
+  margin-top: 0rem;
+}
+
+/* Error messages label margin */
+.hs-error-msgs.inputs-list {
+ display: flex;
+ margin-top: 0rem!important;
+ }
+
+.hs-error-msgs label {
+    margin-bottom: 0.5rem !important;
+    font-size: .875rem !important;
+    text-transform: none!important;
+		font-weight: 500!important;
+    color: var(--brand--cyan)!important;
+}
+
+@media screen and (max-width: 991px) {
+  .hs-form-field {
+    width: 100% !important;
+    margin-bottom: 0rem !important;
+  }
+}
+
+fieldset.form-columns-1 {
+  padding-top: 2.5rem!important;
+}
+
+.hs-form-field {
+    padding-bottom: 0rem!important;
+}
+
+
+
+/* Full-width styling for the dropdown */
+.nice-select {
+    width: 100% !important; /* Full width */
+    border: 2px solid var(--transparent); /* Thin teal border */
+    border-radius: 0.5rem !important; 
+    background: var(--white); /* White background */
+    color:  var(--brand--dark) !important; /* Black text */
+    padding: 0rem 0.75rem; /* Vertical and horizontal padding */
+    font-size: 1rem!important; /* Text size */
+    font-weight: 400; /* Slightly bold text for dropdown label */
+    cursor: pointer;
+    height: 2.75rem !important;
+    line-height: 2.5rem !important;
+    position: relative; /* Ensure proper layering */
+    z-index: 1;
+}
+ 
+.nice-select:hover {
+    border-color: var(--brand--cyan)!important;
+    border: 2px solid var(--brand--cyan); /* Thin teal border */
+}
+
+.nice-select:focus {
+    border-color: var(--brand--cyan)!important;
+}
+
+/* Styling the dropdown arrow */
+.nice-select:after {
+    border-bottom: 2px solid var(--brand--dark);
+    border-right: 2px solid var(--brand--dark);
+    content: '';
+    display: block;
+    height: 5px;
+    margin-top: -4px;
+    pointer-events: none;
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+}
+
+/* Style for the dropdown options list */
+.nice-select .list {
+    max-height: auto; /* Max height with scroll for overflow */
+    overflow-y: auto; /* Enable vertical scrolling */
+    border: 2px solid var(--brand--cyan); /* Thin teal border for dropdown */
+    border-radius: 0.5rem;
+    background: var(--white); 
+    padding: 0; 
+    box-shadow: 0px 0.5rem 1rem rgba(0, 0, 0, 0.5);
+    margin-top: 0.5rem!important;
+    min-width: 100.6%!important;
+    z-index: 1; /* Ensure dropdown appears above other elements */
+    margin-left: -0.3%;
+    margin-right: auto;
+}
+
+/* Style for individual options */
+.nice-select .option {
+    padding: 0rem 1rem; /* Inner spacing for dropdown options */
+    line-height: 2rem!important;
+    min-height: 2rem!important;
+    font-size: 1rem!important; 
+    color: var(--brand--dark); 
+    border-bottom: 2px solid var(--brand--cyan); /* Divider between options */
+    background: var(--white); 
+    cursor: pointer;
+    overflow: clip;
+}
+
+/* Last option: no bottom border */
+.nice-select .option:last-child {
+    border-bottom: none;
+}
+
+/* Hover effect for options */
+.nice-select .option:hover {
+    background: var(--brand--cyan-50); /* Light background on hover */
+    color: var(--brand--dark); /* Light background on hover */
+}
+
+/* Style for the selected option in the list */
+.nice-select .option.selected {
+    background: var(--brand--gray) /* Highlight selected option */
+    color: var(--black); /* White text for selected */
+    font-weight: normal;
+    display: none!important;
+}
+
+/* Ensure the wrapper for the dropdown list is positioned correctly */
+.nice-select .scroll-wrapper {
+    position: relative; /* Relative positioning for precise control */
+    height: 100%; /* Ensure it fills the height of the dropdown */
+    overflow: hidden; /* Prevent content overflow */
+}
+
+/* Dropdown list inside the wrapper */
+.nice-select .scroll-wrapper .list {
+    position: absolute; /* Absolute positioning to allow full scrollbar control */
+    top: 0.5rem; /* Padding at the top for the scrollbar */
+    bottom: 0.5rem; /* Padding at the bottom for the scrollbar */
+    width: 100%; /* Ensure it spans the full width of the dropdown */
+    overflow-y: scroll; /* Enable vertical scrolling */
+}
+
+//* Ensure the wrapper for the dropdown list is positioned correctly */
+.nice-select .scroll-wrapper {
+    position: relative; /* Relative positioning for precise control */
+    height: 100%; /* Ensure it fills the height of the dropdown */
+    overflow: hidden; /* Prevent content overflow */
+}
+
+/* Dropdown list inside the wrapper */
+.nice-select .scroll-wrapper .list {
+    position: absolute; /* Absolute positioning to allow full scrollbar control */
+    top: 0.5rem; /* Padding at the top for the scrollbar */
+    bottom: 0.5rem; /* Padding at the bottom for the scrollbar */
+    width: 100%; /* Ensure it spans the full width of the dropdown */
+    overflow-y: scroll; /* Enable vertical scrolling */
+}
+
+/* Scrollbar styling for the dropdown list */
+.nice-select .list::-webkit-scrollbar {
+    width: 0.5rem; /* Scrollbar width */
+}
+
+/* Scrollbar thumb */
+.nice-select .list::-webkit-scrollbar-thumb {
+    background: var(--brand--cyan); /* Thumb color */
+    border-radius: 0.2rem; /* Rounded corners */
+    border: 1px solid var(--brand--gray); /* Thin teal border */
+    cursor: pointer; /* Ensure pointer cursor */
+}
+
+/* Thumb hover effect */
+.nice-select .list::-webkit-scrollbar-thumb:hover {
+    background: var(--brand--dark); /* Slightly darker teal on hover */
+}
+
+/* Scrollbar track */
+.nice-select .list::-webkit-scrollbar-track {
+    background: var(--brand--gray); /* Track color */
+    border-radius: 0rem .2rem .2rem 0rem; /* Rounded corners */
+    position: relative;
+}
+
+/* Simulated padding using pseudo-elements */
+.nice-select .list::-webkit-scrollbar-track:before,
+.nice-select .list::-webkit-scrollbar-track:after {
+    content: ''; /* Create a visual spacer */
+    display: block;
+    height: 0.5rem; /* Simulate 0.5rem padding at the top and bottom */
+    background: transparent; /* Ensure it blends with the track */
+}
+
+
+/* Scrollbar */ /* Scrollbar */ /* Scrollbar */
+
+.nice-select:active, .nice-select.open, .nice-select:focus {
+    border-color: var(--brand--cyan)!important;
+}
+
+.nice-select .list li {
+    margin-top: 0 !important; /* Remove top margin */
+    margin-bottom: 0 !important; /* Remove bottom margin */
+}
+
+.nice-select .option.disabled {
+    background-color: var(--brand--gray)
+    color: var(--brand--black); /* White text for selected */
+    cursor: default;
+    display: none !important;
+    }
+
+
+  </style>
+  
+</head>
+<body>
+<section data-autoplay-delay="1" frames-play="" data-start="1" data-end="90" data-autoplay-sequence="" class="section_home-header hero"><div class="padding-global"><div class="container-large"><div class="text-align-center"><h1 stagger-text="words" class="heading-style-huge text-color-dark new">Cleanrooms: From Concept to <strong>Commercialization.</strong><span class="tm-hero"><sup class="superscript">™</sup></span></h1></div>
+</body>
+</html>

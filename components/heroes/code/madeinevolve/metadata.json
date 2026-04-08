@@ -1,0 +1,16 @@
+{
+  "slug": "madeinevolve",
+  "category": "heroes",
+  "url": "https://madeinevolve.com/",
+  "title": "Evolve | Direction, Tech, Marketing",
+  "type": "carousel",
+  "style": "light",
+  "features": [
+    "carousel",
+    "animated",
+    "cta-button"
+  ],
+  "htmlSize": 11822,
+  "codeSize": 7024,
+  "generatedAt": "2026-04-05T16:55:34.521Z"
+}

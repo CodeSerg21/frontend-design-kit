@@ -1,0 +1,33 @@
+{
+  "slug": "toolfolio",
+  "url": "https://toolfolio.io/",
+  "title": "Toolfolio - All the Tools You Need in One Place",
+  "description": "Toolfolio helps you find the best tools for productivity, creativity, and design. Explore top solutions for startups, social media, AI, and more to optimize your workflow.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-b96a703f-fd6e-45ee-9e4e-70b3c5061d5a:#025fff",
+    "--token-c622b3b7-a1ce-4f3a-a835-a83b0fde4923:#216fff",
+    "--token-9f33576e-c95a-423c-8c96-de6c60b5f3f5:#508cff",
+    "--token-faede656-ebee-4976-985f-fc6f777c6a19:#84aeff",
+    "--token-1f6385c1-6815-43d7-a909-2aa000777089:#b6cfff",
+    "--token-566eafb1-7029-48eb-893a-5b3931754be8:#dae7ff",
+    "--token-3c39808f-8f01-4835-a083-423cea58a775:#f40",
+    "--token-65f1c14e-1674-4824-8eb9-d6b8315179f0:#e63e02",
+    "--token-2b137ff0-ef1e-43fc-8a02-0f615d054734:#cc3705",
+    "--token-ec845257-4c17-440c-847d-87f231565b0b:#b33106",
+    "--token-63a29ac2-a25f-4dfd-bff8-a05eb8de4c99:#992a06",
+    "--token-f12a8db7-a82f-49c9-8780-c4f2956e80a3:#812307",
+    "--token-e5a9d27b-1083-4f16-a542-e17e423d52e7:#661c06",
+    "--token-6347c737-e13a-4d21-830c-f754e1347ab9:#000",
+    "--token-1ecd61d6-1613-4a91-b832-a5b4761e1411:#222",
+    "--token-0a7b65f7-88fa-460e-9711-5ef1d3e85628:#4f4f4f",
+    "--token-33c9ad58-5cc3-42e0-9799-d64b878324fc:#4f4f4f33",
+    "--token-781bd490-3fba-444a-a9ad-34500477b244:#5a616e",
+    "--token-759ab450-1ac8-4261-aeaf-31bef1a5bafb:#80858f",
+    "--token-0b7d75fd-efa0-4e70-9513-26d72d5306b8:#b9bbc1"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 2587
+}

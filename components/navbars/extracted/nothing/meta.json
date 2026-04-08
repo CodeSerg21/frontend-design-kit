@@ -1,0 +1,15 @@
+{
+  "slug": "nothing",
+  "url": "https://nothing.tech/",
+  "title": "Nothing | UK",
+  "description": "Here at Nothing, we’re building a world where tech is fun again. Remember a time where every new product made you excited? We’re bringing that back.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/3293425/assets/tailwind-DYVvOQP1.css",
+    "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/3293425/assets/app-D6o14BgC.css"
+  ],
+  "navbarHtmlSize": 8514
+}

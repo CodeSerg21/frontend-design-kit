@@ -1,0 +1,33 @@
+{
+  "slug": "ask-phill",
+  "url": "https://askphill.com/",
+  "title": "Ask Phill: Shopify Plus Agency in Amsterdam, Leading Shopify Experts",
+  "description": "Ask Phill is a leading Shopify Plus agency based in Amsterdam, the Netherlands. We specialise in Shopify Plus development for enterprise and fast-growing e-commerce brands across Europe. Founded in 2016, our team builds high-performance Shopify stores on custom themes, headless architecture using Hydrogen and Oxygen.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--text-color: #adb8cf",
+    "--background-color: #d0231b",
+    "--text-color: #d8ccb5",
+    "--background-color: #562807",
+    "--text-color: #0066cb",
+    "--background-color: #ffffff",
+    "--bg:#191919",
+    "--bg:#343434",
+    "--primary-color: #060606",
+    "--secondary-color: #927e6f",
+    "--primary-color: #eec29a",
+    "--secondary-color: #6d6041",
+    "--primary-color: #4a4aa3",
+    "--secondary-color: #9b9bd2",
+    "--text-color:#A02250",
+    "--background-color:#EAA380",
+    "--text-color:#704B10",
+    "--background-color:#FAFAD6",
+    "--text-color:#efe9df",
+    "--background-color:#2f332a"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 36229
+}

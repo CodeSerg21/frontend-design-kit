@@ -1,0 +1,421 @@
+
+        html { font-size: 88% !important; }
+        body { font-family: Suisseintl, Arial, sans-serif !important; }
+        /* Reset Tailwind preflight link underline — Webflow CSS controls link styling */
+        a { text-decoration: inherit; }
+        /* Reset Tailwind preflight overrides that break Webflow layout expectations.
+           Do NOT revert h1-h6 font-size/font-weight: Webflow CSS already sets
+           them (5.25rem/300 etc.) and revert would go to browser defaults (bold 2em). */
+        img, video { max-width: revert; height: revert; display: revert; }
+        ol, ul { list-style: revert; padding: revert; margin: revert; }
+        blockquote, dl, dd, figure, hr, pre { margin: revert; }
+        /* Tables in blog/guide rich text content */
+        .section_content table { width: 100%; border-collapse: collapse; margin: 2rem 0; font-size: 0.9375rem; }
+        .section_content thead { background: #0f3e17; }
+        .section_content th { padding: 0.75rem 1rem; color: #fff; font-weight: 600; text-align: left; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.03em; }
+        .section_content td { padding: 0.75rem 1rem; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+        .section_content tbody tr:hover { background-color: #f8faf8; }
+        /* Hide native select arrow so only the Webflow CSS chevron background-image shows */
+        .form_input.is-select-input { -webkit-appearance: none; appearance: none; }
+        /* SSG flash prevention: hide reveal/animate elements via inline CSS
+           (loads instantly with HTML, before external Webflow CSS file).
+           The full animation CSS (.reveal-wrap, transitions) is in SHARED_HEAD_STYLES. */
+        html.eh-js [data-reveal] { visibility: hidden; }
+        html.eh-js [data-animate-in] { opacity: 0; transform: translateY(30px); }
+        /* Mobile: disable animations, show navbar instantly (no JS timing dependency) */
+        @media (max-width: 991px) {
+          html.eh-js [data-reveal]:not([data-reveal-mobile="true"]) { visibility: visible !important; }
+          html.eh-js [data-animate-in]:not([data-animate-in-mobile="true"]) { opacity: 1 !important; transform: none !important; transition: none !important; }
+          html.eh-js .navbar_component { transform: none !important; visibility: visible !important; }
+          html.eh-js .navbar_component.navbar--loaded { transform: none !important; }
+        }
+        /* Remove sticky TOC on mobile — let it scroll with content */
+        @media (max-width: 991px) { .content_sidebar { position: relative !important; top: auto !important; } }
+        /* Marquee keyframes for integrations logo strip (referenced by Webflow CSS but not defined) */
+        @keyframes integrations-marquee {
+          0% { transform: translateX(0); }
+          100% { transform: translateX(-50%); }
+        }
+        /* Navbar dropdown: all transitions set via inline style in eh-webflow-replace.js
+           to guarantee they override Webflow CSS (specificity issues with class selectors). */
+        .navbar_dropdown-list.w--open { display: block; }
+        .toc_link{display:block;padding:.375rem 0;font-size:.875rem;color:inherit;text-decoration:none;opacity:.7;transition:opacity .15s}.toc_link:hover{opacity:1}
+      
+
+  * {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -o-font-smoothing: antialiased;
+}
+
+/* Modal fade */
+ html {
+    scrollbar-gutter: stable;
+  }
+
+  html.is-form-focus .contact-modal_content-wrapper {
+  -webkit-overflow-scrolling: auto !important;
+}
+
+  html:has(.contact-modal_component.is-open),
+  body:has(.contact-modal_component.is-open) {
+    overflow: hidden;
+  }
+
+  .contact-modal_component {
+    display: none;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 300ms cubic-bezier(.215, .61, .355, 1);
+  }
+
+  .contact-modal_component.is-open {
+    display: flex;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .contact-modal_content-wrapper {
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  
+  @media screen and (max-width: 991px) {
+  .contact-modal_content-wrapper {
+    max-height: none;
+  }
+}
+
+  .contact-modal_content-wrapper::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+  }
+
+  .contact-modal_form textarea,
+  .form_input.is-text-area {
+    resize: none;
+    height: 7.5rem;
+    min-height: 7.5rem;
+    max-height: 7.5rem;
+    overflow-y: auto;
+  }
+
+.navbar_component {
+  transition: none !important;
+  transform: translate3d(0, -110%, 0);
+  will-change: auto;
+  visibility: hidden;
+}
+.navbar_component.navbar--loaded {
+  visibility: visible;
+}
+
+.navbar_component.navbar--hidden {
+  pointer-events: none;
+}
+
+  @media (max-width: 991px) {
+  .button.is-navbar-button {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0, 0, 0, 1);
+    pointer-events: none;
+  }
+  .button.is-navbar-button.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}
+
+    ::selection {
+    color: #0F3E17;
+    background-color: #E1F4DF;
+  }
+
+    /* Remove focus/outline for the navbar logo link */
+.navbar_logo-link,
+.navbar_logo-link:focus,
+.navbar_logo-link:focus-visible,
+.navbar_logo-link:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Prevent SVG from showing any focus styles (some browsers) */
+.navbar_logo-link svg,
+.navbar_logo-link * {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Optional: prevent selection highlight */
+.navbar_logo-link,
+.navbar_logo-link svg {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+  /* Keep layout sizing exactly the same, just hide the original pixels */
+.navbar_dropdown-image { visibility: hidden; }
+
+/* Two overlay images that crossfade */
+.navbar_dropdown-image-fader {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 400ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+.navbar_dropdown-image-fader.is-visible { opacity: 1; }
+
+
+[data-reveal] {
+  visibility: hidden;
+}
+.reveal-wrap {
+  position: relative;
+  overflow: hidden;
+  will-change: auto;
+  opacity: 0;
+  transform: scale(0.9);
+  clip-path: inset(0 10% 10% 0);
+  border-radius: inherit;
+}
+.reveal-wrap.is-animating {
+  will-change: transform, opacity, clip-path, border-radius;
+}
+.reveal-wrap.is-ready {
+  opacity: 0;
+  transform: scale(0.9);
+}
+.reveal-wrap.is-revealed {
+  opacity: 1;
+  transform: scale(1);
+  clip-path: inset(0 0 0 0);
+  will-change: auto;
+}
+.reveal-wrap > [data-reveal] {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  visibility: visible;
+  transform: scale(1.1111);
+}
+
+/* Slide in animation */
+[data-animate-in] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 1s ease,
+    transform 1s cubic-bezier(0, 0, 0, 1);
+}
+
+/* ── Mobile: disable animations UNLESS element opts in via mobile attr ── */
+@media (max-width: 991px) {
+  .button.is-navbar-button {
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+  }
+
+  /* Reveal: skip for non-mobile elements */
+  [data-reveal]:not([data-reveal-mobile="true"]) {
+    visibility: visible !important;
+  }
+  .reveal-wrap:not(:has([data-reveal-mobile="true"])) {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    overflow: visible !important;
+  }
+  .reveal-wrap:not(:has([data-reveal-mobile="true"])) > [data-reveal] {
+    transform: none !important;
+  }
+
+  /* Slide-in: skip for non-mobile elements */
+  [data-animate-in]:not([data-animate-in-mobile="true"]) {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .navbar_dropdown-image {
+    visibility: visible !important;
+  }
+  .navbar_dropdown-image-fader {
+    display: none !important;
+  }
+}
+  
+  /* Mobile Menu Fade In and Out */
+  @media screen and (max-width: 991px) {
+    .w-nav-overlay .navbar_menu,
+    .w-nav-overlay .navbar_menu[data-nav-menu-open] {
+      transform: translateY(0px) !important;
+    }
+    .w-nav-overlay .navbar_menu {
+      opacity: 0;
+      transition: opacity 400ms ease !important;
+      pointer-events: none;
+    }
+    .w-nav-overlay .navbar_menu.is-menu-visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .menu-icon_line-top,
+    .menu-icon_line-middle,
+    .menu-icon_line-bottom {
+      transition: transform 400ms ease, opacity 400ms ease;
+    }
+  }
+
+  .mobile-logo_component { overflow: hidden; }
+  .mobile-logo_content { overflow: hidden; }
+
+  .mobile-logo_list{
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: var(--mobile-logo-gap, 3.5rem);
+    width: max-content;
+    will-change: transform;
+    animation: mobileLogoMarquee var(--mobile-logo-duration, 24s) linear infinite;
+  }
+
+  .mobile-logo_wrapper { flex: 0 0 auto; }
+  
+  .mobile-logo_list {
+  pointer-events: none;
+}
+
+  @keyframes mobileLogoMarquee{
+    from { transform: translate3d(0,0,0); }
+    to   { transform: translate3d(calc(-1 * var(--mobile-logo-loop, 0px)),0,0); }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .mobile-logo_list{ animation: none !important; transform: none !important; }
+  }
+  
+ .swiper-slider.is-benefits .swiper-slide { width: 240px !important; }
+
+.support-lift-container {
+  position: relative;
+  overflow: hidden;
+  /* Ensure this has a defined height */
+}
+
+.support-lift-container-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Scale the heading */
+.support-lift-container .heading-style-h3 {
+  transform: scale(1);
+  transition: transform 1000ms cubic-bezier(0.5, 0, 0, 1);
+  will-change: transform;
+}
+
+.support-lift-container .heading-style-h3.is-center {
+  transform: scale(1.2);
+}
+
+  /* TOC sidebar styles */
+  #toc .toc_list button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    opacity: 0.5;
+    transition: opacity 300ms ease;
+    margin-bottom: 0.5rem;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+  }
+  #toc .toc_list button:last-child { margin-bottom: 0; }
+  #toc .toc_list button.is-active { opacity: 1; }
+
+  @media screen and (min-width: 992px) {
+    /* Hide toggle on desktop */
+    #toc .toc_toggle { display: none !important; }
+
+    /* Always show panel on desktop */
+    #toc .toc_panel {
+      position: static !important;
+      opacity: 1 !important;
+      transform: none !important;
+      pointer-events: auto !important;
+      overflow: visible !important;
+      height: auto !important;
+      display: block !important;
+    }
+
+    /* Keep list tight */
+    #toc .toc_list { padding-top: 0 !important; }
+  }
+
+  @media screen and (max-width: 991px) {
+    /* Toggle row visible */
+    #toc .toc_toggle {
+      display: flex !important;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    #toc .toc_toggle-icon {
+      display: inline-flex;
+      transform-origin: center;
+      transition: transform 300ms ease;
+    }
+
+    /* rotate caret when open */
+    #toc .toc_toggle-menu.is-open .toc_toggle-icon {
+      transform: rotate(180deg);
+    }
+
+    /* anchor overlay positioning to this wrapper */
+    #toc .toc_toggle-menu {
+      position: relative;
+      overflow: visible;
+      z-index: 20;
+    }
+
+    /* Overlay dropdown panel */
+    #toc .toc_panel {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(100% + 0.75rem);
+      z-index: 999;
+      display: block;
+
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+
+      transition: opacity 250ms ease, transform 250ms ease;
+    }
+
+    #toc .toc_toggle-menu.is-open .toc_panel {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+  }
+a[href*="utm_campaign=brandjs"],a[href*="webflow.com?utm"]{display:none!important;}
+
+.text-rich-text.w-richtext{font-size:1rem;line-height:1.8;}.text-rich-text.w-richtext h1{font-size:1.75rem;margin-top:2rem;margin-bottom:0.75rem;}.text-rich-text.w-richtext h2{font-size:1.375rem;margin-top:2rem;margin-bottom:0.5rem;}.text-rich-text.w-richtext h3{font-size:1.125rem;margin-top:1.5rem;margin-bottom:0.5rem;}.text-rich-text.w-richtext p{margin-bottom:1rem;}.text-rich-text.w-richtext li{margin-bottom:0.25rem;}.blog-post-header_component{display:flex;flex-direction:column;align-items:center;width:100%;}.blog-post-header_image-wrapper{width:100%;max-width:60rem;margin:0 auto;}.blog-post-header_image{width:100%!important;height:100%;object-fit:cover;object-position:center;}.category-filter-wrapper,.category-filter-list,.category-filter-item{display:contents;}

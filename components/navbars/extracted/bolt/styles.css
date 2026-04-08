@@ -1,0 +1,19 @@
+
+        .Hero.scrolling-anim--staggerTextUp {
+          .Hero__overline {
+            undefined
+          }
+
+          .Hero__headingText {
+            transition-delay: 0s
+          }
+
+          .Hero__body {
+            transition-delay: 0.3s
+          }
+
+          .Hero__ctas {
+            transition-delay: 0.6s
+          }
+        }
+      

@@ -1,0 +1,15 @@
+{
+  "slug": "semplice",
+  "url": "https://www.semplice.com/",
+  "title": "Semplice 7 — Build your portfolio with pride",
+  "heroHtmlSize": 2028,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css?family=Roboto+Mono:300"
+  ],
+  "cssLinks": [
+    "https://www.semplice.com/wp-content/themes/semplice7-child/scss/styles.min.css?ver=6.9.4",
+    "https://www.semplice.com/wp-content/themes/semplice7-child/style.css?ver=6.9.4",
+    "https://www.semplice.com/wp-content/themes/semplice7/assets/css/frontend.css?ver=6.9.4",
+    "https://fast.fonts.net/cssapi/a6e9c453-6c15-45ad-95ad-84fb659f6639.css"
+  ]
+}

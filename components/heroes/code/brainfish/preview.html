@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>brainfish - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+	*{
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+	}
+  body {
+    overscroll-behavior: none;
+  }
+  
+  .hide-scroll::-webkit-scrollbar {display: none;}
+  /* Hide scrollbar for IE, Edge and Firefox */
+     .hide-scroll { -ms-overflow-style: none;  /* IE and Edge */
+     scrollbar-width: none;  /* Firefox */
+  }
+
+  .footer_social-icon.black{color:#000000 !important;}
+  .w-richtext figure.w-richtext-figure-type-image{display:grid;}
+  .text-style-1lines {display: -webkit-box; overflow: hidden; -webkit-line-clamp: 1; -webkit-box-orient: vertical;}
+  .text-style-2lines {display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical;}
+  .text-style-3lines {display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical;}
+  .w-background-video > video{height:auto;}
+  .splide__track{padding-bottom:4px;}
+  .logo_image-block{ animation: moveSlideshow 35s linear infinite; }
+
+  @keyframes moveSlideshow {
+    100% { 
+      transform: translateX(-100%);  
+    }
+  }
+
+
+  @media screen and (max-width: 1919px) and (min-width: 1440px) {
+    .bottom_section{margin-top:-47%}
+  }
+
+  @media screen and (max-width: 1340px) and (min-width: 992px) {
+    .cta_text{padding-right:3rem;}
+  }
+
+  @media screen and (max-width: 1298px) and (min-width: 992px) {
+    .nav-menu{gap:12px}
+    .nav_link{ font-size:1rem; line-height:1.5rem; letter-spacing:-.16px; margin-left:0; margin-right:0;}
+    .nav_brand{min-width:112px; max-width:112px}
+    .nav_min-block{padding-left: 1.5rem;padding-right: 1.5rem; gap:12px} 
+    .nav_dropdown-toggle{font-size:1rem; line-height:1.5rem; letter-spacing:-.16px}
+    .button-group.nav{gap:8px}
+    .icon_medium.nav{width:20px; min-width:20px}
+    .button.is-small-nav{font-size:14px; line-height:22px; letter-spacing:-.14px; padding:.5rem .75rem;}
+    .dashed_line{display:none}
+    .question_horizontal-line{max-width:70%}
+    .question_horizontal-line.right{max-width:76%}
+    .question_block{padding-right: 1.78125rem;}
+    .number_demo-text{font-size:26px; line-height:34px}
+  }
+  @media screen and (max-width: 1210px) and (min-width: 1024px) {
+    .floating_box._1{left:4%}
+    .floating_box._4{top:10%}
+    .floating_box._2{top:0}
+    .floating_box._3{left:15%}
+    .floating_box._5{right:8%; top:21%}
+    .floating_box._6{top:32%; right:21%}
+    .floating_box._7{top:29%; left:13%}
+    .floating_box._8{top:43%;}
+    .why_heading-text.bottom{top:54%; max-width:30rem;}
+    .bottom_section{margin-top:-31%}
+  }
+  
+  @media screen and (max-width: 1256px) and (min-width: 992px) {
+  	
+    .card_bottom-block{grid-column-gap:10rem; }
+    .card_title-block.full_width{grid-column-gap:10rem}
+  }
+   @media screen and (max-width: 1128px) and (min-width: 992px) {
+  	.cta_image {bottom:-220px}
+    .hero_text-block{right:47%}
+  }
+  @media screen and (max-width: 1108px) and (min-width: 992px) {
+    .footer_top-left{max-width:54%}
+  }
+  @media screen and (max-width: 1072px) and (min-width: 992px) {
+  	.nav_brand.small{display:flex;}
+    .nav_brand.large{display:none;}
+  }
+
+  @media screen and (max-width: 1024px) and (min-width: 992px) {
+    .results_card{grid-column-gap:2rem; padding:2.5rem;}
+    .solutions_left-block{max-width:26rem}
+    .hero_block.left{align-items:center;}
+    .floating_outer-block{margin-top:4rem}
+    .floating_box._1{left:4%}
+    .floating_box._4{top:10%}
+    .floating_box._2{top:0}
+    .floating_box._3{left:15%}
+    .floating_box._5{right:8%; top:21%}
+    .floating_box._6{top:32%; right:21%}
+    .floating_box._7{top:29%; left:13%}
+    .floating_box._8{top:43%;}
+    .why_heading-text.bottom{top:54%; max-width:30rem;}
+    .bottom_section{margin-top:-31%}
+  }
+  @media screen and (max-width: 1074px) and (min-width: 992px) {
+    .hero_block{grid-column-gap:3.75rem;}
+  }
+  @media screen and (max-width: 1183px) and (min-width: 992px){.cta_text{font-size:3rem; line-height:3.5rem;}     .card_line{top:6.3rem; }
+   .footer_gradiant-dark{ background-image: url(https://cdn.prod.website-files.com/68397108d6cb6ceb1b41f856/68bab02e8e4f2fd9ece641f2_footer%20bg%201024.png);}
+ }
+	
+  @media screen and (max-width: 768px){
+    .w-background-video > video{position:static;}
+    .w-background-video{height:100%;}
+  }
+ 
+  
+
+
+	.slick-slide {
+   	display: flex !important;
+  }
+  .slider_prev-button.disabled,
+  .slider_next-button.disabled {
+     pointer-events: none;
+     cursor: default;
+   }
+   .nav_dots {
+    cursor: pointer;
+   }
+   .testimonial_nav-block {
+     padding: 0 2px;
+   }
+      
+   .slider_prev-button.disabled, .slider_next-button.disabled{
+     background-color:var(--dark-300);
+     color:var(--dark-500);
+     cursor:not-allowed;
+   }
+   
+   @media (min-width: 992px) and (max-width: 1100px) {
+  		.feature_top-block{
+      	flex-flow:column;
+      }
+      .feature-img{
+      	max-width:none;
+        order:9999;
+      }
+      .feature_knowlege-details{
+      	max-width:none;
+      }
+		}
+    
+    @media (min-width: 992px) and (max-width: 1300px) {
+      .knowledge_logo._1{
+      	left:10%;
+      }
+      .knowledge_logo._7{
+      	top:42%;
+      }
+      .knowledge_logo._4{
+      	top:6%;
+      }
+      .knowledge_logo._8{
+      	right:8%;
+      }
+		}
+    mux-player {
+    --controls: none;
+    --media-object-position: top;
+     --controls-backdrop-color: #c5f3f8;
+     background: transparent;
+    }
+
+
+.video_testimonial{
+	height:100%;
+  object-fit:cover;
+}
+
+
+.video_testimonial{
+	height:100%;
+  object-fit:cover;
+}
+
+
+.video_testimonial{
+	height:100%;
+  object-fit:cover;
+}
+
+  </style>
+  
+</head>
+<body>
+<section class="home_hero-section light_mode"><div class="padding-global"><div class="container-xsmall position_relative"><div class="max-width-810"><div class="home_hero-detail"><div class="home_detail-block hero"><div data-optibase-variant-id="variant_a" data-optibase-test-id="homepage_headline_test" class="w-layout-vflex align_center"><div class="margin-bottom margin-xsmall"><div data-w-id="32def3e3-e9ad-79c5-d12b-5ed7526cd5de" style="-webkit-transform:translate3d(0, 40px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 40px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 40px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 40px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="hero_tag"><div class="icon_tag-small"><img alt="fish" src="https://cdn.prod.website-files.com/68397108d6cb6ceb1b41f856/683d73e09368b8e0f19ee887_Name%3DFish.svg"/></div>
+</body>
+</html>

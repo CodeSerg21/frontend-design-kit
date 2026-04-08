@@ -1,0 +1,15 @@
+{
+  "slug": "trucknroll",
+  "category": "heroes",
+  "url": "https://trucknroll.com/",
+  "title": "Entertainment logistics - Truck'N Roll",
+  "type": "centered",
+  "style": "light",
+  "features": [
+    "parallax",
+    "cta-button"
+  ],
+  "htmlSize": 4434,
+  "codeSize": 3241,
+  "generatedAt": "2026-04-05T16:55:37.139Z"
+}

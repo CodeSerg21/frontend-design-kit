@@ -1,0 +1,64 @@
+
+                                    .pulse-line-0 {
+                                        stroke-dasharray: 10 5;
+                                        animation: pulse-flow-0 3s linear infinite;
+                                    }
+                                    
+                                    @keyframes pulse-flow-0 {
+                                        0% {
+                                            stroke-dashoffset: -30;
+                                        }
+                                        100% {
+                                            stroke-dashoffset: 0;
+                                        }
+                                    }
+                                
+
+                                    .pulse-line-1 {
+                                        stroke-dasharray: 10 5;
+                                        animation: pulse-flow-1 2.5s linear infinite;
+                                    }
+                                    
+                                    @keyframes pulse-flow-1 {
+                                        0% {
+                                            stroke-dashoffset: 0;
+                                        }
+                                        100% {
+                                            stroke-dashoffset: -30;
+                                        }
+                                    }
+                                
+
+
+
+
+
+                                    .pulse-line-6 {
+                                        stroke-dasharray: 10 5;
+                                        animation: pulse-flow-6 3s linear infinite;
+                                    }
+                                    
+                                    @keyframes pulse-flow-6 {
+                                        0% {
+                                            stroke-dashoffset: -30;
+                                        }
+                                        100% {
+                                            stroke-dashoffset: 0;
+                                        }
+                                    }
+                                
+
+                                    .pulse-line-7 {
+                                        stroke-dasharray: 10 5;
+                                        animation: pulse-flow-7 3s linear infinite;
+                                    }
+                                    
+                                    @keyframes pulse-flow-7 {
+                                        0% {
+                                            stroke-dashoffset: 0;
+                                        }
+                                        100% {
+                                            stroke-dashoffset: -30;
+                                        }
+                                    }
+                                

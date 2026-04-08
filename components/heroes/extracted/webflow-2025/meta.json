@@ -1,0 +1,11 @@
+{
+  "slug": "webflow-2025",
+  "url": "https://webflow.com/",
+  "title": "Webflow: Create a custom website | Visual website builder",
+  "heroHtmlSize": 797,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/gh/webflow/brand_studio@65ba06b/marketo/wow-marketo-forms.min.css"
+  ]
+}

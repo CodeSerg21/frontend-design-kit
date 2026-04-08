@@ -1,0 +1,14 @@
+{
+  "slug": "modeinspect",
+  "url": "https://modeinspect.com/",
+  "title": "Modeinspect — Design in code",
+  "description": "Modeinspect streamlines product design, QA and prototyping for design teams. Purpose-built for modern product design.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/68d6c31346060525.css"
+  ],
+  "navbarHtmlSize": 3342
+}

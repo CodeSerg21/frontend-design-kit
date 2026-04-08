@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>arrows - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+  * {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-feature-settings: "kern", "liga", "ss01" !important;
+  }
+  
+  p {
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+  }
+  
+  .block-quote-body {
+    quotes: "“" "”" "‘" "’";
+  }
+  
+  .block-quote-body::before {
+    content: open-quote;
+  }
+  
+  .block-quote-body::after {
+    content: close-quote;
+  }
+  
+  .bg-yellow .hs-button {
+    color: #fff;
+    background-color: #1b1f22;
+  }
+
+  #hs-banner-parent #hs-eu-cookie-confirmation {
+    max-width: fit-content !important;
+    max-height: fit-content !important;
+  } 
+  
+
+  div#hs-eu-cookie-confirmation.hs-cookie-notification-position-bottom {
+    color: #000;
+    max-width: 640px;
+    width: 100%;
+    left: auto;
+    right: 20px !important;
+    transform: revert !important;
+    overflow: hidden;
+    border: 1px solid #000;
+    border-bottom: 1px solid #000 !important;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  }
+  
+  div#hs-eu-cookie-confirmation div#hs-eu-cookie-confirmation-inner p,
+  div#hs-eu-cookie-confirmation div#hs-eu-cookie-confirmation-inner div,
+  div#hs-eu-cookie-confirmation div#hs-eu-cookie-confirmation-inner p#hs-eu-cookie-disclaimer,
+  div#hs-eu-cookie-confirmation div#hs-eu-cookie-confirmation-inner div#hs-eu-policy-wording {
+    margin-right: 0 !important; 
+    color: #000 !important;
+  }
+
+  @media (max-width: 640px) {
+    div#hs-eu-cookie-confirmation.hs-cookie-notification-position-bottom,
+	#hs-banner-parent #hs-eu-cookie-confirmation {
+      width: 100% !important;
+      max-width: unset !important;
+      left: 0 !important;
+      margin: 0 !important;
+      bottom: 0 !important;
+      border-radius: 0 !important;
+      border-left: 0;
+      border-bottom: 0;
+    }
+  }
+
+  .banner---container {
+    pointer-events: none;
+    position: relative;
+  }
+    
+  .banner---content {
+    pointer-events: auto;
+  }  
+  
+  
+  .hbspt-form,
+  .hubspot-form-hero,
+  .hubspot-form-footer {
+    margin-left: 0;
+    margin-right: 0;
+    color: #1b1f22;
+  }
+  
+  .bg-black .hbspt-form,
+  .bg-black .hubspot-form-hero,
+  .bg-black .hubspot-form-footer {
+    color: #fff;
+  }
+    
+  .hs-form-private {
+    max-width: 100%;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .hs-full-width .hs-form-private {
+   	width: 100%; 
+  }
+    
+  .hs-input {
+    color: #171A1C;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 56px;
+    border: 2px solid #171A1C;
+    border-radius: 8px;
+    font-size: 20px;
+    line-height: 26px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  
+  textarea.hs-input {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    min-height: 96px;
+  }
+    
+  .hs-button {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    justify-content: center;
+    font-family: GT-Flexa;
+    width: 100%;
+    height: 56px;
+    color: #171A1C;
+    background: #FFC30F;
+    border: none;
+    border-radius: 56px;
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: bold;
+    padding-left: 24px;
+    padding-right: 24px;
+    white-space: nowrap !important;
+  }
+
+  section.bg-yellow .hs-button {
+    color: #FFFFFF;
+    background-color: #171A1C;
+  }
+
+  .hs-button:hover {
+    cursor: pointer;
+    opacity: 75%;
+  }
+
+  .hs-label {
+    display: none;
+  }
+  
+  .show-form-labels label {
+    display: block;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  input[type=checkbox],
+  input[type=radio] {
+	display: inline-block;
+    height: auto;
+    width: auto;
+  }
+
+  .hs-form .inputs-list {
+    list-style: none;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 500;
+    padding-left: 0;
+    margin-bottom: 0;
+  }
+
+  .hs-form .inputs-list label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    margin-bottom: 2px;
+  }
+
+  .hs-form .inputs-list label:hover {
+    opacity: .85;
+  }
+
+  .hs-form-booleancheckbox-display .hs-input {
+    width: 16px;
+	height: 16px;
+  }
+    
+  .hs-error-msgs {
+    color: #FD6049;
+    font-size: 14px;
+    line-height: 1.1rem;
+  }
+    
+  .hs_error_rollup {
+    display: none;
+  }
+
+    
+  @media only screen and (max-width: 767px) {
+    .hbspt-form,
+    .hubspot-form-hero,
+    .hubspot-form-footer,
+    .hs-form-private {
+      max-width: 100%;
+      width: 100%;
+    }
+
+    .hs-input {
+      height: 40px;
+      border-radius: 8px;
+      font-size: 16px;
+      line-height: 24px;
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+    
+    .hs-button {
+      height: 40px;
+      font-size: 16px;
+      line-height: 24px;
+      padding-left: 16px;
+      padding-right: 16px;
+    }  
+  }
+  
+
+
+  /* Force HubSpot cookie banner to be visible and on top if it exists */
+  #hs-banner-parent,
+  #hs-eu-cookie-confirmation.hs-cookie-notification-position-bottom {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 999999 !important;
+  }
+
+
+	@media (max-width: 1024px){
+  		.swiper-pagination-bullets{
+          display: flex;
+          gap: 8px;
+          margin-top: 32px;
+      }
+      .swiper-pagination-bullet{
+          width: 18px;
+          height: 10px;
+          background-color: #CEE8FE;
+          display: block;
+          border-radius: 30px;
+      }
+      .cta_slider-section .swiper-pagination-bullet{
+      		background-color: #3B3B3B;
+      }
+      .swiper-pagination-bullet.swiper-pagination-bullet-active{
+          background-color: #0A8AFA;
+          width: 40px;
+      }
+      .cta_slider-section .swiper-pagination-bullet.swiper-pagination-bullet-active{
+      		background-color: #fff;
+      }
+  }
+  .cta_slide-3, .margin-right-0{
+      margin-right: 0 !important;
+  }
+  .tablink_swiper-wrap .swiper-slide.swiper-slide-thumb-active{
+  	border-color: var(--_color-theme---transparent);
+    background-color: var(--_color-theme---white);
+    color: var(--_color-theme---black-2);
+    box-shadow: 0 2px 2px #0000000a, 2px 2px 8px 2px #00000005;
+    border-radius: .75rem;
+  }
+  .btn_prev.swiper-button-disabled, .btn_next.swiper-button-disabled{
+  		opacity: 50%;
+  }
+
+
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Set color style to inherit */
+.inherit-color * {
+    color: inherit;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+
+wistia-player[media-id='m3r32nlnjx']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/m3r32nlnjx/swatch'); display: block; filter: blur(5px); padding-top:50.0%; }
+wistia-player[media-id='eu1wbharhn']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/eu1wbharhn/swatch'); display: block; filter: blur(5px); padding-top:67.71%; }
+wistia-player[media-id='0fv9xdfocy']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/0fv9xdfocy/swatch'); display: block; filter: blur(5px); padding-top:67.71%; }
+wistia-player[media-id='zchq6n9uuq']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/zchq6n9uuq/swatch'); display: block; filter: blur(5px); padding-top:67.71%; }
+wistia-player[media-id='s018xgvyjb']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/s018xgvyjb/swatch'); display: block; filter: blur(5px); padding-top:67.71%; }
+
+  @media (max-width: 1024px){
+    .swiper-pagination-bullets{
+      display: flex;
+      gap: 8px;
+      margin-top: 32px;
+    }
+    .swiper-pagination-bullet{
+      width: 18px;
+      height: 10px;
+      background-color: #CEE8FE;
+      display: block;
+      border-radius: 30px;
+    }
+    .cta_slider-section .swiper-pagination-bullet{
+      background-color: #3B3B3B;
+    }
+    .swiper-pagination-bullet.swiper-pagination-bullet-active{
+      background-color: #0A8AFA;
+      width: 40px;
+    }
+    .cta_slider-section .swiper-pagination-bullet.swiper-pagination-bullet-active{
+      background-color: #fff;
+    }
+  }
+
+  .cta_slide-3, .margin-right-0{
+    margin-right: 0 !important;
+  }
+
+  .tablink_swiper-wrap .swiper-slide.swiper-slide-thumb-active{
+    border-color: var(--_color-theme---transparent);
+    background-color: var(--_color-theme---white);
+    color: var(--_color-theme---black-2);
+    box-shadow: 0 2px 2px #0000000a, 2px 2px 8px 2px #00000005;
+    border-radius: .75rem;
+  }
+
+  .btn_prev.swiper-button-disabled, .btn_next.swiper-button-disabled{
+    opacity: 50%;
+  }
+
+
+.hubspot-form-footer form{
+		gap: 12px;
+}
+input::placeholder{
+		color: #fff;
+}
+.hs-input:focus{
+		outline: none;
+}
+.hs-input{
+		background-color: #ffffff1a;
+    border-radius: 12px;
+    height: 52px;
+    padding: 14px 20px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    font-family: Geist, Arial, sans-serif;
+}
+.hs-button{
+		background-color: transparent;
+    font-size: 16px;
+    font-family: Geist, Arial, sans-serif;
+    padding-right: 66px;
+    height: 52px;
+}
+.hs-submit{
+		background-color: #fff;
+    border-radius: 12px;
+    height: 52px;
+}
+.actions{
+		position: relative;
+    height: 52px;
+    border-radius: 12px;
+    transition: .3s all;
+}
+.actions:hover{
+		background-color: #f2f2f2;
+}
+.hs-button:hover{
+		color: #0A0A0A;
+    opacity: 100%;
+}
+.actions::after{
+		position: absolute;
+    content: ' ';
+		width: 1px;
+    opacity: 12%;
+    height: 24px;
+    left: 74%;
+    top: 50%;
+    transform: translateY(-50%);
+   	background-color: #0A0A0A;
+}
+.actions::before{
+		position: absolute;
+    content: ' ';
+    background-image: url(https://cdn.prod.website-files.com/62e7d50cfda79e31a2286a75/68d3205ba526337b4cf81673_ArrowDownRight.svg);
+    background-repeat: no-repeat;
+    width: 20px;
+    height: 20px;
+    background-size: 100%;
+    right: 18%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+@media(max-width: 992px){
+		.actions::before, .actions::after{
+    		display: none;
+    }
+    .hs-button{
+    		padding-right: 24px;
+    }
+}
+
+
+#bb-white-button {
+  position: relative;
+  overflow: hidden;
+}
+
+#bb-white-button::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 150%;
+    height: 0;
+    background-color: #0a8afa;
+    border-radius: 50%;
+    transform: translate(-50%, 50%);
+    transition: height 0.3s ease-out;
+}
+
+#bb-white-button:hover::before {
+  height: 300%;
+}
+
+#bb-white-button:hover {
+  color: #fff; /* Text turns black */
+  border-color: #0a8afa;
+}
+
+#bb-white-button-divider {
+  background-color: rgba(0, 0, 0, 0.5); /* black divider initially */
+  transition: background-color 0.3s ease;
+  }
+  
+#bb-white-button:hover #bb-white-button-divider {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+  </style>
+  
+</head>
+<body>
+<header class="section_home-hero"><div class="padding-global"><div data-wf--spacer-vertical--spacer-type="spacer-180" class="spacer-16 w-variant-468eb33f-5379-b2e1-7938-1d4338293d62 hide-monile-portrait"></div><div class="container-1200"><div class="home-hero_component"><div class="home-hero_header-wrap"><h1 data-w-id="fedb32e3-d41f-3fa9-15e0-c08c36e3a7ca" class="home-hero-heading-64"><div class="home-hero-heading">Push deals forward with a</div><div style="color:rgb(10,138,250)" class="text-hu">personalized page</div><div class="home-hero-heading">for</div><div class="home-hero-img-coll-wrap"><div class="home-hero-img-coll-list is-hero-image-wrapper"><div class="home-hero-img-coll-item is-hero-image-1"><img src="https://cdn.prod.website-files.com/62e7d50cfda79e31a2286a75/68f90f8b4179caa672c16552_blue.png" loading="lazy" alt="" class="home-hero-img-80"/></div><div style="-webkit-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="home-hero-img-coll-item is-hero-image-2"><img src="https://cdn.prod.website-files.com/62e7d50cfda79e31a2286a75/68f90fc45f86023134a6d78a_red.png" loading="lazy" alt="" class="home-hero-img-80"/></div><div style="opacity:0;-webkit-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="home-hero-img-coll-item is-hero-image-3"><img src="https://cdn.prod.website-files.com/62e7d50cfda79e31a2286a75/68f90f8bb0594a0ea54ada69_yellow.png" loading="lazy" alt="" class="home-hero-img-80"/></div></div></div><div class="home-hero-heading">every prospect.</div></h1><div data-wf--spacer-vertical--spacer-type="spacer-24" class="spacer-16 w-variant-fd144554-a7ea-eea9-4e12-b4edfe5d6756"></div><div class="home-hero-text-wrap"><p class="text-size-20">One link with everything your buyer needs to say yes. Created in one click.</p></div><div data-wf--spacer-vertical--spacer-type="spacer-40" class="spacer-16 w-variant-c859d417-fba5-cf40-8515-b44ced657384"></div><div class="button-group flex-gap-24"><a id="bb-button" data-wf--button-solid-black-w-icon--button-type="button-w-icon" href="/schedule-a-demo" class="bb-button is-icon w-inline-block"><div class="bb-button-text">Schedule a demo</div><div id="bb-button-divider" class="bb-button-divider opacity-40"></div><div class="icon-1x1-20 w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 20 20" fill="none">
+<g clip-path="url(#clip0_1607_1473)">
+<path d="M4.29285 15.707C4.68337 16.0976 5.31638 16.0976 5.70691 15.707L13.9999 7.41406V13.125C13.9999 13.6773 14.4476 14.125 14.9999 14.125C15.5521 14.125 15.9999 13.6773 15.9999 13.125V5C15.9999 4.91701 15.9877 4.83687 15.9686 4.75977C15.9644 4.74283 15.961 4.72572 15.9559 4.70898C15.9521 4.69643 15.9475 4.68421 15.9432 4.67188C15.9159 4.59316 15.8785 4.51752 15.8309 4.44629C15.7576 4.33643 15.6634 4.24229 15.5536 4.16895C15.5075 4.13818 15.4595 4.11214 15.41 4.08984C15.4015 4.08601 15.3933 4.08173 15.3846 4.07812C15.3659 4.07032 15.3471 4.06326 15.328 4.05664C15.3157 4.05235 15.3034 4.04776 15.2909 4.04395C15.2742 4.03886 15.257 4.03543 15.2401 4.03125C15.2245 4.02739 15.2091 4.02265 15.1932 4.01953C15.1861 4.01814 15.1789 4.01784 15.1718 4.0166C15.1488 4.01261 15.1259 4.00727 15.1024 4.00488L14.9999 4H6.87488C6.32262 4 5.87492 4.44775 5.87488 5C5.87488 5.55229 6.32259 6 6.87488 6H12.5858L4.29285 14.293C3.90232 14.6835 3.90232 15.3165 4.29285 15.707Z" fill="currentColor"/>
+</g>
+<defs>
+<clipPath id="clip0_1607_1473">
+<rect width="20" height="20" fill="currentColor" transform="matrix(1 0 0 -1 0 20)"/>
+</clipPath>
+</defs>
+</svg></div></a></div></div><div data-wf--spacer-vertical--spacer-type="spacer-80" class="spacer-16 w-variant-58c5ae07-8342-22ed-b33f-177afbf7c47e hide-mobile-portrait"></div><div class="home-hero_img-wrap"><div class="home-hero_lottie w-embed w-script"><script src="https://fast.wistia.com/player.js" async></script><script src="https://fast.wistia.com/embed/m3r32nlnjx.js" async type="module"></script><style>wistia-player[media-id='m3r32nlnjx']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/m3r32nlnjx/swatch'); display: block; filter: blur(5px); padding-top:50.0%; }</style> <wistia-player media-id="m3r32nlnjx" aspect="2.0"></wistia-player></div></div></div></div><div data-wf--spacer-vertical--spacer-type="spacer-140" class="spacer-16 w-variant-b5a2f574-7c21-3216-46f0-680011ebcaa5"></div></div></header>
+</body>
+</html>

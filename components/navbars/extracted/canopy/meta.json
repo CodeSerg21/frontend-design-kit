@@ -1,0 +1,14 @@
+{
+  "slug": "canopy",
+  "url": "https://www.canopyservicing.com/",
+  "title": "Canopy | The leading loan management system",
+  "description": "Built for B2B lending pograms, Canopy provides everything you need for better loan management and servicing, with the ability to operate and scale multiple products via a single platform. Canopy also offers the most flexible API platform for loan management and servicing.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/af794c0cd4ec9112.css"
+  ],
+  "navbarHtmlSize": 1493
+}

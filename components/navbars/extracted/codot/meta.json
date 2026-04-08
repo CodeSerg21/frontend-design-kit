@@ -1,0 +1,30 @@
+{
+  "slug": "codot",
+  "url": "https://codot.framer.website/",
+  "title": "Codot - Digital Agency Website Template",
+  "description": "Codot is a sleek Framer digital agency website template designed for creative studios, marketing agencies and digital portfolios. With a stylish, high-contrast design and a structured layout, it ensures a smooth user experience.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-30dbe9c7-f1e7-47d7-9aac-70c3af8a206f:#111112",
+    "--token-58a23625-55d2-4904-acdb-02f3590160cb:#fff",
+    "--token-ed6e7a19-8a74-4288-a537-c42503692b67:#7d8183",
+    "--token-23f80237-5172-415f-88cf-9634ef8638f3:#b2b2b2",
+    "--token-6d03136b-5b62-4b5b-8c7b-7c6357b630ea:#e2e2e2",
+    "--token-8aa1baf2-f115-47a3-a332-ab3dbd2a897e:#f8f8f8",
+    "--token-3bd49938-50c7-4e0c-b3af-95b729ea6f6c:#fff0",
+    "--token-db4a0309-4ad0-467a-a225-31382abc5fdb:#f8f8f81a",
+    "--token-8d4b0280-5a1a-4ad8-a93e-8f3df3ba0d60:#fff3",
+    "--token-d3cdfdcc-2850-44fc-813d-1d5825fd66a9:#e7e7e733",
+    "--token-7b1de17d-b240-45ff-bf77-808b8ce15ff6:#7189ff",
+    "--token-b9259e50-f9e3-4c7f-bbab-f16dad47e368:#e7e7e7",
+    "--token-b569994e-5766-465f-b3d0-97581cb84e5a:#11111203",
+    "--token-2d17413d-337f-47fd-829f-f3e638bcbfcc:#1111124d",
+    "--border-color:#ffffff12",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 16768
+}

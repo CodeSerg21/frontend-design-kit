@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>no-code-supply-co - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+ 
+    body {
+    	-webkit-font-smoothing: antialiased;
+    	-moz-font-smoothing: antialiased;
+    	-o-font-smoothing: antialiased;
+    }
+  
+  /*Text Selection Color*/
+    ::selection {
+     	background: #d14424;
+      	color: #eeebdd;
+    }
+    ::-moz-selection {
+     	background: #d14424;
+      	color: #eeebdd;
+    }
+  
+  	/*Reset apple form styles*/
+    input, textarea, select { 
+       	-webkit-appearance: none; 
+       	-moz-appearance: none; 
+       	appearance: none; 
+        border-radius: 0; 
+				background-image: none; 
+    }
+    
+    /* Set search block to 0 opacity by default */
+    .search_form-block {
+    	opacity: 0;
+    }
+    
+    /* Alter jetboost hidden state to fully remove */
+    .jetboost-hidden {
+      display: none;
+    }
+
+
+/* Style underline text of all links */
+a {
+  text-decoration-thickness: 0.05em;
+  text-underline-offset: 0.2em;
+  color: inherit;
+}
+
+/* Remove top margin on rich text first child */
+.w-richtext > :first-child {
+  margin-top: 0;
+}
+/* Remove bottom margin of rich text last child */
+.w-richtext > :last-child,
+.w-richtext ol li:last-child,
+.w-richtext ul li:last-child {
+  margin-bottom: 0;
+}
+
+/* Grid > Mosaic */
+@media only screen and (min-width: 992px) {
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 2),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 4),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 8),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 12),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 20) {
+    grid-column: span 2 / auto;
+    grid-row: span 2 / auto;
+  }
+}
+@media only screen and (min-width: 1440px) {
+  .post-grid.cc-mosaic {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 2),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 4),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 8),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 12),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 18) {
+    grid-column: span 2 / auto;
+    grid-row: span 2 / auto;
+  }
+  .post-grid.cc-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/* Grid > List */
+.post-grid.cc-list .card {
+  padding-left: 112px;
+  flex-direction: row;
+}
+.post-grid.cc-list .card-header {
+  position: static;
+  width: auto;
+  padding-top: 0%;
+  order: 1;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+.post-grid.cc-list .card-body {
+  min-height: 90px;
+  justify-content: center;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+}
+.post-grid.cc-list .card-header_preview {
+  left: 0%;
+  top: 0%;
+  right: auto;
+  bottom: 0%;
+  width: 120px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.post-grid.cc-list .card-header_actions {
+  position: relative;
+  height: 100%;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.post-grid.cc-list .card-header_video-btn {
+  width: 24px;
+  height: 24px;
+  padding-top: 0px;
+  padding-right: 5px;
+  padding-left: 8px;
+}
+
+.post-grid.cc-list .card-header_tags {
+  display: none;
+}
+@media only screen and (max-width: 479px) {
+  .post-grid.cc-list .card {
+    padding-left: 0px;
+  }
+  .post-grid.cc-list .card-body {
+    min-height: auto;
+  }
+  .post-grid.cc-list .card-header_preview {
+    display: none;
+  }
+}
+
+/* Card details truncate */
+.card-details.cc-related {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+/* Card hover alterations */
+.card.cc-item:hover .card-header {
+  border-color: var(--dark-gray);
+}
+.card.cc-item:hover .tag:not(.cc-orange),
+.search_wrapper:hover .tag {
+  background-color: var(--dark-gray);
+}
+.card.cc-item:hover .tag:not(.cc-orange),
+.search_wrapper:hover .tag {
+  background-color: var(--dark-gray);
+}
+
+/* Remove card hover styles for coming soon link type */
+.card.cc-item[link-type="Coming Soon"] {
+	background-color: var(--dark-gray);
+  border-color: var(--mid-gray);
+}
+.card.cc-item[link-type="Coming Soon"]:hover .card-header {
+  border-color: var(--mid-gray);
+}
+.card.cc-item[link-type="Coming Soon"]:hover .tag:not(.cc-orange) {
+  background-color: var(--mid-gray);
+}
+
+/* Toggle show of search tags */
+.search_form:focus-within .search_filter-wrapper,
+.search_form:hover .search_filter-wrapper {
+  max-height: 1000px;
+  opacity: 1;
+}
+
+/* Hide the first selected tag that gets cloned */
+.search_tag-wrapper .tag:first-child {
+  display: none;
+}
+
+/* Group dropdown > radio text */
+.search_dropdown-radio-text {
+  pointer-events: none;
+}
+
+/* Group dropdown > rotate arrow */
+.search_dropdown-btn.w--open .search_dropdown-icon {
+  transform: rotate(0deg);
+}
+
+/* Search alter color on hover/focus */
+.search_input:hover + .search_tag-wrapper .search_input-reset,
+.search_input:focus + .search_tag-wrapper .search_input-reset,
+.search_input:hover + .search_tag-wrapper .search_dropdown-btn,
+.search_input:focus + .search_tag-wrapper .search_dropdown-btn,
+.search_input:hover + .search_tag-wrapper .search_dropdown-list,
+.search_input:focus + .search_tag-wrapper .search_dropdown-list {
+  background-color: #eeebdd;
+}
+
+/* Show titles and adjust tag margin when filters are expanded */
+.search_filter-tags-flex.cc-show-all .eyebrow.cc-search-filter-title {
+  display: block;
+}
+.search_filter-tags-flex.cc-show-all .tag.cc-filter {
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+
+/* Remove scrollbars on filter tag wrappers */
+.search_filter-tags-flex::-webkit-scrollbar {
+  display: none;
+}
+.search_tag-overflow::-webkit-scrollbar {
+  display: none;
+}
+
+/* Made With Tag */
+.made-tag:hover .made-tag_logo {
+  margin-right: -2px;
+}
+.made-tag:hover .made-tag_logo-wrapper {
+  padding-right: 2px;
+}
+
+
+
+/* Style underline text of all links */
+a {
+  text-decoration-thickness: 0.05em;
+  text-underline-offset: 0.2em;
+  color: inherit;
+}
+
+/* Remove top margin on rich text first child */
+.w-richtext > :first-child {
+  margin-top: 0;
+}
+/* Remove bottom margin of rich text last child */
+.w-richtext > :last-child,
+.w-richtext ol li:last-child,
+.w-richtext ul li:last-child {
+  margin-bottom: 0;
+}
+
+/* Grid > Mosaic */
+@media only screen and (min-width: 992px) {
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 2),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 4),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 8),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 12),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 20) {
+    grid-column: span 2 / auto;
+    grid-row: span 2 / auto;
+  }
+}
+@media only screen and (min-width: 1440px) {
+  .post-grid.cc-mosaic {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 2),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 4),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 8),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 12),
+  .post-grid.cc-mosaic .post-grid_item:nth-child(26n + 18) {
+    grid-column: span 2 / auto;
+    grid-row: span 2 / auto;
+  }
+  .post-grid.cc-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/* Grid > List */
+.post-grid.cc-list .card {
+  padding-left: 112px;
+  flex-direction: row;
+}
+.post-grid.cc-list .card-header {
+  position: static;
+  width: auto;
+  padding-top: 0%;
+  order: 1;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+.post-grid.cc-list .card-body {
+  min-height: 90px;
+  justify-content: center;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+}
+.post-grid.cc-list .card-header_preview {
+  left: 0%;
+  top: 0%;
+  right: auto;
+  bottom: 0%;
+  width: 120px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.post-grid.cc-list .card-header_actions {
+  position: relative;
+  height: 100%;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.post-grid.cc-list .card-header_video-btn {
+  width: 24px;
+  height: 24px;
+  padding-top: 0px;
+  padding-right: 5px;
+  padding-left: 8px;
+}
+
+.post-grid.cc-list .card-header_tags {
+  display: none;
+}
+@media only screen and (max-width: 479px) {
+  .post-grid.cc-list .card {
+    padding-left: 0px;
+  }
+  .post-grid.cc-list .card-body {
+    min-height: auto;
+  }
+  .post-grid.cc-list .card-header_preview {
+    display: none;
+  }
+}
+
+/* Card details truncate */
+.card-details.cc-related {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+/* Card hover alterations */
+.card.cc-item:hover .card-header {
+  border-color: var(--dark-gray);
+}
+.card.cc-item:hover .tag:not(.cc-orange),
+.search_wrapper:hover .tag {
+  background-color: var(--dark-gray);
+}
+.card.cc-item:hover .tag:not(.cc-orange),
+.search_wrapper:hover .tag {
+  background-color: var(--dark-gray);
+}
+
+/* Remove card hover styles for coming soon link type */
+.card.cc-item[link-type="Coming Soon"] {
+	background-color: var(--dark-gray);
+  border-color: var(--mid-gray);
+}
+.card.cc-item[link-type="Coming Soon"]:hover .card-header {
+  border-color: var(--mid-gray);
+}
+.card.cc-item[link-type="Coming Soon"]:hover .tag:not(.cc-orange) {
+  background-color: var(--mid-gray);
+}
+
+/* Toggle show of search tags */
+.search_form:focus-within .search_filter-wrapper,
+.search_form:hover .search_filter-wrapper {
+  max-height: 1000px;
+  opacity: 1;
+}
+
+/* Hide the first selected tag that gets cloned */
+.search_tag-wrapper .tag:first-child {
+  display: none;
+}
+
+/* Group dropdown > radio text */
+.search_dropdown-radio-text {
+  pointer-events: none;
+}
+
+/* Group dropdown > rotate arrow */
+.search_dropdown-btn.w--open .search_dropdown-icon {
+  transform: rotate(0deg);
+}
+
+/* Search alter color on hover/focus */
+.search_input:hover + .search_tag-wrapper .search_input-reset,
+.search_input:focus + .search_tag-wrapper .search_input-reset,
+.search_input:hover + .search_tag-wrapper .search_dropdown-btn,
+.search_input:focus + .search_tag-wrapper .search_dropdown-btn,
+.search_input:hover + .search_tag-wrapper .search_dropdown-list,
+.search_input:focus + .search_tag-wrapper .search_dropdown-list {
+  background-color: #eeebdd;
+}
+
+/* Show titles and adjust tag margin when filters are expanded */
+.search_filter-tags-flex.cc-show-all .eyebrow.cc-search-filter-title {
+  display: block;
+}
+.search_filter-tags-flex.cc-show-all .tag.cc-filter {
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+
+/* Remove scrollbars on filter tag wrappers */
+.search_filter-tags-flex::-webkit-scrollbar {
+  display: none;
+}
+.search_tag-overflow::-webkit-scrollbar {
+  display: none;
+}
+
+/* Made With Tag */
+.made-tag:hover .made-tag_logo {
+  margin-right: -2px;
+}
+.made-tag:hover .made-tag_logo-wrapper {
+  padding-right: 2px;
+}
+
+
+  </style>
+  
+</head>
+<body>
+<div class="home-hero-content"><div class="h2 text-primary mb-0">No-Code Supply Co.</div>
+</body>
+</html>

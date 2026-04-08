@@ -1,0 +1,30 @@
+{
+  "slug": "ankar-ai",
+  "url": "https://ankar.ai/",
+  "title": "Ankar AI",
+  "description": "Your AI Operating System for Patents",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-9c5d5a32-0407-4583-bb2d-d057d58a7d14:#fff",
+    "--token-fb5d40fe-d532-431e-ae5f-e9ffe5d99e18:#171717",
+    "--token-f73f15b8-a143-402b-92d4-4374f09b5d29:#f8f8f8",
+    "--token-ede7529e-df70-4c9c-9617-5693252e53e8:#e6e6e6",
+    "--token-a9553bff-26c4-4746-95d2-58f68a3f49f5:#ff7e2e",
+    "--token-9d871774-c630-462e-af32-cc8f7cfba6a6:#ff2600",
+    "--framer-text-color:#666",
+    "--framer-text-color:#000",
+    "--framer-text-color:#171717bf",
+    "--border-color:#ffffff0d",
+    "--framer-link-text-color:#09f",
+    "--21h8s6:#000",
+    "--framer-text-color:#979797",
+    "--framer-link-hover-text-color:#171717bf",
+    "--framer-blockquote-text-color:#999",
+    "--framer-code-text-color:#333",
+    "--framer-link-hover-text-color:#e6e6e6b3"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9021
+}

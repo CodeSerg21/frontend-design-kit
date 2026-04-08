@@ -1,0 +1,53 @@
+
+                @keyframes slide {
+                    from {
+                        transform: translateX(0);
+                    }
+                    to {
+                        transform: translateX(-100%);
+                    }
+                }
+
+                @media (max-width: 768px) {
+                    .logo-slide {
+                        animation: 48s slide infinite linear;
+                    }
+                }
+
+                @media (min-width: 769px) {
+                    .logo-slide {
+                        animation: 90s slide infinite linear;
+                    }
+                }
+
+                /* Only pause animation on hover for non-touch devices */
+                @media (hover: hover) and (pointer: fine) {
+                    .logo-slide-wrapper:hover .logo-slide {
+                        animation-play-state: paused;
+                    }
+                }
+            
+
+                        @keyframes arrowAnimation {
+                            0% {
+                                transform: translateX(0);
+                                opacity: 1;
+                            }
+                            33% {
+                                transform: translateX(100%);
+                                opacity: 0;
+                            }
+                            66% {
+                                transform: translateX(-100%);
+                                opacity: 0;
+                            }
+                            100% {
+                                transform: translateX(0);
+                                opacity: 1;
+                            }
+                        }
+
+                        #bottom-cta-text:hover .svg-arrow {
+                            animation: arrowAnimation 250ms;
+                        }
+                    

@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>clay - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    html.w-mod-js:not(.w-mod-ix3) :is([data-hero-pillar], [data-hero-container], [data-hero-header], [hero-content], [data-scroll-text], [data-section-pillar], [data-user-card]) {visibility: hidden !important;}
+.anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+
+
+  ::-moz-selection {
+    background-color: #1D2026;
+    color: #fff;
+  }
+  ::selection {
+    background-color: #1D2026;
+    color: #fff;
+
+  }
+
+  /* For A/B testing */
+
+  [variant="B"] {
+    display: none !important;
+  }
+
+
+
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+    box-sizing: border-box;
+  }
+
+  body:has(.w-nav-button.w--open) {
+    overflow: hidden;
+    max-height: 100dvh;
+  }
+
+  /* Add text decoration for links without a class */ 
+  a:not([class]) {
+    text-decoration: underline;
+  }
+
+  /* Apply to all text globally */
+  body {
+    font-feature-settings: 
+      'ss03' 1,  /* y */
+      'ss10' 1,  /* question mark */
+      'ss11' 1,  /* t */
+      'ss12' 1;  /* dollar */
+  }
+
+  /* Single-story 'a' only for headers */
+  h1, h2, h3, h4, h5, h6, .h0, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-feature-settings: 
+      'ss01' 1,  /* a */
+      'ss03' 1,  /* y */
+      'ss10' 1,  /* question mark */
+      'ss11' 1,  /* t */
+      'ss12' 1;  /* dollar */
+  }
+
+  /* Button default hover animation */ 
+  .btn:has(.btn_icon-track):hover .btn-icon, .press-item:hover .btn-icon {
+    transform: translateY(0%);
+  }
+
+  /* Button up-down hover */ 
+  .btn[animation-style='up-down']:has(.btn_icon-track) .btn-icon {
+    transform: translateY(-100%);
+  }
+
+  .btn[animation-style='up-down']:has(.btn_icon-track):hover .btn-icon {
+    transform: translateY(0%);
+  }
+
+
+  /* Footer modes */
+  footer[data-mode="light"] {
+    background-color: var(--color--white) !important;
+    color: var(--color--black) !important;
+  }
+
+  /* Snippet gets rid of top margin on first element in any rich text*/
+  .w-richtext>:first-child {
+    margin-top: 0;
+  }
+
+  /* Snippet gets rid of bottom margin on last element in any rich text*/
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0;
+  }
+
+  /*Reset selects, buttons, and links styles*/
+  .w-input, .w-select, a {
+    color: inherit;
+  }
+
+  /*Apply "..." after 4 lines of text */
+  .text-style-4lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+  }
+
+  /*Apply "..." after 3 lines of text */
+  .text-style-3lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  /*Apply "..." after 2 lines of text */
+  .text-style-2lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  /*Apply "..." after 2 lines of text */
+  .text-style-1lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+  }
+
+
+  .skeleton-box , .skeleton-video-wrapper {
+    background: linear-gradient(
+      120deg,
+      #e5e5e5 30%,
+      #f2f2f2 38%,
+      #f2f2f2 40%,
+      #e5e5e5 48%
+
+    );
+    background-size: 200% 100%;
+    background-position: 100% 0;
+    animation: load 2s infinite;
+  }
+
+  @keyframes load {
+    100% {
+      background-position:-100% 0;
+    }
+  }
+
+  .blog-rich-text h2 {
+    margin-bottom: 0rem;
+    font-size: 1.75rem;
+  }
+
+  .changelog-rich-text h3{
+    font-size: 1.75rem !important;
+  }
+
+  input[type="checkbox"]:checked {
+    color:white
+  }
+
+  video {
+    object-fit: contain !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+  }
+
+  .row.row-gap-sm {
+    --layout--row-col-gap: 1rem;
+  }
+
+  .nav_hamburger-icon {
+    transform: unset !important; 
+  }
+
+  .subnav-category_dropdown_btn.w--open .subnav-category_dropdown_btn-arrow,
+  .w-dropdown-toggle.w--open .w-icon-dropdown-toggle {
+    transform: rotate(180deg);
+  }
+
+  figure.w-richtext-figure-type-image.w-richtext-align-fullwidth div:has(> img) {
+    padding-bottom: 0;
+  }
+
+  /* Hide section with "data-cms-section" attribute that has an empty collection list within it*/
+  [data-cms-section]:not(:has(.w-dyn-item)) {
+    display: none; 
+  }
+
+  /* HL empty links designer only */
+  html.wf-design-mode [href="#"] {
+    outline: 3px solid orange !important;
+  }
+
+
+  /* Pointer events none on designer mode */
+  html.wf-design-mode .accordion_checkbox {
+    pointer-events: none;
+  }
+
+  /* Mask transition set up */
+  .accordion_mask {
+    transition: grid-template-rows ease-out 250ms;
+  }
+
+  /* Open accordion when checked */ 
+  .accordion_container:has(.accordion_checkbox:checked) .accordion_mask {
+    grid-template-rows: 1fr;
+    padding-top: 1rem;
+  }
+
+  /* Rotate icon when checked */
+  .accordion_container:has(.accordion_checkbox:checked) .icon {
+    transform: rotate(-45deg);
+  }
+
+  /* Remove border from last accordion */
+  .accordion_container:last-child {
+    border-bottom: none;
+  }
+
+  .u-product_container .u-aspect-square {
+    border-radius: inherit;
+  }
+
+  div:has(.u-section-half-bg) {
+    isolation: isolate;
+  }
+
+  .sidenav_item a:not(.btn):hover {
+    color: #000;
+  }
+
+
+  /* HL http links - If Highlighted please update URL */
+  :is(html.wf-design-mode, html.w-editor-preview) a[href^="http://"] {
+    outline: 4px solid red !important;
+    outline-offset: -4px;
+    position: relative;
+  }
+
+  /* FAQ */
+
+  .faq-answer {
+    transition: grid-template-rows ease-out 250ms;
+  }
+
+  .faq-item:has(.faq-checkbox:checked) .faq-answer {
+    grid-template-rows: 1fr;
+  }
+
+  .faq-item:has(.faq-checkbox:checked) .faq-icon {
+    transform: rotate(180deg);
+  }
+
+  /* Authors tooltips */
+
+  .cs_author-item:hover .cs_author-tooltip {
+    opacity: 1;
+    transform: translateY(110%);
+  }
+
+  /*Marquee animation */
+
+  [data-animation-marquee] {
+    min-width: fit-content;
+    animation-name: marquee;
+    animation-iteration-count: infinite;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+  }
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+
+  /* Dialog mods */
+
+  /* Modal mods */
+  body:has(dialog[open]) {
+    overflow: hidden !important;
+  }
+  dialog.modal[open] {
+    animation: fadein 400ms ease-out forwards;
+  }
+  dialog.modal::backdrop {
+    background: color-mix(in srgb, var(--_swatches---color--black) 80%, transparent);
+  }
+  @keyframes fadein{
+    0%{
+      opacity:0;
+    }
+    100%{
+      opacity:1;
+    }
+  }
+  dialog::-webkit-scrollbar {
+    width: 10px;
+  }            
+  dialog::-webkit-scrollbar-track {
+    border-radius: 10px;
+    background-color: transparent;
+  }            
+  dialog::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    border: 2px solid var(--colors--background);
+    background: var(--colors--text);
+  }
+  dialog::-webkit-scrollbar-thumb:window-inactive {
+    background: var(--colors--text);
+  }
+
+  /* Marquee animations settings */
+
+  @keyframes marquee-up {
+    0% {
+      transform: translateY(0%);
+    }
+    100% {
+      transform: translateY(-400%)
+    }
+  }
+
+  @keyframes marquee-down {
+    0% {
+      transform: translateY(0%);
+    }
+    100% {
+      transform: translateY(400%)
+    }
+  }
+
+  .cs-cta_marquee > * {
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 40s
+  }
+  .cc-marquee-up > * {
+    animation-name: marquee-up;
+  }
+
+  .cc-marquee-down > * {
+    animation-name: marquee-down;
+  }
+
+  /* Input validation */
+
+  .input-group.cc-error .input-validation {
+    display: flex;
+  }
+
+  .form:has(.input-group.cc-error) [data-btn-submit] {
+    opacity: 0.4;
+    pointer-events: none;
+  }
+
+  .form-cb-group:has(input:checked) {
+    --_states---off: 1;
+    --_states---on: 0;
+  }
+
+  .form-cb-group:has(input:checked) .form-cb-icon {
+    position: relative;
+  }
+
+  /* Clamp sentences */
+  .u-clamp-1-line {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .u-clamp-2-line {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .u-clamp-3-line {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .u-clamp-4-line {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  [hanging-quote] {
+    position: relative;
+    padding-left: 0.8ch;
+  }
+
+  [hanging-quote]::before {
+    content: "“";
+    position: absolute;
+    left: 0;
+  }
+
+  select[disabled] {
+    cursor: default;
+    pointer-events: none;
+  }
+  :root {
+    --i: 0;
+  }
+
+  [data-stagger-list] > *:nth-child(1){ --i: 0}
+  [data-stagger-list] > *:nth-child(2){ --i: 1}
+  [data-stagger-list] > *:nth-child(3){ --i: 2}
+  [data-stagger-list] > *:nth-child(4){ --i: 3}
+  [data-stagger-list] > *:nth-child(5){ --i: 4}
+  [data-stagger-list] > *:nth-child(6){ --i: 5}
+  [data-stagger-list] > *:nth-child(7){ --i: 6}
+  [data-stagger-list] > *:nth-child(8){ --i: 7}
+  [data-stagger-list] > *:nth-child(9){ --i: 8}
+  [data-stagger-list] > *:nth-child(10){ --i: 9}
+
+
+  :root {
+    --offset-left-1: 0rem;
+    --offset-left-2: 0rem
+     --offset-left-3: 0rem;
+    --offset-left-4: 0rem;
+  }
+
+  .nav2_wrap[data-position-relative='true'] {
+    position: relative;
+  }
+
+  .dropdown-link_body .txt-chip {
+    font-size: 0.62rem;
+    padding: 0.25em 0.75em;
+  }
+
+  .nav2_dropdown-grid.is--1-column.is--small .navbar_icon.icon, .nav2_dropdown-grid.is--mobile .navbar_icon.icon {
+    max-width: 1rem;
+    max-height: 1rem ;
+    min-width: 1rem;
+    min-height: 1rem;
+  }
+
+  .nav2_dropdown-grid.is--1-column.is--small .dropdown-link_icon, .nav2_dropdown-grid.is--mobile .dropdown-link_icon {
+    padding: 1rem !important;
+  }
+
+  /* Rotate Icon When Dropdown Opens */
+  .w--open .nav_link-icon {
+    transform: rotate(180deg);
+  }
+
+  /* Link's Icon Grows on Hover */
+  .dropdown-link img, .dropdown-link_body.cc-case-study img {
+    transition: transform 300ms ease-out;
+  }
+
+  .dropdown-link:hover img, .dropdown-link_body.cc-case-study:hover img {
+    transform: scale(1.2);
+  }
+
+  @keyframes fade-up {
+    0% {
+      transform: translateY(10%);
+    }
+    100% {
+      transform: translateY(0%);
+    }
+  }
+
+  .w-dropdown-list.w--open .nav2_dropdown-wrap {
+    animation: fade-up ease-out 0.3s;
+    animation-fill-mode: both;
+  }
+
+  .nav2_wrap[data-paid-search='true'] .nav2_menu, .nav2_wrap[data-paid-search='true'] .nav_cta *:not(.btn, .btn *) {
+    display: none;
+  }
+
+  .nav2_menu-list li {
+    margin-bottom: 0;
+  }
+
+  .nav2_wrap[data-paid-search='true'] .nav2_container {
+    padding: 1rem 0;
+  }
+
+  .brand-popover_menu * {
+    pointer-events: none;
+  }
+
+  .brand-popover_menu.is--active * {
+    pointer-events: auto;
+  }
+
+  .nav_search > *:not(.icon_ph) {
+    font-size: 11px;
+    padding: .1em 0.25em;
+    border-radius: .25em;
+    border: solid 0.5px #D0D0D0;
+  }
+
+  .nav_2_menu-item:hover .nav_item-text,
+  .nav .w-dropdown:has(.w-dropdown-toggle.w--open) .nav_item-text {
+    background-color: var(--loam---web-library_swatches---oat--200);
+  }
+
+  .nav .btn {
+    font-size: 0.8rem;
+    padding: 0.5em 1em;
+  }
+
+  @container nav-container (max-width: 80rem) {
+    .nav.is--desktop {
+      display: none;
+    }
+    .nav.is--mobile {
+      display: block;
+    }
+  }
+
+
+
+  /*********************************************************/
+  /*Global CS pages*/
+  /*********************************************************/
+
+  :root {
+    --border: 1px solid rgba(231, 231, 231, 0.25);
+    --dashed-border: 1px dashed #e7e7e7;
+  }
+
+  /* Conditional bottom border */
+
+  .cs-tc-links:not(:last-child),
+  [data-content] .cs-template_section:not(:last-child),
+  {
+    border-bottom: var(--dashed-border);
+  }
+
+  .cs-card_bottom {
+    border-top: var(--dashed-border);
+  }
+
+  /* Card quote chat bubble */
+
+  .cs-quote-left:after {
+    content: '';
+    background-color: inherit;
+    width: 1.5rem;
+    height: 1.5rem;
+    position: absolute;
+    bottom: 0;
+    left: 1.5rem;
+    clip-path: path('M0.00978039 16.7574C0.00978274 19.4301 3.24121 20.7686 5.1311 18.8787L18.8885 5.12132C20.7783 3.23142 19.4398 0 16.7671 0H3.00977C1.35291 0 0.00976681 1.34315 0.00976827 3L0.00978039 16.7574Z');
+    transform: translateY(80%);
+  }
+
+  /* Card button chat bubble */
+
+  .cs-card_button-tooltip:after {
+    content: '';
+    background-color: inherit;
+    width: 1rem;
+    height: 1rem;
+    position: absolute;
+    bottom: 0;
+    right: .5rem;
+    clip-path: path('M3.04235 -0.00487377C0.816175 -0.0048719 -0.298696 2.68667 1.27545 4.26081L8.74408 11.7294C10.3182 13.3036 13.0098 12.1887 13.0098 9.96254L13.0098 2.4939C13.0098 1.11386 11.891 -0.00488118 10.511 -0.00488002L3.04235 -0.00487377Z');
+    transform: translateY(80%);
+  }
+
+  /* Clamp quote 7 lines max */
+
+  .cs-quote:not(.u-bg-white, [data-unique-play]) > * {
+    -webkit-line-clamp: 7;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    display: -webkit-box;
+  }
+
+  .cs-card_quotee strong {
+    font-weight: 500;
+  }
+
+  /* Card button fill interaction */
+
+  [data-hover-tooltip]:hover .cs-card_button-fill {
+    transform: scale(1);
+  }
+
+  [data-hover-tooltip]:hover .cs-card_button {
+    color: white;
+  }
+
+  [data-hover-tooltip]:hover .cs-card_button-tooltip {
+    opacity: 1;
+    transform: translateY(-80%) rotateZ(-8deg);
+  }
+  
+  .cs-template_section:has(.cs-marquee-container):last-child:after {
+    background-color:  var(--_swatches---color--oat-100);
+  }
+
+  .cs-template_section.cc-cta .cs-cta_marquee-el {
+    background-color: white;
+  }
+
+
+  .cs-cta_marquee:nth-child(1) [data-text-card-2] {
+    background-color: var(--_swatches---color--tangarine-600) !important;
+  }
+
+  .cs-cta_marquee:nth-child(2) [data-text-card-1] {
+    background-color: var(--_swatches---color--pomegranate-600) !important;
+  }
+
+  .cs-cta_marquee:nth-child(2) [data-text-card-2] {
+    background-color: var(--_swatches---color--matcha-600) !important;
+  }
+
+  .cs-cta_marquee:nth-child(3) [data-text-card-1] {
+    background-color: var(--_swatches---color--blueberry-600) !important;
+  }
+
+  .cs-cta_marquee:nth-child(3) [data-text-card-2] {
+    background-color: var(--_swatches---color--dragonfruit-800) !important;
+  }
+  
+
+
+
+
+  .wide_logos-contain a.logo_cover:hover:after {
+    opacity: 1;
+    transform: translateX(110%);
+  }
+
+  @media (min-width: 992px) {
+    .wide_logos-contain .logo_cover:hover .u-card_post-wrapper {
+      transform: translateY(-15%);
+      opacity: 1;
+    }
+  }
+
+
+  [data-wf--misc-testimonial-logos--variant="marquee"] .wide_logos-contain {
+    animation: logos-marquee linear 60s infinite;
+    margin: 0;
+    padding: 0;
+  }
+
+  [data-wf--misc-testimonial-logos--variant="marquee"]:hover .wide_logos-contain,
+  [data-wf--misc-testimonial-logos--variant="marquee"]:focus .wide_logos-contain,
+  [data-wf--misc-testimonial-logos--variant="marquee"]:has(*:focus) .wide_logos-contain {
+    animation-play-state: paused;
+  }
+
+
+  html:not(html.wf-design-mode, html.w-editor-preview) [iseu='true'] {
+    visibility: hidden;
+  } 
+
+  [iseu='false'] [data-logo-eu],
+  [iseu='true'] [data-logo-na] {
+    display: none;
+  }
+
+  @media (min-width: 992px) {
+    .wide_logos-contain .logo_cover-2:hover .u-card_post-wrapper {
+      transform: translateY(-30%);
+      opacity: 1;
+    }
+  }
+
+  @keyframes logos-marquee {
+    from {
+      transform: translateX(0%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+
+
+  [data-list-custom] li:before {
+    content: '';
+    min-width: 8px;
+    min-height: 8px;
+    max-height: 8px;
+    border-radius: 99rem;
+    background-color: black;
+    margin-right: .5em;
+    margin-top: 0.5rem;
+    opacity: .5;
+  }
+
+  [data-list-custom] li {
+    display: inline-flex;
+  }
+
+
+	@keyframes pulse {
+  	0% {
+    	transform: scale(1);
+      opacity: 1;
+    }
+    100% {
+    	transform: scale(1.25);
+      opacity: 0;
+    }
+  }
+	.clay_pulse-animate {
+  	animation: pulse ease-out 1s;
+    animation-iteration-count: infinite;
+  }
+
+
+  .col:has(.homepage-badge) img {
+    transition: transform ease-out 150ms;
+  } 
+
+  .col:has(.homepage-badge):hover img {
+    transform: rotateZ(-6deg);
+  }
+
+
+  .swiper-wrapper .new_testimonial-swiper-slide:nth-child(6n + 1) .testimonial_card { background-color: var(--loam---web-library_swatches---lime--300);}
+  .swiper-wrapper .new_testimonial-swiper-slide:nth-child(6n + 2) .testimonial_card { background-color: var(--loam---web-library_swatches---tangerine--300);}
+  .swiper-wrapper .new_testimonial-swiper-slide:nth-child(6n + 3) .testimonial_card { background-color: var(--loam---web-library_swatches---blueberry--300);}
+  .swiper-wrapper .new_testimonial-swiper-slide:nth-child(6n + 4) .testimonial_card { background-color: var(--loam---web-library_swatches---slushie--300); color: black;}
+  .swiper-wrapper .new_testimonial-swiper-slide:nth-child(6n + 5) .testimonial_card { background-color: var(--loam---web-library_swatches---dragonfruit--200);}
+  .swiper-wrapper .new_testimonial-swiper-slide:nth-child(6n + 6) .testimonial_card { background-color: var(--loam---web-library_swatches---oat--200);}
+
+
+  @keyframes bouncy {
+    0% {
+      transform: rotateZ(0deg);
+    }
+    50% {
+      transform: rotateZ(-4deg);
+    }
+    100% {
+      transform: rotateZ(0deg)
+    }
+  }
+
+  [data-jobs]:hover:after {
+    animation-name: bouncy;
+    animation-duration: 150ms;
+    animation-timing-function: ease;
+    animation-iteration-count: 2;
+  }
+
+  [data-jobs]:after, [data-new-feat]:after {
+    content: 'We are hiring!';
+    padding: 4px 4px;
+    margin-left: 0.25rem;
+    border-radius: 0.25rem;
+    color: black;
+    background-color: var(--_swatches---color--lemon-600);
+    font-size: .6rem;
+    transition: transform ease-out 120ms;
+    display: inline-block;
+  }
+
+  [data-jobs].third-hover:after {
+    content: 'Stop hovering, come join us!';
+  }
+  
+  [data-new-feat]:after {
+  	content: 'New';
+    background-color: var(--_swatches---color--blueberry-600);
+    color: white;
+  }
+
+  .footer-list li {
+    margin-bottom: 0px;
+  }
+
+  </style>
+  
+</head>
+<body>
+<nav role="navigation" class="nav2_menu w-nav-menu"><ul role="list" class="nav2_menu-list w-list-unstyled"><li data-offset-left="" class="u-h-100"><div data-hover="true" data-delay="0" class="u-h-100 w-dropdown"><div data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086ab" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="f7076451-b12e-d4d7-ebde-92a696d086ab" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%5D" class="nav_2_menu-item w-dropdown-toggle"><div class="nav_item-text">Product</div></div><nav class="nav2_dropdown-list w-dropdown-list"><div class="nav2_dropdown-wrap"><div class="nav2_dropdown-flex"><div class="nav2_grid-parent"><div class="nav2_dropdown-label">features</div><ul data-even-childs-border="" role="list" class="nav2_dropdown-grid is--2-columns w-list-unstyled"><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086b5:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086b5%22%7D%5D" href="/claygent" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/66968abcbf6d348e6ec658f1_3d-icon-cirlcle.avif" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Claygent</div></div><div class="link_body-subhead">Research target companies and people with AI</div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086c1:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086c1%22%7D%5D" href="/ads" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6994e3f966056e5cbb08f379_ads-icon%201.png" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Ads</div></div><div class="link_body-subhead">Sync targeted ad audiences to LinkedIn, Meta, and Google</div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086b8:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086b8%22%7D%5D" href="/waterfall-enrichment" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/66968abca946b59ed38891ca_3d-icon-wave.avif" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Waterfall</div></div><div class="link_body-subhead">Combine multiple data providers for the best coverage</div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086bb:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086bb%22%7D%5D" href="/audiences" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6998ccf18dcd166ee8066e89_Audiences.webp" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Audiences</div></div><div class="link_body-subhead">Centralize your first and third party data sources in Clay</div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:8c00d745-f264-2096-3e60-ec393a6d0dbd:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%228c00d745-f264-2096-3e60-ec393a6d0dbd%22%7D%5D" href="/signals" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/682de77afb292d4c312facd3_Signals%2C%20satellite%20dish%2C%20monitor.png" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Signals and Intent</div></div><div class="link_body-subhead">Track job changes promotions or other signals</div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086be:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086be%22%7D%5D" href="/sequencer" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6998ccf1b91a6faab45a7707_image.webp" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Sequencer</div></div><div class="link_body-subhead">Use Clay&#x27;s native sequencer or automate messaging</div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:5abaadd7-7c7f-e81f-68a6-45ef06c43be6:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%225abaadd7-7c7f-e81f-68a6-45ef06c43be6%22%7D%5D" href="/integrations" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/66968abc88fb18290e684672_3d-icon-wire.avif" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Data marketplace</div></div><div class="link_body-subhead">Buy data from 150+ providers in one place</div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086c4:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086c4%22%7D%5D" href="/sculptor" class="dropdown-link w-inline-block"><div class="dropdown-link_icon"><div class="navbar_icon icon"><img src="https://cdn.prod.website-files.com/61477f2c24a826836f969afe/68cad25e83367e4c3b22c5e3_Sculptor-C-Still-01.png" loading="lazy" alt="" class="u-img-cover u-overflow-visible"/></div></div><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Sculptor</div></div><div class="link_body-subhead">Build GTM workflows with natural language</div></div></a></li></ul></div><div class="nav2_grid-parent is--last"><div class="nav2_dropdown-label">additional</div><ul role="list" class="nav2_dropdown-grid is--1-column w-list-unstyled"><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086db:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086db%22%7D%5D" href="/ai-formula" class="dropdown-link w-inline-block"><div class="dropdown-link_body"><div class="dropdown-link_title"><div>AI formating</div></div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:efc8468f-7b58-8c08-5422-14104a7b769e:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22efc8468f-7b58-8c08-5422-14104a7b769e%22%7D%5D" href="/clay-in-chatgpt" class="dropdown-link w-inline-block"><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Clay in ChatGPT</div></div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086dd:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086dd%22%7D%5D" href="/sdr" class="dropdown-link w-inline-block"><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Salesforce package</div></div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086df:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086df%22%7D%5D" href="/changelog" class="dropdown-link w-inline-block"><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Changelog</div></div></div></a></li><li data-wf--navbar-link--variant="base" class="nav_dropdown-item"><a data-wf-native-id-path="bedd7778-65c9-3257-7bde-43e7772b9d73:f7076451-b12e-d4d7-ebde-92a696d086e1:3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3a414173-bbd5-c1e4-0095-5eaf4fa90144" data-wf-component-context="%5B%7B%22componentId%22%3A%22ea076f51-cc96-4bb1-5e9a-465f151d0ce5%22%2C%22instanceId%22%3A%22bedd7778-65c9-3257-7bde-43e7772b9d73%22%7D%2C%7B%22componentId%22%3A%223a414173-bbd5-c1e4-0095-5eaf4fa90143%22%2C%22instanceId%22%3A%22f7076451-b12e-d4d7-ebde-92a696d086e1%22%7D%5D" href="https://trust.clay.com/" class="dropdown-link w-inline-block"><div class="dropdown-link_body"><div class="dropdown-link_title"><div>Security</div></div></div></a></li></ul></div></div></div></nav>
+</body>
+</html>

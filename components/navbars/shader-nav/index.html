@@ -1,0 +1,113 @@
+<!-- Source: shader.se | Extracted: 2026-04-08 -->
+<!-- Clean serif nav with left links + right CTA button -->
+<!-- Font: STIX Two Text (serif variable font) - unexpected on a dev studio -->
+<!-- Colors: #000 bg, white text. Pure black and white, no accents. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #000;
+    color: #fff;
+    font-family: 'STIX Two Text', Georgia, serif;
+  }
+
+  .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1.5rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav__links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav__link {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 400;
+    transition: color 0.3s ease;
+  }
+
+  .nav__link:hover,
+  .nav__link--active {
+    color: #fff;
+  }
+
+  .nav__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.4rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+  }
+
+  .nav__cta:hover {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+  }
+
+  /* Full page for context */
+  .hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 2.5rem;
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    font-weight: 400;
+    line-height: 1.15;
+    max-width: 800px;
+    font-style: italic;
+  }
+
+  .hero__scroll {
+    margin-top: 3rem;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <ul class="nav__links">
+    <li><a href="/" class="nav__link nav__link--active">Home</a></li>
+    <li><a href="/work" class="nav__link">Selected Work</a></li>
+    <li><a href="/about" class="nav__link">About Us</a></li>
+    <li><a href="/contact" class="nav__link">Contact</a></li>
+  </ul>
+  <a href="/book" class="nav__cta">Book a call</a>
+</nav>
+
+<section class="hero">
+  <h1 class="hero__title">A Creative Development Studio, Plugged into the Future</h1>
+  <p class="hero__scroll">Scroll to Inspect Our Closed Deals</p>
+</section>
+
+</body>
+</html>

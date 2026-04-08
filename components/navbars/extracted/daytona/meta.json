@@ -1,0 +1,33 @@
+{
+  "slug": "daytona",
+  "url": "https://www.daytona.io/",
+  "title": "Daytona - Secure Infrastructure for Running AI-Generated Code",
+  "description": "Deploy Al code with confidence using Daytona",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-19d22b95-bfb6-4230-85ad-0f4731bcf601:#0a0a0a",
+    "--token-e16c9a9c-267b-41f7-bc3a-b3e67e0db31e:#161616",
+    "--token-0bb9b3be-58a4-48f4-9dbf-482641a3e690:#252525",
+    "--token-d4de8a00-a7db-48af-873b-7b7b803d36db:#585858",
+    "--token-ecd74ddf-3a47-43c1-b2d0-ff721d79613a:#a2a2a2",
+    "--token-5f42feea-03bf-49ca-9920-5e0d0f41ce38:#fff",
+    "--token-ee3abfb2-e28c-420a-a7d7-7aa810d98d54:#fff",
+    "--token-0298bcb7-c3c3-479f-81f2-9ce12d015bac:#a2a2a2",
+    "--token-513fac06-d924-4a2d-8673-4cc8f59cb3de:#161616",
+    "--token-c2c2273f-9858-48ca-8ef0-365fdff7979e:#fff",
+    "--token-5066d1fb-9e96-4656-a366-41bd4c754339:#2ecc71",
+    "--token-002bad36-20ef-4ae6-b509-d75ca92bde8e:#1d6b51",
+    "--token-103560ce-771a-4ca9-ab63-10e37b0b25df:#0080ff",
+    "--token-f977030b-bad2-4906-b32d-27b8544307c5:#59acff",
+    "--token-0e56aac5-03c5-4fa1-af93-39cf6c1843d8:#0a0a0a00",
+    "--token-62e3135e-8567-424b-9588-d1f5833df6f1:#0a0a0a00",
+    "--token-452b5294-ec39-4fcd-8880-3c2e2a9d89ed:#171717",
+    "--token-bb0afba7-d33b-4532-9143-ee48a116fcf9:#0a0a0a",
+    "--token-2111b134-c246-46bd-aa91-3847cd8fd76c:#252525",
+    "--token-8d20cbd7-b569-49d8-8747-5743ecdb68e3:#0e2841"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9282
+}

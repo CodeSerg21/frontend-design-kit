@@ -1,0 +1,14 @@
+{
+  "slug": "lightship",
+  "url": "https://lightshiprv.com/",
+  "title": "Home — Lightship",
+  "description": "Lightship is the first American all-electric recreational vehicle company bringing travel trailers into the electric age.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://lightshiprv.com/assets/styles/main.css?v=1772577720854"
+  ],
+  "navbarHtmlSize": 14378
+}

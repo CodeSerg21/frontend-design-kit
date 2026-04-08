@@ -1,0 +1,12 @@
+{
+  "slug": "metamask",
+  "category": "navbars",
+  "url": "https://metamask.io/",
+  "title": "MetaMask Crypto Wallet. Buy and Sell Bitcoin, Ethereum, Solana",
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "htmlSize": 50000,
+  "codeSize": 1993,
+  "generatedAt": "2026-04-05T16:55:25.696Z"
+}

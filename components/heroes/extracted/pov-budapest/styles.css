@@ -1,0 +1,6 @@
+
+@media screen and (max-width: 1230px) {
+  .nav-link:hover {
+    font-variation-settings: "wght" 900, "wdth" 103 !important;
+  }
+}

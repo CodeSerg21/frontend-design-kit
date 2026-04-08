@@ -1,0 +1,26 @@
+{
+  "slug": "elian-kent",
+  "url": "https://eliankent.framer.website/",
+  "title": "Elian Kent",
+  "description": "I create digital experiences that feel effortless to use and powerful in impact—FRAMER sites that help modern brands grow with clarity and confidence",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-4dfe4133-5687-4144-846c-c2716eed3ce2:#0e0e0e",
+    "--token-9e92eafd-428a-4d51-91e9-bb5924bff77e:#ffffff26",
+    "--token-3f43f58c-0863-4b51-8b01-f15c26b533d9:#fff",
+    "--token-e0e6349c-3e5b-4581-bcb0-400b1265e7fe:#ababab",
+    "--token-205bdd9f-61bd-4f26-95cd-c9ad346d2738:#1a1a1a",
+    "--token-8bb6e4b0-1efb-4c52-ae5a-0782f674c958:#fff9",
+    "--token-6ab78456-f476-4984-bd98-0161ab906757:#0003",
+    "--token-b6cd55d8-c046-4580-bdf1-ce45f5606054:#e0e0e0",
+    "--token-3749eefa-f034-4563-af4f-c40e58ad089d:#0e0e0e66",
+    "--token-2cb996ef-8059-4ec2-8d4b-17c801f123c0:#00000026",
+    "--framer-text-color:#000",
+    "--framer-link-text-color:#09f",
+    "--framer-input-icon-color:#999"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 5612
+}

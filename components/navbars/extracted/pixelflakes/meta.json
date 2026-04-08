@@ -1,0 +1,18 @@
+{
+  "slug": "pixelflakes",
+  "url": "https://www.pixelflakes.com/",
+  "title": "Home — Pixelflakes",
+  "description": "Pixelflakes is an architectural marketing firm composed of creatives, designers and thinkers",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--color-white:#fff",
+    "--color-black:#040508",
+    "--color-sand:#e4ddd4",
+    "--color-sand-light:#faf9f5",
+    "--color-grey-dark:#242320"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 6415
+}

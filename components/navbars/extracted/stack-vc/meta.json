@@ -1,0 +1,14 @@
+{
+  "slug": "stack-vc",
+  "url": "https://www.stack.vc/",
+  "title": "Stack Asset Management",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.1.20/dist/lenis.css"
+  ],
+  "navbarHtmlSize": 28563
+}

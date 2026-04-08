@@ -1,0 +1,46 @@
+{
+  "slug": "masons",
+  "url": "https://www.masons.it/",
+  "title": "Mason's | Pantaloni di Eccellenza Sartoriale | Official Store",
+  "description": "Mason's: eccellenza sartoriale italiana dal 1974 fatta di pantaloni che racconteranno anche la tua storia. Tessuti pregiati, cura del dettaglio. -10% sul primo acquisto.",
+  "hasFooter": true,
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "fontLinks": [
+    "Southera.woff2",
+    "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/HelveticaNeue-Roman.woff2?v=1762768667",
+    "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/HelveticaNeue-Medium.woff2?v=1762769252",
+    "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/HelveticaNeue-Bold.woff2?v=1762769252",
+    "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/Bull-5-Typewriter.woff2?v=1762768519"
+  ],
+  "colorVars": [
+    "--color-background: rgb(242 242 242 / 1.0)",
+    "--color-background-rgb: 242 242 242",
+    "--opacity-5-15: 0.05",
+    "--opacity-10-25: 0.1",
+    "--opacity-35-55: 0.35",
+    "--opacity-40-60: 0.4",
+    "--opacity-30-60: 0.3",
+    "--color-foreground: rgb(0 0 0 / 1.0)",
+    "--color-foreground-rgb: 0 0 0",
+    "--color-foreground-heading: rgb(0 0 0 / 1.0)",
+    "--color-foreground-heading-rgb: 0 0 0",
+    "--color-accent: rgb(255 80 49 / 1.0)",
+    "--color-primary: rgb(0 0 0 / 1.0)",
+    "--color-primary-rgb: 0 0 0",
+    "--color-primary-hover: rgb(0 0 0 / 1.0)",
+    "--color-primary-hover-rgb: 0 0 0",
+    "--color-border: rgb(229 229 229 / 1.0)",
+    "--color-border-rgb: 229 229 229",
+    "--color-shadow: rgb(128 125 125 / 1.0)",
+    "--color-shadow-rgb: 128 125 125"
+  ],
+  "cssLinks": [
+    "//masons.it/cdn/shop/t/61/assets/base.css?v=93635534528581913371774290125",
+    "https://masons.it/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+    "//masons.it/cdn/shop/t/61/compiled_assets/styles.css?v=138805714691417166521774290129",
+    "https://cdn.shopify.com/extensions/019a1460-f72e-7cbc-becc-90116917fae9/rt-whats-app-chat-live-chat-2/assets/whatsapp.css"
+  ],
+  "footerHtmlSize": 38323
+}

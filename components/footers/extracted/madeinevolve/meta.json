@@ -1,0 +1,21 @@
+{
+  "slug": "madeinevolve",
+  "url": "https://madeinevolve.com/",
+  "title": "Evolve | Direction, Tech, Marketing",
+  "description": "Siamo nati developer. Il design ce lo siamo costruiti addosso. La tensione tra queste due anime è il nostro metodo. E il nostro vantaggio.",
+  "hasFooter": true,
+  "type": "multi-column",
+  "style": "light",
+  "features": [
+    "newsletter",
+    "social-links",
+    "copyright"
+  ],
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.prod.website-files.com/68b55abdec0d2d0e60bc766c/css/made-in-evolve.webflow.shared.a5bd8667f.min.css",
+    "https://assets.slater.app/slater/18382/54365.css"
+  ],
+  "footerHtmlSize": 6188
+}

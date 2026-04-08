@@ -1,0 +1,15 @@
+{
+  "slug": "sohub",
+  "url": "https://sohub.digital/",
+  "title": "SOHub — Creative Digital Experiences",
+  "description": "SOHub is an innovative agency that builds creative digital experiences &amp; identities for companies and brands.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/0w320qwt0i9m-.css",
+    "/_next/static/chunks/025bspud-irfv.css"
+  ],
+  "navbarHtmlSize": 8632
+}

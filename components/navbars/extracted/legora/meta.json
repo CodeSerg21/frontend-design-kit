@@ -1,0 +1,33 @@
+{
+  "slug": "legora",
+  "url": "https://legora.com/",
+  "title": "Legora",
+  "description": "Legora is the collaborative AI powering lawyers to review and research faster, draft smarter, and advise with precision. Legora adapts to your ways of working, unlocking team and machine collaboration at scale.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-9a74251f-5ef6-46bd-9a29-3f85e8007946:#6b6b6b",
+    "--token-8e0b7feb-4d52-403a-9246-038fb8f43e2b:#474747",
+    "--token-bc82fd5a-d612-4f6e-8ec3-15d80296bbde:#222",
+    "--token-99e6d1af-a3e9-414b-bd9f-ff3ad4539cad:#2d2d2d",
+    "--token-31da9937-d6f0-4b08-9510-8a253187248c:#0a0a0a",
+    "--token-7c364d9e-dfb1-4279-a3bb-bb8a736064d9:#363636",
+    "--token-2b406f0f-b788-4aa8-85c1-c9d1043ececb:#989898",
+    "--token-ab8e10d3-e6a9-4e24-a957-02e01387d06b:#c3c3c3",
+    "--token-f4164b84-7559-478c-86aa-b7e0ef4e69f2:#d0d0d0",
+    "--token-3a69af65-bf34-42e7-9139-e895e1bdcd3f:#ecece7",
+    "--token-3dca2a72-c0f7-4e08-8b6e-0fab62d885d1:#fbfbf9",
+    "--token-1d877170-bf4e-4284-a7f9-f681e3cf92b5:#000",
+    "--token-3424974c-6870-4b3c-8ed1-d4e07025ff03:#fff",
+    "--token-bfc0237a-9795-4485-9c9c-d3855af34a7d:#d0f289",
+    "--token-478ad92f-b9d5-40c3-af75-2d68028199b1:#0a0a0a",
+    "--token-e0aa5c9d-6ed2-4c5a-87b5-94fba3454ec1:#6b6b6b",
+    "--token-5704f2c4-78ac-4d17-9a1b-4f6b786d1c8d:#989898",
+    "--token-78c71935-9229-4748-8430-8b4a0b1a8716:#fff",
+    "--token-8d573277-1bac-4d9b-8dad-1944d3343f1b:#fbfbf9",
+    "--token-d98cac2e-1e22-403a-9817-c73a04b9090e:#ecece7"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 29246
+}

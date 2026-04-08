@@ -1,0 +1,19 @@
+{
+  "slug": "dub",
+  "url": "https://dub.co/",
+  "title": "Dub - The Modern Link Attribution Platform",
+  "description": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--accent-color:#025dc7",
+    "--accent-color:#000",
+    "--accent-color:#00AEEF"
+  ],
+  "cssLinks": [
+    "/_next/static/css/48aaa131b9ebc0c4.css?dpl=dpl_EPDkYT9u3U6cstnx68CdvaV2iL4y",
+    "/_next/static/css/d3c98cd5f9965080.css?dpl=dpl_EPDkYT9u3U6cstnx68CdvaV2iL4y"
+  ],
+  "navbarHtmlSize": 2236
+}

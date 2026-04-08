@@ -1,0 +1,15 @@
+{
+  "slug": "fey",
+  "url": "https://www.fey.com/",
+  "title": "Fey: Make better investments.",
+  "description": "Explore a new era of effortless financial research at your fingertips. Fey is meticulously crafted, empowering the modern investor with real-time market intelligence.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/02e326e1581452af.css",
+    "/_next/static/css/de4e310214a524c1.css"
+  ],
+  "navbarHtmlSize": 3226
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "scrintal",
+  "url": "https://scrintal.com/",
+  "title": "Scrintal - Visual Note-Taking &amp; Research Made Easy",
+  "description": "Scrintal helps you visually organize and connect your ideas. A powerful note-taking tool for researchers, students, and professionals.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--framer-text-color: #000",
+    "--framer-text-color: #333333",
+    "--framer-link-current-text-color: #111111",
+    "--framer-link-hover-text-color: #4E3091",
+    "--framer-link-text-color: #4e3091",
+    "--framer-text-color: #2b0e44",
+    "--framer-link-hover-text-color: #ffffff",
+    "--framer-link-current-text-color: #ffffff",
+    "--framer-link-text-color: #ffffff"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 2293
+}

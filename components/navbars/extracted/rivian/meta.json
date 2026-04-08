@@ -1,0 +1,17 @@
+{
+  "slug": "rivian",
+  "url": "https://rivian.com/",
+  "title": "Rivian: Electric Vehicles Designed For Adventure",
+  "description": "Discover Rivian&#x27;s long-range electric vehicles, innovative EV trucks, SUVs and vans built for adventure. Join the movement towards a sustainable future.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--link-hex-color:#000"
+  ],
+  "cssLinks": [
+    "/.next-b2d3d96a37d81208b9a4cb585d760f002837d16d-2411410260/_next/static/css/30e396bc5f2a777c.css",
+    "/.next-b2d3d96a37d81208b9a4cb585d760f002837d16d-2411410260/_next/static/css/527303e59917bd48.css"
+  ],
+  "navbarHtmlSize": 13049
+}

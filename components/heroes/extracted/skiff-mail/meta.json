@@ -1,0 +1,11 @@
+{
+  "slug": "skiff-mail",
+  "url": "https://skiff.com/mail",
+  "title": "Skiff – Private, Encrypted Email - Read more",
+  "heroHtmlSize": 6022,
+  "fontLinks": [],
+  "cssLinks": [
+    "/styles/global.css",
+    "/_next/static/css/b71082df31b64d38.css"
+  ]
+}

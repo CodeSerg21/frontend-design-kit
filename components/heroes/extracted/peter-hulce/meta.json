@@ -1,0 +1,10 @@
+{
+  "slug": "peter-hulce",
+  "url": "https://phd.so/",
+  "title": "PHD Studios • Clean Webflow Sites →",
+  "heroHtmlSize": 3860,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "rre",
+  "url": "https://rre.com/",
+  "title": "RRE: Early-Stage Venture Capital Partner",
+  "heroHtmlSize": 934,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ]
+}

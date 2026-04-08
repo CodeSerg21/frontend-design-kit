@@ -1,0 +1,10 @@
+{
+  "slug": "sketch",
+  "url": "https://www.sketch.com/",
+  "title": "Sketch · Design, prototype, collaborate and handoff",
+  "heroHtmlSize": 161,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://rsms.me/inter/inter.css"
+  ]
+}

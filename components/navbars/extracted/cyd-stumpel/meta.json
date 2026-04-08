@@ -1,0 +1,43 @@
+{
+  "slug": "cyd-stumpel",
+  "url": "https://cydstumpel.nl/",
+  "title": "Cyd Stumpel | Portfolio Cyd Stumpel",
+  "description": "I’m a parttime teacher and an award winning independent creative developer, with over eight years experience.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--color-accent: #ba74e0",
+    "--color-accent: #a382ff",
+    "--color-accent: #87935b",
+    "--color-accent: #ba7866",
+    "--color-accent: #7e6f5d",
+    "--color-accent: #d80a0a",
+    "--color-accent: #ff7922",
+    "--color-accent: #d9533f",
+    "--color-accent: #e80055",
+    "--color-accent: #6d6d6d",
+    "--color-accent: #1e61bf",
+    "--color-accent: #946800",
+    "--color-accent: #f13e3e"
+  ],
+  "cssLinks": [
+    "//cydstumpel.nl/wp-content/themes/portfolio-2026/assets/view-transitions.css?v=3956",
+    "//cydstumpel.nl/wp-content/themes/portfolio-2026/assets/main.css?v=3956",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/homepage-header/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/about-header/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/selected-work/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/text-with-meta/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/text-with-media/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/media-row/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/link-list/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/archive/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/author-block/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/post-archive/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/latest-blog-posts/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/cards/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/two-column-text/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/results/style.css?ver=1771537347"
+  ],
+  "navbarHtmlSize": 23581
+}

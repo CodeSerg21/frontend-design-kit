@@ -1,0 +1,12 @@
+{
+  "slug": "supabase",
+  "category": "heroes",
+  "url": "https://supabase.com/docs",
+  "title": "Supabase Docs",
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "htmlSize": 9623,
+  "codeSize": 2068,
+  "generatedAt": "2026-04-05T16:55:36.657Z"
+}

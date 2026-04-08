@@ -1,0 +1,15 @@
+{
+  "slug": "webflow",
+  "url": "https://webflow.com/",
+  "title": "Webflow: Create a custom website | Visual website builder",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/gh/webflow/brand_studio@65ba06b/marketo/wow-marketo-forms.min.css"
+  ],
+  "navbarHtmlSize": 121719
+}

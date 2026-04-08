@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tonemaki - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+  /* Font smoothing for better font rendering */
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Highlight background and text color for selected text */
+  ::selection {
+    background: #0AE448; /* Highlight background color */
+    color: #100F0E;      /* Highlight text color */
+  }
+
+  ::-moz-selection {
+    background: #0AE448; /* Highlight background color for Firefox */
+    color: #100F0E;      /* Highlight text color for Firefox */
+  }
+
+  /* Scrollbar container */
+  ::-webkit-scrollbar {
+    width: 16px; /* Ensures scrollbar width is large enough for easy use */
+  }
+
+  /* Scrollbar track with gradient */
+  ::-webkit-scrollbar-track {
+    background: linear-gradient(135deg, #2F2F2F, #1C1C1C); /* Subtle dark gradient */
+    border-radius: 0px; /* Rounded for a smoother look */
+    margin: 0px; /* Space between the track and the scrollbar */
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5); /* Inner shadow for skeuomorphic effect */
+  }
+
+  /* Scrollbar thumb */
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(112deg, #BBBAAD 0%, #454545 100%); /* Subtle thumb gradient */
+    border-radius: 12px; /* Rounded thumb for ease of use */
+    border: 4px solid #2F2F2F; /* Border to mimic sushi wrapping */
+    min-height: 20px; /* Prevent thumb from being too small */
+    transition: background 0.3s ease, box-shadow 0.3s ease, width 0.3s ease; /* Smooth transitions */
+  }
+
+  /* Scrollbar thumb hover state */
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(112deg, #FA915C 0%, #FA6B43 100%); /* Orange gradient on hover */
+    border: 4px solid #2F2F2F; /* Maintain the border */
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3); /* Subtle shadow on hover */
+  }
+
+  /* Scrollbar thumb active (pressed) state */
+  ::-webkit-scrollbar-thumb:active {
+    background: linear-gradient(112deg, #FFFCDD 0%, #BFFBBB 100%); /* Green gradient when active */
+    border: 4px solid #2F2F2F; /* Same border */
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.4); /* Stronger shadow on active state */
+  }
+
+  /* Firefox scrollbar styles */
+  body {
+    scrollbar-width: thin; /* Match scrollbar thickness for Firefox */
+    scrollbar-color: #BBBAAD #2F2F2F; /* Use similar colors for the thumb and track */
+  }
+
+  /* Edge and IE fallback */
+  @supports (-ms-overflow-style: none) {
+    /* For Edge and older browsers */
+    ::-ms-scrollbar {
+      width: 16px;
+    }
+
+    ::-ms-scrollbar-track {
+      background: linear-gradient(135deg, #2F2F2F, #1C1C1C); /* Subtle dark gradient */
+      border-radius: 10px;
+    }
+
+    ::-ms-scrollbar-thumb {
+      background: linear-gradient(112deg, #BBBAAD 0%, #454545 100%); /* Thumb gradient */
+      border-radius: 12px;
+      border: 4px solid #2F2F2F; /* Border to mimic sushi wrapping */
+    }
+  }
+
+  /* Global Cursor Replacement */
+  :root {
+    --cursor-default: url(https://cdn.prod.website-files.com/668c1b36b8aa59b66da33b25/66d04b1029e44c02a3ad09c1_cursor-seta.svg), auto;
+    --cursor-pointer: url(https://cdn.prod.website-files.com/668c1b36b8aa59b66da33b25/66d71bd6e83f2a75427d4fbc_dedinho-pixel-v2.svg), pointer;
+    --cursor-grab: url(https://cdn.prod.website-files.com/668c1b36b8aa59b66da33b25/6707b71c29e65fc410ebe81c_GRAB.svg), grab;
+    --cursor-grabbing: url(https://cdn.prod.website-files.com/668c1b36b8aa59b66da33b25/6707b71c6e1ffec59f2785b7_GRABBING.svg), grabbing;
+  }
+
+  /* Apply default custom cursor to body */
+  body {
+    cursor: var(--cursor-default);
+  }
+
+  /* Replace default pointer cursor globally */
+  a, button, [role="button"], .custom-pointer {
+    cursor: var(--cursor-pointer);
+  }
+
+  /* Replace default grab and grabbing cursors globally */
+  .grab-element {
+    cursor: var(--cursor-grab);
+  }
+
+  .grab-element.is-dragging,
+  .grab-element:active {
+    cursor: var(--cursor-grabbing);
+  }
+
+
+.container-p5jsnoisehalftone {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none !important;
+  z-index: 99999; /* Ensure it's behind other content if needed */
+  opacity: 1; /* Full opacity */
+  /* Optional: Add a transition for smoother appearance if needed */
+  /* transition: opacity 10s ease-in-out; */
+}
+
+
+
+/* Set color style to inherit */
+.inherit-color * {
+    color: inherit;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    overflow: -moz-scrollbars-none; 
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+  .splide__pagination {
+    display: none !important;
+  }
+
+  [data-animation="grow-background"],
+  [data-animation="directional-underline"] {
+    /* Add necessary styles as needed */
+  }
+
+  [data-animated-underline="true"] {
+    position: relative;
+    cursor: url('https://cdn.prod.website-files.com/668c1b36b8aa59b66da33b25/66d71bd6e83f2a75427d4fbc_dedinho-pixel-v2.svg'), pointer;
+  }
+
+  [data-animated-underline="true"]::after {
+    content: '';
+    position: absolute;
+    bottom: -0.25rem;
+    left: 0;
+    width: 0;
+    height: 0.2rem;
+    background-color: currentColor;
+    border-radius: 0.1rem;
+    transform-origin: left;
+    transition: width 0.3s cubic-bezier(0.25, 1.5, 0.5, 1);
+    pointer-events: none;
+  }
+
+  [data-animated-underline="true"]:hover::after {
+    width: 100%;
+  }
+
+
+  [data-animated-underline="true"] {
+    position: relative;
+    cursor: url('https://cdn.prod.website-files.com/668c1b36b8aa59b66da33b25/66d71bd6e83f2a75427d4fbc_dedinho-pixel-v2.svg'), pointer;
+  }
+
+  [data-animated-underline="true"]::after {
+    content: '';
+    position: absolute;
+    bottom: -0.25rem; 
+    left: 0;
+    width: 0;
+    height: 0.2rem; 
+    background-color: currentColor; 
+    border-radius: 0.1rem; 
+    transform-origin: left;
+    transition: width 0.3s cubic-bezier(0.25, 1.5, 0.5, 1);
+    pointer-events: none;
+  }
+
+  [data-animated-underline="true"]:hover::after {
+    width: 100%; 
+  }
+
+  </style>
+  
+</head>
+<body>
+<div class="hero"><div class="spacer-xlarge hide-mobile-landscape"></div>
+</body>
+</html>

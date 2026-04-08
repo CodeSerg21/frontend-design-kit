@@ -1,0 +1,35 @@
+{
+  "slug": "airbnb",
+  "url": "https://www.airbnb.com/",
+  "title": "Airbnb: Vacation Rentals, Cabins, Beach Houses, Unique Homes &amp; Experiences",
+  "description": "Get an Airbnb for every kind of trip → 8 million vacation rentals → 2 million Guest Favorites → 220+ countries and regions worldwide",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--palette-black:#000000",
+    "--palette-hof:#222222",
+    "--palette-foggy:#6A6A6A",
+    "--palette-bobo:#B0B0B0",
+    "--palette-deco:#DDDDDD",
+    "--palette-bebe:#EBEBEB",
+    "--palette-faint:#F7F7F7",
+    "--palette-white:#FFFFFF",
+    "--palette-arches:#C13515",
+    "--palette-arches2:#B32505",
+    "--palette-arches12:#FFF8F6",
+    "--palette-capiz:#F7F6F2",
+    "--palette-hapuna:#F5F1EA",
+    "--palette-mykonou5:#428BFF",
+    "--palette-ondo:#E07912",
+    "--palette-spruce:#008A05",
+    "--palette-rausch:#FF385C",
+    "--palette-product-rausch:#E00B41",
+    "--palette-plus:#92174D",
+    "--palette-luxe:#460479"
+  ],
+  "cssLinks": [
+    "https://a0.muscache.com/airbnb/static/packages/web/common/frontend/core-guest-loop/apps/core-guest-spa/client.4a5efd9dbf.css"
+  ],
+  "navbarHtmlSize": 41139
+}

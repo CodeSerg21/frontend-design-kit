@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>say-briefly - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .css-xg5s2c{box-sizing:border-box;max-height:100%;max-width:100%;overflow:hidden;padding:8px;pointer-events:none;position:fixed;z-index:1000;top:0;right:0;}
+
+          #nprogress {
+            pointer-events: none;
+          }
+
+          #nprogress .bar {
+            background: #173300;
+
+            position: fixed;
+            z-index: 99999;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 4px;
+          }
+
+          /* Fancy blur effect */
+          #nprogress .peg {
+            display: block;
+            position: absolute;
+            right: 0px;
+            width: 100px;
+            height: 100%;
+            box-shadow: 0 0 10px #173300, 0 0 5px #173300;
+            opacity: 1.0;
+
+            -webkit-transform: rotate(3deg) translate(0px, -4px);
+                -ms-transform: rotate(3deg) translate(0px, -4px);
+                    transform: rotate(3deg) translate(0px, -4px);
+          }
+
+          /* Remove these to get rid of the spinner */
+          #nprogress .spinner {
+            display: block;
+            position: fixed;
+            z-index: 1031;
+            top: 15px;
+            right: 15px;
+          }
+
+          #nprogress .spinner-icon {
+            width: 18px;
+            height: 18px;
+            box-sizing: border-box;
+
+            border: solid 2px transparent;
+            border-top-color: #173300;
+            border-left-color: #173300;
+            border-radius: 50%;
+
+            -webkit-animation: nprogress-spinner 400ms linear infinite;
+                    animation: nprogress-spinner 400ms linear infinite;
+          }
+
+          .nprogress-custom-parent {
+            overflow: hidden;
+            position: relative;
+          }
+
+          .nprogress-custom-parent #nprogress .spinner,
+          .nprogress-custom-parent #nprogress .bar {
+            position: absolute;
+          }
+
+          @-webkit-keyframes nprogress-spinner {
+            0%   { -webkit-transform: rotate(0deg); }
+            100% { -webkit-transform: rotate(360deg); }
+          }
+          @keyframes nprogress-spinner {
+            0%   { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+          }
+        
+  </style>
+  
+</head>
+<body>
+<nav style="box-shadow:0px 824px 231px 0px rgba(255, 235, 90, 0.00), 0px 527px 211px 0px rgba(255, 235, 90, 0.01), 0px 297px 178px 0px rgba(255, 235, 90, 0.05), 0px 132px 132px 0px rgba(255, 235, 90, 0.09), 0px 33px 72px 0px rgba(255, 235, 90, 0.10)" class="w-full my-2 border-dashed bg-[#fcfaf5] rounded-2xl border-2 border-[#b6b6b6] overflow-hidden p-3 lg:h-[80px]"><div class="hidden lg:flex justify-between items-center"><a href="/"><img alt="logo" loading="lazy" width="222.445" height="48.049" decoding="async" data-nimg="1" style="color:transparent" src="/logo-beta.svg"/></a><div class="flex items-center gap-[30px]"><button class="flex items-center gap-2 text-[#173300] text-base hover:font-bold font-normal font-roboto-mono leading-snug group transition-all duration-300 ease-in-out"><span>Product</span><svg width="8" height="7" viewBox="0 0 8 7" fill="none" xmlns="http://www.w3.org/2000/svg" class="opacity-80 group:hover:opacity-100 transition-all duration-300 ease-in-out"><path id="Polygon 1" d="M5.14532 6C4.76042 6.66667 3.79817 6.66667 3.41327 6L0.815196 1.5C0.430296 0.833333 0.911421 -7.31543e-07 1.68122 -6.64245e-07L6.87737 -2.09983e-07C7.64717 -1.42685e-07 8.1283 0.833333 7.7434 1.5L5.14532 6Z" fill="currentColor"></path></svg></button><button class="flex items-center gap-2 text-[#173300] text-base hover:font-bold font-normal font-roboto-mono leading-snug group transition-all duration-300 ease-in-out"><span>Industry</span><svg width="8" height="7" viewBox="0 0 8 7" fill="none" xmlns="http://www.w3.org/2000/svg" class="opacity-80 group:hover:opacity-100 transition-all duration-300 ease-in-out"><path id="Polygon 1" d="M5.14532 6C4.76042 6.66667 3.79817 6.66667 3.41327 6L0.815196 1.5C0.430296 0.833333 0.911421 -7.31543e-07 1.68122 -6.64245e-07L6.87737 -2.09983e-07C7.64717 -1.42685e-07 8.1283 0.833333 7.7434 1.5L5.14532 6Z" fill="currentColor"></path></svg></button><a class="flex items-center gap-2 text-[#173300] text-base hover:font-bold font-normal font-roboto-mono leading-snug group transition-all duration-300 ease-in-out" href="/pricing"><span>Pricing</span></a></div><div class="lg:flex hidden items-center gap-2"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 font-inter [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 transition-all duration-300 ease-in-out bg-transparent text-primary border-primary shadow-sm hover:bg-primary hover:text-accent text-sm lg:text-base font-semibold leading-tight lg:leading-normal h-10 lg:h-[51.52px] px-4 lg:px-[19.14px] py-2 lg:py-3 border-2" disabled="">Log In</button><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 font-inter [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 transition-all duration-300 ease-in-out bg-primary hover:bg-transparent text-primary-foreground hover:text-primary border-2 border-primary shadow text-sm lg:text-[17.02px] font-semibold leading-normal lg:leading-relaxed h-10 lg:h-[51.52px] px-4 py-2 lg:py-3 lg:px-10 w-full lg:w-auto" disabled="">It&#x27;s Free -&gt; Try now!</button></div></div><div class="lg:hidden flex justify-between items-center"><a href="/"><img alt="logo" loading="lazy" width="175" height="37" decoding="async" data-nimg="1" style="color:transparent" src="/logo-beta.svg"/></a><button class="focus:outline-none relative w-[44px] h-[39px]"><div class="absolute top-0 left-0 flex items-center justify-center w-[44px] h-[39px]" style="opacity:0;transform:rotate(90deg)"><img alt="menu" loading="lazy" width="44" height="39" decoding="async" data-nimg="1" style="color:transparent" srcSet="/_next/image?url=%2Ficons%2Fmenu.png&amp;w=48&amp;q=75 1x, /_next/image?url=%2Ficons%2Fmenu.png&amp;w=96&amp;q=75 2x" src="/_next/image?url=%2Ficons%2Fmenu.png&amp;w=96&amp;q=75"/></div></button></div></nav>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "slug": "divyansh-agarwal",
+  "url": "https://divyanshagarwal.com/",
+  "title": "Divyansh Agarwal - Freelance Web Designer &amp; Webflow Developer",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/lenis@1.2.3/dist/lenis.css"
+  ],
+  "navbarHtmlSize": 3461
+}

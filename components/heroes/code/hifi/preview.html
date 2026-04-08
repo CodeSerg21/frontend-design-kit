@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hifi - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    html.w-mod-js:not(.w-mod-ix3) :is(.text-line-top, .text-line-bot, .manage-path, .manage-icon, .plus-wrap) {visibility: hidden !important;}
+
+.char-split {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+[data-text-animation="type"]{
+  visibility: hidden;
+  white-space: pre-wrap;
+}
+
+[data-text-animation="fade-in"]{
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+[data-text-animation="draw"]{
+  visibility: hidden;
+}
+
+
+#code-wrap, #code-first, #code-second {
+  white-space: pre;
+  font-variant-ligatures: none;
+}
+
+
+/* Clear Defaults */
+a:not([class]) {
+	text-decoration: underline;
+}
+
+h1,h2,h3,h4,h5,h6,p,blockquote,label {
+	font-family: inherit;
+	font-size: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	text-transform: inherit;
+	text-wrap: inherit;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+select:has(option[value=""]:checked) {
+	color: color-mix(in lab, currentcolor 60%, transparent)
+}
+
+button {
+    background-color: unset;
+    padding: unset;
+    text-align: inherit;
+    cursor: pointer;
+}
+
+.w-select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+img::selection {
+    background: transparent;
+}
+
+:is(h1, h2, h3, h4, h5, h6, p) a {
+    text-decoration: underline;
+}
+
+.u-rich-text>*:first-child {
+    margin-top: 0;
+}
+
+.u-rich-text>*:last-child {
+    margin-bottom: 0;
+}
+
+video {
+    width: 100%;
+    object-fit: cover;
+}
+
+video.wf-empty {
+    padding: 0;
+}
+
+svg {
+    display: block;
+}
+
+section,
+footer {
+    position: relative;
+}
+
+/* line clamp */
+.u-line-clamp-1,
+.u-line-clamp-2,
+.u-line-clamp-3,
+.u-line-clamp-4 {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.u-line-clamp-2 {
+    -webkit-line-clamp: 2;
+}
+
+.u-line-clamp-3 {
+    -webkit-line-clamp: 3;
+}
+
+.u-line-clamp-4 {
+    -webkit-line-clamp: 4;
+}
+
+/* hide section if it has no cms items */
+[data-cms-check="true"]:not(:has(.w-dyn-item)) {
+    display: none;
+}
+
+:root {
+    --cubic-default: cubic-bezier(0.65, 0.05, 0, 1);
+    --duration-default: 0.735s;
+    --animation-default: var(--duration-default) var(--cubic-default);
+}
+
+/* Tablet */
+@media screen and (max-width: 991px) {
+    :root {
+    }
+}
+
+/* Mobile Landscape */
+@media screen and (max-width: 767px) {
+    :root {}
+}
+
+/* Mobile Portrait */
+@media screen and (max-width: 479px) {
+    :root {}
+}
+
+/* ------------------------- Reset -------------------------------------------------- */
+
+*,
+*:after,
+*:before {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: initial;
+}
+
+html,
+body {
+     font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+}
+
+svg {
+    max-width: none;
+    height: auto;
+    box-sizing: border-box;
+    vertical-align: middle;
+}
+
+a {
+    color: inherit;
+}
+
+/* Selection Color */
+/*::selection {
+	background-color: var(--_theme---selection--background);
+	color: var(--_theme---selection--text);
+}
+
+::-moz-selection {
+	background-color: var(--_theme---selection--background);
+	color: var(--_theme---selection--text);
+}*/
+
+
+/* Desktop */
+:root {
+    --size-unit: 16;/* body font-size in design - no px */
+    --size-container-ideal: 1440;/* screen-size in design - no px */
+    --size-container-min: 992px;
+    --size-container-max: 1728px;
+    --size-container: clamp(var(--size-container-min), 100vw, var(--size-container-max));
+    --size-font: calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)));
+}
+
+/* Tablet */
+@media screen and (max-width: 991px) {
+    :root {
+        --size-container-ideal: 900;/* screen-size in design - no px */
+        --size-container-min: 768px;
+        --size-container-max: 991px;
+    }
+}
+
+/* Mobile Landscape */
+@media screen and (max-width: 767px) {
+    :root {
+        --size-container-ideal: 600;/* screen-size in design - no px */
+        --size-container-min: 480px;
+        --size-container-max: 767px;
+    }
+}
+
+/* Mobile Portrait */
+@media screen and (max-width: 479px) {
+    :root {
+        --size-container-ideal: 390;/* screen-size in design - no px */
+        --size-container-min: 320px;
+        --size-container-max: 479px;
+    }
+}
+
+
+.header__nav-button.open .menu-icon {
+	display: none;
+}
+
+.header__nav-button.open .cross-icon {
+	display: block;
+}
+
+.track_nav-link:hover .dropdown__icon{
+	opacity: 1;
+}
+
+.track_nav-link.w--current .dropdown__icon{
+	opacity: 1;
+}
+
+.nav__header-link:hover .nav__arrow {
+	transform: translateX(.5em);
+}
+
+.sub-nav__link:hover .nav__arrow {
+	transform: translateX(.5em);
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-100% - 0.5em));
+    }
+}
+
+.org-card:hover .org-card-overlay {
+	opacity: 1;
+}
+
+@keyframes bg-pulse {
+  0%, 100% { opacity: 0; }
+  50%      { opacity: 1; }
+}
+
+
+/* Clear Defaults */
+a:not([class]) {
+	text-decoration: underline;
+}
+
+h1,h2,h3,h4,h5,h6,p,blockquote,label {
+	font-family: inherit;
+	font-size: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	text-transform: inherit;
+	text-wrap: inherit;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+select:has(option[value=""]:checked) {
+	color: color-mix(in lab, currentcolor 60%, transparent)
+}
+
+button {
+    background-color: unset;
+    padding: unset;
+    text-align: inherit;
+    cursor: pointer;
+}
+
+.w-select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+img::selection {
+    background: transparent;
+}
+
+:is(h1, h2, h3, h4, h5, h6, p) a {
+    text-decoration: underline;
+}
+
+.u-rich-text>*:first-child {
+    margin-top: 0;
+}
+
+.u-rich-text>*:last-child {
+    margin-bottom: 0;
+}
+
+video {
+    width: 100%;
+    object-fit: cover;
+}
+
+video.wf-empty {
+    padding: 0;
+}
+
+svg {
+    display: block;
+}
+
+section,
+footer {
+    position: relative;
+}
+
+/* line clamp */
+.u-line-clamp-1,
+.u-line-clamp-2,
+.u-line-clamp-3,
+.u-line-clamp-4 {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.u-line-clamp-2 {
+    -webkit-line-clamp: 2;
+}
+
+.u-line-clamp-3 {
+    -webkit-line-clamp: 3;
+}
+
+.u-line-clamp-4 {
+    -webkit-line-clamp: 4;
+}
+
+/* hide section if it has no cms items */
+[data-cms-check="true"]:not(:has(.w-dyn-item)) {
+    display: none;
+}
+
+:root {
+    --cubic-default: cubic-bezier(0.65, 0.05, 0, 1);
+    --duration-default: 0.735s;
+    --animation-default: var(--duration-default) var(--cubic-default);
+}
+
+/* Tablet */
+@media screen and (max-width: 991px) {
+    :root {
+    }
+}
+
+/* Mobile Landscape */
+@media screen and (max-width: 767px) {
+    :root {}
+}
+
+/* Mobile Portrait */
+@media screen and (max-width: 479px) {
+    :root {}
+}
+
+/* ------------------------- Reset -------------------------------------------------- */
+
+*,
+*:after,
+*:before {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: initial;
+}
+
+html,
+body {
+     font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+}
+
+svg {
+    max-width: none;
+    height: auto;
+    box-sizing: border-box;
+    vertical-align: middle;
+}
+
+a {
+    color: inherit;
+}
+
+/* Selection Color */
+/*::selection {
+	background-color: var(--_theme---selection--background);
+	color: var(--_theme---selection--text);
+}
+
+::-moz-selection {
+	background-color: var(--_theme---selection--background);
+	color: var(--_theme---selection--text);
+}*/
+
+
+/* Desktop */
+:root {
+    --size-unit: 16;/* body font-size in design - no px */
+    --size-container-ideal: 1440;/* screen-size in design - no px */
+    --size-container-min: 992px;
+    --size-container-max: 1728px;
+    --size-container: clamp(var(--size-container-min), 100vw, var(--size-container-max));
+    --size-font: calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)));
+}
+
+/* Tablet */
+@media screen and (max-width: 991px) {
+    :root {
+        --size-container-ideal: 900;/* screen-size in design - no px */
+        --size-container-min: 768px;
+        --size-container-max: 991px;
+    }
+}
+
+/* Mobile Landscape */
+@media screen and (max-width: 767px) {
+    :root {
+        --size-container-ideal: 600;/* screen-size in design - no px */
+        --size-container-min: 480px;
+        --size-container-max: 767px;
+    }
+}
+
+/* Mobile Portrait */
+@media screen and (max-width: 479px) {
+    :root {
+        --size-container-ideal: 390;/* screen-size in design - no px */
+        --size-container-min: 320px;
+        --size-container-max: 479px;
+    }
+}
+
+
+.header__nav-button.open .menu-icon {
+	display: none;
+}
+
+.header__nav-button.open .cross-icon {
+	display: block;
+}
+
+.track_nav-link:hover .dropdown__icon{
+	opacity: 1;
+}
+
+.track_nav-link.w--current .dropdown__icon{
+	opacity: 1;
+}
+
+.nav__header-link:hover .nav__arrow {
+	transform: translateX(.5em);
+}
+
+.sub-nav__link:hover .nav__arrow {
+	transform: translateX(.5em);
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-100% - 0.5em));
+    }
+}
+
+.org-card:hover .org-card-overlay {
+	opacity: 1;
+}
+
+@keyframes bg-pulse {
+  0%, 100% { opacity: 0; }
+  50%      { opacity: 1; }
+}
+
+  </style>
+  
+</head>
+<body>
+<section class="section-hero"><video src="https://hifi-prod-marketing-assets.s3.us-east-1.amazonaws.com/assets/Homepage+Hero_v002.mp4" loop="" muted="" playsinline="true" id="hero-video" class="u-cover-absolute"></video><div class="u-container is--hero"><div class="hero__heading-wrap"><h1 data-text-animation="hero" class="text-style-h1"><span class="fc--lemon">Infrastructure</span> for Money</h1></div>
+</body>
+</html>

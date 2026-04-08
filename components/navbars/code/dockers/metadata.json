@@ -1,0 +1,14 @@
+{
+  "slug": "dockers",
+  "category": "navbars",
+  "url": "https://www.dockers.com/",
+  "title": "Dockers® | Khakis, Men's Clothing, Shoes & Accessories | Dockers®",
+  "type": "static",
+  "style": "light",
+  "features": [
+    "cta-button"
+  ],
+  "htmlSize": 326,
+  "codeSize": 481,
+  "generatedAt": "2026-04-05T16:55:23.170Z"
+}

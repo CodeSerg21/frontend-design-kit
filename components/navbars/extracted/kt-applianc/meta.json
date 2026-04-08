@@ -1,0 +1,14 @@
+{
+  "slug": "kt-applianc",
+  "url": "https://builder.ktappliance.com/",
+  "title": "Builders Division — KT Appliance",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.2.3/dist/lenis.css"
+  ],
+  "navbarHtmlSize": 662
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "nakula",
+  "url": "https://nakula.framer.website/",
+  "title": "Nakula - Design Studio",
+  "description": "Nakula is a bold, professional Framer template for portfolios and agencies. Built for creatives who want to launch their website fast and attract more clients.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-62097cca-f151-4f9a-9dc9-13898e353a5a:#0a0a0a",
+    "--token-02dc3bcc-a895-4fdc-8943-66e4cd8b8c68:#fff",
+    "--token-38458496-5ae2-4b42-8bcc-1c95cd689547:#8f8f8f",
+    "--token-fdc773ac-5972-4166-bcbd-b2c1ab05ab27:#cacaca",
+    "--token-431c75b2-ce4c-4ba5-b96e-65c36e23d32a:#555",
+    "--token-d5b279d6-6640-4f18-9e53-a8ff8fc5da6b:#ff4925",
+    "--token-393cc7b7-861b-4b31-9ab6-532c0e200eaa:#333",
+    "--token-48982de3-08e9-4bba-8255-11c11569ec35:#333",
+    "--token-1e564457-ee08-4254-9481-b6420295c2ea:#181818",
+    "--token-eced7265-5024-4e93-b4db-40989cef0b9f:#ff492540",
+    "--token-20358115-82e2-4339-a948-fcd2b620ad17:#bd2608",
+    "--token-c323dd15-fdb1-429f-bf54-e90a94361e60:#0a0a0acc",
+    "--token-63453ca0-58eb-4a45-ae30-caeddf012e03:#220f0d",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#000",
+    "--framer-text-color:#cacaca",
+    "--framer-text-color:#777"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 8103
+}

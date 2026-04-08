@@ -1,0 +1,38 @@
+{
+  "source": "moritzpetersen.com",
+  "extracted": "2026-04-08",
+  "fonts": {
+    "primary": {
+      "family": "Calibre",
+      "weights": ["regular", "medium"],
+      "format": "woff2",
+      "role": "Clean custom sans-serif. Not Inter, not Geist. Slightly unusual, immediately signals custom design."
+    }
+  },
+  "colors": {
+    "note": "Uses CSS custom properties with data-theme toggle (light/dark)",
+    "variables": ["bg-background", "text-primary"],
+    "theme-toggle": "data-theme attribute with localStorage persistence + system preference fallback"
+  },
+  "spacing": {
+    "variables": ["--page-padding", "--container-width"],
+    "responsive": "max-lg: breakpoint utilities, px-[var(--page-padding)]",
+    "layout": "lg:flex lg:min-h-screen lg:flex-col lg:justify-between"
+  },
+  "layout": {
+    "hero": "Name + tagline with themed image variants",
+    "projects": "9 project cards with dual light/dark hero images + 'See it live' CTA",
+    "footer": "Email, Twitter, LinkedIn links",
+    "nav": "Minimal header with social links in footer",
+    "flow": "Introduction → visual portfolio → contact. Image-heavy, minimal text."
+  },
+  "projects": [
+    "WorkOS.com",
+    "Launch Week Spring/Summer/Fall 25",
+    "WorkOS Guides",
+    "Enterprise Ready Conf",
+    "Compound",
+    "Popcorn",
+    "nsave"
+  ]
+}

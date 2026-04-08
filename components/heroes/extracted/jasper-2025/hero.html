@@ -1,0 +1,213 @@
+<section data-wf--section-hero-main--styles-theme="inherit" class="hero_main_wrap"><div class="u-embed-js w-embed w-script"><script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".hero_main_wrap").forEach((element) => {
+    if (element.dataset.scriptInitialized) return;
+    element.dataset.scriptInitialized = "true";
+    
+    // Variables to store Rive instance and state
+    let riveInstance;
+    let riveLoaded = false;
+    let isVisible = false;
+    
+    // Layout configuration
+    const layout = new rive.Layout({
+      fit: rive.Fit.Cover,
+      alignment: rive.Alignment.Center,
+    });
+    
+    // Intersection Observer to pause/resume animation based on visibility
+    const observerOptions = {
+      root: null,
+      rootMargin: '50px', // Start loading slightly before coming into view
+      threshold: 0.1 // Trigger when 10% of the element is visible
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        isVisible = entry.isIntersecting;
+        
+        if (riveInstance && riveLoaded) {
+          if (isVisible) {
+            // console.log("Rive animation resumed - element is visible");
+            riveInstance.startRendering();
+            riveInstance.play();
+          } else {
+            // console.log("Rive animation paused - element is not visible");
+            riveInstance.pause();
+            riveInstance.stopRendering();
+          }
+        }
+      });
+    }, observerOptions);
+    
+    // Start observing the canvas
+    const canvas = document.getElementById("rive-hero");
+    if (canvas) {
+      observer.observe(canvas);
+    }
+    
+    // Resize handler with throttling for better performance
+    let resizeTimeout;
+    function handleResize() {
+      if (resizeTimeout) {
+        clearTimeout(resizeTimeout);
+      }
+      
+      resizeTimeout = setTimeout(() => {
+        if (riveInstance && riveLoaded) {
+          riveInstance.resizeDrawingSurfaceToCanvas();
+          // console.log("Rive canvas resized");
+        }
+      }, 100); // Throttle resize events
+    }
+    
+    // Load and create Rive instance
+    async function loadRiveFile() {
+      if (!canvas) {
+        console.error("Canvas with ID 'rive-hero' not found");
+        return;
+      }
+      
+      try {
+        // Fetch the .riv file as ArrayBuffer
+        console.log("Loading Rive file...");
+        const response = await fetch("https://assets.itsoffbrand.io/jasper/rive/home_hero.riv");
+        
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        
+        const buffer = await response.arrayBuffer();
+        console.log("Rive Hoome loaded successfully");
+        
+        // Create Rive instance
+        createRiveInstance(buffer);
+        
+      } catch (error) {
+        console.error("Error loading Rive file:", error);
+        // Fallback: try with src directly
+        createRiveInstanceWithSrc();
+      }
+    }
+    
+    const isMobile = window.innerWidth < 992
+    let artboardData = 'home_hero'
+    
+    if(isMobile) {
+    	artboardData = 'home_hero_mobile'
+    }
+    
+    // Create Rive instance with buffer
+    function createRiveInstance(buffer) {
+      riveInstance = new rive.Rive({
+        buffer: buffer,
+        canvas: canvas,
+        artboard: artboardData,
+        stateMachines: artboardData,
+        layout: layout,
+        isTouchScrollEnabled: true,
+        autoplay: isVisible, // Only autoplay if visible
+        onLoad: () => {
+          riveInstance.resizeDrawingSurfaceToCanvas();
+          riveLoaded = true;
+          // console.log("Rive instance loaded successfully");
+          
+          // If not visible, pause immediately
+          if (!isVisible) {
+            riveInstance.pause();
+            riveInstance.stopRendering();
+            // console.log("Rive paused - not visible on load");
+          }
+        },
+        onLoadError: (err) => {
+          // console.error("Error initializing Rive instance:", err);
+        },
+        onPlay: () => {
+          // console.log("Rive animation started playing");
+        },
+        onPause: () => {
+          // console.log("Rive animation paused");
+        }
+      });
+    }
+    
+    // Fallback: create instance with src
+    function createRiveInstanceWithSrc() {
+      riveInstance = new rive.Rive({
+        src: "https://assets.itsoffbrand.io/jasper/rive/home_hero.riv",
+        canvas: canvas,
+        artboard: artboardData,
+        stateMachines: artboardData,
+        layout: layout,
+        isTouchScrollEnabled: true,
+        autoplay: isVisible, // Only autoplay if visible
+        onLoad: () => {
+          riveInstance.resizeDrawingSurfaceToCanvas();
+          riveLoaded = true;
+          // console.log("Rive instance loaded successfully (fallback)");
+          
+          // If not visible, pause immediately
+          if (!isVisible) {
+            riveInstance.pause();
+            riveInstance.stopRendering();
+            // console.log("Rive paused - not visible on load (fallback)");
+          }
+        },
+        onLoadError: (err) => {
+          console.error("Error initializing Rive instance (fallback):", err);
+        }
+      });
+    }
+    
+    // Event listeners
+    window.addEventListener("resize", handleResize);
+    
+    // Listen for device pixel ratio changes
+    if (window.matchMedia) {
+      window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`)
+        .addEventListener("change", handleResize);
+    }
+    
+    // Cleanup function for when element is removed
+    function cleanup() {
+      console.log("Cleaning up Rive instance");
+      
+      if (observer) {
+        observer.disconnect();
+      }
+      
+      if (riveInstance) {
+        riveInstance.cleanup();
+        riveInstance = null;
+      }
+      
+      window.removeEventListener("resize", handleResize);
+      
+      if (resizeTimeout) {
+        clearTimeout(resizeTimeout);
+      }
+    }
+    
+    // Store cleanup function for potential later use
+    element.riveCleanup = cleanup;
+    
+    // Start loading the Rive file
+    loadRiveFile();
+    
+    // Optional: Add visibility change listener for tab switching
+    document.addEventListener('visibilitychange', () => {
+      if (riveInstance && riveLoaded) {
+        if (document.hidden) {
+          // console.log("Tab hidden - pausing Rive animation");
+          riveInstance.pause();
+          riveInstance.stopRendering();
+        } else if (isVisible) {
+          // console.log("Tab visible - resuming Rive animation");
+          riveInstance.startRendering();
+          riveInstance.play();
+        }
+      }
+    });
+  });
+});
+</script></div>

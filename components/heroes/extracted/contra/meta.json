@@ -1,0 +1,10 @@
+{
+  "slug": "contra",
+  "url": "https://contra.com/home",
+  "title": "Contra - A professional network for the jobs and skills of the future",
+  "heroHtmlSize": 80000,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://builds.contra.com/d47ffb7b/assets/static/styled-system.C4_C-9-X.css"
+  ]
+}

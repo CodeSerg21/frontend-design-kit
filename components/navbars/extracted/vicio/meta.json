@@ -1,0 +1,14 @@
+{
+  "slug": "vicio",
+  "url": "https://vicio.com/",
+  "title": "Te damos lo tuyo. A domicilio. Barcelona — Madrid. | VICIO™",
+  "description": "Te damos lo tuyo. A domicilio. Disfruta de smash burgers premium con entrega rápida.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css"
+  ],
+  "navbarHtmlSize": 3101
+}

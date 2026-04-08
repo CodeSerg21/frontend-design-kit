@@ -1,0 +1,14 @@
+{
+  "slug": "visitors",
+  "url": "https://visitors.now/",
+  "title": "Visitors - Privacy-friendly Google Analytics alternative",
+  "description": "Privacy-friendly Google Analytics alternative for websites and products with realtime analytics and performance insights.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/assets/styles-BBe6o19m.css"
+  ],
+  "navbarHtmlSize": 2483
+}

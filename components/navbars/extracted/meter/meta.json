@@ -1,0 +1,20 @@
+{
+  "slug": "meter",
+  "url": "https://www.meter.com/",
+  "title": "Meter – Network infrastructure for the enterprise",
+  "description": "Meter builds networking infrastructure. The best hardware, software, and operations for routing, switching, wireless, and applications. All for one monthly fee.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/8d513ddbb6deecd6.css?dpl=dpl_49uUkQ36GC5VmxAmcuS8WbUtpqJr",
+    "/_next/static/css/ecb9b822e7249c42.css?dpl=dpl_49uUkQ36GC5VmxAmcuS8WbUtpqJr",
+    "/_next/static/css/7bf658d23e44f570.css?dpl=dpl_49uUkQ36GC5VmxAmcuS8WbUtpqJr",
+    "/_next/static/css/0c57f3d5179c874c.css?dpl=dpl_49uUkQ36GC5VmxAmcuS8WbUtpqJr",
+    "/_next/static/css/1c7d26c86c43fa47.css?dpl=dpl_49uUkQ36GC5VmxAmcuS8WbUtpqJr",
+    "/_next/static/css/8677af108d7543c5.css?dpl=dpl_49uUkQ36GC5VmxAmcuS8WbUtpqJr",
+    "/_next/static/css/b3761ac69db20eac.css?dpl=dpl_49uUkQ36GC5VmxAmcuS8WbUtpqJr"
+  ],
+  "navbarHtmlSize": 4607
+}

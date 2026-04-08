@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>quechua-lookbook - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }
+
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: rgb(var(--color-black) / 1);--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: rgb(var(--color-white) / 1);--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--grid: rgb(var(--color-grid) / 1);--wp--preset--color--blue: rgb(var(--color-blue) / 1);--wp--preset--color--sand-100: rgb(var(--color-sand-100) / 1);--wp--preset--color--sand-150: rgb(var(--color-sand-150) / 1);--wp--preset--color--sand-200: rgb(var(--color-sand-200) / 1);--wp--preset--color--sand-300: rgb(var(--color-sand-300) / 1);--wp--preset--color--sand-400: rgb(var(--color-sand-400) / 1);--wp--preset--color--sand-500: rgb(var(--color-sand-500) / 1);--wp--preset--color--sand-600: rgb(var(--color-sand-600) / 1);--wp--preset--color--transparent: transparent;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--12: 1.2rem;--wp--preset--font-size--14: 1.4rem;--wp--preset--font-size--16: 1.6rem;--wp--preset--font-size--18: 1.8rem;--wp--preset--font-size--20: 2rem;--wp--preset--font-size--24: 2.4rem;--wp--preset--font-size--32: 3.2rem;--wp--preset--font-size--44: 4.4rem;--wp--preset--font-size--52: 5.2rem;--wp--preset--font-size--68: 6.8rem;--wp--preset--font-size--90: 9rem;--wp--preset--font-size--110: 11rem;--wp--preset--font-family--heading: Decathlon-Brand,sans-serif;--wp--preset--font-family--body: Decathlon-Display,sans-serif;--wp--preset--font-family--text: Decathlon-Text,sans-serif;--wp--preset--font-family--hand: Casey,sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-grid-color{color: var(--wp--preset--color--grid) !important;}.has-blue-color{color: var(--wp--preset--color--blue) !important;}.has-sand-100-color{color: var(--wp--preset--color--sand-100) !important;}.has-sand-150-color{color: var(--wp--preset--color--sand-150) !important;}.has-sand-200-color{color: var(--wp--preset--color--sand-200) !important;}.has-sand-300-color{color: var(--wp--preset--color--sand-300) !important;}.has-sand-400-color{color: var(--wp--preset--color--sand-400) !important;}.has-sand-500-color{color: var(--wp--preset--color--sand-500) !important;}.has-sand-600-color{color: var(--wp--preset--color--sand-600) !important;}.has-transparent-color{color: var(--wp--preset--color--transparent) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-grid-background-color{background-color: var(--wp--preset--color--grid) !important;}.has-blue-background-color{background-color: var(--wp--preset--color--blue) !important;}.has-sand-100-background-color{background-color: var(--wp--preset--color--sand-100) !important;}.has-sand-150-background-color{background-color: var(--wp--preset--color--sand-150) !important;}.has-sand-200-background-color{background-color: var(--wp--preset--color--sand-200) !important;}.has-sand-300-background-color{background-color: var(--wp--preset--color--sand-300) !important;}.has-sand-400-background-color{background-color: var(--wp--preset--color--sand-400) !important;}.has-sand-500-background-color{background-color: var(--wp--preset--color--sand-500) !important;}.has-sand-600-background-color{background-color: var(--wp--preset--color--sand-600) !important;}.has-transparent-background-color{background-color: var(--wp--preset--color--transparent) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-grid-border-color{border-color: var(--wp--preset--color--grid) !important;}.has-blue-border-color{border-color: var(--wp--preset--color--blue) !important;}.has-sand-100-border-color{border-color: var(--wp--preset--color--sand-100) !important;}.has-sand-150-border-color{border-color: var(--wp--preset--color--sand-150) !important;}.has-sand-200-border-color{border-color: var(--wp--preset--color--sand-200) !important;}.has-sand-300-border-color{border-color: var(--wp--preset--color--sand-300) !important;}.has-sand-400-border-color{border-color: var(--wp--preset--color--sand-400) !important;}.has-sand-500-border-color{border-color: var(--wp--preset--color--sand-500) !important;}.has-sand-600-border-color{border-color: var(--wp--preset--color--sand-600) !important;}.has-transparent-border-color{border-color: var(--wp--preset--color--transparent) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-12-font-size{font-size: var(--wp--preset--font-size--12) !important;}.has-14-font-size{font-size: var(--wp--preset--font-size--14) !important;}.has-16-font-size{font-size: var(--wp--preset--font-size--16) !important;}.has-18-font-size{font-size: var(--wp--preset--font-size--18) !important;}.has-20-font-size{font-size: var(--wp--preset--font-size--20) !important;}.has-24-font-size{font-size: var(--wp--preset--font-size--24) !important;}.has-32-font-size{font-size: var(--wp--preset--font-size--32) !important;}.has-44-font-size{font-size: var(--wp--preset--font-size--44) !important;}.has-52-font-size{font-size: var(--wp--preset--font-size--52) !important;}.has-68-font-size{font-size: var(--wp--preset--font-size--68) !important;}.has-90-font-size{font-size: var(--wp--preset--font-size--90) !important;}.has-110-font-size{font-size: var(--wp--preset--font-size--110) !important;}.has-heading-font-family{font-family: var(--wp--preset--font-family--heading) !important;}.has-body-font-family{font-family: var(--wp--preset--font-family--body) !important;}.has-text-font-family{font-family: var(--wp--preset--font-family--text) !important;}.has-hand-font-family{font-family: var(--wp--preset--font-family--hand) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+
+  </style>
+  
+</head>
+<body>
+<header class="header fixed top-0 left-0 w-real-screen grid-w items-start px-container py-container pointer-events-none z-header">
+  <div class="col-span-full xl:col-span-4 flex items-start max-xl:fixed max-xl:bottom-container max-xl:left-1/2 max-xl:-translate-x-1/2 z-1">
+    <div class="header-menu relative body-14 !leading-[100%] font-medium pointer-events-auto touch-none">
+      <div class="header-menu-bg absolute top-0 left-0 w-full h-full bg-sand-600/52 rounded-[2.5rem] xl:rounded-18 backdrop-blur-[20px]"></div>
+      <div class="header-menu-toggler relative flex justify-between items-center gap-x-12 px-16 py-12 xl:px-12 xl:py-10 max-xl:text-16 font-medium max-xl:!leading-[120%] text-sand-100 cursor-pointer">
+        <div class="header-swipe-bar opacity-0 xl:hidden absolute bottom-[calc(100%+0.4rem)] left-1/2 w-[6rem] h-4 bg-sand-600/52 backdrop-blur-[20px] rounded-full -translate-x-1/2"></div>
+        <span class="header-menu-toggler-items relative inline-block overflow-hidden">
+          <span class="toggler-item relative inline-block a">
+            <span class="opacity-52">Overview</span>
+            <span class="toggler-item-mask absolute top-0 left-0 block overflow-hidden">
+              <span class="toggler-item-inner block">Overview</span>
+            </span>
+          </span>
+                      <span class="toggler-item inline-block absolute top-0 left-0">
+              <span class="opacity-52">Jackets</span>
+              <span class="toggler-item-mask absolute top-0 left-0 block overflow-hidden">
+                <span class="toggler-item-inner block">Jackets</span>
+              </span>
+            </span>
+                                <span class="toggler-item inline-block absolute top-0 left-0">
+              <span class="opacity-52">Shoes</span>
+              <span class="toggler-item-mask absolute top-0 left-0 block overflow-hidden">
+                <span class="toggler-item-inner block">Shoes</span>
+              </span>
+            </span>
+                                <span class="toggler-item inline-block absolute top-0 left-0">
+              <span class="opacity-52">Backpacks</span>
+              <span class="toggler-item-mask absolute top-0 left-0 block overflow-hidden">
+                <span class="toggler-item-inner block">Backpacks</span>
+              </span>
+            </span>
+                  </span>
+        <span class="relative w-[0.9rem] h-[0.9rem]">
+          <span class="header-circle-wrapper block w-3 h-3 absolute-center">
+            <span class="header-circle-top-left absolute-full inline-block w-full h-full bg-sand-100 rounded-[50%]"></span>
+            <span class="header-circle-top-right absolute-full inline-block w-full h-full bg-sand-100 rounded-[50%]"></span>
+            <span class="header-circle-bottom-left absolute-full inline-block w-full h-full bg-sand-100 rounded-[50%]"></span>
+            <span class="header-circle-bottom-right absolute-full inline-block w-full h-full bg-sand-100 rounded-[50%]"></span>
+          </span>
+        </span>
+      </div>
+      <div class="header-menu-wrapper relative w-0 text-sand-100 overflow-hidden">
+        <div class="header-menu-items flex flex-col px-4 pb-4 w-[21.5rem]">
+          <div class="menu-item relative flex gap-x-15 items-center p-4 cursor-pointer rounded-12" data-anchor="overview">
+    <div class="menu-item-image relative w-[5.7rem] h-[5.7rem] rounded-8 bg-sand-200 overflow-hidden">
+              <div class="absolute-full">
+          <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy-manual opacity-0  w-full h-full  object-contain object-top "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Panoplie-PNG-V2-1-480x480.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Panoplie-PNG-V2-1-480x480.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Panoplie-PNG-V2-1-768x768.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Panoplie-PNG-V2-1-1200x1200.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Panoplie-PNG-V2-1-1600x1600.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Panoplie-PNG-V2-1-1920x1920.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      200px" >
+  </figure>
+</div>        </div>
+          </div>
+    <div class="flex flex-col gap-y-5">
+      <div class="overflow-hidden">
+        <span class="menu-item-title inline-block">Overview</span>
+      </div>
+    </div>
+  </div>
+                      <div class="menu-item relative flex gap-x-15 items-center p-4 cursor-pointer rounded-12" data-anchor="jackets">
+    <div class="menu-item-image relative w-[5.7rem] h-[5.7rem] rounded-8 bg-sand-200 overflow-hidden">
+              <div class="absolute-full">
+          <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy-manual opacity-0  w-full h-full  object-contain object-top "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Jacket.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Jacket.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Jacket.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Jacket.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Jacket.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Jacket.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      200px" >
+  </figure>
+</div>        </div>
+          </div>
+    <div class="flex flex-col gap-y-5">
+      <div class="overflow-hidden">
+        <span class="menu-item-title inline-block">Jackets</span>
+      </div>
+    </div>
+  </div>
+                                <div class="menu-item relative flex gap-x-15 items-center p-4 cursor-pointer rounded-12" data-anchor="shoes">
+    <div class="menu-item-image relative w-[5.7rem] h-[5.7rem] rounded-8 bg-sand-200 overflow-hidden">
+              <div class="absolute-full">
+          <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy-manual opacity-0  w-full h-full  object-contain object-top "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/shoes-menu-3.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/shoes-menu-3.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/shoes-menu-3.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/shoes-menu-3.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/shoes-menu-3.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/shoes-menu-3.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      200px" >
+  </figure>
+</div>        </div>
+          </div>
+    <div class="flex flex-col gap-y-5">
+      <div class="overflow-hidden">
+        <span class="menu-item-title inline-block">Shoes</span>
+      </div>
+    </div>
+  </div>
+                                <div class="menu-item relative flex gap-x-15 items-center p-4 cursor-pointer rounded-12" data-anchor="backpacks">
+    <div class="menu-item-image relative w-[5.7rem] h-[5.7rem] rounded-8 bg-sand-200 overflow-hidden">
+              <div class="absolute-full">
+          <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy-manual opacity-0  w-full h-full  object-contain object-top "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Backpack.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Backpack.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Backpack.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Backpack.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Backpack.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Menu-Backpack.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      200px" >
+  </figure>
+</div>        </div>
+          </div>
+    <div class="flex flex-col gap-y-5">
+      <div class="overflow-hidden">
+        <span class="menu-item-title inline-block">Backpacks</span>
+      </div>
+    </div>
+  </div>
+ 
+                  </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-span-3 md:col-span-4 xl:col-span-8 xl:py-5 flex xl:justify-center max-xl:mt-10">
+    <div class="header-logo svg-wrapper w-[13rem] md:w-[13.5rem] text-sand-600 pointer-events-auto transition-colors duration-500 ease-out"><svg width="136" height="26" viewBox="0 0 136 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M43.0657 19.5002H52.1921V16.6774H46.5388V14.3095H51.5457V11.6817H46.5388V9.31381H52.1921V6.50024H43.0657V19.5002ZM63.5181 13.901C62.1964 15.9252 60.9133 16.7702 59.2636 16.7702C57.1219 16.7702 55.8774 15.3217 55.8774 12.8052C55.8774 10.4188 57.0254 9.23023 58.7909 9.23023C59.9582 9.23023 60.923 9.73166 61.222 11.4031H64.6951C64.3188 8.21809 62.2061 6.24023 58.8295 6.24023C54.9127 6.24023 52.3368 8.90523 52.3368 12.9909C52.3368 17.1045 54.9127 19.7602 59.1479 19.7602C61.9167 19.7602 63.7979 18.6459 65.0424 17.1417H69.7793V19.5002H73.233V6.50023H68.3321L63.5181 13.901ZM69.7793 14.5324H66.721L69.7793 9.75023V14.5324ZM35.6565 6.50023H30.582V19.5002H35.6565C39.6795 19.5002 42.2746 16.9467 42.2746 13.0002C42.2746 9.05381 39.6795 6.50023 35.6565 6.50023ZM35.6083 16.6774H34.0551V9.31381H35.6083C37.615 9.31381 38.7437 10.6788 38.7437 13.0002C38.7437 15.3124 37.615 16.6774 35.6083 16.6774ZM113.096 6.24024C109.015 6.24024 106.275 8.90523 106.275 13.0002C106.275 17.0952 109.015 19.7602 113.096 19.7602C117.186 19.7602 119.917 17.0952 119.917 13.0002C119.917 8.90524 117.186 6.24024 113.096 6.24024ZM113.096 16.7702C111.089 16.7702 109.825 15.4795 109.825 13.0002C109.825 10.5209 111.089 9.23023 113.096 9.23023C115.112 9.23023 116.366 10.5209 116.366 13.0002C116.366 15.4795 115.112 16.7702 113.096 16.7702ZM74.1013 9.31381H77.5068V19.5002H80.9798V9.31381H84.3853V6.50024H74.1013L74.1013 9.31381ZM128.782 6.50024V13.6595L124.306 6.50024H120.708V19.5002H124.065V12.0438L128.725 19.5002H132.14V6.50023L128.782 6.50024ZM101.355 6.50024H97.882V19.5002H106.594V16.6867H101.355V6.50024ZM93.4056 11.4588H88.7267V6.50024H85.2536V19.5002H88.7267V14.2631H93.4056V19.5002H96.8787V6.50023H93.4056V11.4588Z" fill="currentColor"/>
+  <path d="M20.7823 3.71436C13.2406 3.71436 3.85944 11.2249 3.85944 17.4496C3.85944 20.6644 6.42497 22.2858 9.81341 22.2858C12.3015 22.2858 15.3124 21.4099 18.2167 19.7232V7.30191C17.4422 8.57852 13.8021 13.7222 10.8783 16.4618C9.38744 17.8596 8.20632 18.4653 7.1898 18.4653C6.0474 18.4653 5.50526 17.7198 5.50526 16.6109C5.50526 11.579 14.3055 5.03756 20.1336 5.03756C22.5346 5.03756 24.0836 6.06258 24.0836 8.0567C24.0836 9.88309 22.796 12.1754 20.5983 14.2907V18.1391C24.4321 15.2225 26.7265 11.5045 26.7265 8.50397C26.7265 5.34506 24.1707 3.71436 20.7823 3.71436Z" fill="currentColor"/>
+</svg></div>
+  </div>
+  <div class="col-span-3 md:col-span-12 xl:col-span-4 flex justify-end">
+          <div class="header-langswitcher relative body-14 !leading-[100%] font-medium pointer-events-auto touch-none">
+        <div class="header-langswitcher-bg absolute top-0 left-0 w-full h-full bg-sand-600/52 rounded-[2.5rem] xl:rounded-18 backdrop-blur-[20px]"></div>
+        <div class="header-langswitcher-toggler relative flex justify-between items-center gap-x-12 px-16 xl:px-12 py-10 max-xl:text-16 font-medium max-xl:!leading-[120%] text-sand-100 cursor-pointer">
+          <div class="capitalize">
+            <span class="xl:hidden">en</span>
+            <span class="max-xl:hidden">English</span>
+          </div>
+          <div class="relative w-[0.3rem] h-[0.9rem]">
+            <div class="header-langswitcher-circle-wrapper block w-3 h-3 absolute-center">
+              <span class="header-langswitcher-circle-top inline-block absolute-full bg-sand-100 rounded-[50%]"></span>
+              <span class="header-langswitcher-circle-bottom inline-block absolute-full bg-sand-100 rounded-[50%]"></span>
+            </div>
+          </div>
+        </div>
+        <div class="header-langswitcher-wrapper relative w-0 h-0 text-sand-100 overflow-hidden">
+          <div class="header-langswitcher-items flex flex-col px-4 pb-4 w-[15rem]">
+                          <a href="https://quechua-lookbook.com/ss25/fr/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">Français</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/es/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">Español</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/de/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">Deutsch</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/it/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">Italiano</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/pl/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">Polski</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/ja/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">日本語</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/zh/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">中文 (中国)</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/nl/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">Nederlands</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/pt/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">Português</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/hi/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">हिन्दी</span>
+                </span>
+              </a>
+                          <a href="https://quechua-lookbook.com/ss25/hk/" data-taxi-ignore class="header-langswitcher-item  block relative !leading-[120%] px-8 py-[0.9rem] rounded-8">
+                <span class="block overflow-hidden">
+                  <span class="header-langswitcher-item-inner inline-block">English (Hong Kong)</span>
+                </span>
+              </a>
+                      </div>
+        </div>
+      </div>
+      </div>
+  <div class="header-overlay fixed top-0 left-0 w-full h-screen xl:hidden"></div>
+</header>
+</body>
+</html>

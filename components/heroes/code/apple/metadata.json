@@ -1,0 +1,12 @@
+{
+  "slug": "apple",
+  "category": "heroes",
+  "url": "https://www.apple.com/",
+  "title": "Apple",
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "htmlSize": 498,
+  "codeSize": 635,
+  "generatedAt": "2026-04-05T16:55:30.320Z"
+}

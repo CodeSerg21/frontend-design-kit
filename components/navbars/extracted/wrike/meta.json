@@ -1,0 +1,33 @@
+{
+  "slug": "wrike",
+  "url": "https://www.wrike.com/vap/",
+  "title": "AI-powered enterprise work management software | Wrike",
+  "description": "Easily build, connect, and scale workflows with Wrike. Enjoy 360° visibility, seamless collaboration, and the freedom to let work flow.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--website-theme-text-title-color: #ffffff",
+    "--website-theme-text-primary-color: #ffffff",
+    "--website-theme-text-secondary-color: #bfc7d9",
+    "--website-theme-text-error-color: #ff5468",
+    "--website-theme-text-invert-color: #162136",
+    "--website-theme-link-color: #63c1ff",
+    "--website-theme-text-link-color: #63c1ff",
+    "--website-theme-surface-primary-color: #162136",
+    "--website-theme-surface-secondary-color: #2b3a57",
+    "--website-theme-surface-invert-color: #ffffff",
+    "--website-theme-surface-bullet-color: #40516e",
+    "--website-theme-gradient-start-color: #80ff00",
+    "--website-theme-gradient-end-color: #00e0bb",
+    "--website-theme-ai-gradient-start-color: #00ff2b",
+    "--website-theme-ai-gradient-middle-color: #00e05c",
+    "--website-theme-ai-gradient-end-color: #00e5e5",
+    "--website-theme-ratings-color: #ffffff",
+    "--website-theme-gradient-start-color: #ff784e",
+    "--website-theme-gradient-end-color: #ce1270",
+    "--website-theme-text-secondary-color: #ffffff"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 46301
+}

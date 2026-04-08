@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mesh-architects - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee434"] {-webkit-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee436"] {-webkit-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee439"] {-webkit-transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee432"] {border-color:rgb(0,0,0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="81d943cb-4fd7-c4b9-db56-b106297dfc68"] {display:none;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="65c0a7f5-f88e-67e6-ee44-606576422b3a"] {opacity:1;}}
+
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+html.lenis-locked,
+body.lenis-locked {
+  overflow: hidden;
+}
+  
+
+
+
+/* Wizardry Fluid Settings */
+body { 
+  min-height: 0vw;
+  font-size: calc(0.8241758241758241vw + 0.301510989010989em);
+}
+@media screen and (min-width:1356px) {
+ body { font-size: 1em; }
+}
+@media screen and (max-width:991px) {
+ body { font-size: 1em; }
+}
+
+a {color: inherit;}
+/* Max Font Size */
+@media screen and (min-width:1560px) {
+ body {font-size: 1em;}
+}
+::selection {
+	background: #1a1a1a;
+  color: #f7f2e0;
+  text-shadow: none;
+}
+img::selection, svg::selection {
+	background: transparent !important;
+}
+
+/* PAGE LOADER */
+.show-loader .page-load {
+	display: block;
+}
+.show-loader .page-load_section {
+	display: flex;
+}
+
+/* SET VARIABLES */
+:root {
+  --transition-speed: 500ms;
+  --dark: #1a1a1a;
+  --light: #f7f2e0;
+}
+/* SET TRANSITION */
+.transition body {
+  transition: color var(--transition-speed), background-color var(--transition-speed) !important;
+  transition-timing-function: ease;
+}
+.transition * {
+  transition: border-color var(--transition-speed), background-color var(--transition-speed) !important;
+  transition-timing-function: ease;
+}
+.transition .toggle_fill {
+  transition: transform 200ms, background-color var(--transition-speed) !important;
+  transition-timing-function: ease;
+}
+/* SET STYLES */
+.dark-mode :is(body, .toggle_fill, .page-load_section, .menu-bg) {
+	background-color: var(--dark);
+  color: var(--light);
+}
+.dark-mode :is(.link-block-menu, .project-name, .project-category) {
+  color: var(--light);
+}
+.dark-mode :is(.button, .toggle, .contact-container, .contact-container, .line-full-width, .button-link, .line-full-width-stage) {
+	background-color: var(--light);
+  color: var(--dark);
+}
+.dark-mode .newsletter-field {
+	border-color: var(--light);
+}
+.dark-mode .f-form-back-button, .is--#2 {
+	background-color: var(--dark);
+  color: var(--light);
+  border-color: var(--light);
+  color: var(--dark);
+}
+.dark-mode .footer-middle, .container-is-footer, .c-cms-tabs-item, .c-cms-tabs {
+	border-color: var(--light);
+}
+.dark-mode .contact-link {
+	border-color: var(--dark);
+}
+.dark-mode .nav {
+	border-color: var(--light);
+}
+.dark-mode .menu-button {
+  background-color: var(--light);
+  color: var(--dark);
+}
+.dark-mode .colour--is-pale {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-orange {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-clay {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-brown {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-blue {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-green {
+  background-color: var(--dark);
+}
+.dark-mode .divider-line {
+  background-color: var(--light);
+}
+.dark-mode .dot {
+  background-color: var(--light);
+}
+.dark-mode .fs_accordion-1_icon-services {
+  background-color: var(--light);
+}
+.dark-mode .fs_accordion-1_icon-team {
+  background-color: var(--light);
+}
+.dark-mode .right-arrow {
+  color: var(--light);
+}
+.dark-mode .left-arrow {
+  color: var(--light);
+}
+.dark-mode .read-more-link {
+  border-color: var(--light);
+}
+.dark-mode .contact-details-block {
+  color: var(--light);
+}
+.dark-mode .contact-link {
+  border-color: var(--light);
+}
+.dark-mode .submit-button {
+  background-color: var(--light);
+  border-color: var(--light);
+}
+.dark-mode .gallery-filter-link {
+  color: var(--dark);
+}
+.dark-mode .dropdown-toggle {
+  color: var(--light);
+  border-color: var(--light);
+}
+
+.dark-mode .toggle_fill {
+  transform: translateX(1.55em);
+}
+.dark-mode *::selection {
+	background: var(--light);
+  color: var(--dark);
+}
+
+
+
+
+/* On Desktop */
+@media only screen and (min-width: 992px) {
+  .case-studies .grid_item:nth-child(8n+1) {width: 25%;}
+  .case-studies .grid_item:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies .grid_item:nth-child(8n+2) {width: 58%;}
+  .case-studies .grid_item:nth-child(8n+3) {width: 50%;}
+  .case-studies .grid_item:nth-child(8n+4) {width: 33%;}
+  .case-studies .grid_item:nth-child(8n+5) {width: 57%;}
+  .case-studies .grid_item:nth-child(8n+6) {width: 32%;}
+  .case-studies .grid_item:nth-child(8n+7) {width: 49%;}
+  .case-studies .grid_item:nth-child(8n+8) {width: 27%;}
+}
+
+/* On Tablet */
+@media only screen and (min-width: 768px) and (max-width: 991px)  {
+  .case-studies .grid_item:nth-child(8n+1) {width: 25%;}
+  .case-studies .grid_item:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies .grid_item:nth-child(8n+2) {width: 58%;}
+  .case-studies .grid_item:nth-child(8n+3) {width: 50%;}
+  .case-studies .grid_item:nth-child(8n+4) {width: 33%;}
+  .case-studies .grid_item:nth-child(8n+5) {width: 57%;}
+  .case-studies .grid_item:nth-child(8n+6) {width: 32%;}
+  .case-studies .grid_item:nth-child(8n+7) {width: 49%;}
+  .case-studies .grid_item:nth-child(8n+8) {width: 27%;}
+}
+
+
+/* On Desktop */
+@media only screen and (min-width: 992px) {
+  .case-studies-second .grid_item-second:nth-child(8n+1) {width: 41%;}
+  .case-studies-second .grid_item-second:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies-second .grid_item-second:nth-child(8n+2) {width: 25%;}
+   .case-studies-second .grid_item-second:nth-child(8n+2) .featured-project-link {padding-top: 125%;}
+
+}
+
+/* On Tablet */
+@media only screen and (min-width: 768px) and (max-width: 991px)  {
+  .case-studies-second .grid_item-second:nth-child(8n+1) {width: 25%;}
+  .case-studies-second .grid_item-second:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies-second .grid_item:nth-child(8n+2) {width: 58%;}
+
+}
+
+
+/* Prevent scrolling when Webflow nav menu is open */
+body.w--nav-menu-open {
+  overflow: hidden;
+  height: 100vh;
+  touch-action: none;
+}
+
+  </style>
+  
+</head>
+<body>
+<nav data-w-id="e4fd9b28-fab7-b100-aa3c-0c23127153c9" class="nav"><div class="colour--is-pale"></div><div class="container is-nav"><a href="/" aria-current="page" class="logo w-inline-block w--current"><div class="logo_svg w-embed"><svg width="100%" height="100%" viewBox="0 0 146 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M67.45 9.26C57.5 9.26 51.02 15.61 51.02 25.5C51.02 35.39 57.69 40.72 68.42 41.26C74.42 41.56 78.81 39.44 81.77 37.35V26.47C77.94 28.87 73.57 30.92 68.48 30.34C65.08 29.95 62.68 28.39 62.62 25.27L83.1 25.6V25.27C83.1 15.32 77.77 9.27 67.45 9.27V9.26ZM70.76 22.41L62.68 22.72C62.64 20.18 64.24 18.7 67.1 18.59C70.03 18.48 71.67 19.84 71.71 22.38L70.76 22.42V22.41Z" fill="currentColor"/>
+<path d="M102.9 20.92L96.79 19.94C94.77 19.57 94.22 19.27 94.22 18.41C94.22 17.76 95.01 17.26 97.33 17.29C101.41 17.34 104.92 18.47 107.77 19.88C109.36 20.66 110.19 21.25 110.19 21.25V11.85C109.42 11.46 108.6 11.12 107.74 10.81C104.86 9.79 101.5 9.24 98.06 9.24C89.02 9.24 83.65 13.09 83.65 19.19C83.65 24.69 86.89 27.86 93.79 28.96L97.88 29.63C101.61 30.18 102.22 30.49 102.22 31.58C102.22 32.67 100.99 32.87 98.01 32.65C94.84 32.41 91.25 31.45 88.51 29.86C85.47 28.1 83.96 26.43 83.96 26.43V37.31C83.96 37.31 88.76 41.22 97.88 41.22C107 41.22 112.41 37.19 112.41 30.78C112.41 25.28 109.66 21.99 102.88 20.89L102.9 20.92Z" fill="currentColor"/>
+<path d="M46.63 11.48C45.23 10.12 43.23 9.26 40.38 9.26C40.29 9.26 40.21 9.26 40.12 9.26C37.78 9.32 35.14 10.18 33.21 12.93C30.26 17.13 29.4 27.34 29.4 27.34H28.07C28.84 19.79 29.7 9.26 21.62 9.26C21.53 9.26 21.45 9.26 21.36 9.26C19.02 9.32 16.38 10.18 14.45 12.93C11.5 17.13 10.64 27.34 10.64 27.34H9.31L11.09 9.99H0V40.53H12.34V26C12.34 22.7 13.44 21.05 15.7 21.05C17.84 21.05 18.75 22.58 18.75 26.3V40.52H31.1V25.99C31.1 22.69 32.2 21.04 34.46 21.04C36.6 21.04 37.51 22.57 37.51 26.29V40.51H49.85V25.98C49.85 22.47 50.14 16.89 47.94 13.15C47.55 12.5 47.11 11.94 46.63 11.47V11.48Z" fill="currentColor"/>
+<path d="M135.28 9.26C132.94 9.32 130.3 10.18 128.37 12.93C125.42 17.13 124.56 27.34 124.56 27.34H123.23L125.93 0.99H113.92V40.52H126.26V25.99C126.26 22.69 127.36 21.04 129.62 21.04C131.76 21.04 132.67 22.57 132.67 26.29V40.51H145.24V21.52C145.24 13.4 141.88 9.25 135.29 9.25L135.28 9.26Z" fill="currentColor"/>
+</svg></div></a><div class="menu"><div class="darkmode-toggle"><a href="#" class="toggle w-inline-block"><div class="toggle_fill"></div></a><a href="https://www.mesharchitects.co.uk/journal/digital-sustainability" class="question-link w-inline-block"><div class="darkmode-text">Dark mode</div><div class="question w-embed"><svg width="100%" height="100%" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M7.3 10.4C7.3 7.3 12 8.8 12 6.7C12 5.7 11.3 5.2 10.2 5.2C9.1 5.2 8.2 5.9 8.1 7.1H6.6C6.7 5.1 8.1 3.9 10.2 3.9C12.3 3.9 13.7 5 13.7 6.8C13.7 9.9 8.9 8.9 8.9 10.4C8.9 11.1 9.3 11.3 10 11.3H12.1V12.6H9.9C8.4 12.6 7.4 11.9 7.3 10.4ZM11.1 13.5V15.2H9.4V13.5H11.1Z" fill="currentColor"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M10 1C5.02944 1 1 5.02944 1 10C1 14.9706 5.02944 19 10 19C14.9706 19 19 14.9706 19 10C19 5.02944 14.9706 1 10 1ZM0 10C0 4.47715 4.47715 0 10 0C15.5228 0 20 4.47715 20 10C20 15.5228 15.5228 20 10 20C4.47715 20 0 15.5228 0 10Z" fill="currentColor"/>
+</svg></div></a></div><div data-w-id="9e0111f1-c0fd-b18f-70c3-f9821536e09b" class="menu-button"><div style="-webkit-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="menu-text">Menu</div><div style="-webkit-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="menu-text">Close</div></div></div></div><div class="menu-wrap div-block-2"><div style="-webkit-transform:translate3d(0, -100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, -100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, -100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, -100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="menu-bg"></div><div class="menu-content"><div style="opacity:0;-webkit-transform:translate3d(-100%, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-100%, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-100%, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-100%, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="menu-img-container"><img sizes="238.9296875px" srcset="https://cdn.prod.website-files.com/646797c698f01ff62c521484/64f8a2eeb4aa1e94fd28cc6d_2023_07_13_Mesh_Architects_Recce_0664-p-500.jpg 500w, https://cdn.prod.website-files.com/646797c698f01ff62c521484/64f8a2eeb4aa1e94fd28cc6d_2023_07_13_Mesh_Architects_Recce_0664-p-800.jpg 800w, https://cdn.prod.website-files.com/646797c698f01ff62c521484/64f8a2eeb4aa1e94fd28cc6d_2023_07_13_Mesh_Architects_Recce_0664-p-1080.jpg 1080w, https://cdn.prod.website-files.com/646797c698f01ff62c521484/64f8a2eeb4aa1e94fd28cc6d_2023_07_13_Mesh_Architects_Recce_0664.jpg 1500w" alt="" src="https://cdn.prod.website-files.com/646797c698f01ff62c521484/64f8a2eeb4aa1e94fd28cc6d_2023_07_13_Mesh_Architects_Recce_0664.jpg" loading="lazy" class="menu-img"/></div><div style="opacity:0;-webkit-transform:translate3d(0%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="menu-link-container-grid"><div class="menu-link-item"><div class="line-full-width"></div><a href="/" aria-current="page" class="link-block-menu one w-inline-block w--current"><div class="menu-txt">Home</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><div class="line-full-width"></div><a href="/about-us" class="link-block-menu two w-inline-block"><div class="menu-txt">About</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/projects" class="link-block-menu three w-inline-block"><div class="menu-txt">Projects</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/journal" class="link-block-menu four w-inline-block"><div class="menu-txt">News</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/services" class="link-block-menu seven w-inline-block"><div class="menu-txt">Services</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/faqs" class="link-block-menu six w-inline-block"><div class="menu-txt">FAQ</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/process" class="link-block-menu five w-inline-block"><div class="menu-txt">Process</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/contact" class="link-block-menu eight w-inline-block"><div class="menu-txt">Contact</div></a><div class="line-full-width"></div></div></div><div class="menu-link-container-grid mobile"><div class="menu-link-item"><div class="line-full-width"></div><a href="/" aria-current="page" class="link-block-menu one w-inline-block w--current"><div class="menu-txt">Home</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/projects" class="link-block-menu three w-inline-block"><div class="menu-txt">Projects</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/services" class="link-block-menu seven w-inline-block"><div class="menu-txt">Services</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/process" class="link-block-menu five w-inline-block"><div class="menu-txt">Process</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><div class="line-full-width hide"></div><a href="/about-us" class="link-block-menu two w-inline-block"><div class="menu-txt">About</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/journal" class="link-block-menu four w-inline-block"><div class="menu-txt">News</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/faqs" class="link-block-menu six w-inline-block"><div class="menu-txt">FAQ</div></a><div class="line-full-width"></div></div><div class="menu-link-item"><a href="/contact" class="link-block-menu eight w-inline-block"><div class="menu-txt">Contact</div></a><div class="line-full-width"></div></div></div></div></div></nav>
+</body>
+</html>

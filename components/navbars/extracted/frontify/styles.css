@@ -1,0 +1,1880 @@
+.anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+
+/*
+ * Global CSS styling
+ * Set the list within the Integrations page to be full-width
+ * Prevents the list collapsing when a single Integration is displayed during search
+*/
+.w-dyn-list {
+	width: 100%;
+}
+
+
+:root {
+	 --charcoal: #232121;
+   --very-light-grey: #f9f9f9; 
+   --light-grey: #5b5656;
+   --mid-grey: #b0a7a7;
+   --maroon:  #a03c3c;
+   --violet: #b60ae3;
+   --white: #fff;
+   
+   --font-family: inherit;
+   --font-size: 0.875rem; /* 14px */
+   --font-weight: 400;
+   --letter-spacing: 0.01rem; /* 1% */ 
+   --line-height: 1.138rem;	/* 18.2px */
+}
+
+/* Set disabled styling for all elements */
+*:disabled {
+	opacity: 0.4;	/* 40% opacity */
+}
+
+.field,
+.hs-form-field {
+	/* Set min-height to provide spacing between fields and avoid error messages causing the form to jump */
+  min-height: 5.5rem;
+}
+
+label {
+	padding-bottom: 0.5rem;
+}
+
+label,
+.hs-richtext,
+.hs-richtext p {
+	color: var(--charcoal);
+  font-family: var(--font-family);
+  font-weight: var(--font-weight);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-spacing);
+  font-size: var(--font-size);
+}
+
+input,
+.input,
+.hs-input {
+	position: relative;
+  min-height: 0;
+  padding: 0;
+  background-color: transparent;
+  font-family: var(--font-family);
+}
+
+input,
+select {
+	/* Set the border to apply the updated styling */
+  border: 0;
+  border-bottom: 1px solid var(--charcoal);
+ 	font-family: var(--font-family);
+}
+
+select {
+	cursor: pointer;
+  position: relative;
+  /* Vertically align the select fields with the input fields in the form */
+  top: -2px;
+}
+
+
+.hs-input {
+	/* Allow the input fields to be full-width within the parent */
+	width: 100%;
+}
+
+.input {
+	/* Remove the default HubSpot border around each input element */
+	border: none;
+}
+
+input:hover,
+input:focus,
+select:hover,
+select:focus {
+	border-bottom: 2px solid var(--charcoal);
+}
+
+/* Link within the form copy/content */
+.hs-richtext p a {
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Link underline styling replaces the native underline */
+.hs-richtext p a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  /* Distance of underline to the link*/
+  bottom: -1px;
+  width: 100%;
+  /* Thickness of underline */
+  height: 1px;
+  background-color: var(--charcoal);
+  /* The underline starts as fully visible */
+  transform: scaleX(1); 
+  /* Shrinks the underline from the right on hover */
+  transform-origin: right;
+  /* Delays the origin change */
+  transition: transform 0.3s ease-in-out, transform-origin 0s ease-in-out 0.3s;
+}
+
+/* Underline hover state */
+.hs-richtext p a:hover::after {
+	/* Shrinks the underline to the right on hover */
+  transform: scaleX(0);
+  /* Ensure the underline shrinks from the right */
+	transform-origin: right;
+}
+
+/* Underline non-hover state */
+.hs-richtext p a:not(:hover)::after {
+	/* Expands the underline back to full width */
+  transform: scaleX(1);
+  /* Grows the underline from the left */
+  transform-origin: left; 
+  /* Reset */
+	transition: transform 0.3s ease-in-out, transform-origin 0s; 
+}
+
+input:focus,
+select:focus,
+.hs-richtext p a:focus,
+input:not(.hs-button):focus,
+textarea:focus,
+.hs-fieldtype-textarea:focus,
+.hs-fieldtype-textarea.hs-input:focus  {
+	/* Set outline styling that will show when element is selected/tabbed for accessibility */
+  outline: 1px solid var(--very-light-grey);
+  /* Light blue background when focused */
+  background-color: var(--very-light-grey);
+  /* Adds space between the element and the outline */
+  outline-offset: 2px;
+}
+
+.input::placeholder,
+input::placeholder {
+	font-weight: var(--font-weight);
+  font-family: var(--font-family);
+  line-height: 1.625rem;	/* 26px */
+  letter-spacing: var(--letter-spacing);
+  font-size: 1.25rem;	/* 20px */
+  padding: 0;
+}
+
+.input::placeholder,
+input::placeholder,
+/* This is the initial "Please select" option in a select drop-down */
+.is-placeholder {
+	color: var(--mid-grey);
+}
+
+textarea,
+.hs-fieldtype-textarea,
+.hs-fieldtype-textarea.hs-input {
+	resize: none;
+}
+
+.hs-error-msgs {
+	/* Position all error messages to be aligned with the left of the input or select field */
+	padding-left: 0;
+  list-style-type: none;
+}
+
+.hs-error-msg {
+	/* Styling for each error message */
+	color: var(--maroon);
+  margin-top: 0.2rem;
+}
+
+.invalid {
+	/* Set border for input or select field that has an error */
+	border-bottom: 1px solid var(--maroon);
+}
+
+/* Set the height of all input and select fields to be the same */
+.hs-custom-style>div input:not([type=image]):not([type=submit]):not([type=button]):not([type=radio]):not([type=checkbox]):not([type=file]), .hs-custom-style fieldset input:not([type=image]):not([type=submit]):not([type=button]):not([type=radio]):not([type=checkbox]):not([type=file]) {
+	min-height: unset;
+}
+
+.hs-button {
+	display: inline-block;
+	background-color: var(--charcoal);
+  color: var(--white);
+  border: 1px solid var(--charcoal);
+  border-radius: 2rem;	/* 32px */
+  cursor: pointer;
+  padding: 0.75rem 1rem;	/* 12px 16px */
+  font-weight: var(--font-weight);
+  font-size: var(--font-size);
+  font-family: var(--font-family);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-spacing);
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  outline: none;
+}
+
+.hs-button:hover,
+.hs-button:focus {
+	background-color: var(--violet);
+  border: 1px solid var(--violet);
+  outline: none;
+}
+
+/* Demo Request form specific styling */
+.hs_firstname,
+.hs-firstname {
+	/* Add horizontal spacing between the firstname and lastname fields */
+	padding-right: 8px;
+}
+
+.hs-how_did_you_hear_about_us__multi_line,
+.hs_how_did_you_hear_about_us__multi_line___3rdparties {
+  min-height: 140px;
+}
+
+@media only screen and (max-width: 478px) {
+	input[type="tel"] {
+  	margin-top: 1.25rem;	/* 20px */
+    /* TODO: fix this to avoid having to use !important */
+    margin-bottom: 1.25rem !important;		/* 20px */
+  }
+}
+
+.inputs-list {
+	list-style-type: none;
+  padding: 0;
+}
+
+.hs-form-checkbox-display span {
+	padding-left: 0.5rem;
+}
+
+
+:root {
+	--black: #111110;
+  --maroon: #a03c3c;
+	--white: #fff;
+}
+
+form#ga-newsletter {
+	background-color: var(--black);
+}
+
+/* TODO: have this label removed from the HS form itself */
+#label-email-c7bd2a83-8345-4788-9075-83dc440dfe2b,
+#ga-newsletter .legal-consent-container {
+	display: none;
+}
+
+#ga-newsletter label,
+#ga-newsletter .hs-richtext p {
+	color: var(--white);
+}
+
+/* Mobile */
+#ga-newsletter input[type="email"],
+#ga-newsletter input[type="email"]::placeholder,
+#ga-newsletter input[type="email"]:active,
+#ga-newsletter input[type="email"]:focus,
+#ga-newsletter .input,
+input:-webkit-autofill,
+input:-webkit-autofill::first-line {
+	color: var(--white);
+	background-color: var(--black) !important;
+  font-size: 2.5rem;	/* 40px */
+	line-height: 2.5rem;	/* 40px */
+	font-family: inherit;
+	letter-spacing: -0.04rem;	/* -4% */
+	cursor: pointer;
+	outline: none;
+  padding: 0;
+	/* Set the border color for the email field, the hover state is in the Global Code component */
+	border-bottom-color: var(--white);
+}
+
+/* Tablet */
+@media only screen and (min-width: 479px) {
+  #ga-newsletter input[type="email"],
+  #ga-newsletter input[type="email"]::placeholder,
+  #ga-newsletter input[type="email"]:active,
+  #ga-newsletter input[type="email"]:focus,
+  #ga-newsletter .input {
+    color: var(--white);
+    background-color: var(--black) !important;
+    font-size: 3rem;	/* 48px */
+    line-height: 3rem;	/* 48px */
+    font-family: inherit;
+    letter-spacing: -0.04rem;	/* -4% */
+    cursor: pointer;
+    outline: none;
+    padding: 0;
+    /* Set the border color for the email field, the hover state is in the Global Code component */
+    border-bottom-color: var(--white);
+  }
+}
+
+/* Desktop */
+@media only screen and (min-width: 767px) {
+  #ga-newsletter input[type="email"],
+  #ga-newsletter input[type="email"]::placeholder,
+  #ga-newsletter input[type="email"]:active,
+  #ga-newsletter input[type="email"]:focus,
+  #ga-newsletter .input {
+    color: var(--white);
+    background-color: var(--black) !important;
+    font-size: 6rem;	/* 96px */
+    line-height: 6rem;	/* 96px */
+    font-family: inherit;
+    letter-spacing: -0.04rem;	/* -4% */
+    cursor: pointer;
+    outline: none;
+    padding: 0;
+    /* Set the border color for the email field, the hover state is in the Global Code component */
+    border-bottom-color: var(--white);
+  }
+}
+
+/* Ensure autofill background matches */
+#ga-newsletter input:-webkit-autofill {
+	/* Ensures the text color stays white */
+	-webkit-text-fill-color: var(--white) !important;
+  /* Force autofill background */
+	background-color: var(--black) !important;
+  /* Override autofill background */
+	-webkit-box-shadow: 0 0 0px 1000px var(--black) inset !important; 
+  /* Prevent flashing */
+	transition: background-color 5000s ease-in-out 0s; 
+}
+
+#ga-newsletter input:-webkit-autofill::first-line {
+    color: var(--white) !important;
+}
+
+#ga-newsletter input[type="email"]::placeholder {
+	opacity: 20%;
+}
+
+#ga-newsletter input[type="email"].error {
+	/* Set the border color underneath the email input field for an error */
+	border-bottom-color: var(--maroon);
+}
+
+/* Error message styling */
+#ga-newsletter .hs-error-msg {
+	color: var(--maroon);
+	position: relative;
+  top: 0.5rem;
+}
+
+#ga-newsletter .hs-button,
+#ga-newsletter .hs-button:hover {
+	border: none;
+  background-color: transparent;
+  color: var(--white);
+  font-size: 1.5rem;
+  padding: 0;
+}
+
+#ga-newsletter .hs-submit,
+#ga-newsletter .hs_submit {
+	margin-top: 2rem;
+  background-color: var(--black);
+}
+
+#ga-newsletter input[type="submit"],
+#ga-newsletter input[type="submit"]:hover,
+#ga-newsletter input[type="submit"]:active,
+#ga-newsletter input[type="submit"]:focus {
+	font-size: 1.25rem;
+}
+
+
+:root {
+	--black: #111110;
+  --maroon: #a03c3c;
+	--white: #f3f3f3;
+  --red: #E7461E;
+}
+
+/* TODO: have this label removed from the HS form itself */
+#label-email-c7bd2a83-8345-4788-9075-83dc440dfe2b,
+#ga-futures .legal-consent-container {
+	display: none;
+}
+
+#ga-futures label,
+#ga-futures .hs-richtext p {
+	color: var(--white);
+}
+
+/* Mobile */
+#ga-futures input[type="email"],
+#ga-futures input[type="email"]::placeholder,
+#ga-futures input[type="email"]:active,
+#ga-futures input[type="email"]:focus,
+#ga-futures .input,
+input:-webkit-autofill,
+input:-webkit-autofill::first-line {
+	color: var(--white);
+  background-color: transparent;
+  /* background-color: var(--alias-color-theme-swatch--light-bg) !important; */
+  font-size: 2.5rem;	/* 40px */
+	line-height: 2.5rem;	/* 40px */
+	font-family: inherit;
+	letter-spacing: -0.04rem;	/* -4% */
+	cursor: pointer;
+	outline: none;
+  padding: 0;
+	/* Set the border color for the email field, the hover state is in the Global Code component */
+	border-bottom-color: var(--white);
+}
+
+/* Tablet */
+@media only screen and (min-width: 479px) {
+  #ga-futures input[type="email"],
+  #ga-futures input[type="email"]::placeholder,
+  #ga-futures input[type="email"]:active,
+  #ga-futures input[type="email"]:focus,
+  #ga-futures .input {
+    color: var(--white);
+    background-color: transparent;
+    /* background-color: var(--alias-color-theme-swatch--light-bg) !important; */
+    font-size: 3rem;	/* 48px */
+    line-height: 3rem;	/* 48px */
+    font-family: inherit;
+    letter-spacing: -0.04rem;	/* -4% */
+    cursor: pointer;
+    outline: none;
+    padding: 0;
+    /* Set the border color for the email field, the hover state is in the Global Code component */
+    border-bottom-color: var(--white);
+  }
+}
+
+/* Desktop */
+@media only screen and (min-width: 767px) {
+  #ga-futures input[type="email"],
+  #ga-futures input[type="email"]::placeholder,
+  #ga-futures input[type="email"]:active,
+  #ga-futures input[type="email"]:focus,
+  #ga-futures .input {
+    color: var(--white);
+    background-color: transparent;
+    /* background-color: var(--alias-color-theme-swatch--light-bg) !important; */
+    font-size: 6rem;	/* 96px */
+    line-height: 6rem;	/* 96px */
+    font-family: inherit;
+    letter-spacing: -0.04rem;	/* -4% */
+    cursor: pointer;
+    outline: none;
+    padding: 0;
+    /* Set the border color for the email field, the hover state is in the Global Code component */
+    border-bottom-color: var(--white);
+  }
+}
+
+/* Ensure autofill background matches */
+#ga-futures input:-webkit-autofill {
+	/* Ensures the text color stays white */
+	-webkit-text-fill-color: var(--black) !important;
+  /* Force autofill background */
+	/* background-color: var(--alias-color-theme-swatch--light-bg) !important; */
+  /* Override autofill background */
+	-webkit-box-shadow: 0 0 0px 1000px var(--alias-color-theme-swatch--light-bg) inset !important; 
+  /* Prevent flashing */
+	transition: background-color 5000s ease-in-out 0s; 
+}
+
+#ga-futures input:-webkit-autofill::first-line {
+    color: var(--black) !important;
+}
+
+#ga-futures input[type="email"]::placeholder {
+	opacity: 20%;
+}
+
+#ga-futures input[type="email"].error {
+	/* Set the border color underneath the email input field for an error */
+	border-bottom-color: var(--red);
+}
+
+/* Error message styling */
+#ga-futures .hs-error-msg {
+	color: var(--red);
+	position: relative;
+  top: 0.5rem;
+}
+
+#ga-futures .hs-button {
+  background-color: transparent;
+}
+
+#ga-futures .hs-button,
+#ga-futures .hs-button:hover {
+	border: none;
+  /* background-color: var(--alias-color-theme-swatch--light-bg); */
+  background-color: transparent;
+  color: var(--white);
+  font-size: 1.5rem;
+  padding: 0;
+}
+
+#ga-futures .hs-submit,
+#ga-futures .hs_submit {
+	margin-top: 2rem;
+  background-color: transparent;
+}
+
+#ga-futures input[type="submit"],
+#ga-futures input[type="submit"]:hover,
+#ga-futures input[type="submit"]:active,
+#ga-futures input[type="submit"]:focus {
+	font-size: 1.25rem;
+}
+
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+	text-transform: var(--text-main--text-transform);
+	font-smoothing: antialiased;
+	-webkit-font-smoothing: antialiased;
+}
+
+w-richtext > *:first-child {
+	margin-top: 0;
+}
+
+w-richtext > *:last-child {
+	margin-bottom: 0;
+}
+
+.u-line-clamp-1, .u-line-clamp-2, .u-line-clamp-3, .u-line-clamp-4 {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+}
+.u-line-clamp-2 { -webkit-line-clamp: 2; }
+.u-line-clamp-3 { -webkit-line-clamp: 3; }
+.u-line-clamp-4 { -webkit-line-clamp: 4; }
+
+
+
+/* theme light */
+:root,
+[data-theme="light"],
+[data-theme="dark"] [data-theme="invert"]
+ {
+	--coded-color-theme--bg: var(--alias-color-theme-swatch--light-bg); 
+	--coded-color-theme--bg-secondary: var(--alias-color-theme-swatch--light-bg-secondary);
+	--coded-color-theme--bg-tertiary: var(--alias-color-theme-swatch--light-bg-tertiary);
+	--coded-color-theme--text: var(--alias-color-theme-swatch--light-text);
+	--coded-color-theme--text-secondary: var(--alias-color-theme-swatch--light-text-secondary);
+  --coded-color-theme--text-placeholder: var(--alias-color-theme-swatch--light-text-placeholder);
+	--coded-color-theme--border: var(--alias-color-theme-swatch--light-border);
+	--coded-color-theme--border-subtle: var(--alias-color-theme-swatch--light-border-subtle);
+	--coded-color-theme--btn: var(--alias-color-theme-swatch--light-btn);
+	--coded-color-theme--btn-hover: var(--alias-color-theme-swatch--light-btn-hover);
+	--coded-color-theme--btn-text: var(--alias-color-theme-swatch--light-btn-text);
+	--coded-color-theme--btn-text-hover: var(--alias-color-theme-swatch--light-btn-text-hover);
+  --coded-color-theme--btn-border: var(--alias-color-theme-swatch--light-btn-border);
+	--coded-color-theme--btn-border-hover: var(--alias-color-theme-swatch--light-btn-border-hover);
+  --coded-color-theme--link: var(--alias-color-theme-swatch--light-link);
+  --coded-color-theme--link-hover: var(--alias-color-theme-swatch--light-link-hover);
+	--coded-color-theme--link-visited: var(--alias-color-theme-swatch--light-link-visited);
+  	/* dark bordered button -- secondary */
+	--button-secondary--background: var(--alias-global-swatch--transparent);
+	--button-secondary--background-hover: var(--alias-color-theme-swatch--dark-btn-hover);
+ 	--button-secondary--text: var(--alias-color-theme-swatch--dark-btn-text);
+	--button-secondary--text-hover: var(--alias-color-theme-swatch--dark-btn-text-hover);
+ 	--button-secondary--border: var(--alias-color-theme-swatch--light-btn-border);
+	--button-secondary--border-hover: var(--alias-color-theme-swatch--light-btn-border-hover);
+}
+/* theme dark */
+[data-theme="dark"],
+[data-theme="invert"],
+[data-theme="light"] [data-theme="invert"]
+{
+	--coded-color-theme--bg: var(--alias-color-theme-swatch--dark-bg); 
+	--coded-color-theme--bg-secondary: var(--alias-color-theme-swatch--dark-bg-secondary);
+	--coded-color-theme--bg-tertiary: var(--alias-color-theme-swatch--dark-bg-tertiary);
+	--coded-color-theme--text: var(--alias-color-theme-swatch--dark-text);
+	--coded-color-theme--text-secondary: var(--alias-color-theme-swatch--dark-text-secondary);
+  --coded-color-theme--text-placeholder: var(--alias-color-theme-swatch--dark-text-placeholder);
+	--coded-color-theme--border: var(--alias-color-theme-swatch--dark-border);
+	--coded-color-theme--border-subtle: var(--alias-color-theme-swatch--dark-border-subtle);
+	--coded-color-theme--btn: var(--alias-color-theme-swatch--dark-btn);
+	--coded-color-theme--btn-hover: var(--alias-color-theme-swatch--dark-btn-hover);
+	--coded-color-theme--btn-text: var(--alias-color-theme-swatch--dark-btn-text);
+	--coded-color-theme--btn-text-hover: var(--alias-color-theme-swatch--dark-btn-text-hover);
+  --coded-color-theme--btn-border: var(--alias-color-theme-swatch--dark-btn-border);
+	--coded-color-theme--btn-border-hover: var(--alias-color-theme-swatch--dark-btn-border-hover);
+  --coded-color-theme--link: var(--alias-color-theme-swatch--dark-link);
+  --coded-color-theme--link-hover: var(--alias-color-theme-swatch--dark-link-hover);
+	--coded-color-theme--link-visited: var(--alias-color-theme-swatch--dark-link-visited);
+  	/* dark bordered button -- secondary */
+	--button-secondary--background: var(--alias-global-swatch--transparent);
+	--button-secondary--background-hover: var(--alias-color-theme-swatch--light-btn-hover);
+	--button-secondary--text: var(--alias-color-theme-swatch--light-btn-text);
+	--button-secondary--text-hover: var(--alias-color-theme-swatch--light-btn-text-hover);
+  --button-secondary--border: var(--alias-color-theme-swatch--dark-btn-border);
+	--button-secondary--border-hover: var(--alias-color-theme-swatch--dark-btn-border-hover);
+  }
+  
+[data-theme="dark"] .marquee-block {
+    filter: invert();
+}
+  
+/* button secondary */
+[data-button-style="secondary"] {
+	--coded-color-theme--btn: var(--button-secondary--background);
+	--coded-color-theme--btn-hover: var(--button-secondary--background-hover);
+	--coded-color-theme--btn-text: var(--button-secondary--text);
+	--coded-color-theme--btn-text-hover: var(--button-secondary--text-hover);
+  --coded-color-theme--btn-border: var(--button-secondary--border);
+	--coded-color-theme--btn-border-hover: var(--button-secondary--border-hover);
+
+}
+/* apply colors */
+:is(c, :where([data-theme]:not([data-theme="inherit"]))) {
+	background-color: var(--coded-color-theme--bg);
+	color: var(--coded-color-theme--text);
+}
+
+:is(c, :where([data-theme]:not([data-theme="inherit"]))) {
+	background-color: var(--coded-color-theme--bg);
+	background-image: var(--coded-color-theme--bg);
+	background-repeat: repeat;
+	background-size: auto;
+	color: var(--coded-color-theme--text);
+}
+
+[data-theme="patterned"] {
+ 	--coded-color-theme--bg-pattern: url('https://cdn.prod.website-files.com/66e0711541e49a7979011342/682b19214ff543027481d188_kitchen-spaced-pattern.svg');
+  /*--coded-color-theme--bg-pattern: url('');*/
+  --coded-color-theme--bg: var(--coded-color-theme--bg-pattern);
+  background-color: var(--alias-color-theme-swatch--dark-bg);
+  /* Fix the background in-place so it doesn't scroll as the page scrolls */
+  background-attachment: fixed;
+  
+	/*--coded-color-theme--bg: var(--alias-color-theme-swatch--dark-bg);*/
+	--coded-color-theme--bg-secondary: var(--alias-color-theme-swatch--dark-bg-secondary);
+	--coded-color-theme--bg-tertiary: var(--alias-color-theme-swatch--dark-bg-tertiary);
+	--coded-color-theme--text: var(--alias-color-theme-swatch--dark-text);
+	--coded-color-theme--text-secondary: var(--alias-color-theme-swatch--dark-text-secondary);
+  --coded-color-theme--text-placeholder: var(--alias-color-theme-swatch--dark-text-placeholder);
+	--coded-color-theme--border: var(--alias-color-theme-swatch--dark-border);
+	--coded-color-theme--border-subtle: var(--alias-color-theme-swatch--dark-border-subtle);
+	--coded-color-theme--btn: var(--alias-color-theme-swatch--dark-btn);
+	--coded-color-theme--btn-hover: var(--alias-color-theme-swatch--dark-btn-hover);
+	--coded-color-theme--btn-text: var(--alias-color-theme-swatch--dark-btn-text);
+	--coded-color-theme--btn-text-hover: var(--alias-color-theme-swatch--dark-btn-text-hover);
+  --coded-color-theme--btn-border: var(--alias-color-theme-swatch--dark-btn-border);
+	--coded-color-theme--btn-border-hover: var(--alias-color-theme-swatch--dark-btn-border-hover);
+  --coded-color-theme--link: var(--alias-color-theme-swatch--dark-link);
+  --coded-color-theme--link-hover: var(--alias-color-theme-swatch--dark-link-hover);
+	--coded-color-theme--link-visited: var(--alias-color-theme-swatch--dark-link-visited);
+  	/* dark bordered button -- secondary */
+	--button-secondary--background: var(--alias-global-swatch--transparent);
+	--button-secondary--background-hover: var(--alias-color-theme-swatch--light-btn-hover);
+	--button-secondary--text: var(--alias-color-theme-swatch--light-btn-text);
+	--button-secondary--text-hover: var(--alias-color-theme-swatch--light-btn-text-hover);
+  --button-secondary--border: var(--alias-color-theme-swatch--dark-btn-border);
+	--button-secondary--border-hover: var(--alias-color-theme-swatch--dark-btn-border-hover);
+}
+
+
+/* src/styles/easing.css */
+:root {
+  --transition-duration-fast: .15s;
+  --transition-duration: .3s;
+  --transition-duration-medium: .45s;
+  --transition-duration-slow: .6s;
+  --transition-duration-slower: .9s;
+  --transition-duration-slowest: 1.2s;
+  --ease-in-sine: cubic-bezier(.47, 0, .745, .715);
+  --ease-out-sine: cubic-bezier(.39, .575, .565, 1);
+  --ease-in-out-sine: cubic-bezier(.445, .05, .55, .95);
+  --ease-in-quad: cubic-bezier(.55, .085, .68, .53);
+  --ease-out-quad: cubic-bezier(.25, .46, .45, .94);
+  --ease-in-out-quad: cubic-bezier(.455, .03, .515, .955);
+  --ease-in-cubic: cubic-bezier(.55, .055, .675, .19);
+  --ease-out-cubic: cubic-bezier(.215, .61, .355, 1);
+  --ease-in-out-cubic: cubic-bezier(.645, .045, .355, 1);
+  --ease-in-quart: cubic-bezier(.895, .03, .685, .22);
+  --ease-out-quart: cubic-bezier(.165, .84, .44, 1);
+  --ease-in-out-quart: cubic-bezier(.77, 0, .175, 1);
+  --ease-in-quint: cubic-bezier(.755, .05, .855, .06);
+  --ease-out-quint: cubic-bezier(.23, 1, .32, 1);
+  --ease-in-out-quint: cubic-bezier(.86, 0, .07, 1);
+  --ease-in-expo: cubic-bezier(.95, .05, .795, .035);
+  --ease-out-expo: cubic-bezier(.19, 1, .22, 1);
+  --ease-in-out-expo: cubic-bezier(1, 0, 0, 1);
+  --ease-in-circ: cubic-bezier(.6, .04, .98, .335);
+  --ease-out-circ: cubic-bezier(.075, .82, .165, 1);
+  --ease-in-out-circ: cubic-bezier(.785, .135, .15, .86);
+  --ease-in-back: cubic-bezier(.6, -.28, .735, .045);
+  --ease-out-back: cubic-bezier(.175, .885, .32, 1.275);
+  --ease-in-out-back: cubic-bezier(.68, -.55, .265, 1.55);
+  --ease: cubic-bezier(.645, 0, 0, 1);
+  --ease-custom: cubic-bezier(.53, 0, 0, 1);
+  --ease-bounce-smooth: cubic-bezier(.5, 1.8, .62, 1);
+  --ease-bounce-soft: cubic-bezier(.4, 1.65, .3, 1);
+}
+
+.resources-card_content:hover .resources-card_heading {
+  text-decoration-color: currentColor; 
+}
+
+.use-case_wrap:hover .text-lockup-heading {
+  text-decoration-color: currentColor; 
+}
+
+/* Updated code: replaces the .link-underline class */
+.link-slide-underline,
+.newsletter-signup-form-legal-text a {
+  /*color: inherit;*/
+  text-decoration: none;
+  position: relative;
+}
+
+/* Link underline styling replaces the native underline */
+.link-slide-underline::after,
+.newsletter-signup-form-legal-text a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  /* Distance of underline to the link */
+  bottom: 0px;
+  width: 100%;
+  /* Thickness of underline */
+  height: 1px;
+  /*background-color: red;*/
+  background-color: currentColor;
+  /* The underline starts as fully visible */
+  transform: scaleX(1); 
+  /* Shrinks the underline from the right on hover */
+  transform-origin: right;
+  /* Delays the origin change */
+  transition: transform 0.3s ease-in-out, transform-origin 0s ease-in-out 0.3s;
+}
+
+/* Underline hover state */
+.link-slide-underline:hover::after,
+.newsletter-signup-form-legal-text a::after {
+	/* Shrinks the underline to the right on hover */
+  transform: scaleX(0);
+  /* Ensure the underline shrinks from the right */
+	transform-origin: right;
+}
+
+/* Underline non-hover state */
+.link-slide-underline:not(:hover)::after,
+.newsletter-signup-form-legal-text a:not(:hover)::after {
+	/* Expands the underline back to full width */
+  transform: scaleX(1);
+  /* Grows the underline from the left */
+  transform-origin: left; 
+  /* Reset */
+	transition: transform 0.3s ease-in-out, transform-origin 0s; 
+}
+
+/* Updated code: replaces the .link-underline class */
+.link-slide-underline-2 {
+  /*color: inherit;*/
+  text-decoration: none;
+  position: relative;
+}
+
+/* Link underline styling replaces the native underline */
+.link-slide-underline-2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  /* Distance of underline to the link */
+  bottom: 0px;
+  width: 100%;
+  /* Thickness of underline */
+  height: 1px;
+  background-color: currentColor;
+  /* The underline starts as fully visible */
+  transform: scaleX(1); 
+  /* Shrinks the underline from the right on hover */
+  transform-origin: right;
+  /* Delays the origin change */
+  transition: transform 0.3s ease-in-out, transform-origin 0s ease-in-out 0.3s;
+}
+
+/* Underline hover state */
+.link-slide-underline-2:hover::after {
+	/* Shrinks the underline to the right on hover */
+  transform: scaleX(1);
+  /* Ensure the underline shrinks from the right */
+	transform-origin: right;
+}
+
+/* Underline non-hover state */
+.link-slide-underline-2:not(:hover)::after {
+	/* Expands the underline back to full width */
+  transform: scaleX(0);
+  /* Grows the underline from the left */
+  transform-origin: left; 
+  /* Reset */
+	transition: transform 0.3s ease-in-out, transform-origin 0s; 
+}
+
+/* Logo marquee animation */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.cc-with-comma:not(:last-child)::after {
+  content: ",\00a0";
+}
+
+.cc-with-divider:not(:last-child)::after {
+  content: "\00a0|\00a0";
+}
+
+/* Style for all dots */
+.swiper-pagination-bullet {
+  background-color: var(--alias-color-theme-swatch--dark-bg-secondary); /* Default dot color */
+  width: 8px; /* Dot size */
+  height: 8px;
+  border-radius: 50%; /* Make them circular */
+  opacity: 0.2; /* Set initial opacity */
+  transition: background-color 0.3s, transform 0.3s; /* Smooth transitions */
+}
+
+/* Style for the active dot */
+.swiper-pagination-bullet-active {
+  background-color: var(--alias-color-theme-swatch--dark-bg-secondary); /* Active dot color */
+  opacity: 1; /* Full opacity for active dot */
+}
+
+.swiper-pagination {
+    position: static;
+    bottom: 0px; /* Adjust the bottom distance */
+    width: 100%;
+    text-align: right;
+    display:flex;
+    margin-left:auto;
+  }
+
+.modules_inner-content-wrapper:not(:last-child) .modules_inner-content-text {
+  display: inline-block;
+  border-bottom: 1px solid #575753;
+  padding-bottom: 2rem;
+}
+
+
+/* Component styling: Navigation/Menu */
+/* Set hover color of description text inside of navigation menu when visible */
+.nav_dropdown-link:hover .nav_dropdown-link-description {
+  color: #000;
+}
+
+
+:root {
+	--charcoal: #111110;
+  --violet: #b60ae3;
+  --white: #fff;
+}
+
+.hs-form-progressive label,
+.hs-form-progressive .hsfc-FieldLabel,
+.hs-form-progressive .hsfc-TextField > .hsfc-FieldLabel {
+	font-size: 14px;
+  font-size: 0.875rem;
+  /* Appreciate this is a horrible hack for overwriting the default HS margin on the form for the label */
+  margin-bottom: 0 !important;
+  padding: 0;
+}
+
+.hs-form-progressive .hsfc-FieldLabel__RequiredIndicator {
+	color: var(--charcoal);
+}
+
+.hs-form-progressive input,
+.hs-form-progressive placeholder {
+	font-size: 20px;
+  font-size: 1.25rem;
+}
+
+.hs-form-progressive input,
+.hs-form-progressive .hsfc-TextInput,
+.hs-form-progressive .hsfc-TextInput--button,
+.hs-form-progressive input:hover,
+.hs-form-progressive .hsfc-TextInput:hover,
+.hs-form-progressive .hsfc-TextInput--button:hover,
+.hs-form-progressive input:focus,
+.hs-form-progressive .hsfc-TextInput:focus,
+.hs-form-progressive .hsfc-TextInput--button:focus,
+.hs-form-progressive input:focus-visible,
+.hs-form-progressive .hsfc-TextInput:focus-visible,
+.hs-form-progressive .hsfc-TextInput--button:focus-visible,
+.hs-form-progressive input:active,
+.hs-form-progressive textarea,
+.hs-form-progressive textarea:focus,
+.hs-form-progressive textarea:hover,
+.hs-form-progressive textarea:active,
+.hs-form-progressive textarea:focus-visible,
+.hs-form-progressive .hsfc-TextInput:active,
+.hs-form-progressive .hsfc-TextInput--button:active,
+.hs-form-progressive .hsfc-TextareaInput,
+.hs-form-progressive .hsfc-TextareaInput:hover,
+.hs-form-progressive .hsfc-TextareaInput:focus,
+.hs-form-progressive .hsfc-TextareaInput:active,
+.hs-form-progressive .hsfc-TextareaInput:focus-visible {
+	background: transparent;
+  border: 0;
+  outline: 0;
+  border-bottom: 1px solid var(--charcoal);
+  border-radius: unset;
+  resize: none;
+  box-shadow: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.hs-form-progressive .hsfc-DropdownOptions__Search {
+	/* Hide the search field within the drop-down */
+	display: none;
+}
+
+.hs-form-progressive .hsfc-DropdownOptions__List li {
+	margin: 0;
+}
+
+.hs-form-progressive .hsfc-DropdownOptions__List li:hover {
+	color: var(--white);
+	background-color: var(--charcoal);
+}
+
+.hs-form-progressive .hsfc-DropdownInput__Caret {
+	padding-right: 0;
+}
+
+.hs-form-progressive .hsfc-DropdownOptions,
+.hs-form-progressive .hsfc-DropdownOptions__List,
+.hs-form-progressive .hsfc-DropdownOptions__List__ListItem {
+	background-color: var(--white);
+	font-size: 14px;
+  font-size: 0.875rem;
+}
+
+.hs-form-progressive .hsfc-ErrorAlert {
+	font-size: 14px;
+  font-size: 0.875rem;
+  color: #a03c3c;
+}
+
+.hs-form-progressive .hsfc-ProgressBar__Text {
+	display: flex;
+  justify-content: flex-end;
+	font-size: 14px;
+  font-size: 0.875rem;
+}
+
+.hs-form-progressive .hsfc-ProgressBar__Progress {
+	border-radius: unset;
+  height: 6px;
+}
+
+.hs-form-progressive .hsfc-ProgressBar__Progress > div {
+	background-color: #b60ae3;
+  border-radius: unset;
+  height: 6px;
+}
+
+.hs-form-progressive .hsfc-NavigationRow__Buttons {
+	display: flex;
+  justify-content: space-between;
+}
+
+/* Style the next and previous buttons only when there are exactly two buttons showing */
+.hs-form-progressive .hsfc-NavigationRow__Buttons:has(> button:nth-child(2)) button:first-child {
+  background-color: var(--white);
+  border: 1px solid var(--charcoal);
+  color: var(--charcoal);
+}
+
+.hs-form-progressive .hsfc-PhoneInput__FlagAndCaret {
+	background: transparent;
+  border: 0;
+  /* This is a hack using !important, will need to be refactored */
+  border-right: 0 !important;
+  /* Align the drop-down selector arrow containing the flags with the left of the form fields */
+  padding-left: 0;
+}
+
+.hs-form-progressive .hsfc-NavigationRow__Buttons .hsfc-Button {
+	background-color: var(--charcoal);
+  font-size: 14px;
+  font-size: 0.875rem;
+  font-weight: 400;
+  border: 1px solid var(--charcoal);
+  border-radius: 2rem;
+}
+
+.hs-form-progressive .hsfc-NavigationRow__Buttons .hsfc-Button:hover,
+.hs-form-progressive .hsfc-NavigationRow__Buttons:has(> button:nth-child(2)) button:first-child:hover {
+	background-color: var(--violet);
+  transform: unset;
+  border: 1px solid var(--violet);
+  color: var(--white);
+}
+
+.hs-form-progressive .hsfc-RichText {
+	color: var(--charcoal);
+  font-size: 14px;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+/* Link within the form copy/content */
+.hs-form-progressive .hsfc-RichText a {
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Link underline styling replaces the native underline */
+.hs-form-progressive .hsfc-RichText a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  /* Distance of underline to the link*/
+  bottom: -1px;
+  width: 100%;
+  /* Thickness of underline */
+  height: 1px;
+  background-color: var(--charcoal);
+  /* The underline starts as fully visible */
+  transform: scaleX(1); 
+  /* Shrinks the underline from the right on hover */
+  transform-origin: right;
+  /* Delays the origin change */
+  transition: transform 0.3s ease-in-out, transform-origin 0s ease-in-out 0.3s;
+}
+
+/* Underline hover state */
+.hs-form-progressive .hsfc-RichText a:hover::after {
+	/* Shrinks the underline to the right on hover */
+  transform: scaleX(0);
+  /* Ensure the underline shrinks from the right */
+	transform-origin: right;
+}
+
+/* Underline non-hover state */
+.hs-form-progressive .hsfc-RichText a:not(:hover)::after {
+	/* Expands the underline back to full width */
+  transform: scaleX(1);
+  /* Grows the underline from the left */
+  transform-origin: left; 
+  /* Reset */
+	transition: transform 0.3s ease-in-out, transform-origin 0s; 
+}
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  /* Opacity of the overlay */
+  background-color: rgba(0, 0, 0, 0.2); 
+  /* Applies the blur to background behind the overlay */
+  backdrop-filter: blur(6px);          
+  /* For Safari support as fallback */
+  -webkit-backdrop-filter: blur(6px);  
+  z-index: 1001;
+  cursor: pointer;
+}
+
+.modal-component {
+	/* This must be higher than the overlay */
+  z-index: 1001;
+  border: none;
+  border-radius: 10px;
+  padding: 0;
+  background-color: transparent;
+  width: 90vw;
+  max-width: 1040px;
+}
+
+.modal-block {
+  width: 100%;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+#vimeo-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 1rem;
+}
+
+.modal-close-button {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: transparent;
+  color: #fff;
+}
+
+
+/* src/styles/mod/cover.css */
+.cover {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items:  center;
+}
+
+.initial {
+  --width: 20em;
+  top: calc(var(--vh, 1vh) * 50);
+  width: var(--width);
+  transform: translateY(-50%);
+}
+
+.box {
+  position: absolute;
+  isolation: isolate;
+  overflow: hidden;
+  --clip-top: 55%;
+  --clip-right: 35%;
+  --clip-bottom: 10%;
+  --clip-left: 35%;
+  --clip-radius: .625rem;
+  --cover-bg-image: none;
+  --cover-bg-position: 50% 50%;
+  --cover-bg-repeat: no-repeat;
+  --cover-bg-scale: 1;
+  clip-path: inset(var(--clip-top) var(--clip-right) var(--clip-bottom) var(--clip-left) round var(--clip-radius));
+  transform-origin: 50% 50%;
+  will-change: transform, clip-path;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background-color: #00000026;
+  border: 0;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 992px) {
+  .box {
+    --clip-top: 70%;
+    --clip-right: 25%;
+    --clip-bottom: 22%;
+    --clip-left: 25%;
+  }
+}
+
+.box:before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background-image: var(--cover-bg-image);
+  background-position: var(--cover-bg-position);
+  background-repeat: var(--cover-bg-repeat);
+  transform: scale(var(--cover-bg-scale));
+  transform-origin: 50% 50%;
+  will-change: transform;
+  background-size: cover;
+  inset: 0;
+}
+
+.box:after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  top: var(--clip-top);
+  right: var(--clip-right);
+  bottom: var(--clip-bottom);
+  left: var(--clip-left);
+  border-radius: var(--clip-radius);
+  border-width: var(--box-after-border-width);
+  border-style: var(--box-after-border-style);
+  border-color: var(--box-after-border-color);
+}
+
+.clip-handle {
+  position: absolute;
+  z-index: 3;
+  top: var(--clip-top);
+  left: var(--clip-left);
+  width: calc(100% - var(--clip-left)  - var(--clip-right));
+  height: calc(100% - var(--clip-top)  - var(--clip-bottom));
+  border-radius: var(--clip-radius);
+  cursor: grab;
+  touch-action: none;
+}
+
+.clip-handle__content {
+  position: absolute;
+  pointer-events: none;
+  display: inline-flex;
+  justify-content: end;
+  align-items:  end;
+  gap: .625rem;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.clip-handle__content svg {
+  display: block;
+}
+
+.clip-handle:active {
+  cursor: grabbing;
+}
+
+.box.is-flip-active .clip-handle, .box.is-flip-active .clip-handle:active {
+  cursor: default;
+  pointer-events: none;
+}
+
+.box > :not(.clip-handle) {
+  position: relative;
+  z-index: 1;
+  transform-origin: 50% 50%;
+}
+
+.second {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.second .marker {
+  position: absolute;
+  width: 10rem;
+  height: 8.125rem;
+}
+
+.third .marker {
+  position: relative;
+  transform-origin: 50% 50%;
+  width: 7.1875rem;
+  height: 8.125rem;
+  transform: rotate(6deg);
+}
+
+.medial_label, .media_label {
+  position: relative;
+  display: inline-flex;
+  align-items:  center;
+  gap: .35em;
+}
+
+.mediabox_label-w:before {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to top, #f0f0eb, #f0f0eb);
+  width: 100%;
+  height: 10%;
+  top: 0;
+  left: 0;
+}
+
+.mediabox_label-w:after {
+  content: "";
+  position: absolute;
+  background: linear-gradient(#f0f0eb, #f0f0eb);
+  width: 100%;
+  height: 10%;
+  bottom: 0;
+  left: 0;
+}
+
+.metadata_loading {
+  animation: shimmer 2s infinite linear;
+  color: #0000;
+  background: linear-gradient(90deg, #fff0 0%, #ffffff1a 10%, #b60ae3 50%, #ffffff1a 90%, #fff0 100%) 0 0 / 200% 100%;
+  text-shadow: 0 0 1px #1111101a;
+  background-position: 0 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0%;
+  }
+
+  100% {
+    background-position: 0 0;
+  }
+}
+
+/* src/styles/mod/find.css */
+.search_input::placeholder {
+  font-size: inherit;
+}
+
+.search_input:focus {
+  outline: none;
+  background-color: #0000 !important;
+}
+
+.search_input:focus-visible {
+  outline: none;
+  background-color: #0000 !important;
+}
+
+.search_input:focus-within {
+  outline: none;
+  background-color: #0000 !important;
+}
+
+/* src/styles/mod/engine.css */
+.search-w.shake {
+  animation: shake .1635s 0s 3;
+}
+
+.search_alert {
+  opacity: 0;
+  transition: opacity .15s;
+}
+
+.search_input::selection {
+  color: #fff;
+  background-color: #b60ae3;
+}
+
+.search_input:focus {
+  outline: none !important;
+}
+
+.guidelines_dialog_textarea::selection {
+  color: #fff;
+  background-color: #b60ae3;
+}
+
+.guidelines_dialog_textarea:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: #0000 !important;
+  border: none !important;
+}
+
+.search_submit:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.guidelines_dialog_prompt-w.shake {
+  animation: shake .1635s 0s 3;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(.25rem);
+  }
+
+  75% {
+    transform: translateX(-.25rem);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.results_card-w {
+  perspective: 50rem;
+}
+
+.results_card-w .results_card {
+  transform-style: preserve-3d;
+}
+
+.results_card-w .results_card .results_card_side {
+  position: absolute;
+  overflow: hidden;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: .25rem;
+  width: 100%;
+  height: 100%;
+}
+
+.guidelines-w:after {
+  content: "";
+  position: absolute;
+  background-color: rgba(17, 17, 16, calc(var(--progress, 0) * .1));
+  backdrop-filter: blur(calc(var(--progress, 0) * .2rem));
+  border-radius: inherit;
+  z-index: calc(var(--progress, 0) * 1 - 1);
+  inset: 0;
+}
+
+#assistantTrigger [data-engine-drop-card] {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+}
+
+.guidelines_dialog_textarea {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  outline: none;
+  box-shadow: none;
+  resize: none;
+  color: inherit;
+  display: block;
+  background-color: #0000;
+  border: none;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.guidelines_dialog_textarea::-webkit-scrollbar {
+  display: none;
+}
+
+/* src/styles/mod/design.css */
+:root {
+  --design-area-scale: .5;
+  --design-area-opacity: 0;
+  --design-area-clip-path: inset(82% 49.5% 17% 49.5% round .5rem);
+  --design-area-background-color: transparent;
+  --design-area-color-bg1: #f4f0e6;
+  --design-area-color-bg2: #fff;
+  --design-area-color-bg: var(--design-area-color-bg1);
+  --design-area-color-btn1: #ff3b00;
+  --design-area-color-btn2: #e88873;
+  --design-area-color-btn: var(--design-area-color-btn1);
+  --design-area-color-box1: #042a2b;
+  --design-area-color-box2: #08415c;
+  --design-area-color-box: var(--design-area-color-box1);
+}
+
+.design_context.is-onview {
+  --design-area-scale: 1;
+  --design-area-opacity: 1;
+  --design-area-clip-path: inset(0% 0% 0% 0% round .5rem);
+  outline-color: #0000;
+}
+
+.design_context {
+  position: relative;
+  cursor: default;
+}
+
+.design_area {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.design_item img {
+  object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.design_area_cutout {
+  background: var(--design-area-color-box);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.design_area_cutout.is-1 {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 215 229' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M214.28 18.6331C214.28 8.3423 205.938 0 195.647 0H18.6331C8.3423 0 0 8.3423 0 18.6331V209.622C0 219.913 8.34231 228.255 18.6331 228.255H129.5C139.79 228.255 148.133 219.913 148.133 209.622V181.206C148.133 170.916 156.475 162.573 166.766 162.573H195.647C205.938 162.573 214.28 154.231 214.28 143.94V18.6331Z' fill='black'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 215 229' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M214.28 18.6331C214.28 8.3423 205.938 0 195.647 0H18.6331C8.3423 0 0 8.3423 0 18.6331V209.622C0 219.913 8.34231 228.255 18.6331 228.255H129.5C139.79 228.255 148.133 219.913 148.133 209.622V181.206C148.133 170.916 156.475 162.573 166.766 162.573H195.647C205.938 162.573 214.28 154.231 214.28 143.94V18.6331Z' fill='black'/%3E%3C/svg%3E");
+}
+
+.design_area_cutout.is-2 {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 284 173' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M205.896 111.799C205.896 122.089 214.238 130.432 224.529 130.432H264.59C274.88 130.432 283.223 138.774 283.223 149.065V153.722C283.223 164.013 274.88 172.355 264.59 172.355H18.633C8.3423 172.355 0 164.013 0 153.722V18.6331C0 8.3423 8.3423 0 18.6331 0H187.262C197.553 0 205.896 8.3423 205.896 18.6331V111.799Z' fill='black'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 284 173' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M205.896 111.799C205.896 122.089 214.238 130.432 224.529 130.432H264.59C274.88 130.432 283.223 138.774 283.223 149.065V153.722C283.223 164.013 274.88 172.355 264.59 172.355H18.633C8.3423 172.355 0 164.013 0 153.722V18.6331C0 8.3423 8.3423 0 18.6331 0H187.262C197.553 0 205.896 8.3423 205.896 18.6331V111.799Z' fill='black'/%3E%3C/svg%3E");
+}
+
+.design_area_cutout.is-3 {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 254 99' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M234.776 0C245.067 0 253.409 8.3423 253.409 18.6331V34.4714C253.409 44.7622 245.067 53.1045 234.776 53.1045H224.529C214.238 53.1045 205.896 61.4468 205.896 71.7375V80.1218C205.896 90.4126 197.553 98.7549 187.262 98.7549H18.6331C8.3423 98.7549 0 90.4126 0 80.1218V18.6331C0 8.34231 8.3423 0 18.6331 0H234.776Z' fill='black'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 254 99' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M234.776 0C245.067 0 253.409 8.3423 253.409 18.6331V34.4714C253.409 44.7622 245.067 53.1045 234.776 53.1045H224.529C214.238 53.1045 205.896 61.4468 205.896 71.7375V80.1218C205.896 90.4126 197.553 98.7549 187.262 98.7549H18.6331C8.3423 98.7549 0 90.4126 0 80.1218V18.6331C0 8.34231 8.3423 0 18.6331 0H234.776Z' fill='black'/%3E%3C/svg%3E");
+}
+
+.design_area_cutout.is-4 {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 242 243' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M114.128 81.0544C114.128 91.3452 122.47 99.6875 132.761 99.6875H222.665C232.956 99.6875 241.298 108.03 241.298 118.321V169.561C241.298 179.852 232.956 188.194 222.665 188.194H206.827C196.537 188.194 188.194 196.537 188.194 206.827V224.062C188.194 234.353 179.852 242.695 169.561 242.695H18.6331C8.3423 242.695 0 234.353 0 224.062V18.6331C0 8.3423 8.3423 0 18.6331 0H95.4949C105.786 0 114.128 8.3423 114.128 18.6331V81.0544Z' fill='black'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 242 243' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M114.128 81.0544C114.128 91.3452 122.47 99.6875 132.761 99.6875H222.665C232.956 99.6875 241.298 108.03 241.298 118.321V169.561C241.298 179.852 232.956 188.194 222.665 188.194H206.827C196.537 188.194 188.194 196.537 188.194 206.827V224.062C188.194 234.353 179.852 242.695 169.561 242.695H18.6331C8.3423 242.695 0 234.353 0 224.062V18.6331C0 8.3423 8.3423 0 18.6331 0H95.4949C105.786 0 114.128 8.3423 114.128 18.6331V81.0544Z' fill='black'/%3E%3C/svg%3E");
+}
+
+.design_area_cutout.is-1 {
+  --x: 1.25rem;
+  --y: 1.25rem;
+  color: #f4f0e6;
+}
+
+.design_area_cutout.is-2 {
+  --x: 1.875rem;
+  --y: 5rem;
+}
+
+.design_area_cutout.is-3 {
+  --x: .3125rem;
+  --y: 0rem;
+  color: #f4f0e6;
+}
+
+.design_area_cutout.is-4 {
+  --x: 4.875rem;
+  --y: 3.25rem;
+}
+
+/* src/styles/mod/guidelines.css */
+.guidelines_magnifier:hover, .guidelines_sparks:hover {
+  opacity: .5;
+  transform-origin: 50% center;
+  transition: transform .4s cubic-bezier(.36,0,.66,-.56), opacity .3s;
+  transform: scale(1.15);
+}
+
+.guidelines_dialog_textarea {
+  opacity: 1;
+}
+
+/* src/styles/mod/hero.css */
+/*
+html:not(.is-ready) .nav {
+  transform: translateY(-100%);
+}
+
+html:-webkit-any(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .nav {
+  transition: transform .6s var(--ease-bounce-soft);
+  transform: translateY(0%);
+}
+
+html:-moz-any(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .nav {
+  transition: transform .6s var(--ease-bounce-soft);
+  transform: translateY(0%);
+}
+
+html:is(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .nav {
+  transition: transform .6s var(--ease-bounce-soft);
+  transform: translateY(0%);
+}
+
+.nav.is-hidden {
+  transform: translateY(-100%) !important;
+}
+
+.cover .section_intro-w {
+  --stagger-step: .1s;
+}
+
+.cover .section_intro-w > * {
+  opacity: 0;
+  transform: translateY(-20%);
+}
+
+html:-webkit-any(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .cover .section_intro-w > * {
+  opacity: 1;
+  transition: opacity .4s ease-in, transform .6s var(--ease-bounce-smooth);
+  transform: translateY(0%);
+}
+
+html:-moz-any(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .cover .section_intro-w > * {
+  opacity: 1;
+  transition: opacity .4s ease-in, transform .6s var(--ease-bounce-smooth);
+  transform: translateY(0%);
+}
+
+html:is(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .cover .section_intro-w > * {
+  opacity: 1;
+  transition: opacity .4s ease-in, transform .6s var(--ease-bounce-smooth);
+  transform: translateY(0%);
+}
+
+html.is-ready .cover .section_intro-w > :first-child {
+  transition-delay: 0s;
+}
+
+html.is-ready .cover .section_intro-w > :nth-child(2) {
+  transition-delay: calc(var(--stagger-step) * 1);
+}
+
+html.is-ready .cover .section_intro-w > :nth-child(3) {
+  transition-delay: calc(var(--stagger-step) * 2);
+}
+*/
+
+.cover.initial:after {
+  --box-after-overlay: .1;
+  content: "";
+  position: absolute;
+  background-color: rgba(0, 0, 0, calc(var(--box-after-overlay)  + var(--progress, 0) * .5));
+  z-index: -1;
+  clip-path: inset(calc(var(--progress, 0) * 2%) round calc(var(--progress) * 1rem));
+  transition: background-color .3s;
+  inset: 0;
+}
+/*
+html:-webkit-any(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .cover.initial:after {
+  --box-after-overlay: .1;
+}
+
+html:-moz-any(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .cover.initial:after {
+  --box-after-overlay: .1;
+}
+
+html:is(.is-ready, .wf-editor-mode, .wf-design-mode, .site-scrollbar) .cover.initial:after {
+  --box-after-overlay: .1;
+}
+*/
+.box {
+  --box-after-border-width: 1px;
+  --box-after-border-style: dotted;
+  --box-after-border-color: transparent;
+}
+
+.box:after {
+  transition: border-color .3s ease-in;
+}
+
+.box {
+  --box-after-border-color: white;
+}
+
+.results_card_side img {
+  transition: transform .4s ease-out;
+  transform: scale(1);
+}
+
+.results_card_side:hover img {
+  transition: transform .4s var(--ease);
+  transform: scale(1.1);
+}
+
+/* src/styles/mod/accordion-light.css */
+:root {
+  --hover-offset: 5px;
+  --spacing: 2px;
+  --color-grey-light: #d7d7d0;
+  --color-border: #e1e1db;
+  --radius-sm: 5px;
+}
+
+.accordion {
+  display: block;
+}
+
+.accordion + .accordion {
+  margin-top: -1px;
+}
+
+@media not all and (min-width: 992px) {
+  .accordion {
+    --hover-offset: 5px;
+  }
+}
+
+@media (min-width: 992px) {
+  .accordion {
+    --hover-offset: calc(var(--spacing) * 2);
+  }
+}
+
+.accordion_details {
+  margin-left: calc(var(--hover-offset) * -1);
+  padding: calc(var(--hover-offset) * 2);
+  position: relative;
+  width: calc(100% + var(--hover-offset) * 2);
+}
+
+.accordion_details:before {
+  /*background-color: var(--color-border);*/
+  background-color: #d7d7cf;
+  content: "";
+  bottom: 0;
+  left: var(--hover-offset);
+  position: absolute;
+  right: var(--hover-offset);
+  border-radius: var(--radius-sm);
+  height: 100%;
+}
+
+.accordion_content {
+  padding: calc(var(--spacing) * 2);
+}
+
+.accordion_content:before {
+  /*background-color: var(--color-border);*/
+  background-color: #d7d7cf;
+  content: "";
+  top: 0;
+  left: calc(var(--hover-offset) * -1);
+  position: absolute;
+  right: calc(var(--hover-offset) * -1);
+  border-radius: var(--radius-sm);
+  transition: opacity var(--transition-duration-fast);
+  height: 100%;
+}
+
+.accordion_summary {
+  --focus-offset: 2px;
+  cursor: pointer;
+  display: flex;
+  list-style: none;
+  padding: calc(var(--spacing) * 4);
+  position: relative;
+  z-index: 0;
+  justify-content: space-between;
+  align-items:  center;
+}
+
+.accordion_summary:before {
+  background-color: var(--color-grey-light);
+  border-radius: var(--radius-sm);
+  content: "";
+  bottom: 0;
+  left: calc(var(--hover-offset) * -1);
+  opacity: 0;
+  position: absolute;
+  right: calc(var(--hover-offset) * -1);
+  top: calc(var(--hover-offset) * -2);
+  height: calc(100% + var(--hover-offset) * 4);
+  transition: opacity var(--transition-duration-fast);
+  z-index: -1;
+}
+
+.accordion_summary::marker {
+  display: none;
+}
+
+.accordion_summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion_details.is-active .accordion_summary:before {
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .accordion_summary:hover:hover:before {
+    opacity: 1;
+  }
+}
+
+.accordion_details.is-active .accordion_icon {
+  transform: rotate(45deg);
+}
+
+html.is-ready .accordion_icon {
+  transition: transform var(--transition-duration) var(--ease-out-expo);
+}
+
+/* src/styles/mod/video.css */
+@media (min-width: 992px) {
+  .inline-video_component:after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+    background-color: #0003;
+    transition: background-color .3s;
+    inset: 0;
+  }
+
+  .inline-video_component:hover:after {
+    background-color: #0000;
+  }
+}
+
+.card_stories_arrow {
+  opacity: 0;
+  transition: transform .3s var(--ease-bounce-smooth), opacity .3s var(--ease-bounce-smooth);
+  transform: scale(0);
+}
+
+.card_stories_arrow path:nth-child(3) {
+  opacity: 0;
+  transition: transform .4s var(--ease-out-expo) 0s, opacity .2s var(--ease) 0s;
+  transform: translate(-100%, 100%);
+}
+
+html:-webkit-any(.wf-editor-mode, .wf-design-mode, .site-scrollbar) .card_stories_arrow {
+  opacity: 1;
+  transform: scale(1);
+}
+
+html:-moz-any(.wf-editor-mode, .wf-design-mode, .site-scrollbar) .card_stories_arrow {
+  opacity: 1;
+  transform: scale(1);
+}
+
+html:is(.wf-editor-mode, .wf-design-mode, .site-scrollbar) .card_stories_arrow {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.card_stories:hover .card_stories_arrow {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.card_stories:hover .card_stories_arrow path:nth-child(3) {
+  opacity: 1;
+  transform: translate(0);
+}
+
+@media (max-width: 768px) {
+  .carousel_stories {
+		padding-right: 1rem;
+  }
+}
+
+/* src/styles/app.css */
+
+
+
+svg {
+	display: block;
+  vertical-align: middle;
+}

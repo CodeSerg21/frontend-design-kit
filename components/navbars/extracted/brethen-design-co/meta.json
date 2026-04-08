@@ -1,0 +1,31 @@
+{
+  "slug": "brethen-design-co",
+  "url": "https://www.brethrendesignco.com/",
+  "title": "Tulsa Branding &amp; Design Agency | Brethren Design Co | Illustration, Packaging &amp; Custom Typography",
+  "description": "Tulsa branding agency specializing in custom logo design, packaging, and brand identity. We&#x27;ve worked with Netflix, Marvel Studios, and national restaurants. Nationwide service.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--tw-gradient-from:#0000",
+    "--tw-gradient-via:#0000",
+    "--tw-gradient-to:#0000",
+    "--tw-ring-offset-color:#fff",
+    "--color-pink-800:#fdbccc",
+    "--color-pink-900:#f7819e",
+    "--color-black:#280005",
+    "--color-white:#fff",
+    "--color-maroon-900:#4f000a",
+    "--color-cream-900:#fdfbf1",
+    "--color-cream-800:#fffef9",
+    "--color-border:#cdc6bf",
+    "--tw-gradient-from:#740d26",
+    "--tw-gradient-via:#fff3",
+    "--tw-ring-color:#4f000a66",
+    "--swiper-theme-color:#007aff",
+    "--swiper-preloader-color:#fff",
+    "--swiper-preloader-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 20238
+}

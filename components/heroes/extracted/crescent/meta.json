@@ -1,0 +1,10 @@
+{
+  "slug": "crescent",
+  "url": "https://www.getcrescent.com/",
+  "title": "Crescent: High interest business banking with maximum protection",
+  "heroHtmlSize": 32,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ]
+}

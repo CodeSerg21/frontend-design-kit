@@ -1,0 +1,14 @@
+{
+  "slug": "koyeb",
+  "url": "https://www.koyeb.com/",
+  "title": "Koyeb: High-performance Infrastructure for APIs, Inference, and Databases",
+  "description": "Deploy intensive applications across GPUs, CPUs, and Accelerators in minutes - scale in 50+ locations.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://koyeb-2mohalsat-koyeb.vercel.app/_next/static/chunks/d066b9512187f0df.css?dpl=dpl_EzeN37YTuMzXBA5b4FDck3M3KE15"
+  ],
+  "navbarHtmlSize": 5319
+}

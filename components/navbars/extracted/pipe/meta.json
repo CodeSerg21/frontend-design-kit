@@ -1,0 +1,35 @@
+{
+  "slug": "pipe",
+  "url": "https://pipe.com/",
+  "title": "Pipe | Embedded Financial Solutions",
+  "description": "Offer embedded financial products inside the software businesses use every day",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--chakra-ring-offset-color:#fff",
+    "--chakra-colors-black:#000000",
+    "--chakra-colors-white:#FFFFFF",
+    "--chakra-colors-gray-50:#F7FAFC",
+    "--chakra-colors-gray-100:#EDF2F7",
+    "--chakra-colors-gray-200:#E2E8F0",
+    "--chakra-colors-gray-300:#CBD5E0",
+    "--chakra-colors-gray-400:#A0AEC0",
+    "--chakra-colors-gray-500:#718096",
+    "--chakra-colors-gray-600:#4A5568",
+    "--chakra-colors-gray-700:#2D3748",
+    "--chakra-colors-gray-800:#1A202C",
+    "--chakra-colors-gray-900:#171923",
+    "--chakra-colors-red-50:#FFF5F5",
+    "--chakra-colors-red-100:#FED7D7",
+    "--chakra-colors-red-200:#FEB2B2",
+    "--chakra-colors-red-300:#FC8181",
+    "--chakra-colors-red-400:#F56565",
+    "--chakra-colors-red-500:#E53E3E",
+    "--chakra-colors-red-600:#C53030"
+  ],
+  "cssLinks": [
+    "/_next/static/css/5188868895fe4d2f.css"
+  ],
+  "navbarHtmlSize": 1419
+}

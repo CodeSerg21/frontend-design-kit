@@ -1,0 +1,206 @@
+@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="f3b7a02a-c338-4533-d7ad-594adb9be8d6"] {height:100%;}html.w-mod-js:not(.w-mod-ix) [data-w-id="f3b7a02a-c338-4533-d7ad-594adb9be8da"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="eb14752f-0bde-5cb4-9992-8c5f85a997c2"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="46ef0f0b-c8cb-812f-97e8-254040a90b9e"] {opacity:0;}}
+
+/* ================================================
+// Scrollbar Styling
+// ============================================= */
+  @media screen and (-webkit-min-device-pixel-ratio:0)
+    and (min-resolution:.001dpcm) {
+      body {overflow: overlay;
+      }
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Restyle scrollbar (for when using mouse/wheel) */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 45, 45, 1);
+    border-radius: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0);
+  }
+
+/* ================================================
+// Nav animation on page load
+// ============================================= */
+  [bqn-element="nav"] {
+    transform: translateY(-100%);
+    transition: none;
+  }
+  [bqn-element="nav"].nav-ready {
+    transform: translateY(0);
+    transition: transform 1.2s ease, opacity 1.2s ease;
+  }
+  .nav2025_logo {
+    transition: none !important;
+  }
+
+/* ================================================
+// Initial States
+// ============================================= */
+  [typewriter="true"] .split-chars {
+    opacity: 0.1;
+  }
+
+  /* Remove initial flicker on page load */
+  .cookie-consent {
+    display: none;
+  }
+
+/* ================================================
+// Misc.
+// ============================================= */
+  /*::selection {color: #FF2D2D; background: #161618;}*/
+  ::selection {background: var(--_brand---button-background);}
+
+  .w-dropdown {
+    z-index: unset !important;
+  }
+
+  /* Only show element in language ES + PT */
+  html:not([lang="es"]):not([lang="pt"]) .display-lang-es-pt {
+    display: none !important;
+  }
+
+  .sticky-cta_prevent-animation-flicker {
+    pointer-events: auto;
+  }
+
+
+/* Global: Fluid REM scaling */
+  html { font-size: calc(0.75rem + 0.20833333333333331vw); }
+  @media screen and (max-width:1920px) { html { font-size: calc(0.75rem + 0.20833333333333337vw); } }
+  @media screen and (max-width:1440px) { html { font-size: calc(0.8438475546305931rem + 0.10405827263267431vw); } }
+  @media screen and (max-width:479px) { html { font-size: calc(0.7497384937238494rem + 0.41841004184100417vw); } }
+
+/* Global: Accent-color text in rich text fields */
+.box_quote-text blockquote {
+  font-weight: 300;
+  border: none;
+  padding: 0;
+}
+
+.box_quote-text blockquote strong {
+  color: var(--_brand---text-accent) !important;
+  font-weight: 300 !important;
+}
+
+.logos_text-title strong, .box_heading-text strong {
+  color: var(--_brand---text-accent) !important;
+  font-weight: 300 !important;
+}
+
+a {
+	color: inherit;
+}
+
+.s-footer {
+	background-color: none !important;
+  }
+
+
+/* Landingpage: News styling */ 
+.home-news_item:nth-child(n+4) .home-news_item-image-wrapper {
+    display: none;
+}
+
+.home-news_item:nth-child(n+4) .global-button {
+    display: none;
+}
+
+.home-news_item:nth-child(n+4) .home-news_item-text {
+	max-width: none;
+  font-size: var(--_responsive---h6);
+}
+
+.home-news_item:nth-child(n+4) {
+	padding-bottom: 1.5rem;
+}
+
+.home-news_item:nth-child(-n+3) .home-news_expand-wrapper {
+    display: none;
+}
+
+.home-news_item:nth-child(n+4):nth-child(even) {
+    background-color: var(--_theme---background-tertiary);
+}
+
+@media (max-width: 676px) {
+    .home-news_item:nth-child(n+4) .home-news_item-text-wrapper {
+       max-width: calc(100% - 5rem);
+    }
+}
+
+
+/* Change background color of page */
+body {
+	background-color: var(--_theme---background-primary);
+}
+
+
+
+.wf-design-mode .sticky-cta_index-slot  {
+	height: auto;
+}
+
+
+
+.ck-preference__scroll-w::-webkit-scrollbar {
+	display: none;
+} .ck-preference__scroll-w {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+
+
+
+.cta_box-gradient-border {
+  inset: 0;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, 
+                linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  padding: 1px;
+}
+
+
+.flickity-viewport {
+    width: 100%;
+    overflow: visible !important;
+}
+
+.flickity-button {
+    display: none;
+}
+
+/* Add these debug styles */
+.slide-list {
+    width: 100%;
+    cursor: grab !important; /* Force grab cursor */
+}
+
+.slide {
+    cursor: grab !important;
+    user-select: none; /* Prevent text selection while dragging */
+    -webkit-user-select: none;
+}
+
+.slide:active {
+    cursor: grabbing !important;
+}
+
+
+
+.footer_link-block:hover .footer_link-title {
+  color: var(--red);
+}

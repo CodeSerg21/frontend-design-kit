@@ -1,0 +1,14 @@
+{
+  "slug": "owner",
+  "url": "https://www.owner.com/",
+  "title": "Online Ordering and Restaurant Marketing System | Owner.com",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 9142
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mockuuups-studio - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+      html {
+        font-feature-settings: "ss08" 1, "ss01" 1, "cv11" 1;
+      }
+      [id] {
+        scroll-margin-top: 100px;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        text-wrap: balance;
+      }
+      [data-menu="name"] {
+        max-width: 150px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .profile-details [data-menu="name"] {
+        max-width: 190px;
+      }
+      .inteeer-word {
+        white-space: nowrap;
+        display: inline-block;
+      }
+      .inteeer-triple {
+        font-feature-settings: "ss10" on;
+        font-variant-alternates: stylistic(ss10);
+      }
+      .inteeer-pixelated {
+        font-feature-settings: "ss09" on;
+      }
+      .mockuuups-logo {
+        width: 134px;
+        max-width: 100%;
+        display: block;
+      }
+      .mockuuups-logo svg path {
+        transition: fill .3s;
+      }
+      .mockuuups-logo:hover .u1 {
+        animation: color-cycle-1 2s infinite .8s;
+        animation-timing-function: step-start;
+      }
+      .mockuuups-logo:hover .u2 {
+        animation: color-cycle-1 2s infinite 1.1s;
+        animation-timing-function: step-start;
+      }
+      .mockuuups-logo:hover .u3 {
+        animation: color-cycle-1 2s infinite 1.4s;
+        animation-timing-function: step-start;
+      }
+      @keyframes color-cycle-1 {
+        0%,
+        100% {
+          fill: #cdf300
+        }
+        10% {
+          fill: #9cb5f7
+        }
+        20% {
+          fill: #f7bfb4
+        }
+        30% {
+          fill: #009990
+        }
+        40% {
+          fill: #ff7d4d
+        }
+        50% {
+          fill: #cdf300
+        }
+        60% {
+          fill: #f7bfb4
+        }
+        70% {
+          fill: #f1f2f5
+        }
+        80% {
+          fill: #9cb5f7
+        }
+        90% {
+          fill: #007d99
+        }
+      }
+    
+
+      .standard-tab {
+        -webkit-touch-callout: none;
+        /* iOS Safari */
+        -webkit-user-select: none;
+        /* Safari */
+        -khtml-user-select: none;
+        /* Konqueror HTML */
+        -moz-user-select: none;
+        /* Firefox */
+        -ms-user-select: none;
+        /* Internet Explorer/Edge */
+        user-select: none;
+        /* Non-prefixed version, currently
+                                  supported by Chrome and Opera */
+      }
+      .search-input.large {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    
+
+          .megadropdown-preview-scrollable {
+            height: 500px;
+            overflow-y: scroll;
+            scroll-snap-type: y mandatory;
+            overscroll-behavior: contain;
+            scrollbar-width: none;
+            transform: none !important;
+            opacity: 1 !important;
+            transition: none !important;
+          }
+          .megadropdown-preview-scrollable::-webkit-scrollbar {
+            display: none;
+          }
+          .megadropdown-preview-block {
+            scroll-snap-align: start;
+          }
+        
+  </style>
+  
+</head>
+<body>
+<nav role="navigation" class="navigation-menu w-nav-menu">
+        <div data-hover="true" data-delay="100" data-wf--dropdown---digital--variant="base" class="navigation-menu-dropdown w-dropdown">
+          <div class="buttonnavlink dropdown w-dropdown-toggle">
+            <div class="dropdown-item-icon w-icon-dropdown-toggle"></div>
+            <div>Digital</div>
+          </div>
+          <nav class="megadropdown-wrapper w-dropdown-list">
+            <div class="megadropdown-menu">
+              <div class="megadropdown-grid">
+                <div class="megadropdown-list">
+                  <a data-highlight="" data-target="#preview-all" href="/mockup-generator/" class="megadropdown-link w-inline-block"><span class="megadropdown-link-text">
+                      <div>All Devices</div>
+                    </span></a>
+                  <a data-highlight="" data-target="#preview-phone" href="/mockup-generator/phone/" class="megadropdown-link w-inline-block"><span class="megadropdown-link-text">
+                      <div>Phone</div>
+                    </span></a>
+                  <a data-highlight="" data-target="#preview-tablet" href="/mockup-generator/tablet/" class="megadropdown-link w-inline-block"><span class="megadropdown-link-text">
+                      <div>Tablet</div>
+                    </span></a>
+                  <a data-highlight="" data-target="#preview-laptop" href="/mockup-generator/laptop/" class="megadropdown-link w-inline-block"><span class="megadropdown-link-text">
+                      <div>Laptop</div>
+                    </span></a>
+                  <a data-highlight="" data-target="#preview-desktop" href="/mockup-generator/desktop/" class="megadropdown-link w-inline-block"><span class="megadropdown-link-text">
+                      <div>Desktop</div>
+                    </span></a>
+                  <a data-highlight="" data-target="#preview-smartwatch" href="/mockup-generator/smart-watch/" class="megadropdown-link w-inline-block"><span class="megadropdown-link-text">
+                      <div>Smartwatch</div>
+                    </span></a>
+                  <a data-highlight="" data-target="#preview-television" href="/mockup-generator/tv/" class="megadropdown-link w-inline-block"><span class="megadropdown-link-text">
+                      <div>Television</div>
+                    </span></a>
+                </div>
+                <div class="megadropdown-preview-scrollable">
+                  <a id="preview-all" href="https://mockuuups.studio/search/?q=update-january-2026-apple-watch" class="megadropdown-preview-block first w-inline-block">
+                    <div class="latest-previews-text">
+                      <div class="latest-previews-caption">Latest Update</div>
+                      <div>14 January 2026</div>
+                    </div>
+                    <div class="latest-previews"><img src="/cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-desk-preview.jpg" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-desk-preview-p-500.jpg 500w, /cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-desk-preview-p-800.jpg 800w, /cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-desk-preview.jpg 1000w" alt="" class="latest-previews-img"><img src="/cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-table-next-to-a-laptop-preview.jpg" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-table-next-to-a-laptop-preview-p-500.jpg 500w, /cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-table-next-to-a-laptop-preview-p-800.jpg 800w, /cdn-cgi/image/format=auto/web-cdn/images/apple-watch-ultra-mockup-on-a-wooden-table-next-to-a-laptop-preview.jpg 1000w" alt="" class="latest-previews-img"></div>
+                  </a>
+                  <div id="preview-phone" class="megadropdown-preview-block"><img src="/cdn-cgi/image/format=auto/web-cdn/images/menu-phone.webp" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/menu-phone-p-500.webp 500w, /cdn-cgi/image/format=auto/web-cdn/images/menu-phone.webp 720w" alt="Phone Mockups" class="megadropdown-preview-image"></div>
+                  <div id="preview-tablet" class="megadropdown-preview-block"><img src="/cdn-cgi/image/format=auto/web-cdn/images/menu-tablet.webp" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/menu-tablet-p-500.webp 500w, /cdn-cgi/image/format=auto/web-cdn/images/menu-tablet.webp 720w" alt="Tablet Mockups" class="megadropdown-preview-image"></div>
+                  <div id="preview-laptop" class="megadropdown-preview-block"><img src="/cdn-cgi/image/format=auto/web-cdn/images/menu-laptop.webp" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/menu-laptop-p-500.webp 500w, /cdn-cgi/image/format=auto/web-cdn/images/menu-laptop.webp 720w" alt="Laptop Mockups" class="megadropdown-preview-image"></div>
+                  <div id="preview-desktop" class="megadropdown-preview-block"><img src="/cdn-cgi/image/format=auto/web-cdn/images/menu-desktop.webp" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/menu-desktop-p-500.webp 500w, /cdn-cgi/image/format=auto/web-cdn/images/menu-desktop.webp 720w" alt="Desktop Mockups" class="megadropdown-preview-image"></div>
+                  <div id="preview-smartwatch" class="megadropdown-preview-block"><img src="/cdn-cgi/image/format=auto/web-cdn/images/menu-smartwatch.webp" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/menu-smartwatch-p-500.webp 500w, /cdn-cgi/image/format=auto/web-cdn/images/menu-smartwatch.webp 720w" alt="Smartwatch Mockups" class="megadropdown-preview-image"></div>
+                  <div id="preview-television" class="megadropdown-preview-block"><img src="/cdn-cgi/image/format=auto/web-cdn/images/menu-television.webp" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/menu-television-p-500.webp 500w, /cdn-cgi/image/format=auto/web-cdn/images/menu-television.webp 720w" alt="Television Mockups" class="megadropdown-preview-image"></div>
+                  <div class="megadropdown-preview-block"><img src="/cdn-cgi/image/format=auto/web-cdn/images/preview-coming-01.jpg" loading="lazy" sizes="100vw" srcset="/cdn-cgi/image/format=auto/web-cdn/images/preview-coming-01-p-500.jpg 500w, /cdn-cgi/image/format=auto/web-cdn/images/preview-coming-01-p-800.jpg 800w, /cdn-cgi/image/format=auto/web-cdn/images/preview-coming-01.jpg 960w" alt="And more mockups added on monthly basis" class="megadropdown-preview-image"></div>
+                </div>
+              </div>
+            </div>
+          </nav>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mockuuups-studio - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+      html {
+        font-feature-settings: "ss08" 1, "ss01" 1, "cv11" 1;
+      }
+      [id] {
+        scroll-margin-top: 100px;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        text-wrap: balance;
+      }
+      [data-menu="name"] {
+        max-width: 150px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .profile-details [data-menu="name"] {
+        max-width: 190px;
+      }
+      .inteeer-word {
+        white-space: nowrap;
+        display: inline-block;
+      }
+      .inteeer-triple {
+        font-feature-settings: "ss10" on;
+        font-variant-alternates: stylistic(ss10);
+      }
+      .inteeer-pixelated {
+        font-feature-settings: "ss09" on;
+      }
+      .mockuuups-logo {
+        width: 134px;
+        max-width: 100%;
+        display: block;
+      }
+      .mockuuups-logo svg path {
+        transition: fill .3s;
+      }
+      .mockuuups-logo:hover .u1 {
+        animation: color-cycle-1 2s infinite .8s;
+        animation-timing-function: step-start;
+      }
+      .mockuuups-logo:hover .u2 {
+        animation: color-cycle-1 2s infinite 1.1s;
+        animation-timing-function: step-start;
+      }
+      .mockuuups-logo:hover .u3 {
+        animation: color-cycle-1 2s infinite 1.4s;
+        animation-timing-function: step-start;
+      }
+      @keyframes color-cycle-1 {
+        0%,
+        100% {
+          fill: #cdf300
+        }
+        10% {
+          fill: #9cb5f7
+        }
+        20% {
+          fill: #f7bfb4
+        }
+        30% {
+          fill: #009990
+        }
+        40% {
+          fill: #ff7d4d
+        }
+        50% {
+          fill: #cdf300
+        }
+        60% {
+          fill: #f7bfb4
+        }
+        70% {
+          fill: #f1f2f5
+        }
+        80% {
+          fill: #9cb5f7
+        }
+        90% {
+          fill: #007d99
+        }
+      }
+    
+
+      .standard-tab {
+        -webkit-touch-callout: none;
+        /* iOS Safari */
+        -webkit-user-select: none;
+        /* Safari */
+        -khtml-user-select: none;
+        /* Konqueror HTML */
+        -moz-user-select: none;
+        /* Firefox */
+        -ms-user-select: none;
+        /* Internet Explorer/Edge */
+        user-select: none;
+        /* Non-prefixed version, currently
+                                  supported by Chrome and Opera */
+      }
+      .search-input.large {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    
+
+          .megadropdown-preview-scrollable {
+            height: 500px;
+            overflow-y: scroll;
+            scroll-snap-type: y mandatory;
+            overscroll-behavior: contain;
+            scrollbar-width: none;
+            transform: none !important;
+            opacity: 1 !important;
+            transition: none !important;
+          }
+          .megadropdown-preview-scrollable::-webkit-scrollbar {
+            display: none;
+          }
+          .megadropdown-preview-block {
+            scroll-snap-align: start;
+          }
+        
+  </style>
+  
+</head>
+<body>
+<section class="section-default">
+  <div class="w-layout-blockcontainer container-lg w-container">
+    <div class="homepage-header-content">
+      <div class="header-text-content">
+        <h1 id="w-node-cf17e6ba-4e88-86ab-83bd-ea5ad9a1a480-06452901" class="caption-heading">Mockup Generator</h1>
+        <h2 id="w-node-cf17e6ba-4e88-86ab-83bd-ea5ad9a1a482-06452901" class="hero-heading">Mockups that <span class="inteeer-triple">wow,</span> without the work.</h2>
+      </div>
+      <div id="w-node-cf17e6ba-4e88-86ab-83bd-ea5ad9a1a487-06452901" class="search-section homepage full">
+        <div class="w-form">
+          <form method="GET" action="/search/" class="search-homepage" style="view-transition-name: search-input;">
+            <img src="/cdn-cgi/image/format&#x3D;auto/web-cdn/images/search2x.svg" width="24" height="24" alt="" class="search-icon large" style="pointer-events: none;">
+            <input type="search" class="search-input large w-input" maxlength="256" name="q" placeholder="Search mockups by keywords, colors, topic…" id="main-search-query" aria-label="Search mockups">
+          </form>
+          <div class="search-suggestions homepage">
+              <a href="/search/?q=Apple Devices" class="suggestion-item large w-inline-block">Apple Devices</a>
+              <a href="/search/?q=Book" class="suggestion-item large w-inline-block">Book</a>
+              <a href="/search/?q=Monochrome" class="suggestion-item large w-inline-block">Monochrome</a>
+              <a href="/search/?q=Poster" class="suggestion-item large w-inline-block">Poster</a>
+              <a href="/search/?q=Diverse Hands" class="suggestion-item large w-inline-block">Diverse Hands</a>
+              <a href="/search/?q=Device in Pocket" class="suggestion-item large w-inline-block">Device in Pocket</a>
+              <a href="/search/?q=E-Commerce" class="suggestion-item large w-inline-block">E-Commerce</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

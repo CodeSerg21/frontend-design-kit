@@ -1,0 +1,18 @@
+{
+  "slug": "passionfroot",
+  "url": "https://www.passionfroot.me/",
+  "title": "Passionfroot - The AI Agent for Creator-led GTM",
+  "description": "Built for modern GTM teams to plan, run, pay, and measure creator-led growth — end to end.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&amp;display=swap"
+  ],
+  "colorVars": [],
+  "cssLinks": [
+    "/_pfweb/assets/root-aDj5kzZ2.css",
+    "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&amp;display=swap",
+    "https://use.typekit.net/iur2yej.css"
+  ],
+  "navbarHtmlSize": 23149
+}

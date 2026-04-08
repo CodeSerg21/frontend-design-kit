@@ -1,0 +1,17 @@
+{
+  "slug": "expensify",
+  "url": "https://use.expensify.com/",
+  "title": "Expense Report Software | Manage Your Company Spend",
+  "description": "Proud partner of F1® THE MOVIE. Expensify makes expense tracking easy—scan receipts, pay bills, and earn cash back.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "//assets.squarespace.com/universal/styles-compressed/user-account-core-04f69a41dc2eeba0-min.en-US.css",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.code/d30a9af6-3a1f-42a2-becd-d3a688a0387b_431/website.components.code.styles.css",
+    "https://static1.squarespace.com/static/sitecss/577c006b725e25e0affed0c1/70/578135f159cc687a7d603439/578135f159cc687a7d60343c/2883/site.css?nocustom=true",
+    "https://static1.squarespace.com/static/ta/577c006b725e25e0affed0c1/2882/assets/styles/site.css?revision=83d8f7295f2c911ba62fef9bf7408d39e00b449a"
+  ],
+  "navbarHtmlSize": 8180
+}

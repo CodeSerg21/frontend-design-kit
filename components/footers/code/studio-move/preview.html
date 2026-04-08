@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>studio-move - footers | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+     
+  body {
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior-y: none;
+  }
+
+  /*Text Selection Color*/
+  ::selection, ::target-text  {
+    background: var(--text-selection--background);
+    color: var(--text-selection--text);
+    text-shadow: none;
+  }
+  ::-moz-selection {
+    background: var(--text-selection--background);
+    color: var(--text-selection--text);
+    text-shadow: none;
+  }
+  
+  /*Reset apple form styles*/
+  input, textarea, select { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; border-radius: 0; 
+    background-image: none; 
+    caret-color: var(--text--primary);
+  }
+
+
+  :root {
+    /* Custom variables go here. */
+    interpolate-size: allow-keywords;
+  }
+  ::before, ::after {
+    box-sizing: border-box;
+  }
+  html {
+    background-color: var(--background--primary);
+  }
+
+  textarea { field-sizing: content; }
+
+  section, header, footer, .page-main, .page-wrapper, .container {
+    position: relative;
+  }
+
+  /* Remove top margin on rich text first child */
+  .w-richtext>:first-child { margin-top: 0; }
+
+  /* Remove bottom margin of rich text last child */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child { margin-bottom: 0; }
+
+  a:not([class]) { text-decoration: underline; }
+
+  svg {
+    max-width: 100%;
+  }
+
+  img::selection {
+    background: transparent;
+  }
+
+  video {
+    width: 100%;
+    object-fit: cover;
+  }
+  video.wf-empty {
+    padding: 0;
+  }
+  /* Hide an object on the canvas but keep it's order in the DOM. Great for making an invisible space in a grid or flexbox. */
+  .u-invisible {
+    visibility: hidden;
+  }
+  .u-clamp-1, .u-clamp-2, .u-clamp-3 {
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    overflow: clip;
+    display: -webkit-box;
+  }
+  .u-clamp-2 { -webkit-line-clamp: 2; line-clamp: 2; }
+  .u-clamp-3 { -webkit-line-clamp: 3; line-clamp: 3; }
+
+  /* Changes the color of the default Webflow lightbox color */
+  .w-lightbox-backdrop {
+    background:  rgba(10, 2, 122, 0.8) !important;
+  }
+
+  .w-checkbox-input--inputType-custom.w--redirected-focus,
+  .w-form-formradioinput--inputType-custom.w--redirected-focus {
+    box-shadow: none;
+  }
+
+  .navigation a.nav-text {
+    position: relative;
+    &:before {
+      content: '';
+      position: absolute;
+      width: 0.25rem;
+      height: 0.25rem;
+      background: transparent;
+      left:0;
+      top: 50%;
+      transform: translate(-.5rem, -50%) scale(0);
+      border-radius: 50%;
+      transition: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-property: transform background;
+    }
+    &.w--current:before {
+      transform: translate(-.5rem, -50%) scale(1);
+      background: currentColor;
+    }
+    &:hover:before {
+      transform: translate(-.5rem, -50%) scale(1);
+      background: currentColor;
+    }
+  }
+
+  [data-cms-section]:not(:has(.w-dyn-item)) {
+    display: none; 
+  }
+
+  @media (prefers-color-scheme: light) {
+    option {
+      color: black;
+    }
+  }
+  .input-group:first-child {
+  	border-top: none;
+  }
+
+
+  @media screen and (min-width: 62rem) {
+    .projects_grid.cc-home {
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+      .project_item {
+        grid-column: span 5;
+      }
+      .project_item:nth-child(3n+1) {
+        grid-column: span 7;
+      }
+    }
+  }
+  @media screen and (min-width: 48rem) {
+    .case_gallery-1-2>div:first-child {
+      grid-column: span 2;
+    }
+  }
+  
+  @media screen and (max-width: 48rem) {
+  	.case_link>.u-overflow-hidden {
+    	aspect-ratio: 3 / 4;
+    }
+  }
+
+  /* Mobile Landscape */
+  @media screen and (max-width: 767px) {
+  }
+
+  /* Mobile Portrait */
+  @media screen and (max-width: 479px) {
+  }
+
+  /* Hover effects media query where hover effects only work on devices that CAN hover */
+  @media (hover: hover) {
+    ::-webkit-scrollbar {
+      display: none;
+      height: 0;
+      width: 0;
+    }
+    .btn-link::after {
+      transform-origin: right;
+      transform: scaleX(0);
+      transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+      background-color: currentColor;
+      bottom: -0.0625em;
+      content: "";
+      height: 0.0625em;
+      left: 0;
+      position: absolute;
+      width: 100%;
+    }
+
+    .btn-link:hover::after, a:hover .btn-link::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .case_link {
+      img {
+        transition: 1.2s transform cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      &:hover {
+        img {
+          transform: scale(1.025);
+        }
+      }
+    }
+  }
+
+  </style>
+  
+</head>
+<body>
+<footer data-wf--footer--variant="base" class="footer"><section class="footer-top"><div class="w-layout-blockcontainer container w-container"><div class="row row-center-horizontal"><div class="col col-shrink"><div class="u-vflex-center-top u-gap-32"><h2 class="h3 u-vflex-center-top u-align-center">prepare for <span>Takeoff</span></h2><p class="u-color-secondary u-vflex-center-top u-align-center">We focus on one client at a time. <span>So, let’s start getting to know each other.</span></p><a data-click="submt" data-wf--button--variant="base" href="/contact" class="btn w-inline-block"><div>Get Started</div></a></div></div></div></div></section><div class="footer-bottom"><div class="w-layout-blockcontainer container w-container"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1301 262" fill="none" class="u-color-primary-invert"><rect x="6.95464" y="6.95464" width="1286.46" height="247.274" rx="123.637" stroke="currentColor" stroke-width="13.9093"></rect><path d="M85.6068 185.09V74.7058H101.482L146.733 143.844C152.075 152.004 159.048 165.802 159.048 165.802H159.493C159.493 165.802 158.454 151.411 158.454 142.212V74.7058H172.697V185.09H156.971L111.867 115.951C106.526 107.643 99.2564 94.1417 99.2564 94.1417H98.9597C98.9597 94.1417 99.8499 108.533 99.8499 117.435V185.09H85.6068ZM242.46 187.464C209.078 187.464 188.455 162.835 188.455 129.898C188.455 96.8123 209.078 72.332 242.46 72.332C275.694 72.332 296.614 96.8123 296.614 129.898C296.614 162.835 275.694 187.464 242.46 187.464ZM242.46 174.111C267.534 174.111 280.887 155.12 280.887 129.898C280.887 104.527 267.534 85.3882 242.46 85.3882C217.387 85.3882 203.885 104.527 203.885 129.898C203.885 155.12 217.387 174.111 242.46 174.111ZM362.069 187.464C328.686 187.464 308.064 162.835 308.064 129.898C308.064 96.8123 328.686 72.332 362.069 72.332C395.303 72.332 416.222 96.8123 416.222 129.898C416.222 162.835 395.303 187.464 362.069 187.464ZM362.069 174.111C387.142 174.111 400.495 155.12 400.495 129.898C400.495 104.527 387.142 85.3882 362.069 85.3882C336.995 85.3882 323.494 104.527 323.494 129.898C323.494 155.12 336.995 174.111 362.069 174.111ZM481.677 187.464C448.295 187.464 427.672 162.835 427.672 129.898C427.672 96.8123 448.295 72.332 481.677 72.332C514.911 72.332 535.83 96.8123 535.83 129.898C535.83 162.835 514.911 187.464 481.677 187.464ZM481.677 174.111C506.751 174.111 520.104 155.12 520.104 129.898C520.104 104.527 506.751 85.3882 481.677 85.3882C456.603 85.3882 443.102 104.527 443.102 129.898C443.102 155.12 456.603 174.111 481.677 174.111ZM551.434 185.09V74.7058H567.309L612.561 143.844C617.902 152.004 624.875 165.802 624.875 165.802H625.32C625.32 165.802 624.282 151.411 624.282 142.212V74.7058H638.525V185.09H622.798L577.695 115.951C572.354 107.643 565.084 94.1417 565.084 94.1417H564.787C564.787 94.1417 565.677 108.533 565.677 117.435V185.09H551.434ZM655.025 185.09V168.77H671.048V185.09H655.025ZM726.545 187.315C695.685 187.315 680.403 170.402 679.216 149.334H694.201C695.982 165.951 706.961 175.149 726.99 175.149C741.678 175.149 752.361 168.621 752.361 155.268C752.361 140.877 739.601 137.464 720.314 133.162C700.581 129.008 683.816 123.37 683.816 102.153C683.816 83.6078 699.394 72.6287 722.094 72.6287C749.245 72.6287 761.411 86.2784 764.081 105.121H749.393C747.465 91.7679 737.821 84.498 722.242 84.498C707.703 84.498 698.207 90.4326 698.207 101.412C698.207 113.429 710.225 116.842 726.842 120.254C748.206 124.557 767.642 130.046 767.642 154.675C767.642 175.594 750.432 187.315 726.545 187.315ZM770.716 88.0587V74.7058H858.549V88.0587H822.199V185.09H806.917V88.0587H770.716ZM912.449 186.722C887.672 186.722 869.868 175.743 869.868 149.185V74.7058H885.002V147.85C885.002 165.951 895.091 173.814 912.746 173.814C929.808 173.814 939.897 165.951 939.897 147.85V74.7058H955.03V149.185C955.03 175.743 936.633 186.722 912.449 186.722ZM973.146 185.09V74.7058H1013.95C1046.88 74.7058 1063.2 97.2574 1063.2 130.343C1063.2 163.28 1045.99 185.09 1012.91 185.09H973.146ZM988.428 171.885H1012.31C1037.24 171.885 1047.48 155.713 1047.48 130.343C1047.48 104.972 1038.28 87.9104 1013.2 87.9104H988.428V171.885ZM1079.14 185.09V74.7058H1094.27V185.09H1079.14ZM1164.27 187.464C1130.89 187.464 1110.26 162.835 1110.26 129.898C1110.26 96.8123 1130.89 72.332 1164.27 72.332C1197.5 72.332 1218.42 96.8123 1218.42 129.898C1218.42 162.835 1197.5 187.464 1164.27 187.464ZM1164.27 174.111C1189.34 174.111 1202.7 155.12 1202.7 129.898C1202.7 104.527 1189.34 85.3882 1164.27 85.3882C1139.19 85.3882 1125.69 104.527 1125.69 129.898C1125.69 155.12 1139.19 174.111 1164.27 174.111Z" fill="currentColor"></path></svg></div><div class="w-layout-blockcontainer container w-container"><div class="footer_links"><div class="nav-text">©nooon studio <span class="copyright-year">2025</span></div><div class="nav-text"><a href="https://x.com/nooon_studio" target="_blank" class="nav-text btn-link">twitter</a> / <a href="https://www.linkedin.com/company/nooon-studio/" target="_blank" class="nav-text btn-link">linkedin</a></div><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2B6sskyZ66jWlvU604J6qJEW24r-9_zXWr2XTmoPuMVv3i-v8HtfzYFjKTscfFgWKDTgSsoa2Z" target="_blank" class="nav-text btn-link">Book A CALL</a></div></div></div></footer>
+</body>
+</html>

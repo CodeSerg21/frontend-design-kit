@@ -1,0 +1,16 @@
+{
+  "slug": "wiza",
+  "url": "https://wiza.co",
+  "title": "Wiza | The Most Accurate B2B Prospecting Tool",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--glow:  #4507cc",
+    "--glowT: #4507cc00",
+    "--base:  #231645"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 10771
+}

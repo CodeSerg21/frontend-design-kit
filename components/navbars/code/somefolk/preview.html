@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>somefolk - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+  
+[text-split] {opacity: 0;}
+html.w-editor [text-split] {opacity: 1;}
+
+.word {
+	overflow: hidden;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+  transform-origin: bottom;
+}
+
+
+.lazy-pixelated {
+    image-rendering: pixelated;
+}
+
+  
+body {
+ font-size: 1.1111111111111112vw;
+}
+  
+body {
+   overscroll-behavior: none;
+}
+
+.k-a {
+  opacity: 0;
+}
+  
+.image-full-k-a {
+  scale: 1.05;
+}  
+  
+
+
+
+.noise-wrap::before {
+  content: "";
+  z-index: 100;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/1295275/background-noise.png');
+  animation: 0.2s infinite noise;
+  pointer-events: none;
+  opacity: 90%
+}
+@keyframes noise {
+  0%, 100% {
+    background-position: 0 0;
+  }
+  10% {
+    background-position: -5% -10%;
+  }
+  20% {
+    background-position: -15% 5%;
+  }
+  30% {
+    background-position: 7% -25%;
+  }
+  40% {
+    background-position: 20% 25%;
+  }
+  50% {
+    background-position: -25% 10%;
+  }
+  60% {
+    background-position: 15% 5%;
+  }
+  70% {
+    background-position: 0% 15%;
+  }
+  80% {
+    background-position: 25% 35%;
+  }
+  90% {
+    background-position: -10% 10%;
+  }
+}
+
+ 
+.image-overlay.is-location, .noise-wrap { pointer-events:none;
+
+}
+
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active  {
+  transition: background-color 5000s;
+  -webkit-text-fill-color: #ffffff !important;
+}
+  
+#FIRST:-webkit-autofill,
+#FIRST:-webkit-autofill:hover, 
+#FIRST:-webkit-autofill:focus, 
+#FIRST:-webkit-autofill:active  {
+  transition: background-color 5000s;
+  -webkit-text-fill-color: #ffffff !important;
+}
+  
+#EMAIL:-webkit-autofill,
+#EMAIL:-webkit-autofill:hover, 
+#EMAIL:-webkit-autofill:focus, 
+#EMAIL:-webkit-autofill:active  {
+  transition: background-color 5000s;
+  -webkit-text-fill-color: none !important;
+  
+}
+  
+
+::selection {
+	color: #343434;
+	background: #f6f6eb;
+}
+
+  
+
+  </style>
+  
+</head>
+<body>
+<nav class="nav-wrapper"><div class="logo-nav k-a f"><a href="/" class="logo-div w-inline-block"><img src="https://cdn.prod.website-files.com/65dc67e1c0369bba3ca86534/670b6003fc4e2e91ce57229b_sfco-logotype-24.svg" loading="lazy" alt="" class="logo"/></a><link rel="prerender" href="/"/></div><div class="work-nav k-a g"><a href="/work" class="nav-link w-inline-block"><div>Selected Work</div><div class="nav-underline"></div></a><link rel="prerender" href="/work"/><p class="mono-text scroll-scramble is-nm">[10]</p></div><div class="right-nav k-a h"><div class="mob-nav"><a href="/work" class="nav-link nd w-inline-block"><div>Selected Work,</div></a><a href="https://www.instagram.com/bysomefolk/" target="_blank" class="nav-link nd mo w-inline-block"><div>IG</div></a></div><div class="menu-flex"><a href="/about" aria-current="page" class="nav-link w-inline-block w--current"><div>Info,</div><div class="nav-underline"></div></a><link rel="prerender" href="/about"/><a href="/expertise" class="nav-link w-inline-block"><div>Skills,</div><div class="nav-underline"></div></a><link rel="prerender" href="/expertise"/><a href="/contact" class="nav-link w-inline-block"><div>Contact</div><div class="nav-underline"></div></a><link rel="prerender" href="/contact"/><a href="/work/test-project-2" class="nav-link off w-inline-block"><div>Project</div><div class="nav-underline"></div></a><link rel="prerender" href="/work/test-project-2"/></div><a href="mailto:biz@somefolk.co" class="nav-link nm w-inline-block"><div>biz@somefolk.co</div><div class="nav-underline"></div></a></div></nav>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "slug": "runway",
+  "url": "https://runwayml.com/",
+  "title": "Runway | Building AI to Simulate the World",
+  "description": "We are building foundational General World Models that will be capable of simulating all possible worlds and experiences. The next frontier of intelligence will come from models that can understand, perceive, generate and act in the world.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/0eikj.rru~2ou.css",
+    "/_next/static/chunks/17hwcv4bs_9kw.css"
+  ],
+  "navbarHtmlSize": 4839
+}

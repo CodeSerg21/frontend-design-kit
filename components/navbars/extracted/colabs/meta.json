@@ -1,0 +1,17 @@
+{
+  "slug": "colabs",
+  "url": "https://colabs.com.au/",
+  "title": "Colabs - Making space for transformative innovation.",
+  "description": "We design, build and run collaborative spaces where bio-led science, technology and people can thrive.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/78240ca2fd837f0b.css",
+    "/_next/static/css/25dc37becd76d6d3.css",
+    "/_next/static/css/a0ac90fc35b56c20.css",
+    "/_next/static/css/64e699abd3c9f618.css"
+  ],
+  "navbarHtmlSize": 15341
+}

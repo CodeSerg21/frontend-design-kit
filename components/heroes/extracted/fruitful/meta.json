@@ -1,0 +1,11 @@
+{
+  "slug": "fruitful",
+  "url": "https://www.fruitful.com/",
+  "title": "Fruitful - Your money, finally figured out",
+  "heroHtmlSize": 748,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ]
+}

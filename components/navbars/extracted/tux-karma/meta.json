@@ -1,0 +1,14 @@
+{
+  "slug": "tux-karma",
+  "url": "https://tuxkarma.co/en/",
+  "title": "Karma",
+  "description": "Our creative teams join forces with local communities to promote social, racial and climate justice.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://tuxkarma.co/wp-content/themes/karma/style.css"
+  ],
+  "navbarHtmlSize": 5630
+}

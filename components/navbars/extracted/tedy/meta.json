@@ -1,0 +1,16 @@
+{
+  "slug": "tedy",
+  "url": "https://www.tedy.app/",
+  "title": "Tedy - The future of employee benefits is here",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--button-tertiary--background: #FFFFFF",
+    "--button-tertiary--text: #000000",
+    "--button-tertiary--border: #FFFFFF"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9006
+}

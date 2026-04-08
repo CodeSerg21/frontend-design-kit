@@ -1,0 +1,35 @@
+{
+  "slug": "cob",
+  "url": "https://cobfoods.com/",
+  "title": "Cob | Sorghum-Based Snack Food for Energy, Digestion &amp; Performance",
+  "description": "Cob makes foods powered by ancient supergrain sorghum that deliver steady energy, gut-friendly prebiotic fiber, antioxidants, and natural GLP-1 support. Made with simple ingredients you’d find in your own kitchen. Corn-free, gluten-free, and co-founded by tennis legend Novak Djokovic.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--oke-button-backgroundColor:#3b0017",
+    "--oke-button-backgroundColorHover:#3b0017",
+    "--oke-button-backgroundColorActive:#3b0017",
+    "--oke-button-textColor:#ef98c1",
+    "--oke-button-textColorHover:#ef98c1",
+    "--oke-button-textColorActive:#ef98c1",
+    "--oke-button-borderColor:#3b0017",
+    "--oke-button-borderColorHover:#3b0017",
+    "--oke-button-borderColorActive:#3b0017",
+    "--oke-border-color:#e5e5eb",
+    "--oke-text-primaryColor:#3b0017",
+    "--oke-text-secondaryColor:#3b0017",
+    "--oke-avatar-backgroundColor:#ef98c1",
+    "--oke-avatar-placeholderTextColor:#3b0017",
+    "--oke-highlightColor:#3b0017",
+    "--oke-shadingColor:#3b0017",
+    "--oke-attributeBar-shadingColor:#9a9db1",
+    "--oke-attributeBar-backgroundColor:#d3d4dd",
+    "--oke-attributeBar-markerColor:#3b0017",
+    "--oke-filter-backgroundColor:#fcfbe4"
+  ],
+  "cssLinks": [
+    "https://cobfoods.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css"
+  ],
+  "navbarHtmlSize": 8203
+}

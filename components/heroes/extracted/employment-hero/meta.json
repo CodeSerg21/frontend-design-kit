@@ -1,0 +1,24 @@
+{
+  "slug": "employment-hero",
+  "url": "https://employmenthero.com/pricing/?pricing-tab=hr",
+  "title": "Pricing | Employment Hero",
+  "heroHtmlSize": 2736,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/multi-regions-selector/style-index.css?ver=1.0.0",
+    "https://employmenthero.com/wp-includes/blocks/image/style.min.css?ver=6.7.2",
+    "https://employmenthero.com/wp-includes/blocks/social-links/style.min.css?ver=6.7.2",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/navigation-search-button/style-index.css?ver=0.1.3",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/menu/style-index.css?ver=0.2.10",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/marketo-form/style-index.css?ver=0.1.15",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/price-info/style-index.css?ver=0.1.12",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/price-card/style-index.css?ver=0.1.10",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/comparison-table-v2/style-index.css?ver=0.2.7",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/page-navigation-tab/style-index.css?ver=0.1.0",
+    "https://employmenthero.com/wp-includes/css/dist/block-library/common.min.css?ver=6.7.2",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/eh-accordion-item-block/style-index.css?ver=6.7.2",
+    "https://employmenthero.com/wp-content/themes/employmentherocom2025/assets/css/style.css?ver=1.3.3",
+    "https://employmenthero.com/wp-content/themes/employmentherocom2025/assets/css/global-patterns.css?ver=1.3.3",
+    "https://employmenthero.com/wp-content/themes/employmentherocom2025/assets/css/notification-banner.css?ver=1.3.3"
+  ]
+}

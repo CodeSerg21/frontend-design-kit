@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>blackbird - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="5f431705-66b8-0b54-c8b5-237f1f408a1f"] {-webkit-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-moz-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-ms-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="de35b3e6-28cd-5f19-4323-8534380987a8"] {-webkit-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-moz-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-ms-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);}}@media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="5f431705-66b8-0b54-c8b5-237f1f408a1f"] {-webkit-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-moz-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-ms-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="de35b3e6-28cd-5f19-4323-8534380987a8"] {-webkit-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-moz-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-ms-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);}}@media (max-width:767px) and (min-width:480px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="5f431705-66b8-0b54-c8b5-237f1f408a1f"] {-webkit-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-moz-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-ms-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="de35b3e6-28cd-5f19-4323-8534380987a8"] {-webkit-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-moz-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);-ms-transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);transform:translate3d(14vw, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(90deg) skew(0, 0);}}
+
+  @font-face {
+    font-family: 'Arial';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Arial';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial%20Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Arial';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial%20Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Arial';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial%20Bold%20Italic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+  }
+  /*---*/
+
+  @font-face {
+    font-family: 'Arial narrow';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial%20Narrow.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Arial narrow';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial%20Narrow%20Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Arial narrow';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial%20Narrow%20Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Arial narrow';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Arial%20Narrow%20Bold%20Italic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  /*---end narrow---*/
+
+  @font-face {
+    font-family: 'Gill Sans';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/GillSansUltraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+  }
+
+  /*---end gill sans---*/
+
+
+  @font-face {
+    font-family: 'Times New Roman';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Times%20New%20Roman.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Times New Roman';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Times%20New%20Roman%20Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Times New Roman';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Times%20New%20Roman%20Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Times New Roman';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Times%20New%20Roman%20Bold%20Italic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  /*---end TNR---*/
+
+
+  @font-face {
+    font-family: 'Font awesome 5 brands 400';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Font%20Awesome%205%20Brands-Regular-400.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Font awesome 5 pro solid 900';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Font%20Awesome%205%20Free-Solid-900.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Font awesome 5 pro 400';
+    src: url('https://pub-9ab9e1a80d144b8b82f458ef117e9e99.r2.dev/Font%20Awesome%205%20Free-Regular-400.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+ .wf-loading * { opacity: 0; } 
+
+::-webkit-scrollbar {
+width: 0.5vw; /* Controls the overall width of the scrollbar */
+padding: 10px; /* Controls the padding of the Scrollbar */
+  }
+/* Track - This is the part that contains the bit you click and drag */
+::-webkit-scrollbar-track {
+     background: #000000; /* Sets the background to transparent, change to a Hex or RGB value if you would like */
+}
+/* Handle - This is the bit you actually click and drag */
+::-webkit-scrollbar-thumb {
+      background: #FFFFFF; /* Change the Hex value to change the scroll handle */
+      border-radius: 0px;
+  }
+::selection {
+  background: #000; /* WebKit/Blink Browsers */
+color: white;
+}
+::-moz-selection {
+  background: #000; /* Gecko Browsers */
+}
+
+
+
+.track-horizontal-alt {
+  position: absolute;
+  white-space: nowrap;
+  will-change: transform;
+  animation: marquee-horizontal-alt 20s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal-alt {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0%); }
+}
+
+
+
+.home-hub-bg-gradient-mobile { 
+	height: 100%;
+	width: 100%;
+  position:absolute;
+  background: -webkit-linear-gradient(180deg, #ffc94d, #0192e7);
+	/* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(180deg, #ffc94d, #0192e7);
+	/* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(180deg, #ffc94d, #0192e7);
+	/* For Firefox 3.6 to 15 */
+	background: linear-gradient(180deg, #ffc94d, #0192e7);
+	/* Standard syntax */
+  }
+
+
+.home-hub-bg-gradient { 
+	height: 100%;
+	width: 100%;
+  position:absolute;
+  background: -webkit-linear-gradient(90deg, #ffc94d, #0192e7);
+	/* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(90deg, #ffc94d, #0192e7);
+	/* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(90deg, #ffc94d, #0192e7);
+	/* For Firefox 3.6 to 15 */
+	background: linear-gradient(90deg, #ffc94d, #0192e7);
+	/* Standard syntax */
+ }
+ 
+ .home-hub-bg-gradient-opposite { 
+	height: 100%;
+	width: 100%;
+  position:absolute;
+  background: -webkit-linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* For Firefox 3.6 to 15 */
+	background: linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* Standard syntax */
+ }
+
+
+
+.track-horizontal-alt {
+  position: absolute;
+  white-space: nowrap;
+  will-change: transform;
+  animation: marquee-horizontal-alt 20s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal-alt {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0%); }
+}
+
+
+
+.home-hub-bg-gradient-mobile { 
+	height: 100%;
+	width: 100%;
+  position:absolute;
+  background: -webkit-linear-gradient(180deg, #ffc94d, #0192e7);
+	/* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(180deg, #ffc94d, #0192e7);
+	/* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(180deg, #ffc94d, #0192e7);
+	/* For Firefox 3.6 to 15 */
+	background: linear-gradient(180deg, #ffc94d, #0192e7);
+	/* Standard syntax */
+  }
+
+
+.home-hub-bg-gradient { 
+	height: 100%;
+	width: 100%;
+  position:absolute;
+  background: -webkit-linear-gradient(90deg, #ffc94d, #0192e7);
+	/* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(90deg, #ffc94d, #0192e7);
+	/* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(90deg, #ffc94d, #0192e7);
+	/* For Firefox 3.6 to 15 */
+	background: linear-gradient(90deg, #ffc94d, #0192e7);
+	/* Standard syntax */
+ }
+ 
+ .home-hub-bg-gradient-opposite { 
+	height: 100%;
+	width: 100%;
+  position:absolute;
+  background: -webkit-linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* For Safari 5.1 to 6.0 */
+	background: -o-linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* For Opera 11.1 to 12.0 */
+	background: -moz-linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* For Firefox 3.6 to 15 */
+	background: linear-gradient(-90deg, #ffc94d, #0192e7);
+	/* Standard syntax */
+ }
+
+
+.home-hub_animation-sequence { pointer-events: none; }
+.home-card_image { pointer-events: none; }
+
+  </style>
+  
+</head>
+<body>
+<nav class="dropdown-list_wrapper w-dropdown-list"><div class="dropdown-list radius-rounded"><a href="/get-investment" class="dropdown-link text-size-large text-size-regular-landscape">Get Investment</a><a href="/portfolio" class="dropdown-link text-size-large text-size-regular-landscape">Portfolio</a><a href="/investors" class="dropdown-link text-size-large text-size-regular-landscape">For Investors</a></div></nav>
+</body>
+</html>

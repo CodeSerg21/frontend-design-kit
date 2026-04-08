@@ -1,0 +1,36 @@
+{
+  "slug": "plants-to-the-rescue",
+  "url": "https://plantstotherescue.co/",
+  "title": "Plants to the Rescue. 100% Organic Plant Tinctures.",
+  "description": "At Plants to the Rescue, we blend Ayurvedic, TCM, and Western Herbalism wisdom to craft 100% Organic Herbal Tinctures. Our clean, vegan, non-GMO formulations support your health gently and steadily, free from added sugar or chemical preservatives.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--COLOR-BG-GRADIENT: #eeede7",
+    "--COLOR-BG: #eeede7",
+    "--COLOR-BG-ACCENT: #f5f2ec",
+    "--COLOR-BG-ACCENT-LIGHTEN: #ffffff",
+    "--COLOR-LINK: #503217",
+    "--COLOR-LINK-OPPOSITE: #ffffff",
+    "--COLOR-TEXT: #503217",
+    "--COLOR-TEXT-LIGHT: #7f6a55",
+    "--COLOR-TEXT-DARK: #160d05",
+    "--COLOR-BORDER-LIGHT: #dddad2",
+    "--COLOR-BORDER-DARK: #a49c8b",
+    "--COLOR-BORDER-HAIRLINE: #e8e6de",
+    "--overlay-bg: #503217",
+    "--COLOR-ACCENT: #ab8c52",
+    "--COLOR-ACCENT-HOVER: #806430",
+    "--COLOR-ACCENT-LIGHT: #e8d4ae",
+    "--BTN-PRIMARY-BG: #503217",
+    "--BTN-PRIMARY-TEXT: #ffffff",
+    "--BTN-PRIMARY-BORDER: #503217",
+    "--BTN-PRIMARY-BG-BRIGHTER: #643e1d"
+  ],
+  "cssLinks": [
+    "https://plantstotherescue.co/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+    "https://cdn.shopify.com/extensions/019d4e67-3077-745b-9dfd-19b65106019d/judgeme-438/assets/shopify_v2.css"
+  ],
+  "navbarHtmlSize": 48199
+}

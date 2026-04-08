@@ -1,0 +1,35 @@
+{
+  "slug": "tines",
+  "url": "https://www.tines.com/",
+  "title": "Tines | Intelligent workflow platform",
+  "description": "The AI orchestration platform for security and IT teams. Connect tools, empower teams, and deploy intelligent agents to automate work, reduce risk, and eliminate tech debt—securely and at scale.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--b1cqpofj-5:#6956a8",
+    "--PageBg: #8d75e6",
+    "--PageForegroundColor: #FFFFFF",
+    "--FooterBackgroundColor: #7f69ce",
+    "--FooterForegroundColor: #FFFFFF",
+    "--ac25:#f8f2f6",
+    "--ac50:#f3ecf7",
+    "--ac:#8d75e6",
+    "--ac100:#eadff8",
+    "--ac200:#d7c4fa",
+    "--ac300:#c2aafa",
+    "--ac400:#a990f5",
+    "--ac600:#7f69ce",
+    "--ac700:#6956a8",
+    "--ac800:#4d3e78",
+    "--ac900:#32274b",
+    "--footerLinkHoverColor: #FFFFFF",
+    "--GlobalNavBg:#231a32",
+    "--GlobalNavBgMobile:#8d75e6",
+    "--GlobalNavFg:#FFFFFF"
+  ],
+  "cssLinks": [
+    "/static/css/styles.1f0e0b43f1b7b6566fab.css"
+  ],
+  "navbarHtmlSize": 68
+}

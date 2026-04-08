@@ -1,0 +1,21 @@
+{
+  "slug": "champion",
+  "category": "navbars",
+  "url": "https://www.champion.com/",
+  "title": "Champion® Official Site | What Do You Champion?",
+  "type": "dropdowns",
+  "style": "dark",
+  "features": [
+    "dropdown",
+    "mobile-menu",
+    "logo",
+    "cta-button",
+    "search-bar",
+    "sticky",
+    "cart",
+    "auth-links"
+  ],
+  "htmlSize": 63230,
+  "codeSize": 5392,
+  "generatedAt": "2026-04-05T16:55:22.389Z"
+}

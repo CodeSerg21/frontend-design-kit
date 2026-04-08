@@ -1,0 +1,19 @@
+{
+  "slug": "dockers",
+  "url": "https://www.dockers.com/",
+  "title": "Dockers® | Khakis, Men's Clothing, Shoes & Accessories | Dockers®",
+  "description": "Dockers® original khakis are redefining men's clothing. New styles, new fits, great quality. See new khakis, menswear, and accessories at Dockers® United States.",
+  "hasNavbar": true,
+  "type": "static",
+  "style": "light",
+  "features": [
+    "cta-button"
+  ],
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/global/css/levi-global.min.css",
+    "/global/css/fe-styles.min.css"
+  ],
+  "navbarHtmlSize": 326
+}

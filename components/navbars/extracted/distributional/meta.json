@@ -1,0 +1,14 @@
+{
+  "slug": "distributional",
+  "url": "https://www.distributional.com/",
+  "title": "Distributional | Understand your AI products",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"
+  ],
+  "navbarHtmlSize": 4328
+}

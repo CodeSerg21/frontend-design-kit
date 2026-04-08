@@ -1,0 +1,19 @@
+{
+  "slug": "sutera",
+  "category": "navbars",
+  "url": "https://www.sutera.ch/",
+  "title": "Sutéra - Reality By Design",
+  "type": "static",
+  "style": "light",
+  "features": [
+    "logo-text",
+    "cta-button",
+    "local-time",
+    "fixed-position",
+    "uppercase",
+    "minimal"
+  ],
+  "htmlSize": 675,
+  "codeSize": 998,
+  "generatedAt": "2026-04-05T16:55:27.926Z"
+}

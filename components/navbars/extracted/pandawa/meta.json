@@ -1,0 +1,25 @@
+{
+  "slug": "pandawa",
+  "url": "https://pandawa.framer.ai/",
+  "title": "Pandawa - AI Startup Template",
+  "description": "Pandawa is an AI startup Framer template designed to showcase products for startups and SaaS teams, helping them create, scale, and launch fast.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-f4c0263d-3ac9-4a2e-9584-d24beb36ae92:#f2f2f2",
+    "--token-d6fa8aad-f720-49e6-9f45-ecc20819f161:#ff733a",
+    "--token-85c54556-be36-45fc-bbae-88fca4461b47:#363636",
+    "--token-c4993753-6e13-4198-95ae-6ce2b86fa5f4:#525252",
+    "--token-e8f166a4-5f41-4f31-9d5a-44fbbffa2a61:#969696",
+    "--token-f549009e-17d0-4c41-8a3c-d8272c57c272:#020202",
+    "--token-91d28b4f-0a49-45f9-ba5d-d6d677e9c9ba:#ff733a40",
+    "--token-7bee1a70-1396-4cba-b117-6bf2a6f506a8:#161616",
+    "--token-fc41e7cf-70bd-41ac-8029-23d6291b6cac:#2a2a2a",
+    "--token-dfd1ee65-d058-435b-89c7-85d950f15bc9:#727272",
+    "--token-2cc9212e-e12a-409b-8263-defe3e4a8007:#db5925",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9155
+}

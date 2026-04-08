@@ -1,0 +1,564 @@
+
+  * {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+}
+
+
+  /*html { font-size: 1.125rem; }
+  @media screen and (max-width:1920px) { html { font-size: calc(0.625rem + 0.41666666666666674vw); } }
+  @media screen and (max-width:1440px) { html { font-size: calc(0.8126951092611863rem + 0.20811654526534862vw); } }
+  @media screen and (max-width:479px) { html { font-size: calc(0.7494769874476988rem + 0.8368200836820083vw); } }*/
+
+
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+[pe0] {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Snippet enables you to add class of div-square which creates and maintains a 1:1 dimension of a div.*/
+.div-square::after {
+  content: "";
+  display: block;
+  padding-bottom: 100%;
+}
+
+/*Hide focus outline for main content element*/
+    main:focus-visible {
+    outline: -webkit-focus-ring-color auto 0px;
+}
+
+/* Make sure containers never lose their center alignment*/
+.container-medium, .container-small, .container-large {
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/*Reset selects, buttons, and links styles*/
+.w-input, .w-select, a {
+color: inherit;
+text-decoration: inherit;
+font-size: inherit;
+}
+
+/*Apply "..." after 3 lines of text */
+.text-style-3lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;  // IE 10+
+    overflow: -moz-scrollbars-none;  // Firefox
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none; // Safari and Chrome
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.navbar_component.is-open {
+transform: translatey(0%); 
+}
+
+.navbar_component.is-on-hero {
+transform: translatey(0%); 
+}
+
+@media (min-width: 1024px) {
+    .team_margin {
+      margin-top: 1.5rem;
+    }
+    .lil-gui.autoPlace {
+      display:none;
+    }
+    .form-field-wrapper:focus-within label {
+      color: #2d4fff;
+    }
+    .no-scroll {
+      overflow: hidden;
+    }
+
+
+textarea,
+input.text,
+input[type="text"],
+input[type="button"],
+input[type="submit"],
+.is-select-input {
+-webkit-appearance: none;
+} 
+.transitionfix() {
+-webkit-backface-visibility: hidden;
+-moz-backface-visibility: hidden;
+-webkit-transform: translate3d(0, 0, 0);
+-moz-transform: translate3d(0, 0, 0)
+}
+
+
+
+*:focus { outline: none; }
+.purpose_background-video {
+	-webkit-mask-image: -webkit-radial-gradient(white, black);
+}
+
+
+/* Dropdown active */
+.w-dropdown-link.w--current {
+    color: #2d4fff;
+}
+
+  /* Accordion */
+  
+  [accordion-item_body] {
+  	opacity: 0;
+    transition: max-height 300ms ease-in-out, opacity 300ms ease-in-out;
+  }
+  
+  .accordion-item_header.is-open ~ .accordion-item_body,
+  [accordion-item_header].is-open ~ [accordion-item_body] {
+    max-height: 100rem;
+    opacity: 1;
+  }
+  
+	.accordion-item_header-toggle.is-arrow img,
+  [accordion-item_header-toggle].is-arrow img {
+  	transition: transform 300ms ease-in-out;
+  }
+  
+  .accordion-item_header.is-open .accordion-item_header-toggle.is-arrow img,
+  [accordion-item_header].is-open [accordion-item_header-toggle].is-arrow img {
+    transform: rotateZ(-180deg);
+  }
+
+  [modal].is-open {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  [modal] {
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+  }
+  
+  .button.is-gradient {
+  	padding: calc(0.7rem + 2px) calc(1.5rem + 2px);
+  }
+  
+  /* Cookiebot Consent Banner */
+  #CookiebotWidget,
+  #CookiebotWidget * {
+  	transition: none !important;
+    transition-delay: 0s;
+  }
+  #CybotCookiebotDialog {
+  	width: calc(100% - 2rem);
+  	max-width: 720px;
+  	max-height: calc(100% - 4rem);
+  }
+  #CybotCookiebotDialogNav .CybotCookiebotDialogNavItemLink.CybotCookiebotDialogActive {
+    border-bottom-width: 3px;
+  }
+  #CybotCookiebotDialog label {
+  	font-weight: 700;
+  }
+  #CybotCookiebotDialogFooter .CybotCookiebotDialogBodyButton {
+  	padding: 0.75rem 1rem;
+  }
+  
+  #CybotCookiebotDialog {
+  	display: none !important;
+  }
+  
+  /***/
+  
+  /*.footer-bottom_link {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+  }
+
+  .footer-bottom_link:hover ~ .footer-bottom_link,
+  .footer-bottom_link:hover + .footer-bottom_link,
+  .footer-bottom_link:not(:hover) {
+    opacity: 0.5;
+  }*/
+  
+
+
+  /* a .grid-rail that does NOT have a next sibling of .grid-rail.is-x */
+  /*.grid-rail:not(:has(+ .grid-rail.is-x)) {
+    border-bottom: none;
+  }*/
+  
+  /*.grid-rail + .grid-rail:not(.is-x) {
+  	margin-top: -1px;
+  }*/
+  
+  .grid-rail:not(.is-x) + .grid-rail:not(.is-x) {
+  	border-top: none;
+  }
+  
+  .grid-cell {
+  	--border-offset: -1px;
+    --grid-gap: var(--_dimensions---spacers--small);
+    --border-style: 1px solid;
+    --border-color: inherit;
+    --border-position: calc(100%);
+  }
+  
+  /*.grid-cell:not(:nth-child(4n + 1))::before,*/
+  .grid-cell::before,
+  .grid-cell::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+		height: var(--grid-gap);
+  }
+  
+  /*.grid-cell:not(:nth-child(4n + 1))::before*/
+  .grid-cell::before {
+    right: var(--border-position);
+    width: var(--grid-gap);
+    border: 1px solid;
+    border-color: inherit;
+    height: calc(var(--grid-gap) - 1px);
+  }
+  
+  .grid-cell::after {
+    width: 100%;
+    border-bottom: 1px solid;
+    border-color: inherit;
+    /*margin-top: 1px;*/
+  }
+  
+  /*@media (min-width: 992px) {
+    .grid-cell:nth-child(3n + 1):nth-last-child(-n + 3)::before,::after,
+    .grid-cell:nth-child(3n + 1):nth-last-child(-n + 3) ~ .grid-cell .grid-cell_spacer {
+    	display: none;
+    }
+  }
+  
+  @media (min-width: 767px) {
+    .grid-cell:nth-child(2n + 1):nth-last-child(-n + 2) .grid-cell_spacer,
+    .grid-cell:nth-child(2n + 1):nth-last-child(-n + 2) ~ .grid-cell .grid-cell_spacer {
+    	display: none;
+    }
+  }*/
+
+
+
+	.nav_menu-toggle.is-open .nav_menu-icon-bar.is-top {
+		transform: translate(5px, -9px) rotate(45deg);
+  }
+  
+  .nav_menu-toggle.is-open .nav_menu-icon-bar.is-bottom {
+		transform: translate(5px, 9px) rotate(-45deg);
+  }
+  
+  .nav_menu-toggle.is-open .nav_menu-icon-bar {
+  	width: 1.625rem;
+  }
+  
+  .nav_dropdown:not(:first-child) {
+  	margin-top: 0;
+  }
+  
+  .nav_dropdown-body.is-open {
+  	height: auto;
+  }
+  
+  /* Chrome, Edge, Safari */
+  .nav_menu {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .nav_menu::-webkit-scrollbar {
+    display: none;
+  }
+  
+  [data-nav-dropdown-icon] {
+  	transition: transform 400ms;
+  }
+  
+  [data-nav-dropdown-header][aria-expanded="true"] [data-nav-dropdown-icon] {
+  	transform: translateY(-25%) rotateZ(180deg);
+  }
+
+
+	*:has( > span.text-style-serif) {
+  	font-family: inherit;
+  }
+
+
+
+[data-accordion-images] {
+	position: relative;
+}
+
+[data-accordion-images] > * {
+  /* Only make inactive images absolute */
+  width: 100%;
+  height: auto;
+}
+
+[data-wf-domain] [data-accordion-images] > *:not(.is-active) {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+[data-accordion-images] > *.is-active {
+  position: relative;
+  /* Active image stays in flow and determines container size */
+}
+
+
+
+
+[data-dropdown-icon] {
+	transition: transform 400ms;
+}
+
+[data-dropdown-header][aria-expanded="true"] [data-dropdown-icon] {
+	transform: rotateZ(180deg);
+}
+
+
+
+  .splide__arrow svg {
+    fill: none;
+    height: inherit;
+    width: inherit;
+  }
+
+
+
+  .tp-subproduct_dropdown.is-active .tp-subproduct_icon.is-scout > * {
+  	background-color: var(--green--green-light);
+    border-color: var(--green--green-light);
+  }
+  
+  .tp-subproduct_dropdown:has(.is-scout) .tp-subproduct_dropdown-body-inner {
+  	background-color: var(--green--green-light);
+  }
+  
+  .tp-subproduct_dropdown.is-active .tp-subproduct_icon.is-hindsight > * {
+  	background-color: var(--orange--orange-light);
+    border-color: var(--orange--orange-light);
+  }
+  
+  .tp-subproduct_dropdown:has(.is-hindsight) .tp-subproduct_dropdown-body-inner {
+  	background-color: var(--orange--orange-light);
+  }
+  
+  .tp-subproduct_dropdown.is-active .tp-subproduct_icon.is-simlab > * {
+    background-color: var(--blue--blue-light);
+    border-color: var(--blue--blue-light);
+  }
+  
+  .tp-subproduct_dropdown:has(.is-simlab) .tp-subproduct_dropdown-body-inner {
+  	background-color: var(--blue--blue-light);
+  }
+  
+  .tp-subproduct_dropdown.is-active .tp-subproduct_icon-right {
+  	border-style: solid;
+  }
+
+
+
+.home-solutions_subproduct-images > * {
+  width: 100%;
+  height: auto;
+}
+
+[data-wf-domain] .home-solutions_subproduct-images > *:not(.is-active) {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.home-solutions_subproduct-images > *.is-active {
+  position: relative;
+  /* Active image stays in flow and determines container size */
+}
+
+/***/
+
+.home-solutions_accordion-images > * {
+  width: 100%;
+  height: auto;
+}
+

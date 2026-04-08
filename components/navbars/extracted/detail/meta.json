@@ -1,0 +1,28 @@
+{
+  "slug": "detail",
+  "url": "https://detail.dev/",
+  "title": "Detail | Your codebase is full of bugs",
+  "description": "Deep scans of your codebase that find bugs you’ll be glad to know about. Security vulnerabilities, data loss, billing mistakes.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-a165581b-44af-48be-af53-2b20323364ab:#000",
+    "--token-dde348de-79ae-4993-b9aa-c61d404d6674:#fff",
+    "--token-2d952bb9-e662-41d4-8201-6d3023b35e31:#00d603",
+    "--token-196fc2e1-13db-4e9e-93ba-b93584e24a39:#2bf8f8",
+    "--token-28f16cb2-a179-4e55-b01a-aede58c7500b:#ff1903",
+    "--token-fc6564cf-8893-4c22-abbd-7f7f7f8f9999:#fefefe",
+    "--token-5fdbbd42-e85b-40a3-8b8e-eaacb49e3bc5:#dbdbdb",
+    "--token-e78d9e47-e7fd-40b7-9ff7-0cdab6b6fc83:#ff2eff",
+    "--token-babcad9b-c21e-405b-9a38-e8b2f11554e9:#d9d9d933",
+    "--token-b66259d4-e442-4829-b43e-f1f8826532b3:#f4f6f4",
+    "--token-41489993-04a2-4687-8136-bea323974903:#f7f7f7",
+    "--token-22a1c1c4-8e37-4d46-9d3d-b77d8241a1ef:#0009",
+    "--border-color:#222",
+    "--border-color:#000",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 14811
+}

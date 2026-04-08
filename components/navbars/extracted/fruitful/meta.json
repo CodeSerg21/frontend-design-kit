@@ -1,0 +1,18 @@
+{
+  "slug": "fruitful",
+  "url": "https://www.fruitful.com/",
+  "title": "Fruitful - Your money, finally figured out",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--swiper-pagination-bullet-inactive-color: #D9D9D9",
+    "--swiper-pagination-color: #000000"
+  ],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 49902
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "craftwork",
+  "url": "https://craftwork.design/",
+  "title": "Craftwork: UX/UI kits, illustrations, mockups, fonts and more",
+  "description": "Design resources for everyone. Freebies and premium web design products, custom illustrations and graphics on one marketplace.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/0v.7xnrh.dqdg.css?dpl=dpl_2mCaf4sAam5LhfiUktxdSHaj45d6",
+    "/_next/static/chunks/166run9d6k4vh.css?dpl=dpl_2mCaf4sAam5LhfiUktxdSHaj45d6",
+    "/_next/static/chunks/0cfn.th.0vg9~.css?dpl=dpl_2mCaf4sAam5LhfiUktxdSHaj45d6",
+    "/_next/static/chunks/0zt1xsc7qj.mw.css?dpl=dpl_2mCaf4sAam5LhfiUktxdSHaj45d6"
+  ],
+  "navbarHtmlSize": 11171
+}

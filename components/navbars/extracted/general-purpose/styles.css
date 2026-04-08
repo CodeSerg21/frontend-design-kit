@@ -1,0 +1,61 @@
+
+body {
+ font-size: 1vw;
+ font-variant-numeric: lining-nums proportional-nums;
+ -webkit-font-smoothing: antialiased;
+ -moz-osx-font-smoothing: grayscale;
+ font-smooth: never;
+ font-feature-settings: "liga" 1; /* Enable standard ligatures */
+}
+/* Max Font Size */
+@media screen and (min-width:2440px) {
+ body {font-size: 20px;}
+}
+/* Container Max Width */
+.container {
+  max-width: 2560px;
+}
+/* Min Font Size */
+@media screen and (max-width:991px) {
+ body {font-size: 12px;}
+}
+@media screen and (max-width:1500px) {
+ .ui-32, .p-32 {font-size: 20px;}
+ .ui-24, .p-24 {font-size: 20px;}
+ .ui-20, .p-20 {font-size: 16px;}
+ .ui-18, .p-18 {font-size: 16px;}
+ .ui-16, .p-16 {font-size: 16px;}
+ .ui-14, .p-14 {font-size: 16px;}
+ .ui-12, .p-12 {font-size: 12px;}
+ .counter      {font-size:  8px;}
+}
+
+.u-line-clamp-1 {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+}
+
+/* Removes iOS and platform specific styling from inputs */
+select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+  }
+  
+ [showdisc="Sound"] { display: flex;}
+ [tn-show="Sound"] { display: none;}
+ [tn-show="Read"] { display: none;}
+ [tn-read-show="Read"] { display: block;}
+ 
+ /* Ellipsis */
+ .u-line-clamp-1, .u-line-clamp-2, .u-line-clamp-3, .u-line-clamp-4 {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+}
+.u-line-clamp-2 { -webkit-line-clamp: 2; }
+.u-line-clamp-3 { -webkit-line-clamp: 3; }
+.u-line-clamp-4 { -webkit-line-clamp: 4; }

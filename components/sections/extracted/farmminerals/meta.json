@@ -1,0 +1,16 @@
+{
+  "slug": "farmminerals",
+  "url": "https://www.farmminerals.com/promo",
+  "title": "CropTab™ – High-Efficiency NPK Fertilizer | Farm Minerals",
+  "description": "Explore the science behind CropTab™: carbon-encapsulated NPK for direct nutrient uptake, improved soil reserves, and measurable yield gains backed by real data.",
+  "hasSection": true,
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.prod.website-files.com/68b5b8542c5c0a63b1d91b3b/css/farm-minerals.webflow.shared.cd9f2d94d.min.css"
+  ],
+  "sectionHtmlSize": 3081
+}

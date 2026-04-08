@@ -1,0 +1,18 @@
+{
+  "slug": "supabase-documentation",
+  "url": "https://supabase.com/docs",
+  "title": "Supabase Docs",
+  "description": "Supabase is the Postgres development platform providing all the backend features you need to build a product.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://frontend-assets.supabase.com/docs/b9e83b25e1ba/_next/static/css/80b3df4614ad1ca3.css?dpl=dpl_7G2DChkXqp1pDYWoHHJFQuDNPcsU",
+    "https://frontend-assets.supabase.com/docs/b9e83b25e1ba/_next/static/css/4b4db141067e87c8.css?dpl=dpl_7G2DChkXqp1pDYWoHHJFQuDNPcsU",
+    "https://frontend-assets.supabase.com/docs/b9e83b25e1ba/_next/static/css/deb7308cc4ec8b64.css?dpl=dpl_7G2DChkXqp1pDYWoHHJFQuDNPcsU",
+    "https://frontend-assets.supabase.com/docs/b9e83b25e1ba/_next/static/css/c61bfa50fa822b60.css?dpl=dpl_7G2DChkXqp1pDYWoHHJFQuDNPcsU",
+    "https://frontend-assets.supabase.com/docs/b9e83b25e1ba/_next/static/css/d70cd62ff5023e0b.css?dpl=dpl_7G2DChkXqp1pDYWoHHJFQuDNPcsU"
+  ],
+  "navbarHtmlSize": 9467
+}

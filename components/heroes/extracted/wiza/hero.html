@@ -1,0 +1,24 @@
+<section class="home_hero_wrap u-section u-mt-1"><div class="u-embed-css w-embed"><style>
+.home_hero_play_inner {
+  position: relative;
+  z-index: 1;
+  
+  &::before {
+    position: absolute;
+    inset: 1px; 
+    z-index: -1; /* placed behind card's contents (pointer-events: none works too) */
+    border: solid 1px #0000; /* reserve space for the border */
+    border-radius: var(--radius--round);
+    /* ensure gradient size is relative to border-box (not default padding-box) */
+    background: linear-gradient(180deg, #B5AEFF3D, transparent) border-box;
+    --lyr: conic-gradient(red 0 0); /* any kind of gradient that's opaque everywhere */
+    /* exclude padding-box (that is, mask out everything but the border area) */
+    mask: var(--lyr) padding-box exclude, var(--lyr);
+    content: ''
+  }
+}
+
+
+
+
+</style></div>

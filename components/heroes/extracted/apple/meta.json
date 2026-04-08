@@ -1,0 +1,17 @@
+{
+  "slug": "apple",
+  "url": "https://www.apple.com/",
+  "title": "Apple",
+  "heroHtmlSize": 498,
+  "fontLinks": [],
+  "cssLinks": [
+    "/api-www/global-elements/global-header/v1/assets/globalheader.css",
+    "/ac/globalfooter/8/en_US/styles/ac-globalfooter.built.css",
+    "/ac/localnav/9/styles/ac-localnav.built.css",
+    "/wss/fonts?families=SF+Pro,v3|SF+Pro+Icons,v3",
+    "/v/home/a/styles/main.built.css",
+    "/v/home/a/styles/home.built.css",
+    "/v/home/a/built/styles/home-gallery.built.css",
+    "/home/built/styles/home_4ld8r446.built.css"
+  ]
+}

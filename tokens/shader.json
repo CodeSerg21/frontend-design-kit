@@ -1,0 +1,39 @@
+{
+  "source": "shader.se",
+  "extracted": "2026-04-08",
+  "framework": "Next.js + Tailwind",
+  "fonts": {
+    "primary": {
+      "family": "STIX Two Text",
+      "format": "Variable font (WOFF2)",
+      "role": "Serif variable font - unexpected on a dev studio site, immediately signals 'not a template'"
+    }
+  },
+  "colors": {
+    "background": "#000000",
+    "text": "light/white (implied from dark bg)",
+    "note": "Pure black and white. No accent colors. The restraint is the design."
+  },
+  "layout": {
+    "nav": "Left-aligned links (Home, Selected Work, About Us, Contact) + right CTA (Book a call)",
+    "hero": "A Creative Development Studio, Plugged into the Future",
+    "hero-cta": "Scroll to Inspect Our Closed Deals",
+    "work": "Video carousel with Previous/Next navigation, Mux video playback",
+    "services": "WebGL, 3D visualization, AI experiences, full-stack dev",
+    "footer": {
+      "email": "hello@shader.se",
+      "ceo": "ceo@shader.se",
+      "address": "Laxholmstorget 3, 602 21 Norrköping, Sweden",
+      "socials": ["LinkedIn", "Instagram", "X"]
+    }
+  },
+  "projects": [
+    "eHealth Arena", "Select Concept", "Gamily", "Alamance Foods",
+    "Plus 7 more (11 total with video previews)"
+  ],
+  "animations": {
+    "cursor": "SpringMouseProvider - smooth custom cursor tracking",
+    "video": "Mux playback with viewport-triggered autoplay",
+    "lazy-loading": "HomePageTrigger viewport detection"
+  }
+}

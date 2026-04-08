@@ -1,0 +1,19 @@
+{
+  "slug": "energy-park",
+  "url": "https://energy-park.co.uk/",
+  "title": "Quality EV Charger Installation | Energy Park",
+  "heroHtmlSize": 803,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/navigation-item/epb-navigation-item-style.min.css?ver=6.9.4",
+    "https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/navigation/epb-navigation-style.min.css?ver=6.9.4",
+    "https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/button/epb-button-style.min.css?ver=6.9.4",
+    "https://energy-park.co.uk/wp-includes/blocks/cover/style.min.css?ver=6.9.4",
+    "https://energy-park.co.uk/wp-includes/blocks/image/style.min.css?ver=6.9.4",
+    "https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/case-study-query/epb-case-study-query-style.min.css?ver=0.0.1",
+    "https://energy-park.co.uk/wp-includes/blocks/navigation/style.min.css?ver=6.9.4",
+    "https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/assets/styles/epb-frontend-styles.min.css?ver=1765962781",
+    "https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/assets/styles/swiper-bundle.min.css?ver=1765962781",
+    "https://energy-park.co.uk/wp-content/themes/energy-park/assets/styles/frontend.min.css?ver=1765973560"
+  ]
+}

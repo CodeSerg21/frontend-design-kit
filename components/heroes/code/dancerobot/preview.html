@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dancerobot - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    html.w-mod-js:not(.w-mod-ix3) :is(.os_scan, [data-gsap="404-content"], [data-gsap="404-content"] *) {visibility: hidden !important;}
+ 
+  body {
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior-y: none;
+  }
+
+  /*Text Selection Color*/
+  ::selection, ::target-text  {
+    background: var(--text-selection--background);
+    color: var(--text-selection--text);
+    text-shadow: none;
+  }
+  ::-moz-selection {
+    background: var(--text-selection--background);
+    color: var(--text-selection--text);
+    text-shadow: none;
+  }
+  /* Make image highlight color transparent */
+  img::selection: {
+    background: transparent;
+  }
+  /*Reset apple form styles*/
+  input, textarea, select { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; border-radius: 0; 
+    background-image: none; 
+    caret-color: var(--text--primary);
+  }
+  .window {
+   	visibility: hidden; 
+  }
+
+
+.os_ui {
+	visibility: hidden;
+  display: none;
+}
+.os_bootup {
+	display: flex;
+}
+
+
+  /* Tablet */
+  @media screen and (max-width: 991px) {
+
+  }
+
+  /* Mobile Landscape */
+  @media screen and (max-width: 767px) {
+
+  }
+
+  /* Mobile Portrait */
+  @media screen and (max-width: 479px) {
+  }
+
+  /* Hover effects media query where hover effects only work on devices that CAN hover */
+  @media (hover: hover) {
+    ::-webkit-scrollbar {
+      display: none;
+      height: 0;
+      width: 0;
+    }
+    .menu_link, .window_close {
+      &:hover {
+        .menu_link-bg {
+          opacity: 0.3;
+        }
+      }
+    }
+    .window_close{
+      &:hover .window_close-square {
+        background: var(--background--secondary);
+      }
+      &:active .window_close-square {
+        background: var(--background--brand);
+      }
+    }
+    a.u-clamp-1:hover {
+      color: var(--text--invert);
+      background: var(--background--brand);
+    }
+    .os_icon {
+      &:hover {
+        .menu_link-bg {
+          opacity: 1;
+        }
+      }
+    }
+  }
+  .app_icon {
+    &:hover {
+      .app_text, .u-icon {
+        background: var(--background--secondary);
+      }
+    }
+    &:active {
+      .app_text, .u-icon {
+        background: var(--background--brand);
+      }
+      .app_text {
+      	color: var(--text--invert);
+      }
+    }
+  }
+
+  .computer_shell:after {
+    position: absolute;
+    background: black;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+  }
+
+
+  :root {
+    /* Custom variables go here. */
+    interpolate-size: allow-keywords;
+  }
+  ::before, ::after {
+    box-sizing: border-box;
+  }
+  html {
+    background-color: var(--background--primary);
+  }
+  h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6, p, blockquote {
+    text-box: trim-both cap alphabetic;
+  }
+
+  textarea { field-sizing: content; }
+
+  section, header, footer, .page-main, .page-wrapper, .container {
+    position: relative;
+  }
+
+  /* Remove top margin on rich text first child */
+  .w-richtext>:first-child { margin-top: 0; }
+
+  /* Remove bottom margin of rich text last child */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child { margin-bottom: 0; }
+
+  a:not([class]) { text-decoration: underline; }
+
+  svg {
+    max-width: 100%;
+  }
+
+  img::selection {
+    background: transparent;
+  }
+
+  video {
+    width: 100%;
+    object-fit: cover;
+  }
+  video.wf-empty {
+    padding: 0;
+  }
+  /* Hide an object on the canvas but keep it's order in the DOM. Great for making an invisible space in a grid or flexbox. */
+  .u-invisible {
+    visibility: hidden;
+  }
+  .u-clamp-1, .u-clamp-2, .u-clamp-3 {
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    overflow: clip;
+    display: -webkit-box;
+  }
+  .u-clamp-2 { -webkit-line-clamp: 2; line-clamp: 2; }
+  .u-clamp-3 { -webkit-line-clamp: 3; line-clamp: 3; }
+
+  /* Changes the color of the default Webflow lightbox color */
+  .w-lightbox-backdrop {
+    background:  rgba(10, 2, 122, 0.8) !important;
+  }
+
+  .w-checkbox-input--inputType-custom.w--redirected-focus,
+  .w-form-formradioinput--inputType-custom.w--redirected-focus {
+    box-shadow: none;
+  }
+
+  @media (prefers-color-scheme: light) {
+    option {
+      color: black;
+    }
+  }
+  .window_content {
+    overflow: auto; /* or overflow-y: scroll - required for scrollbars to appear */
+  }
+
+  /*width*/
+  .window_content::-webkit-scrollbar {
+    width: var(--_spacing---rems--0-5rem);
+  }
+  /*track*/
+  .window_content::-webkit-scrollbar-track {
+    background: var(--background--primary);
+    border-width: var(--_spacing---rems--1-5px);
+    border-style: solid;
+    border-color: var(--background--brand);
+  }
+  /*thumb*/
+  .window_content::-webkit-scrollbar-thumb {
+    background: var(--background--brand);
+    border-width: var(--_spacing---rems--1-5px);
+    border-style: solid;
+    border-color: var(--background--brand);
+  }
+  /* Default cursor */
+  .os_ui, .os_ui *, .os_bootup, .os_bootup * {
+    cursor: url("https://cdn.prod.website-files.com/6866e912924b19e2515fcda6/68815702777e54c666e4884e_b4915fbca7abdfb0467773f58f30c17b_arrow.svg") 2 0, auto;
+  }
+
+  /* Text cursor */
+  .os_ui, .os_bootup {
+    p,h1,h2,h3,h4,h5,h6,input[type="text"],input[type="email"],textarea,[data-text] {
+      cursor: url("https://cdn.prod.website-files.com/6866e912924b19e2515fcda6/68815702d264b451bb0abef5_cf98394c67945d091d4ea9f63d8fe06e_text.svg") 9 19, text;
+    }
+  }
+
+  /* Hover cursor */
+  .os_ui, .os_bootup {
+    a,
+    a *,
+    .os_icon,
+    .os_icon *,
+    button,
+    .window_close,
+    .window_close *,
+    button *,
+    input[type="submit"],
+    input[type="submit"] *,
+    input[type="button"],
+    input[type="button"] *,
+    [data-submit],
+    [data-submit] *,
+    [data-hover],
+    [data-hover] * {
+      cursor: url("https://cdn.prod.website-files.com/6866e912924b19e2515fcda6/688157025dbce0c1dc5a527d_f66037027e2fb9f4d2be87f2a0d353bc_pointer.svg") 12 0, pointer;
+    }
+  }
+
+  </style>
+  
+</head>
+<body>
+<section id="hours" class="window cc-hours"><div class="window_top"><div class="window_close"><div class="window_close-square"></div></div><div class="window_title"><h2>Hours</h2></div><div class="window_close"><div class="window_close-square"><div class="menu_link-bg"></div></div></div><div class="window_lines-container"><div class="u-border"></div><div class="u-border"></div><div class="u-border"></div><div class="u-border"></div><div class="u-border"></div></div></div><div class="window_content cc-hours"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 33 32" fill="none" vector-effect="non-scaling-stroke" class="hours_clock"><g clip-path="url(#clip0_20926_3657)"><path d="M31.1497 12.19H32.6797V19.81H31.1497V12.19Z" fill="currentColor"></path><path d="M29.6296 19.81H31.1496V22.86H29.6296V19.81Z" fill="currentColor"></path><path d="M29.6296 9.14001H31.1496V12.19H29.6296V9.14001Z" fill="currentColor"></path><path d="M28.1096 22.86H29.6296V25.9H28.1096V22.86Z" fill="currentColor"></path><path d="M28.1096 6.09998H29.6296V9.13998H28.1096V6.09998Z" fill="currentColor"></path><path d="M26.5796 25.9H28.1096V27.43H26.5796V25.9Z" fill="currentColor"></path><path d="M26.5796 4.57001H28.1096V6.10001H26.5796V4.57001Z" fill="currentColor"></path><path d="M23.5298 27.43H26.5798V28.95H23.5298V27.43Z" fill="currentColor"></path><path d="M23.5298 3.04999H26.5798V4.56999H23.5298V3.04999Z" fill="currentColor"></path><path d="M20.4897 28.95H23.5297V30.48H20.4897V28.95Z" fill="currentColor"></path><path d="M20.4897 1.52002H23.5297V3.05002H20.4897V1.52002Z" fill="currentColor"></path><path d="M12.8696 30.48H20.4896V32H12.8696V30.48Z" fill="currentColor"></path><path d="M12.8696 0H20.4896V1.52H12.8696V0Z" fill="currentColor"></path><path d="M9.81958 28.95H12.8696V30.48H9.81958V28.95Z" fill="currentColor"></path><path d="M9.81958 1.52002H12.8696V3.05002H9.81958V1.52002Z" fill="currentColor"></path><path d="M6.76978 27.43H9.81978V28.95H6.76978V27.43Z" fill="currentColor"></path><path d="M6.76978 3.04999H9.81978V4.56999H6.76978V3.04999Z" fill="currentColor"></path><path d="M5.24976 25.9H6.76976V27.43H5.24976V25.9Z" fill="currentColor"></path><path d="M5.24976 4.57001H6.76976V6.10001H5.24976V4.57001Z" fill="currentColor"></path><path d="M3.72974 22.86H5.24974V25.9H3.72974V22.86Z" fill="currentColor"></path><path d="M3.72974 6.09998H5.24974V9.13998H3.72974V6.09998Z" fill="currentColor"></path><path d="M2.19971 19.81H3.72971V22.86H2.19971V19.81Z" fill="currentColor"></path><path d="M2.19971 9.14001H3.72971V12.19H2.19971V9.14001Z" fill="currentColor"></path><path d="M0.679688 12.19H2.19969V19.81H0.679688V12.19Z" fill="currentColor"></path><path d="M13 15.5H25V17H13V15.5Z" fill="currentColor" class="hours_clock-hour"></path><rect x="14.6797" y="14" width="4" height="4" fill="currentColor"></rect><rect x="16" y="5" width="1.5" height="15" fill="currentColor" class="hours_clock-minute"></rect></g></svg><div data-current="Brunch" data-easing="ease" data-duration-in="300" data-duration-out="100" class="w-tabs"><div class="tabs w-tab-menu"><a data-w-tab="Dinner" class="tabs_link w-inline-block w-tab-link"><div class="u-d-inline">Dinner</div></a><a data-w-tab="Brunch" class="tabs_link w-inline-block w-tab-link w--current"><div class="u-d-inline">Brunch</div></a><a data-w-tab="Late Night" class="tabs_link w-inline-block w-tab-link"><div class="u-d-inline">Late Night</div></a></div><div class="w-tab-content"><div data-w-tab="Dinner" class="w-tab-pane"><ul role="list" class="u-vflex-stretch-top u-vgap-8 u-w-100 w-list-unstyled"><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Monday</div><div class="time_border"></div><div class="u-flex-fixed">CLOSED</div></li><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Tuesday</div><div class="time_border"></div><div class="u-flex-fixed">4PM–10PM</div></li><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Wednesday</div><div class="time_border"></div><div class="u-flex-fixed">4PM–10PM</div></li><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Thursday</div><div class="time_border"></div><div class="u-flex-fixed">4PM–10PM</div></li><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Friday</div><div class="time_border"></div><div class="u-flex-fixed">4PM–11PM</div></li><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Saturday</div><div class="time_border"></div><div class="u-flex-fixed">4PM–11PM</div></li><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Sunday</div><div class="time_border"></div><div class="u-flex-fixed">CLOSED</div></li></ul></div><div data-w-tab="Brunch" class="w-tab-pane w--tab-active"><ul role="list" class="u-vflex-stretch-top u-vgap-8 u-w-100 w-list-unstyled"><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Sunday</div><div class="time_border"></div><div class="u-flex-fixed">10:30AM–3PM</div></li></ul></div><div data-w-tab="Late Night" class="w-tab-pane"><ul role="list" class="u-vflex-stretch-top u-vgap-8 u-w-100 w-list-unstyled"><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Friday</div><div class="time_border"></div><div class="u-flex-fixed">11PM–2AM</div></li><li class="u-hflex-between-bottom u-hgap-8"><div class="u-flex-fixed">Saturday</div><div class="time_border"></div><div class="u-flex-fixed">11PM–2AM</div></li></ul></div></div></div></div><div class="window_bottom"></div></section>
+</body>
+</html>

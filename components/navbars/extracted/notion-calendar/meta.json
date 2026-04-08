@@ -1,0 +1,21 @@
+{
+  "slug": "notion-calendar",
+  "url": "https://www.notion.so/product/calendar",
+  "title": "Notion Calendar",
+  "description": "Beautifully designed and fully integrated with Notion and Google Calendar.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/aa25e0d166d00ac7.css",
+    "/_next/static/css/46cd742b3841ac37.css",
+    "/_next/static/css/12d22e7626b5e155.css",
+    "/_next/static/css/530e95f0c8305c86.css",
+    "/_next/static/css/e907e3ff90ef2f85.css",
+    "/_next/static/css/640beb26b3aa6013.css",
+    "/_next/static/css/90221b7305097225.css",
+    "/_next/static/css/e1ba1cce7b9915f7.css"
+  ],
+  "navbarHtmlSize": 479
+}

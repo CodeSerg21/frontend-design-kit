@@ -1,0 +1,14 @@
+{
+  "slug": "polestar",
+  "url": "https://www.polestar.com/global/",
+  "title": "Polestar – Electric cars | Polestar",
+  "description": "We are an electric performance car brand, determined to improve the society we live in. We innovate to drive progress and create a better future.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/products/static/assets/shared-E1Fsxs1o.css"
+  ],
+  "navbarHtmlSize": 8879
+}

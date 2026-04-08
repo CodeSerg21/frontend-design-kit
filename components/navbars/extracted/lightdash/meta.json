@@ -1,0 +1,33 @@
+{
+  "slug": "lightdash",
+  "url": "https://www.lightdash.com",
+  "title": "Lightdash | Build Intelligence, not just dashboards.",
+  "description": "Lightdash is the AI-first, open-source BI platform for modern data teams. Connect to dbt, define metrics once, and get instant, trustworthy insights.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-b6396ce9-d4b9-4bc6-b5ba-60284ac126c9:#f8fafb",
+    "--token-d327f6bc-61b9-4188-891e-f64b97b6670e:#f6f8fa",
+    "--token-10895d02-93b4-4fb3-b512-1fdd752fdfe0:#eceff3",
+    "--token-54e3f719-77b5-4b0b-acb3-a4e353ed420d:#dfe1e7",
+    "--token-f2c9987f-59e4-4561-a15a-d1ee18b051b5:#c1c7d0",
+    "--token-64bf0fdf-31d3-4971-98f5-7d8e33e1ee79:#a4acb9",
+    "--token-72562ac8-6161-4258-984d-e37067102df7:#818898",
+    "--token-cd17b9ef-501a-4f75-b3b9-eb01388316c6:#666d80",
+    "--token-17b2ef6e-1d77-46f6-a37e-42dff5d7989f:#36394a",
+    "--token-5d552e0d-6595-4add-9697-7f79ee9ea5c5:#272835",
+    "--token-460d74c5-9b06-4b00-aa3c-7a41a449abfe:#1a1b25",
+    "--token-69954054-1c8f-4a63-8653-a581df87618b:#0d0d12",
+    "--token-de0b4b91-6dc7-470f-a1b8-c58daabc81a8:#5e4cff",
+    "--token-bdbe3d47-26bf-413c-b849-c00464b638fb:#fff",
+    "--token-01234466-5aa9-4f9b-b2de-1a2590e743ce:#e5e7eb",
+    "--framer-text-color:#000",
+    "--framer-link-hover-text-color:#666d8099",
+    "--border-color:#e5e7eb",
+    "--border-color:#eceff3",
+    "--border-color:#edeff3"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9470
+}

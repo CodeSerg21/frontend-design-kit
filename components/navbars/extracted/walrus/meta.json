@@ -1,0 +1,18 @@
+{
+  "slug": "walrus",
+  "url": "https://www.walrus.xyz/",
+  "title": "Walrus: Verifiable Data for Developers | Data Matters | Walrus.xyz",
+  "description": "Walrus is the Verifiable Data Platform for developers. Store, verify, and control your data with cryptographic proofs, programmable access, and always-on reliability.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--light-color: #faf8f5"
+  ],
+  "cssLinks": [
+    "/_astro/ApplicationsSlider.vGUScjdh.css",
+    "/_astro/about.Bj7LhaVw.css",
+    "/_astro/about.DqX3mY2i.css"
+  ],
+  "navbarHtmlSize": 32168
+}

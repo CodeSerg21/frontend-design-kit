@@ -1,0 +1,17 @@
+{
+  "slug": "loop",
+  "url": "https://www.loopreturns.com/",
+  "title": "Loop | The Operations Platform Built for Retention",
+  "description": "Loop is the essential eCommerce operations platform built to streamline your returns, exchanges, tracking, order editing, checkout experiences, and more.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--brand-color:#0472FF"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/0_pfk_rfaqxs~.css",
+    "/_next/static/chunks/0406s.gkyap3q.css"
+  ],
+  "navbarHtmlSize": 7974
+}

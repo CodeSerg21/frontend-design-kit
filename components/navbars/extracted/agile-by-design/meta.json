@@ -1,0 +1,14 @@
+{
+  "slug": "agile-by-design",
+  "url": "https://www.agilebydesign.com/",
+  "title": "Agile by Design",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 7397
+}

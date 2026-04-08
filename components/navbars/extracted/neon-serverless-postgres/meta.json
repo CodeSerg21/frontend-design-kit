@@ -1,0 +1,20 @@
+{
+  "slug": "neon-serverless-postgres",
+  "url": "https://neon.com/",
+  "title": "Neon Serverless Postgres — Ship faster",
+  "description": "The database you love, on a serverless platform designed to help you build reliable and scalable applications faster.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--shiki-token-keyword:#34D59A",
+    "--shiki-token-function:#F7B983",
+    "--shiki-foreground:#C9CBCF",
+    "--shiki-token-constant:#94B5F7"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/061534ffc7e5dfc8.css?dpl=dpl_ETm8Kn87t9ABT6JUXAWL6waeKcGZ",
+    "/_next/static/chunks/f4bbdf2165b0476c.css?dpl=dpl_ETm8Kn87t9ABT6JUXAWL6waeKcGZ"
+  ],
+  "navbarHtmlSize": 27317
+}

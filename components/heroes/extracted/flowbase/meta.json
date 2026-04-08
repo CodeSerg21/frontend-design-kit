@@ -1,0 +1,10 @@
+{
+  "slug": "flowbase",
+  "url": "https://www.flowbase.co/",
+  "title": "Flowbase | Webflow Components, Templates &amp; Boosts",
+  "heroHtmlSize": 216,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.flowbase.co/style.css"
+  ]
+}

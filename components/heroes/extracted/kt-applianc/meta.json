@@ -1,0 +1,10 @@
+{
+  "slug": "kt-applianc",
+  "url": "https://builder.ktappliance.com/",
+  "title": "Builders Division — KT Appliance",
+  "heroHtmlSize": 935,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.2.3/dist/lenis.css"
+  ]
+}

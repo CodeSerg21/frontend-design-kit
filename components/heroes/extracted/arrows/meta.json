@@ -1,0 +1,10 @@
+{
+  "slug": "arrows",
+  "url": "https://arrows.to/",
+  "title": "AI-powered digital sales rooms for HubSpot and Salesforce teams – Arrows",
+  "heroHtmlSize": 33,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "bolt",
+  "url": "https://www.bolt.com/",
+  "title": "Get the Bolt SuperApp",
+  "description": "Bolt lets you send, spend, and manage your cash and crypto and more—all in one place.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/pages/_app.1774856565958.css",
+    "/_next/static/chunks/218.1774856565958.css",
+    "/_next/static/chunks/8525.1774856565958.css",
+    "/_next/static/chunks/5652.1774856565958.css",
+    "/_next/static/chunks/pages/default-lander/%5B%5B...id%5D%5D.1774856565958.css"
+  ],
+  "navbarHtmlSize": 9731
+}

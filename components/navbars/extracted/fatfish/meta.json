@@ -1,0 +1,43 @@
+{
+  "slug": "fatfish",
+  "url": "https://fatfish.ca/en/",
+  "title": "fatfish [identity + web + strategy]",
+  "description": "For nearly 15 years, fatfish has driven its clients",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap",
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap",
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap"
+  ],
+  "colorVars": [
+    "--color_text:#222",
+    "--color_bg:#fff",
+    "--text_color_hover:#cb413f",
+    "--text_color_hover:#cab99a",
+    "--auto_fill_bg_color:#fff",
+    "--stroke_color:#f2f2f0",
+    "--header_underline_color:#cb413f",
+    "--social_hover_color:#cb413f",
+    "--header_underline_color:#fff",
+    "--form_color:#fff",
+    "--auto_fill_bg_color:#cb413f",
+    "--wp--preset--color--black: #000000",
+    "--wp--preset--color--cyan-bluish-gray: #abb8c3",
+    "--wp--preset--color--white: #ffffff",
+    "--wp--preset--color--pale-pink: #f78da7",
+    "--wp--preset--color--vivid-red: #cf2e2e",
+    "--wp--preset--color--luminous-vivid-orange: #ff6900",
+    "--wp--preset--color--luminous-vivid-amber: #fcb900",
+    "--wp--preset--color--light-green-cyan: #7bdcb5",
+    "--wp--preset--color--vivid-green-cyan: #00d084"
+  ],
+  "cssLinks": [
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/plugins/ff-wp-maintenance/assets/dist/css/styles.css?ver=1774874289",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/plugins/ff-wp-tracking/assets/dist/css/styles.css?ver=1774874289",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/themes/fatfish/dist/styles/plugins.min.css?ver=1774874289",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/themes/fatfish/dist/styles/frontend.min.css?ver=1774874289"
+  ],
+  "navbarHtmlSize": 71983
+}

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rune - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+     
+  body {
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /*Text Selection Color*/
+  ::selection {
+    background: var(--colors-all--grey);
+    color: var(--colors-all--black);
+  }
+  ::-moz-selection {
+    background: var(--colors-all--grey);
+    color: var(--colors-all--black);
+  }
+
+  /*Reset apple form styles*/
+  input, textarea, select { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; border-radius: 0; 
+    background-image: none;
+
+  }
+
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis.lenis-smooth iframe {
+    pointer-events: none;
+  }
+  .transition-container {
+    display: grid;
+  }
+
+
+  :root {
+    /* Reset Font Weight variable values */
+    --type-weight--100: 100;
+    --type-weight--200: 200;
+    --type-weight--300: 300;
+    --type-weight--400: 400;
+    --type-weight--500: 500;
+    --type-weight--600: 600;
+    --type-weight--700: 700;
+    --type-weight--800: 800;
+    --type-weight--900: 900;
+  }
+
+  /* Remove top margin on rich text first child */
+  .w-richtext>:first-child {
+    margin-top: 0;
+  }
+
+  /* Remove bottom margin of rich text last child */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0;
+  }
+  /* Applies an underline to any h1-h6 or p with an anchor link inside. */
+  :is(h1, h2, h3, h4, h5, h6, p) a {
+    text-decoration: underline;
+    /* Add or remove any rules here */
+  }
+
+  video {
+    width: 100%;
+    object-fit: cover;
+  }
+
+  video.wf-empty {
+    padding: 0;
+  }
+  /* Hide an object on the canvas but keep it's order in the DOM. Great for making an invisible space in a grid or flexbox. */
+  .u-invisible {
+    visibility: hidden;
+  }
+
+  /* Applies line clamping to the .u-tlc class */
+  .u-clamp {
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    &.cc-2 {
+      -webkit-line-clamp: 2;
+    }
+    &.cc-3 {
+      -webkit-line-clamp: 3;
+    }
+  }
+
+  /* Changes the color of the default Webflow lightbox color */
+  .w-lightbox-backdrop {
+    background:  rgba(10, 2, 122, 0.8) !important;
+  }
+
+  .nav_button:hover {
+    .nav_button-line.cc-middle {
+      width: 1.5rem;
+    }
+  }
+
+  div[data-item='item'] a {
+    transition: 0.6s color cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  div[data-item='list']:has(a:hover) a:not(:hover) {
+    color: var(--colors-all--black-tertiary);
+  }
+  .tab:not(.active):hover {
+  	width: 25%;
+  }
+  
+  .btn div[data-item="text"] {
+  	transform: translateY(1px);
+  }
+  
+  .tab::selection: {
+  background: transparent;
+	}
+  .tab .u-p-relative {
+  	-webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Old versions of Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none;
+  }
+
+  /* Desktop (992px and above) */
+  @media screen and (min-width: 992px) {
+    .u-md-only, .u-sm-only, .u-xs-only {
+      display: none;
+    }
+  }
+
+  /* Tablet (768px to 991px) */
+  @media screen and (min-width: 768px) and (max-width: 991px) {
+    .u-sm-only, .u-xs-only, .u-lg-only {
+      display: none;
+    }
+  }
+
+  /* Mobile Landscape (480px to 767px) */
+  @media screen and (min-width: 480px) and (max-width: 767px) {
+    .u-lg-only, .u-md-only, .u-xs-only {
+      display: none;
+    }
+  }
+
+  /* Mobile Portrait (up to 479px) */
+  @media screen and (max-width: 479px) {
+    .u-lg-only, .u-md-only, .u-sm-only {
+      display: none;
+    }
+  }
+
+
+  /* Desktop */
+  
+  /* Tablet */
+  @media screen and (max-width: 991px) {
+
+  }
+
+  /* Mobile Landscape */
+  @media screen and (max-width: 767px) {
+
+  }
+
+  /* Mobile Portrait */
+  @media screen and (max-width: 479px) {
+  }
+
+  </style>
+  
+</head>
+<body>
+<nav class="nav"><div class="nav_layout"><a aria-role="home" href="/" aria-current="page" class="nav_logo w-inline-block w--current"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 96 27" fill="none"><path d="M13.1967 13.1973L9.89724 16.4968C8.07592 18.3181 8.07592 21.2744 9.89724 23.0957L13.1967 26.3952L26.3947 13.1973H13.1967Z" fill="currentColor"></path><path d="M13.198 13.198L16.4975 9.89847C18.3188 8.07716 18.3188 5.12081 16.4975 3.29949L13.198 0L0 13.198H13.198Z" fill="currentColor"></path><path d="M36.3164 20.3292V6.06659H43.6523C46.4854 6.06659 48.3398 7.79772 48.3398 10.3449C48.3398 12.8921 46.4854 14.6233 43.6523 14.6233H43.0408L48.7467 20.3292H45.181L39.5763 14.6233H38.9648V20.3292H36.3164ZM45.6892 10.3449C45.6892 9.12192 44.8731 8.30804 43.6523 8.30804H38.9648V12.384H43.6523C44.8753 12.384 45.6892 11.5679 45.6892 10.3471V10.3449Z" fill="currentColor"></path><path d="M51.9319 15.1334V6.06641H54.5803V15.1334C54.5803 17.1703 55.8847 18.3933 57.8402 18.3933C59.7957 18.3933 61.1001 17.1703 61.1001 15.1334V6.06641H63.7485V15.1334C63.7485 18.1909 61.507 20.6348 57.8402 20.6348C54.1733 20.6348 51.9297 18.1887 51.9297 15.1334H51.9319Z" fill="currentColor"></path><path d="M80.8421 6.06665V20.3315H77.9892L73.7109 14.1174C72.1425 11.8958 71.4892 10.7541 71.0009 9.83907H70.9195C71.0207 11.1435 71.0625 12.1003 71.0625 14.322V20.3337H68.4141V6.06665H71.267L75.5454 12.2807C77.0741 14.5222 77.767 15.644 78.2554 16.559H78.3367C78.2356 15.2546 78.1938 14.2978 78.1938 12.0761V6.06445H80.8421V6.06665Z" fill="currentColor"></path><path d="M95.9989 6.06653V8.30798H88.2561V11.8736H95.5919V14.1151H88.2561V18.0877H95.9989V20.3291H85.6055V6.06653H95.9989Z" fill="currentColor"></path></svg></a><div class="nav_right"><a href="mailto:info@rune.energy" target="_blank" class="nav_contact">CONTACT</a><div class="nav_button"><div class="nav_button-line cc-top"></div><div class="nav_button-line cc-middle"></div><div class="nav_button-line cc-bottom"></div></div></div></div><div class="nav_scrim"></div><div data-w-id="83f66df9-a463-d4b0-e42c-2820547d3579" class="nav_menu"><div class="u-d-flex cc-vertical cc-stretch-top cc-gap-20 u-w-100"><a href="/how-it-works" class="nav_link w-inline-block"><div class="u-overflow-clip"><h2 class="nav_title cc-1">How it Works</h2></div><div class="u-p-relative u-aspect-widescreen u-overflow-clip"><div class="nav_img-container"><img src="https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db406071703c423cda9b50_videorender.avif" loading="lazy" sizes="(max-width: 2408px) 100vw, 2408px" srcset="https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db406071703c423cda9b50_videorender-p-500.avif 500w, https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db406071703c423cda9b50_videorender-p-800.avif 800w, https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db406071703c423cda9b50_videorender-p-1080.avif 1080w, https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db406071703c423cda9b50_videorender.avif 2408w" alt="" class="u-img-cover cc-nav cc-1"/></div><div class="nav_wipe cc-1"></div></div></a><a href="/careers" class="nav_link w-inline-block"><div class="u-p-relative u-overflow-clip"><h2 class="nav_title cc-2">Careers</h2></div><div class="u-p-relative u-aspect-widescreen u-overflow-clip"><div class="nav_img-container"><img src="https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db3b032f0a4b1fca467d21_studio2%20v050065.avif" loading="lazy" sizes="(max-width: 2800px) 100vw, 2800px" srcset="https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db3b032f0a4b1fca467d21_studio2%20v050065-p-500.avif 500w, https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db3b032f0a4b1fca467d21_studio2%20v050065-p-800.avif 800w, https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db3b032f0a4b1fca467d21_studio2%20v050065-p-1080.avif 1080w, https://cdn.prod.website-files.com/6697db0d2ead60efceccb087/66db3b032f0a4b1fca467d21_studio2%20v050065.avif 2800w" alt="Detailed view of high-end connectors or cables. The connectors have gold-plated tips and are attached to black cables. Text visible in the background reads &quot;ENERGY VESSEL VERSION 1.0&quot;." class="u-img-cover cc-nav cc-2"/></div><div class="nav_wipe cc-2"></div></div></a></div><div class="u-d-flex cc-vertical cc-stretch-top cc-gap-8 u-w-100"><div class="u-border u-bg-black-tertiary"></div><h2 class="eyebrow">Get in touch</h2><div><p>380 Portage Ave, Palo Alto, CA 94306</p><a href="mailto:inquiries@rune.energy" class="u-decoration-none">info@rune.energy</a></div></div></div></nav>
+</body>
+</html>

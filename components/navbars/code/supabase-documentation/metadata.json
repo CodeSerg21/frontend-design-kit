@@ -1,0 +1,12 @@
+{
+  "slug": "supabase-documentation",
+  "category": "navbars",
+  "url": "https://supabase.com/docs",
+  "title": "Supabase Docs",
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "htmlSize": 9467,
+  "codeSize": 2516,
+  "generatedAt": "2026-04-05T16:55:27.771Z"
+}

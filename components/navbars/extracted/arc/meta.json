@@ -1,0 +1,33 @@
+{
+  "slug": "arc",
+  "url": "https://arc.net/",
+  "title": "Arc from The Browser Company",
+  "description": "Experience a calmer, more personal internet in this browser designed for you. Let go of the clicks, the clutter, the distractions with the Arc browser.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Space+Mono&display=swap"
+  ],
+  "colorVars": [
+    "--colors-lowContrast:#FFF",
+    "--colors-highContrast:#000",
+    "--colors-brandDarkBlue:#000354",
+    "--colors-brandDeepBlue:#2404AA",
+    "--colors-brandBlue:#3139FB",
+    "--colors-brandRed:#FB3A4D",
+    "--colors-brandOffwhite:#FFFCEC",
+    "--colors-focusOutline:#96C4FF",
+    "--color-indigo-fg:#0047FF",
+    "--color-indigo-bg:#F0F1FF",
+    "--color-red-bg:#FEF1ED",
+    "--color-red-fg:#E5484D",
+    "--color-yellow-fg:#FFB223",
+    "--color-yellow-bg:#FEF4D5",
+    "--color-gray1:#6F6F6F",
+    "--color-gray2:#171717"
+  ],
+  "cssLinks": [
+    "/_next/static/css/df28c1bc1b1a6c7d.css"
+  ],
+  "navbarHtmlSize": 18582
+}

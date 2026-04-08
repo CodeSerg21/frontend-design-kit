@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>spellbook - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+
+  /*Reset apple form styles*/
+  input, textarea, select { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; border-radius: 0; 
+    background-image: none; 
+  }
+
+  /* Reset Font Weight variable values */
+  :root {
+    --type-weight--100: 100;
+    --type-weight--200: 200;
+    --type-weight--300: 300;
+    --type-weight--400: 400;
+    --type-weight--500: 500;
+    --type-weight--600: 600;
+    --type-weight--700: 700;
+    --type-weight--800: 800;
+    --type-weight--900: 900;
+  }
+
+  /* Applies line clamping to the .u-tlc class */
+  .u-clamp {
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    &.cc-2 {
+      -webkit-line-clamp: 2;
+    }
+    &.cc-3 {
+      -webkit-line-clamp: 3;
+    }
+  }
+
+  /* Apply font smoothing */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+  }
+
+  /* Remove top margin on rich text first child */
+  .w-richtext>:first-child {
+    margin-top: 0;
+  }
+
+  /* Remove bottom margin of rich text last child */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0;
+  }
+
+  .angle-right{
+    clip-path: polygon(100% 0, 0% 100%, 100% 100%);
+  }
+
+  .angle-left{
+    clip-path: polygon(0 0, 0% 100%, 100% 0);
+  }
+
+  /* Hide close X on Calendly popup */
+  .calendly-popup-close {
+    display: none;
+  }
+
+  #clause-list-wrapper > div { 
+    background: none !important;
+    border: 1px solid #414547 !important;
+    border-radius: 16px !important;
+    color: #ffffff !important;
+    padding: 30px !important;
+    position: unset !important;
+    margin: 0 0 30px 0 !important;
+    box-shadow: none !important;
+  }
+  #clause-list-wrapper > div > div { 
+    padding: 0 !important;
+  }
+  #clause-list-wrapper > div > div > span:first-of-type { 
+    font-weight: bold !important;
+    font-size: 0.85rem !important;
+    color: #acaeae !important;
+  }
+  #clause-list-wrapper > div > div > span:first-of-type > a { 
+    color: #ffffff;
+    margin-left 4px;
+  }
+  #clause-list-wrapper > div > div > i:first-of-type { 
+    font-size: 0.85rem !important;
+    color: #acaeae !important;
+    border-bottom: 1px solid #414547 !important;
+    display: block !important;
+    padding-bottom: 16px !important;
+    margin-bottom: 16px !important;
+    font-style: normal !important;
+  }
+  #clause-list-wrapper > div > div > br { 
+    display: none !important;
+  }
+  #clause-list-wrapper > div > div > div { 
+    border: none !important;
+    color: #ffffff !important;
+    padding: 0 !important;
+  }
+  #clause-list-wrapper > div > div > div > div { 
+    padding: 0 !important;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    margin-bottom: 2em;
+  }
+  th, td {
+    border: 1px solid #222729;
+    padding: 8px;
+    text-align: left;
+  }
+  th {
+    background-color: #222729;
+  }
+  td:first-child {
+    font-weight: bold;
+  }
+
+/* Hide scrollbar */
+.u-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.u-no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+}
+
+.u-text-clamp-3 {
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+
+
+
+/* Animation for the first right to left marquee */
+@keyframes slide {
+  0% {
+    transform: translateX( calc(0%));
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.logo-animate {
+  animation: slide 35s infinite linear; /* Adjust the seconds for a slower or faster animation */
+}
+
+/* Animation for the second left to right marquee */
+@keyframes slidealt {
+  0% {
+    transform: translateX( calc(0%));
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.logo-animate-alt {
+  animation: slidealt 35s infinite linear; /* Adjust the seconds for a slower or faster animation */
+  animation-direction: reverse;
+}
+
+
+
+
+	.hero-grid .w-dyn-item {
+  	opacity: 0;
+  }
+  
+  .hero-grid > .w-dyn-item:nth-child(1) {
+  	animation: fadeIn 0.6s ease 0s forwards;
+  }
+  .hero-grid > .w-dyn-item:nth-child(2), .hero-grid > .w-dyn-item:nth-child(8) {
+  	animation: fadeIn 0.6s ease 0.1s forwards;
+  }
+  .hero-grid .w-dyn-item:nth-child(3), .hero-grid .w-dyn-item:nth-child(9) {
+  	animation: fadeIn 0.6s ease 0.2s forwards;
+  }
+  .hero-grid .w-dyn-item:nth-child(4), .hero-grid .w-dyn-item:nth-child(10) {
+  	animation: fadeIn 0.6s ease 0.3s forwards;
+  }
+  .hero-grid .w-dyn-item:nth-child(5), .hero-grid .w-dyn-item:nth-child(11) {
+  	animation: fadeIn 0.6s ease 0.4s forwards;
+  }
+  .hero-grid .w-dyn-item:nth-child(6), .hero-grid .w-dyn-item:nth-child(12) {
+  	animation: fadeIn 0.6s ease 0.5s forwards;
+  }
+  .hero-grid .w-dyn-item:nth-child(7), .hero-grid .w-dyn-item:nth-child(13) {
+  	animation: fadeIn 0.6s ease 0.6s forwards;
+  }
+  .hero-grid .w-dyn-item:nth-child(14) {
+  	animation: fadeIn 0.6s ease 0.7s forwards;
+  }
+  
+  @keyframes fadeIn {
+  	0% {opacity:0;}
+    100% {opacity:1}
+  }
+
+
+  .onboarding_prefooter-reveal-inputs {
+    transition: grid-template-rows 0.3s ease-out;  
+  }
+
+
+  @media screen and (min-width: 991px) {
+  	.badge-tooltip {
+    	opacity: 0;
+    	transform: translate(-50%,calc(-100% + 8px)) !important;
+      transition: transform 0.2s ease-out, opacity 0.2s;
+    }
+    .cc-footer.card-body .u-position-relative:hover .badge-tooltip {
+    	opacity: 1;
+    	transform: translate(-50%,calc(-100% - 4px)) !important;
+    }
+  }
+
+  </style>
+  
+</head>
+<body>
+<nav class="dropdown-list w-dropdown-list"><section data-w-id="3a8a649b-513e-46cd-f5a6-c3def486a202" class="section cc-meganav"><div class="container cc-meganav"><div class="row row-justify-between u-mb-0"><div class="col col-lg-2 u-d-none-md u-mb-0"><div class="u-d-flex cc-v-between"><div class="u-d-block"><div class="h4 u-mb-0-5">Product Features</div><p>Spellbook is the most complete AI companion for commercial lawyers.</p></div></div></div><div class="col col-lg-9 col-md-12 u-mb-0"><ul role="list" class="nav-link-list cc-features"><li class="nav-link-item"><a data-wf-native-id-path="49ad7135-f885-7caf-f52a-1bac2bb3bd65:10e57fcd-1e05-fa49-bb9b-a11d6a5fd04b:c7b70151-10d6-0712-a6bf-83b3d09861fb" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="c7b70151-10d6-0712-a6bf-83b3d09861fb" data-wf-component-context="%5B%7B%22componentId%22%3A%22b0fdd3ff-b30e-301f-3672-b7877a913836%22%2C%22instanceId%22%3A%2249ad7135-f885-7caf-f52a-1bac2bb3bd65%22%7D%2C%7B%22componentId%22%3A%223a8a649b-513e-46cd-f5a6-c3def486a202%22%2C%22instanceId%22%3A%2210e57fcd-1e05-fa49-bb9b-a11d6a5fd04b%22%7D%5D" href="/features/review" class="card cc-nav-link w-inline-block"><div class="card-body cc-features"><div class="nav-link-features"><img loading="lazy" src="https://cdn.prod.website-files.com/66fc4a00d70e086034b6699f/66fdaf0fb0b7f26dd244a2bb_icon-review-lg.svg" alt="" class="icon-l cc-nav"/><div class="nav-subtitle">Review</div><p class="nav-feature-description">Redline contracts and catch risks.</p></div></div></a></li><li class="nav-link-item"><a data-wf-native-id-path="49ad7135-f885-7caf-f52a-1bac2bb3bd65:10e57fcd-1e05-fa49-bb9b-a11d6a5fd04b:bac2d026-8c7a-f102-d7f6-2a1d3a6f52e4" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="bac2d026-8c7a-f102-d7f6-2a1d3a6f52e4" data-wf-component-context="%5B%7B%22componentId%22%3A%22b0fdd3ff-b30e-301f-3672-b7877a913836%22%2C%22instanceId%22%3A%2249ad7135-f885-7caf-f52a-1bac2bb3bd65%22%7D%2C%7B%22componentId%22%3A%223a8a649b-513e-46cd-f5a6-c3def486a202%22%2C%22instanceId%22%3A%2210e57fcd-1e05-fa49-bb9b-a11d6a5fd04b%22%7D%5D" href="/features/draft" class="card cc-nav-link w-inline-block"><div class="card-body cc-features"><div class="nav-link-features"><img loading="lazy" src="https://cdn.prod.website-files.com/66fc4a00d70e086034b6699f/66fdaf0fa8874557df5b3a8a_icon-draft-lg.svg" alt="" class="icon-l cc-nav"/><div class="nav-subtitle">Draft</div><p class="nav-feature-description">Draft from scratch or saved libraries.</p></div></div></a></li><li class="nav-link-item"><a data-wf-native-id-path="49ad7135-f885-7caf-f52a-1bac2bb3bd65:10e57fcd-1e05-fa49-bb9b-a11d6a5fd04b:1b811cc1-36a0-7ca3-513f-9fdd7f990438" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="1b811cc1-36a0-7ca3-513f-9fdd7f990438" data-wf-component-context="%5B%7B%22componentId%22%3A%22b0fdd3ff-b30e-301f-3672-b7877a913836%22%2C%22instanceId%22%3A%2249ad7135-f885-7caf-f52a-1bac2bb3bd65%22%7D%2C%7B%22componentId%22%3A%223a8a649b-513e-46cd-f5a6-c3def486a202%22%2C%22instanceId%22%3A%2210e57fcd-1e05-fa49-bb9b-a11d6a5fd04b%22%7D%5D" href="/features/ask" class="card cc-nav-link w-inline-block"><div class="card-body cc-features"><div class="nav-link-features"><img loading="lazy" src="https://cdn.prod.website-files.com/66fc4a00d70e086034b6699f/66fdaf0f4fa7665072a63759_icon-ask-lg.svg" alt="" class="icon-l cc-ask cc-nav"/><div class="nav-subtitle">Ask</div><p class="nav-feature-description">Quick answers to complex questions.</p></div></div></a></li><li class="nav-link-item"><a data-wf-native-id-path="49ad7135-f885-7caf-f52a-1bac2bb3bd65:10e57fcd-1e05-fa49-bb9b-a11d6a5fd04b:88922a5c-0183-5fef-3714-4fc5129d6fb0" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="88922a5c-0183-5fef-3714-4fc5129d6fb0" data-wf-component-context="%5B%7B%22componentId%22%3A%22b0fdd3ff-b30e-301f-3672-b7877a913836%22%2C%22instanceId%22%3A%2249ad7135-f885-7caf-f52a-1bac2bb3bd65%22%7D%2C%7B%22componentId%22%3A%223a8a649b-513e-46cd-f5a6-c3def486a202%22%2C%22instanceId%22%3A%2210e57fcd-1e05-fa49-bb9b-a11d6a5fd04b%22%7D%5D" href="/features/benchmarks" class="card cc-nav-link w-inline-block"><div class="card-body cc-features"><div class="nav-link-features"><img loading="lazy" src="https://cdn.prod.website-files.com/66fc4a00d70e086034b6699f/66fdaf0f4fa7665072a63754_icon-benchmarks-lg.svg" alt="" class="icon-l cc-nav"/><div class="nav-subtitle">Benchmarks</div><p class="nav-feature-description">Compare contracts to industry standards.</p></div></div></a></li><li class="nav-link-item"><a data-wf-native-id-path="49ad7135-f885-7caf-f52a-1bac2bb3bd65:10e57fcd-1e05-fa49-bb9b-a11d6a5fd04b:10a083df-62a2-839c-f5bd-89f1b69ac730" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="10a083df-62a2-839c-f5bd-89f1b69ac730" data-wf-component-context="%5B%7B%22componentId%22%3A%22b0fdd3ff-b30e-301f-3672-b7877a913836%22%2C%22instanceId%22%3A%2249ad7135-f885-7caf-f52a-1bac2bb3bd65%22%7D%2C%7B%22componentId%22%3A%223a8a649b-513e-46cd-f5a6-c3def486a202%22%2C%22instanceId%22%3A%2210e57fcd-1e05-fa49-bb9b-a11d6a5fd04b%22%7D%5D" href="/associate" class="card cc-nav-link w-inline-block"><div class="card-body cc-features"><div class="nav-link-features"><img loading="lazy" src="https://cdn.prod.website-files.com/66fc4a00d70e086034b6699f/66fdaf0f05b6d998bc786aef_icon-associate-lg.svg" alt="" class="icon-l cc-nav"/><div class="nav-subtitle">Associate</div><div class="label cc-meganav u-bg-purple"><div class="u-d-flex cc-h_left-center cc-gap_xs"><div>New!</div></div></div><p class="nav-feature-description">Multi-document workflows.</p></div></div></a></li></ul></div></div></div></section><div class="dropdown-fade"></div></nav>
+</body>
+</html>

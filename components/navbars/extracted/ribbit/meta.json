@@ -1,0 +1,14 @@
+{
+  "slug": "ribbit",
+  "url": "https://ribbit.dk/",
+  "title": "Ribbit",
+  "description": "Ribbit is a creative motion agency based in Copenhagen founded to create memorable and engaging animations and motion graphics for your strategy and branding.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/Assets/Css/global.css?v=23_1a"
+  ],
+  "navbarHtmlSize": 954
+}

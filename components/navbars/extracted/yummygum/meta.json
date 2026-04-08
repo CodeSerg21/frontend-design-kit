@@ -1,0 +1,16 @@
+{
+  "slug": "yummygum",
+  "url": "https://yummygum.com/",
+  "title": "Digital product agency for tech scale-ups — Yummygum",
+  "description": "Yummygum is a digital product agency. We help tech scale-ups take their platform from good to “wow” through design and development.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/638a4c1c8b20ffd0.css",
+    "/_next/static/css/2e21858a4fb28943.css",
+    "/_next/static/css/b95ef1f0cf41d53c.css"
+  ],
+  "navbarHtmlSize": 968
+}

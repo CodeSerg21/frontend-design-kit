@@ -1,0 +1,28 @@
+{
+  "slug": "vinay",
+  "url": "https://vinay.design/",
+  "title": "Vinay • Senior Product Designer",
+  "description": "Portfolio of Vinay, a senior product designer from Bengaluru, India, specialising in crafting seamless websites, mobile apps, delightful micro interactions and lightning - fast prototyping.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-d17cd1c2-c64a-4200-84e9-f1fa5fc18670:#fff",
+    "--token-bd6b71f2-ee61-4ccb-814b-5394bf9450db:#f7f9fc",
+    "--token-c383266b-0508-4f0d-8368-6c41c4c9dfc2:#2e2f30",
+    "--token-723339c7-c8e9-4619-993a-45140bdbe659:#5e5e5e",
+    "--token-afcf564c-f1c1-4b39-af10-83fd9135e3ef:#494b4d",
+    "--token-a9f6bd0b-0db6-4fe0-b661-e44e7ca8a95e:#ecf5f2",
+    "--token-710921cb-0db5-4611-8284-849ca8ca9061:#bf0712",
+    "--token-efd6ea0b-ac2e-468e-9e8e-58d245c26cd7:#00975b",
+    "--token-8a0f622d-f483-433c-a801-5302b4ed818c:#e3e3e3",
+    "--token-8102d84c-b3a4-497c-90ec-917adb6acb7e:#f3f1ed",
+    "--token-b226552b-a0bd-4de0-8198-ea1999358245:#176eba",
+    "--token-9e4b1fb9-8025-4e7b-9b0f-ae71f61bf624:#aae3cc",
+    "--framer-text-color:#000",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#333"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 15719
+}

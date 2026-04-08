@@ -1,0 +1,14 @@
+{
+  "slug": "onverre",
+  "url": "https://onverre.com/",
+  "title": "onverre — Analytics built on your warehouse",
+  "description": "onverre leverages your existing customer data platform and warehouse. No cookies, scripts, or complex BI tooling just clear insights from data you trust.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/50424da8c1e6051f.css"
+  ],
+  "navbarHtmlSize": 8031
+}

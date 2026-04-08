@@ -1,0 +1,24 @@
+{
+  "slug": "traffic-productions",
+  "url": "https://www.traffic.productions/",
+  "title": "Home | Traffic Productions",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--color-black:#151515",
+    "--color-error:#E90000",
+    "--color-gray:#F3F3F3",
+    "--color-gray-blue:#C5CBD1",
+    "--color-gray-dark:#A5ADB6",
+    "--color-gray-90:#e5e5e5",
+    "--color-white:#ffffff",
+    "--color-yellow:#FFF824",
+    "--tw-ring-offset-color:#fff"
+  ],
+  "cssLinks": [
+    "/_next/static/css/1ec37adf37d457e1.css"
+  ],
+  "navbarHtmlSize": 692
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "wrangle",
+  "url": "https://wrangle.ai/",
+  "title": "Wrangle – The AI Sourcing and Outbound Platform Built for Your Hardest Roles",
+  "description": "Wrangle lets you source in natural language, engage candidates at scale, and interview with intelligence. All powered by Wrangle’s hiring intelligence layer.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-41bfb155-b19d-4bf2-ad76-db8d3d3122c7:#000c",
+    "--token-1fe593e9-bee7-422a-b61e-4280296a4339:#fff",
+    "--token-793f9986-360f-46ff-baa8-ce9eed0149c8:#969696",
+    "--token-c81b1070-cc46-4049-943f-66e6b548e588:#00000080",
+    "--token-3705de45-25ad-4068-8edb-f3b53b587b0c:#3a3a3a",
+    "--token-09ca1245-f948-4ce0-b869-8128cc9146ca:#ffffff3d",
+    "--token-4687f62c-9471-4063-aafc-49da707416d3:#ececec",
+    "--token-78bbb6b2-0c81-4de1-9ef0-2d6da248694b:#f0f0f0",
+    "--token-9f84ed24-d142-40c7-ab33-8140332ce32c:#0009",
+    "--token-91ce708b-c9c1-4502-865c-1d7ea4fa6c8c:#f7f7f7",
+    "--token-4bc420d3-1278-4278-8611-a3a433b0aeb1:#0000000d",
+    "--token-3d31a841-8e79-49a7-bbfd-219c722dbaa3:#0000001a",
+    "--token-1d437859-d684-4a3f-b74d-dc39587c24e9:#000",
+    "--token-f0ffb960-f846-4e98-b6ec-0b5ae614ddbd:#4fad55",
+    "--token-0a5c043d-f35c-453c-9df6-a40258df7ae8:#0003",
+    "--token-1876e1ea-5b4a-4072-8b3e-157e4ad3c9cb:#c4c5f4",
+    "--token-c63906ba-9912-4a7f-9bd0-1726b425c5c2:#ffffffb3",
+    "--token-b178cef5-954a-41c7-841c-b136751ebd5d:#f8f8f8",
+    "--token-0e16ca99-7078-4529-b1ac-6dc6e95ec859:#f24",
+    "--token-a689097a-cb25-43a7-ae48-2cfbc86770f4:#a0affa"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 48997
+}

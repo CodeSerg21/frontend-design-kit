@@ -1,0 +1,25 @@
+{
+  "slug": "kalstore",
+  "url": "https://kal-store.com/",
+  "title": "Kalstore® — Minimalistic Everyday Calendars &amp; Planners",
+  "description": "Kalstore® — where minimal design meets lasting function. Discover refillable wall calendars and planners crafted with timeless quality.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--color-text: #242424",
+    "--color-error: #AA453D",
+    "--color-yellow: #F1BA35",
+    "--background-color: #FAF9F7",
+    "--jdgm-primary-color: #F1BA35",
+    "--jdgm-star-color: #F1BA35",
+    "--jdgm-write-review-bg-color: #F1BA35",
+    "--jdgm-paginate-color: #F1BA35",
+    "--jdgm-reviewer-name-color: #F1BA35"
+  ],
+  "cssLinks": [
+    "https://kal-store.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+    "https://cdn.shopify.com/extensions/019d4e67-3077-745b-9dfd-19b65106019d/judgeme-438/assets/shopify_v2.css"
+  ],
+  "navbarHtmlSize": 10873
+}

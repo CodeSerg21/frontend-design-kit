@@ -1,0 +1,32 @@
+{
+  "slug": "sutera",
+  "url": "https://www.sutera.ch/",
+  "title": "Sut\u00e9ra - Reality By Design",
+  "description": "I design systems that shape how humans and machines connect. From robotic extensions to perceptual interfaces, my work lives at the intersection of biology and technology.",
+  "hasNavbar": true,
+  "type": "static",
+  "style": "light",
+  "features": [
+    "large-typography",
+    "prismic-images",
+    "canvas-animation",
+    "svg-decorations",
+    "responsive-images",
+    "cybernetic-theme",
+    "inline-sparkle-effects",
+    "social-links",
+    "bio-text"
+  ],
+  "fontLinks": [],
+  "colorVars": [
+    "--color-grey: #9e9e9e",
+    "--color-dark-grey: #cbcbcb",
+    "--color-black: #000",
+    "--color-white: #fff"
+  ],
+  "cssLinks": [
+    "https://www.sutera.ch/_nuxt/entry.BR_myX4x.css",
+    "https://www.sutera.ch/_nuxt/index.aNrS333K.css"
+  ],
+  "sectionHtmlSize": 49567
+}

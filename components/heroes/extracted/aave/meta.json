@@ -1,0 +1,13 @@
+{
+  "slug": "aave",
+  "url": "https://aave.com/",
+  "title": "Aave",
+  "heroHtmlSize": 579,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap"
+  ],
+  "cssLinks": [
+    "/_next/static/css/f36b9cff9b6702ac.css",
+    "/_next/static/css/6e412cc2549a9d75.css"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "rayon",
+  "url": "https://www.rayon.design/",
+  "title": "Rayon",
+  "description": "The effortless CAD. AI-powered drawing for interior designers &amp; architects.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--accent:#FF4800",
+    "--text-on-accent:#FFFFFF",
+    "--bg:#FFFFFF",
+    "--text:#0B061B",
+    "--bg:#0B061B",
+    "--text:#FFFFFF",
+    "--accent:#FCE5FC",
+    "--text-on-accent:#0B061B",
+    "--bg:#2B00E8",
+    "--accent:#FAE476",
+    "--bg:#FF4800",
+    "--bg:#FAE476",
+    "--bg:#F7F4F7",
+    "--bg:#FCE5FC",
+    "--accent:#2B00E8",
+    "--accent:#F7CFF2"
+  ],
+  "cssLinks": [
+    "/_next/static/css/08d8ef059daa0886.css",
+    "/_next/static/css/3aa1b106d9338de0.css",
+    "/_next/static/css/686a68a72921f160.css"
+  ],
+  "navbarHtmlSize": 6452
+}

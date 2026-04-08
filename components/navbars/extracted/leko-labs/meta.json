@@ -1,0 +1,14 @@
+{
+  "slug": "leko-labs",
+  "url": "https://www.lekolabs.com/",
+  "title": "LEKO LABS - Carbon Negative Construction",
+  "description": "LEKO LABS is accelerating the global transition to carbon negative construction with building materials powered by AI optimisation and robotic manufacturing.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--swiper-theme-color:#007aff"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 463
+}

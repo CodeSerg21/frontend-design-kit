@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>agile-by-design - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+   pointer-events: none;
+}
+.loading {
+	display: flex;
+}
+.load-hidden{
+	opacity: 0;
+}
+
+
+html {
+	font-size: 14px;
+}
+
+@media screen and (min-width: 768px) {
+	html { font-size: 15px; }
+}
+
+@media screen and (min-width: 992px) {
+	html { font-size: 0.9vw; }
+}
+
+html.wf-design-mode .eraser-mask,
+html.wf-design-mode .metrics-mask {
+	visibility: hidden;
+}
+
+.nav-link-current {
+	display: none;
+}
+.nav-link.w--current .nav-link-current {
+	display: block;
+}
+.nav-link.w--current .nav-link-lottie {
+	display: none;
+}
+
+.text-color-dark strong,
+.text-color-dark bold{
+	font-weight: inherit;
+  color: var(--orange);
+}
+[normalize-stroke] svg path {
+	stroke-width: .5rem !important;
+}
+
+.post-content figure.w-richtext-figure-type-video {
+	width: 100%;
+  margin: 5rem 0;
+  max-width: none; 
+  padding-bottom: 56.5% !important;
+}
+.post-content > *:first-child {
+	margin-top: 0px !important;
+}
+.post-content .key-concept-highlight {
+	color: #111;
+  background-color: #FFDBA5;
+  cursor: pointer;
+}
+.has-sharpie strong,
+.has-sharpie b {
+	font-weight: 400 !important;
+}
+
+
+/* Zoho forms */
+.zoho-form > div {
+	width: 100% !important;
+  margin-top: -2rem;
+}
+.zoho-form form > br {
+	display: none;
+}
+.zoho-form form table {
+	background-color: transparent;
+  color: inherit !important;
+  width: 100% !important;
+}
+.zoho-form form table tbody {
+	display: flex;
+  flex-direction: column;  
+}
+.zoho-form form table tbody tr {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.zoho-form form table tr > td {
+	width: 100% !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  text-align: left !important;
+}
+.zoho-form form table tr > td:first-child {
+	color: var(--gray);
+  padding-top: 1rem;
+}
+
+.zoho-form form table tr > td input[type="text"],
+.zoho-form form table tr > td input[type="email"],
+.zoho-form form table tr > td input[type="password"],
+.zoho-form form table tr > td select,
+.zoho-form form table tr > td textarea{
+	height: 2rem;
+  width: 100% !important;
+  border: none;
+  border-bottom: 2px solid var(--black);
+  color: var(--black);
+  outline: none;
+}
+
+.zoho-form form table tr > td input[type="text"]:focus,
+.zoho-form form table tr > td input[type="email"]:focus,
+.zoho-form form table tr > td input[type="password"]:focus,
+.zoho-form form table tr > td select:focus,
+.zoho-form form table tr > td textarea:focus{
+	border-color: var(--orange);
+}
+
+.zoho-form form table tr > td input[type="submit"] {
+	font-size: 1.5rem !important;
+  padding: 1rem 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+  color: var(--white) !important;
+  background-color: var(--orange);
+  border: none;
+  border-radius: 10rem;
+  text-align: center;
+  width: 100%;
+  display: block;
+  cursor: pointer;
+  transition: all .15s ease-in-out;
+  outline: none;
+}
+
+.zoho-form form table tr > td input[type="submit"]:hover,
+.zoho-form form table tr > td input[type="submit"]:focus {
+	background-color: #EE7200;
+}
+
+.zoho-form form table tr > td input[type="reset"] {
+	border: none;
+  font-size: 1rem !important;
+  color: var(--gray) !important;
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: .5rem;
+  outline: none;
+  cursor: pointer;
+  margin-top: 1rem;
+  background-color: var(--gray-light);
+  border-radius: 10rem;
+}
+
+  </style>
+  
+</head>
+<body>
+<div class="section hero"><div class="page-padding"><div class="container"><div class="grid-12cols load-hidden"><div id="w-node-_0e342166-0fb6-57e4-ebcf-d7c31bbac377-6bee37f3" class="eraser-masked-wrapper"><h1 class="hero-headline"><span>Agile is </span><span class="font-sharpie hero-sharpie">Broken<div data-is-ix2-target="1" class="home-broken-lottie" data-w-id="78901a53-ee74-da87-b940-bb7767f0123e" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e0b957e9cecbc432c8b6ef_broken_scrap_path.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div>
+</body>
+</html>

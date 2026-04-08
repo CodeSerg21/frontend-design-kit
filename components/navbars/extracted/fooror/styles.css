@@ -1,0 +1,36 @@
+html.w-mod-js:not(.w-mod-ix3) :is(.menu-bg, .txt-24, .s-footer-contacts .f-bg-tg, .footer-icons-wrap .ic-tg, .s-footer-contacts .f-bg-wa, .footer-icons-wrap .ic-wa, .s-footer-contacts .f-bg-mail, .footer-icons-wrap .ic-mail, .s-footer-mask, [anim="heading"], .s2-card-wrap, .hero-heading-wrap, .btn-burger, .btn-txt, .menu-bubble-txt-2, .bubble-img, [data-anim="card-1"], [data-anim="card-2"], [data-anim="card-3"], [data-anim="r-1"], [data-anim="r-2"], [data-anim="r-3"], [data-anim="r-4"], [data-anim="card-globe"], [data-anim="elipce"], .int-col-l, .int-col-r, [data-anim="heading-op"], .qa-btn-bg, .folder-back, .folder-front, [folder="case-1"], [folder="case-2"], [folder="case-3"], .card, .num-stage._2, .num-stage._3, .num-stage._4) {visibility: hidden !important;}
+
+  .page-transition {
+    height: 100vh !important;
+    transition: none !important;
+  }
+  
+  /* Додайте це */
+  html.page-is-loading .page-transition {
+    height: 100vh !important;
+  }
+
+/* Для екранів 1920px і ширше */
+@media (min-width: 1920px) {
+  body {
+    font-size: 16px !important;
+  } 
+
+
+
+/* ===== Chrome / Edge / Safari ===== */
+.h-scroll::-webkit-scrollbar{
+  height: 10px;                           /* важливо: height для горизонтального */
+}
+
+.h-scroll::-webkit-scrollbar-track{
+  background: #e9d5ff;
+  border-radius: 999px;
+}
+
+.h-scroll::-webkit-scrollbar-thumb{
+  background: #7c3aed;
+  border-radius: 999px;
+  border: 2px solid #e9d5ff;              /* “паддінг” навколо thumb */
+}
+

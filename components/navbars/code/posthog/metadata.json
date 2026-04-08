@@ -1,0 +1,12 @@
+{
+  "slug": "posthog",
+  "category": "navbars",
+  "url": "https://posthog.com/",
+  "title": "PostHog – We make dev tools for product engineers",
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "htmlSize": 491,
+  "codeSize": 705,
+  "generatedAt": "2026-04-05T16:55:26.669Z"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "frontify",
+  "url": "https://www.frontify.com/en",
+  "title": "Frontify: Where Brands Live  - Brand Management Software",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--charcoal: #232121",
+    "--very-light-grey: #f9f9f9",
+    "--light-grey: #5b5656",
+    "--mid-grey: #b0a7a7",
+    "--maroon:  #a03c3c",
+    "--violet: #b60ae3",
+    "--white: #fff",
+    "--black: #111110",
+    "--maroon: #a03c3c",
+    "--white: #f3f3f3",
+    "--red: #E7461E",
+    "--charcoal: #111110",
+    "--design-area-color-bg1: #f4f0e6",
+    "--design-area-color-bg2: #fff",
+    "--design-area-color-btn1: #ff3b00",
+    "--design-area-color-btn2: #e88873",
+    "--design-area-color-box1: #042a2b",
+    "--design-area-color-box2: #08415c",
+    "--color-grey-light: #d7d7d0",
+    "--color-border: #e1e1db"
+  ],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "http://localhost:6545/app.css"
+  ],
+  "navbarHtmlSize": 19204
+}

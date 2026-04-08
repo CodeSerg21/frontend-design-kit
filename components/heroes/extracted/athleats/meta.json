@@ -1,0 +1,10 @@
+{
+  "slug": "athleats",
+  "url": "https://www.weareathleats.com/",
+  "title": "Athleats | Healthy, performance driven recipes for athletes",
+  "heroHtmlSize": 289,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide-core.min.css"
+  ]
+}

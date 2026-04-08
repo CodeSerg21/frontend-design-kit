@@ -1,0 +1,108 @@
+<div data-gsap="hero-image" class="home-hero_video gsap-hero-scale w-embed w-script"><video
+       src="https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/videos/home/home_hero.webm"
+       id="home_cover-video"
+       class="home-cover_video-video"
+       muted
+       autoPlay
+       playsInline
+       loop
+       class=""
+       poster="https://cdn.prod.website-files.com/683d9417ea8f9b604314bfb1/6943e7837ac1999c8abcdf79_placeholder.png"
+       ></video>
+<script>
+(function() {
+  'use strict';
+  
+  
+  const videoUrlWithoutExtension = "https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/videos/home/home_hero."
+  const videoElementId = "home_cover-video"
+  
+  /**
+   * Detects if the browser supports HEVC Alpha video format
+   * @returns {boolean} True if HEVC Alpha is supported
+   */
+  function supportsHEVCAlpha() {
+    const navigator = window.navigator;
+    const ua = navigator.userAgent.toLowerCase();
+    
+    // Check if MediaCapabilities API is available
+    const hasMediaCapabilities = !!(
+      navigator.mediaCapabilities && 
+      navigator.mediaCapabilities.decodingInfo
+    );
+    
+    const isSafari =
+      (
+        ua.includes("safari") &&
+        !ua.includes("chrome") &&
+        ua.includes("version/")
+      ) ||
+      // Instagram in-app browser on iOS
+      (ua.includes("instagram") && ua.includes("iphone")) ||
+      // LinkedIn in-app browser on iOS
+      ((ua.includes("linkedin") || ua.includes("li-native")) && ua.includes("iphone"));
+    
+    return isSafari && hasMediaCapabilities;
+  }
+  
+  /**
+   * Additional browser detection for better compatibility
+   * @returns {string} The appropriate video format
+   */
+  function getOptimalVideoFormat() {
+    const ua = navigator.userAgent.toLowerCase();
+    
+    // Check for HEVC Alpha support (Safari with MediaCapabilities)
+    if (supportsHEVCAlpha()) {
+      return 'mov';
+    }
+    
+    // Check for WebM support (most modern browsers)
+    if (navigator.userAgent.indexOf('Chrome') !== -1 || 
+        navigator.userAgent.indexOf('Firefox') !== -1 || 
+        navigator.userAgent.indexOf('Opera') !== -1) {
+      return 'webm';
+    }
+    
+    // Fallback to WebM for other browsers
+    return 'webm';
+  }
+  
+  /**
+   * Sets the video source based on browser capabilities
+   */
+  function setVideoSource() {
+    const video = document.getElementById(videoElementId);
+    if (!video) {
+      console.warn('Video element not found');
+      return;
+    }
+    
+    const format = getOptimalVideoFormat();
+    const videoSrc = videoUrlWithoutExtension + format;
+    
+    // Update the source element
+    const source = video.querySelector('source');
+    if (source) {
+      source.src = videoSrc;
+      source.type = format === 'mov' ? 'video/mp4' : 'video/webm';
+    }
+    
+    // Also set the video src attribute as fallback
+    video.src = videoSrc;
+    
+    // Reload video to apply new source
+    video.load();
+	  document.querySelector('.home-hero_video').style.opacity = '1'
+    console.log('Video source set to:', videoSrc, 'for format:', format);
+  }
+  
+  // Initialize when DOM is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setVideoSource);
+  } else {
+    setVideoSource();
+  }
+  
+})();
+</script></div>

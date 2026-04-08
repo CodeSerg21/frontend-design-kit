@@ -1,0 +1,27 @@
+
+  @font-face {
+    font-family: Inter;
+    font-display: swap;
+    font-weight: 400;
+    src:
+      url('//askphill.com/cdn/shop/t/9/assets/Inter-Regular.woff2?v=30652627277740177171711444702') format('woff2'),
+      url('//askphill.com/cdn/shop/t/9/assets/Inter-Regular.woff?v=64202035935211139211711444701') format('woff');
+  }
+
+  @font-face {
+    font-family: Inter;
+    font-display: swap;
+    font-weight: 600;
+    src:
+      url('//askphill.com/cdn/shop/t/9/assets/Inter-SemiBold.woff2?v=61742917743582202761711444703') format('woff2'),
+      url('//askphill.com/cdn/shop/t/9/assets/Inter-SemiBold.woff?v=160797850476591031261711444702') format('woff');
+  }
+
+  @font-face {
+    font-family: Inter;
+    font-display: swap;
+    font-weight: 700;
+    src:
+      url('//askphill.com/cdn/shop/t/9/assets/Inter-Bold.woff2?v=102667737688127191951711444701') format('woff2'),
+      url('//askphill.com/cdn/shop/t/9/assets/Inter-Bold.woff?v=565683673019827771711444700') format('woff');
+  }

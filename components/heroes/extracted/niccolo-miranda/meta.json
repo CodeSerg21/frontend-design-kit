@@ -1,0 +1,10 @@
+{
+  "slug": "niccolo-miranda",
+  "url": "https://www.niccolomiranda.com/",
+  "title": "Miranda — Paper Portfolio",
+  "heroHtmlSize": 166,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/gh/locomotivemtl/locomotive-scroll/dist/locomotive-scroll.min.css"
+  ]
+}

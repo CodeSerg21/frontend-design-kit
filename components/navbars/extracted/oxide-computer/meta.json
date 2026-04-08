@@ -1,0 +1,14 @@
+{
+  "slug": "oxide-computer",
+  "url": "https://oxide.computer/",
+  "title": "Oxide Computer Company",
+  "description": "The cloud you own. Hardware, with the software baked in, for running infrastructure at scale.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/assets/index-D5EqqP41.css"
+  ],
+  "navbarHtmlSize": 14251
+}

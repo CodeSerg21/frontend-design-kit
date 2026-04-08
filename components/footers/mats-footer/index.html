@@ -1,0 +1,167 @@
+<!-- Source: mats.zip | Extracted: 2026-04-08 -->
+<!-- 90vh footer with email marquee, 2-col grid, availability dot -->
+<!-- Fonts: Bebas Neue (email marquee), Inter (links), Manrope (body) -->
+<!-- Colors: #050505 bg, #ebebeb headings, #212121 borders -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&family=Manrope:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --color-bg: #050505;
+    --color-headings: #ebebeb;
+    --color-text: hsl(200, 0%, 78%);
+    --grey-400: hsl(0, 0%, 55%);
+    --border: #212121;
+    --margin: 40px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: 'Manrope', sans-serif;
+  }
+
+  .footer {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: var(--margin);
+    border-top: 1px solid var(--border);
+  }
+
+  .footer__marquee-wrap {
+    overflow: hidden;
+    padding: 3rem 0;
+  }
+
+  .footer__marquee {
+    display: flex;
+    gap: 2rem;
+    animation: marquee 20s linear infinite;
+  }
+
+  .footer__email {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2rem, 5vw, 4rem);
+    color: var(--color-headings);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 0.2s ease;
+  }
+
+  .footer__email:hover {
+    opacity: 0.7;
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  .footer__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--margin);
+    padding-top: 2rem;
+  }
+
+  .footer__links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .footer__link {
+    color: var(--grey-400);
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    transition: color 0.2s ease;
+  }
+
+  .footer__link:hover {
+    color: var(--color-headings);
+  }
+
+  .footer__credit {
+    text-align: right;
+    font-size: 0.75rem;
+    color: var(--grey-400);
+    align-self: flex-end;
+  }
+
+  .footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .footer__availability {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    color: var(--grey-400);
+  }
+
+  .footer__dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #4ade80;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+</style>
+</head>
+<body>
+
+<footer class="footer">
+  <div class="footer__marquee-wrap">
+    <div class="footer__marquee">
+      <a href="mailto:hello@example.com" class="footer__email">hello@example.com</a>
+      <span class="footer__email" aria-hidden="true">&mdash;</span>
+      <a href="mailto:hello@example.com" class="footer__email">hello@example.com</a>
+      <span class="footer__email" aria-hidden="true">&mdash;</span>
+      <a href="mailto:hello@example.com" class="footer__email">hello@example.com</a>
+      <span class="footer__email" aria-hidden="true">&mdash;</span>
+      <a href="mailto:hello@example.com" class="footer__email">hello@example.com</a>
+    </div>
+  </div>
+
+  <div class="footer__grid">
+    <ul class="footer__links">
+      <li><a href="https://linkedin.com" class="footer__link">LinkedIn</a></li>
+      <li><a href="https://github.com" class="footer__link">GitHub</a></li>
+      <li><a href="https://twitter.com" class="footer__link">X / Twitter</a></li>
+      <li><a href="https://instagram.com" class="footer__link">Instagram</a></li>
+    </ul>
+    <div class="footer__credit">
+      Designed &amp; Developed by Mats Erdkamp
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="footer__availability">
+      <div class="footer__dot"></div>
+      <span>Available for work</span>
+    </div>
+    <span style="font-size: 0.75rem; color: var(--grey-400);">&copy; 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>

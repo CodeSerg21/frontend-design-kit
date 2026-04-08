@@ -1,0 +1,16 @@
+{
+  "slug": "warren-mahoney-architects",
+  "url": "https://wam.studio",
+  "title": "Warren &amp; Mahoney Architects | Warren and Mahoney",
+  "description": "We are an architecture practice based in Australia and New Zealand with approximately 350 highly engaged people from 35 countries, all eager to explore how design can meet the needs of a rapidly changing world.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--bg-color: #00649F"
+  ],
+  "cssLinks": [
+    "/_astro/Layout.CiEkX3Ln.css"
+  ],
+  "navbarHtmlSize": 19690
+}

@@ -1,0 +1,236 @@
+
+/* Improve text rendering and legibility across major browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accessible focus styles for keyboard users, customizable via the Variables panel */
+:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible,
+input:focus-visible,
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible,
+[contenteditable="true"]:focus-visible,
+input[type="file"]:focus-visible {
+  outline: var(--focus--width, 2px) solid
+    var(--_theme---system--focus-state, #005fcc);
+  outline-offset: var(--focus--offset, 2px);
+}
+
+/* Text selection styling, customizable via the Variables panel */
+::selection {
+  background-color: var(--_theme---system--selection-background);
+  color: var(--_theme---system--selection-text);
+  text-shadow: none; /* Ensures text remains readable */
+}
+::-moz-selection {
+  background-color: var(--_theme---system--selection-background);
+  color: var(--_theme---system--selection-text);
+  text-shadow: none;
+}
+
+/* Pointer cursor for essential interactive elements */
+button,
+a[href],
+input[type="button"],
+input[type="submit"],
+input[type="checkbox"],
+input[type="radio"],
+input[type="file"],
+select,
+[role="button"] {
+  cursor: pointer;
+}
+
+/* Not-allowed cursor for disabled or aria-disabled elements
+Uncomment to enable. Keep this message for future handoff clarity. */
+/*
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled,
+a.disabled,
+[aria-disabled="true"],
+[role="button"][aria-disabled="true"], {
+  cursor: not-allowed;
+}
+*/
+
+/* Reset default browser styles for form elements, especially on Apple devices.
+Uncomment to enable. Keep this message for future handoff clarity. */
+/*
+input,
+textarea,
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  background-image: none;
+  background-color: transparent;
+}
+*/
+
+/* Make the following elements inherit typography styles from their parent.
+Note: This will override Webflow’s base styles (e.g. “All Links” won’t work as expected in Designer).
+Uncomment to enable. Keep this message for futurehandoff clarity. */
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+
+/* Remove top margin from the first element inside any Rich Text block */
+.w-richtext > :not(div):first-child,
+.w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Remove bottom margin from the last element inside any Rich Text block */
+.w-richtext > :last-child,
+.w-richtext ul li:last-child,
+.w-richtext ol li:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 1 line of text */
+.text-style-1line {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+
+
+  /* Custom CSS */
+  @media screen and (max-width: 1520px) and (min-width: 991px) {
+    .section_home{
+      padding-left: var(--_layout---spacing--global-padding);
+    }
+
+    .number_component, .investment-area_component, .blogs_component, .podcast_component{
+      padding-right: var(--_layout---spacing--global-padding);
+    }
+  }
+
+  .button:hover .button-corners.bottom-left{
+    transform: translate(-8px , 8px)
+  }
+
+  .button:hover .button-corners.top-left{
+    transform: translate(-8px , -8px)
+  }
+
+  .button:hover .button-corners.top-right{
+    transform: translate(8px , -8px)
+  }
+
+  .button:hover .button-corners.bottom-right{
+    transform: translate(8px , 8px)
+  }
+
+  /* Underline animation for links - add class .underline-link */
+  .footer_links,
+  .nav_menu_link:not(.w--current),
+  .underline_link{
+    position: relative;
+  }
+
+  .footer_links::before,
+  .nav_menu_link:not(.w--current)::before,
+  .footer_links.is--alt::before,
+  .footer_links.is--alt::after,
+  .underline_link::before,
+  .underline_link::after
+  {
+    content: "";
+    position: absolute;
+    bottom: -0.05em;
+    left: 0;
+    width: 100%;
+    height: 0.0625em;
+    background-color: currentcolor;
+    transition: transform 0.735s cubic-bezier(0.625, 0.05, 0, 1);
+    transform-origin: right;
+    transform: scaleX(0) rotate(0.001deg);
+  }
+
+  .footer_links:hover::before,
+  .nav_menu_link:not(.w--current):hover::before,
+  .underline_link:hover::before {
+    transform-origin: left;
+    transform: scaleX(1) rotate(0.001deg);
+  }
+
+  .nav_component.active {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    backdrop-filter: blur(40px);
+    background-color: var(--neutral--dark-10);
+  }
+
+  .testimonials_play * {
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  .testimonials_play:hover * {
+    transform: scale(1.1);
+  }
+
+  .swiper-button:hover .swiper-button-decor_wrapper {
+    color: #000;
+    transition: color 0.3s;
+  }
+
+  @media screen and (max-width: 1520px) and (min-width: 991px) {
+    .grid_right-content.is-teams{
+      margin-right: calc(-1 * var(--_layout---spacing--global-padding));
+    }
+  }
+
+  @media screen and (max-width: 1920px) and (min-width: 1520px) {
+    .grid_right-content.is-teams{
+     margin-right: calc(-1 * ((100vw - var(--_sizes---container--large))/2))
+    }
+  }
+  
+  .blogs_item:hover .blog_bg{
+   opacity: 1;
+  }
+  
+  
+  .footer_newsletter-wrap input {
+  border: 1px solid #ccc; /* default state */
+  transition: border-color 0.3s ease; /* smooth color change */
+}
+
+.footer_newsletter-wrap:has(input:focus) {
+  border-color: var(--brand--primary);
+}
+
+.accordian_wrapper:hover .accordian_bg{
+ opacity: 1;
+}
+

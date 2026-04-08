@@ -1,0 +1,22 @@
+{
+  "slug": "sutera-about",
+  "category": "sections",
+  "url": "https://www.sutera.ch/",
+  "title": "Sutéra - Reality By Design",
+  "type": "static",
+  "style": "light",
+  "features": [
+    "large-typography",
+    "prismic-images",
+    "canvas-animation",
+    "svg-decorations",
+    "responsive-images",
+    "cybernetic-theme",
+    "inline-sparkle-effects",
+    "social-links",
+    "bio-text"
+  ],
+  "htmlSize": 49568,
+  "codeSize": 47560,
+  "generatedAt": "2026-04-05T16:55:48.593Z"
+}

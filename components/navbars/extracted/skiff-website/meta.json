@@ -1,0 +1,15 @@
+{
+  "slug": "skiff-website",
+  "url": "https://skiff.com/",
+  "title": "Skiff - Private, encrypted, secure email - 10 GB free",
+  "description": "Skiff Mail privacy-first, end-to-end encrypted product home, with Mail, Calendar, Pages, and Drive overview.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/styles/global.css",
+    "/_next/static/css/b71082df31b64d38.css"
+  ],
+  "navbarHtmlSize": 498
+}

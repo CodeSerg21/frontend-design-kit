@@ -1,0 +1,14 @@
+{
+  "slug": "help-scout",
+  "url": "https://www.helpscout.com/",
+  "title": "Help Scout: Shared Inbox, Help Center, &amp; Live Chat Software",
+  "description": "Help Scout&#x27;s shared inbox, help center, and live chat software gives your team the tools you need to easily manage customer communications.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital@0;1&amp;family=Geist+Mono:wght@100..900&amp;display=swap"
+  ],
+  "colorVars": [],
+  "cssLinks": [],
+  "navbarHtmlSize": 12776
+}

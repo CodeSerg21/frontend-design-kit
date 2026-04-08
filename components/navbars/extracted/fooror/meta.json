@@ -1,0 +1,14 @@
+{
+  "slug": "fooror",
+  "url": "https://www.fooror.com/",
+  "title": "Fooror | Event Website Design That Sells Out Tickets",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.2.3/dist/lenis.css"
+  ],
+  "navbarHtmlSize": 7340
+}

@@ -1,0 +1,74 @@
+{
+  "source": "mats.zip",
+  "extracted": "2026-04-08",
+  "framework": "Astro + Tailwind + Lenis + Pixi.js",
+  "fonts": {
+    "primary-display": {
+      "family": "Bebas Neue",
+      "weights": [400],
+      "role": "Display headings - bold condensed, used for hero text"
+    },
+    "headings": {
+      "family": "Inter",
+      "weights": "100-900",
+      "role": "Section headings and UI text"
+    },
+    "body": {
+      "family": "Manrope",
+      "weights": "200-800",
+      "role": "Body copy and descriptions"
+    },
+    "accent": {
+      "family": "Helvetica Neue",
+      "weights": ["Medium"],
+      "format": "Custom WOFF2",
+      "role": "Accent text elements"
+    },
+    "mono": {
+      "family": "Montreal Mono",
+      "role": "Code blocks and monospace elements"
+    }
+  },
+  "colors": {
+    "bg": "#050505",
+    "black": "hsl(225, 0%, 2%)",
+    "headings": "#ebebeb",
+    "text": "hsl(200, 0%, 78%)",
+    "grey-500": "hsl(0, 0%, 72%)",
+    "grey-400": "hsl(0, 0%, 55%)",
+    "border": "#212121",
+    "button-bg": "#ebebeb",
+    "scrollbar-thumb": "#555",
+    "scrollbar-thumb-hover": "#fff"
+  },
+  "typography": {
+    "h1": { "size": "2.4rem", "weight": 400 },
+    "h2": { "size": "1.8rem", "weight": 400 },
+    "h3": { "size": "1.4rem", "weight": 400 },
+    "body": { "family": "Manrope" }
+  },
+  "spacing": {
+    "margin": "40px",
+    "margin-double": "80px",
+    "gutter": "20px",
+    "mobile-margin": "20px",
+    "grid-gap": "24px",
+    "grid-columns": 10,
+    "h1-margin-bottom": "1em",
+    "h2-h3-margin-bottom": "24px"
+  },
+  "animations": {
+    "bg-transition": "background-color .33s ease-in-out",
+    "entry-fade": "0% opacity → 100% opacity",
+    "scroll": "Lenis smooth scroll library",
+    "hero": "Pixi.js canvas visual (morphing/generative)"
+  },
+  "layout": {
+    "grid": "10-column category-body system",
+    "nav": "4-column grid with category hover, dot indicator animation, subcategories",
+    "hero": "100vh with centered Bebas Neue text, bottom-left name + animated green availability dot",
+    "project-cards": "Left col (2-col image grid) + right col (title, year, tags, description, buttons)",
+    "footer": "90vh with email marquee at 4em, 2-col grid (links left, nav right), availability dot",
+    "tag-pills": "Uppercase with dot separator, inline-block"
+  }
+}

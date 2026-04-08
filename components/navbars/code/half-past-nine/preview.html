@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>half-past-nine - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+    html {
+        -webkit-text-size-adjust: none;
+        -webkit-font-smoothing: antialiased;
+    }
+    
+    body {
+    		overflow-x: hidden;
+    }
+
+    .w-embed img,
+    .w-embed object,
+    .w-embed svg,
+    .w-embed video,
+    .w-embed iframe,
+    .u-await-holder,
+    dotlottie-player {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        left: 0;
+        top: 0;
+        object-fit: cover;
+    }
+
+    div,
+    span,
+    section,
+    header,
+    article,
+    aside,
+    footer,
+    main,
+    nav,
+    a,
+    ul,
+    li,
+    figure,
+    blockquote,
+    address {
+        position: relative;
+    }
+    
+    span.gs-overflow,
+    span.gs-child-line {
+    		display: inline-block !important;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    figure,
+    ol,
+    ul,
+    label {
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    object,
+    .w-embed img,
+    figure img {
+        pointer-events: none;
+    }
+    
+    .w-dropdown-btn,
+    .w-dropdown-link,
+    .w-dropdown-toggle,
+    .w-dropdown-link.w--current {
+        color: inherit;
+    }
+
+    .u-await-holder {
+        background: #4b5d6a;
+        z-index: -1;
+    }
+
+    img.lazy,
+    video.lazy {
+        opacity: 0;
+        transition: opacity .5s cubic-bezier(.39, .575, .565, 1);
+    }
+
+    img.lazy.loaded,
+    video.lazy.loaded {
+        opacity: 1;
+    }
+    
+    .c-nav__logo {
+    		aspect-ratio: 99/30;
+    }
+    
+    .c-nav__cta__ico {
+    		aspect-ratio: 6/14;
+    }
+    
+    .c-nav,
+    .u-cursor {
+    		pointer-events: none;
+    }
+    
+    .u-na {
+    		pointer-events: none !important;
+    }
+    
+    .c-nav__logo,
+    .c-nav__cta,
+    .c-nav__burger,
+    .c-nav__ico {
+    		pointer-events: all;
+    }
+    
+    .c-footer__logo,
+    .c-subscribe__bttn__ico,
+    .c-services__list__inner,
+    .c-services__ico,
+    .c-solutions__ico,
+    .c-rating__clutch__stars__ico,
+    .c-cs__author__img {
+    		aspect-ratio: 1/1;
+    }
+    
+    .c-footer__clutch__stars__ico {
+    		aspect-ratio: 14/13;
+    }
+    
+    .c-footer__clutch__ico {
+    		aspect-ratio: 35/40;
+    }
+    
+    .c-footer__socials__ln {
+    		aspect-ratio: 91/23;
+    }
+    
+    .swiper-slide:last-child {
+    		margin-right: 0;
+    }
+    
+    .c-summary__ico,
+    .c-bttn__ico,
+    .s-sd__ico,
+    .c-solutions__trigger__ico {
+    		aspect-ratio: 7/14;
+    }
+
+    .c-cs__qt__ico {
+    		aspect-ratio: 45/27;
+    }
+
+    .s-tsm__ico {
+    		aspect-ratio: 67/36;
+    }
+    
+    .c-form__dd__link:before {
+    		content: '';
+        display: block;
+        position: absolute;
+        background: #ffc878;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        transform: scale3d(1, 0, 1);
+        transform-origin: 50% 0%;
+        transition: transform .6s cubic-bezier(.19, 1, .22, 1);   
+    }
+    
+    .c-quote__ico {
+    		aspect-ratio: 67/36;
+    }
+    
+    .c-rating__clutch__ico {
+    		aspect-ratio: 82/24;
+    }
+    
+    .c-rating__item__ico {
+    		aspect-ratio: 7/14;
+    }
+    
+    .c-form__dd__ico {
+    		aspect-ratio: 16/7;
+    }
+ 
+    @media (min-width: 992px) {
+        .c-nav__link {
+        		pointer-events: all;
+        }
+        
+        a.c-nav__link:hover,
+        a.c-nav__link.w--current,
+        a.c-summary__list:hover,
+        .fs-filter__reset:hover,
+        .fs-filter__tag:hover,
+        .fs-filter__reset.is-active,
+        .fs-filter__tag.is-active {
+        		color: #11191F;
+            padding-left: .8rem;
+            padding-right: .8rem;
+        }
+        
+        .s-sd__link:hover {
+        		color: #fff;
+            padding-left: .8rem;
+            padding-right: .8rem;
+        }
+        
+        .c-bttn:hover .c-bttn__inner,
+        .c-form__bttn__trigger:hover~.c-bttn .c-bttn__inner {
+        		padding-right: 0rem;
+            padding-left: 1.6rem;
+        }
+        
+        a.c-nav__link:hover .c-nav__link__hover,
+        a.c-nav__link.w--current .c-nav__link__hover,
+        a.c-footer__link:hover .c-footer__link__hover,
+        a.c-footer__link.w--current .c-footer__link__hover,
+        .c-footer__mail:hover .c-footer__link__hover,
+        a.c-summary__list:hover .c-summary__hover,
+        .fs-filter__reset:hover .fs-filter__reset__target,
+        .fs-filter__tag:hover .fs-filter__tag__target,
+        .fs-filter__reset.is-active .fs-filter__reset__target,
+        .fs-filter__tag.is-active .fs-filter__tag__target,
+        .s-sd__link:hover .s-sd__hover,
+        .c-form__dd__link:hover:before {
+        		transform: scale3d(1, 1, 1);
+            transform-origin: 50% 100%;
+        }
+        
+        a.c-footer__link:hover,
+        a.c-footer__link.w--current,
+        a.c-footer__mail:hover,
+        .c-form__dd__link:hover {
+        		color: #11191F;
+        }
+        
+        .c-nav__cta:hover .c-nav__cta__ico.is-active,
+        .c-bttn:hover .c-bttn__ico.is-active,
+        .c-form__bttn__trigger:hover~.c-bttn .c-bttn__ico.is-active,
+        .c-rating__list:hover .c-rating__item__ico.is-active {
+        		transform: translate3d(110%, 0, 0);
+        }
+        
+        .c-nav__cta:hover .c-nav__cta__ico.has-hover,
+        .c-bttn:hover .c-bttn__ico.has-hover,
+        .c-form__bttn__trigger:hover~.c-bttn .c-bttn__ico.has-hover,
+        .c-rating__list:hover .c-rating__item__ico.has-hover {
+        		transform: translate3d(0%, 0, 0);
+        }
+        
+        .c-nav__cta:hover,
+        .c-rating__list:hover .c-rating__item {
+        		padding-right: 0;
+            padding-left: 1rem;
+        }
+        
+        .c-services__list:hover .c-services__ico.is-active,
+        .c-services__list:hover .c-services__ico.has-h1 {
+        		transform: translate3d(250%, -250%, 0);
+        }
+        
+        .c-services__list:hover .c-services__ico.has-h1 {
+            transition-delay: .08s;
+        }
+        
+        .c-services__list:hover .c-services__ico.has-h2 {
+        		transform: translate3d(0%, 0%, 0);
+            transition-delay: .16s;
+        }
+
+        .c-rating__list:hover {
+            color: #ffc878;
+        }
+
+        .c-rating__list:hover .c-services__tline {
+            border-color: #ffc878;
+        }
+
+        .c-rating__list:hover .c-services__tline,
+        .c-form__input:hover~.c-form__hline,
+        .c-form__input:focus~.c-form__hline,
+        .c-form__txtarea:hover~.c-form__hline,
+        .c-form__txtarea:focus~.c-form__hline {
+            transform: scale3d(1, 2, 1);
+        }
+        
+        .c-cs__qt__rich p {
+        		font-size: 2rem;
+            line-height: 1.2;
+        }
+    }
+    
+    @media (min-width: 1900px) {
+        :root {
+            font-size: .5208333333333333vw;
+        }
+    }
+    
+    @media (max-width: 1899px) and (min-width: 992px) {
+        :root {
+            font-size: .6944444444444444vw;
+        }
+    }
+
+    @media (max-width: 991px) and (min-width: 599px) {
+        :root {
+            font-size: 1.7793594306049825vw;
+        }
+    }
+
+    @media (max-width: 598px) {
+        :root {
+            font-size: 2.666666666666667vw;
+        }
+    }
+    
+    @media (max-width: 991px) {
+        .c-cs__qt__rich p {
+        		font-size: 2rem;
+            line-height: 1.2;
+        }
+    }
+    
+    @media (pointer: coarse) {
+    		.u-cursor {
+        		display: none;
+        }
+    }
+
+
+		.c-header__tabs__ico {
+    		aspect-ratio: 5/12;
+    }
+    
+    .c-process__lottie,
+    .c-research__bttn__ico,
+    .c-research__bttn__inner,
+    .c-process__aside__item {
+    		aspect-ratio: 1/1;
+    }
+    
+    .c-challenges__lottie.u-1 { 
+    		aspect-ratio: 798/643;
+    }
+    
+    .c-challenges__lottie.u-2 { 
+    		aspect-ratio: 750/755;
+    }
+    
+    .c-challenges__lottie.u-3 { 
+    		aspect-ratio: 1252/1586;
+    }
+    
+    .c-process__title__qt {
+    		aspect-ratio: 45/27;
+    }
+    
+    .c-research__img {
+    		aspect-ratio: 448/267;
+    }
+    
+    .c-process__list__ico {
+    		aspect-ratio: 176/206;
+    }
+    
+    @media (min-width: 992px) {
+    		.c-research__link:hover {
+        		color: #ffc878;
+        }
+        
+        .c-research__link:hover .c-research__bttn__ico.is-active,
+        .c-research__link:hover .c-research__bttn__ico.has-h1 {
+        		transform: translate3d(250%, -250%, 0);
+        }
+        
+        .c-research__link:hover .c-research__bttn__ico.has-h1 {
+            transition-delay: .08s
+        }
+        
+        .c-research__link:hover .c-research__bttn__ico.has-h2 {
+        		transform: translate3d(0%, 0%, 0);
+            transition-delay: .16s
+        }
+    }
+
+  </style>
+  
+</head>
+<body>
+<header class="o-section c-header"><div class="o-container"><div class="c-header__tblock"><div class="c-header__title"><h1 class="o-nhg96">We Make The <br/>Impossible Profitable</h1></div><div class="c-header__bttn"><a href="#case-studies" class="c-bttn w-inline-block"><div class="c-bttn__target"></div><div class="c-bttn__inner"><div class="c-bttn__infos"><div class="o-nhg12--semi-ucase">More About Us</div></div><div class="c-bttn__ico is-active w-embed"><svg fill="none" viewBox="0 0 7 14"><path fill="currentColor" d="m3.67 12.674 3.06-3.062-.036-2.633-5.685 5.685 2.66.01ZM6.683 4.345 3.63 1.295l-2.633.044 5.667 5.667.018-2.66Z"/></svg></div><div class="c-bttn__ico has-hover w-embed"><svg fill="none" viewBox="0 0 7 14"><path fill="currentColor" d="m3.67 12.674 3.06-3.062-.036-2.633-5.685 5.685 2.66.01ZM6.683 4.345 3.63 1.295l-2.633.044 5.667 5.667.018-2.66Z"/></svg></div></div></a></div></div><div class="c-header__bblock"><div class="c-header__tline"></div><div class="c-header__tabs"><div class="c-header__rline"></div><div class="c-header__tabs__link is-active"><div class="c-header__tabs__ico w-embed"><svg fill="none" viewBox="0 0 5 12"><path fill="currentColor" d="M5 7v2.308L2.308 12H0l5-5ZM0 2h2.308L5 4.692V7L0 2Z"/></svg></div><div class="o-nhg14">Platforms <br/>Supported</div></div><div class="c-header__tabs__link is-gutter"><div class="c-header__tabs__ico w-embed"><svg fill="none" viewBox="0 0 5 12"><path fill="currentColor" d="M5 7v2.308L2.308 12H0l5-5ZM0 2h2.308L5 4.692V7L0 2Z"/></svg></div><div class="o-nhg14">First &amp; <br/>Only</div></div><div class="c-header__tabs__link is-gutter"><div class="c-header__tabs__ico w-embed"><svg fill="none" viewBox="0 0 5 12"><path fill="currentColor" d="M5 7v2.308L2.308 12H0l5-5ZM0 2h2.308L5 4.692V7L0 2Z"/></svg></div><div class="o-nhg14">Media Management<br/>Experience</div></div><div class="c-header__tabs__link is-gutter"><div class="c-header__tabs__ico w-embed"><svg fill="none" viewBox="0 0 5 12"><path fill="currentColor" d="M5 7v2.308L2.308 12H0l5-5ZM0 2h2.308L5 4.692V7L0 2Z"/></svg></div><div class="o-nhg14">Next Level <br/>Performance</div></div></div><div class="c-header__pane"><div class="c-header__pane__trigger"><div class="c-header__pane__item u-4"><div class="c-header__pane__lg"><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M120 20C64.77 20 20 64.77 20 120C20 170.13 56.93 211.53 105.05 218.76V146.5H80.31V120.21H105.05V102.72C105.05 73.76 119.16 61.05 143.23 61.05C154.76 61.05 160.85 61.9 163.74 62.29V85.23H147.32C137.1 85.23 133.53 94.92 133.53 105.84V120.21H163.48L159.42 146.5H133.54V218.97C182.35 212.36 220 170.62 220 120C220 64.77 175.23 20 120 20Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M80 30C52.39 30 30 52.39 30 80V160C30 187.61 52.39 210 80 210H160C187.61 210 210 187.61 210 160V80C210 52.39 187.61 30 160 30H80ZM180 50C185.52 50 190 54.48 190 60C190 65.52 185.52 70 180 70C174.48 70 170 65.52 170 60C170 54.48 174.48 50 180 50ZM120 70C147.61 70 170 92.39 170 120C170 147.61 147.61 170 120 170C92.39 170 70 147.61 70 120C70 92.39 92.39 70 120 70ZM120 90C103.432 90 90 103.432 90 120C90 136.569 103.432 150 120 150C136.569 150 150 136.569 150 120C150 103.432 136.569 90 120 90Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M124.323 205C77.4491 205 39.3086 166.874 39.3086 119.999C39.3086 73.1251 77.449 34.999 124.323 34.999C145.559 34.999 165.885 42.8668 181.577 57.1586L184.436 59.7715L156.401 87.8067L153.802 85.5835C145.574 78.5386 135.107 74.6553 124.323 74.6553C99.32 74.6553 78.9649 94.9959 78.9649 119.999C78.9649 145.003 99.3199 165.344 124.323 165.344C142.354 165.344 156.603 156.133 163.316 140.441H120.628V102.171L203.968 102.286L204.589 105.217C208.934 125.846 205.455 156.191 187.843 177.903C173.262 195.876 151.897 205 124.323 205Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M190 30H50C38.95 30 30 38.95 30 50V190C30 201.05 38.95 210 50 210H190C201.05 210 210 201.05 210 190V50C210 38.95 201.05 30 190 30ZM90 170H64.77V100H90V170ZM76.94 87.17C69.23 87.17 64.08 82.03 64.08 75.17C64.08 68.31 69.22 63.17 77.79 63.17C85.5 63.17 90.65 68.31 90.65 75.17C90.65 82.03 85.51 87.17 76.94 87.17ZM180 170H155.58V131.74C155.58 121.16 149.07 118.72 146.63 118.72C144.19 118.72 136.05 120.35 136.05 131.74C136.05 133.37 136.05 170 136.05 170H110.82V100H136.05V109.77C139.3 104.07 145.81 100 158.02 100C170.23 100 180 109.77 180 131.74V170Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M112.663 37C74.3861 37 40 68.6742 40 109.188C40 146.338 70.7928 181.382 112.663 181.382C119.365 181.382 125.776 180.538 131.83 178.966C139.213 191.889 148.672 203.335 166.719 203.335C196.806 203.335 199.531 175.616 199.531 168.686H188.75C188.194 173.65 184.813 178.791 176.537 178.791C168.392 178.791 163.166 173.203 158.366 165.737C175.066 152.44 185.326 131.939 185.326 109.194C185.326 66.7707 150.94 37 112.663 37ZM113.053 50.8672C144.094 50.8672 152.826 76.8829 152.826 108.966C152.826 123.15 151.2 136.233 146.595 146.395C139.463 136.006 129.961 127.117 113.021 127.117C101.801 127.117 94.1243 130.386 88.711 135.093L93.1967 144.031C95.4767 142.931 96.9043 142.97 99.4076 142.97C111.74 142.97 118.295 153.465 124.707 165.64C121.231 166.56 117.366 167.065 113.053 167.065C79.9767 167.065 73.2911 138.866 73.2878 108.966C73.2878 76.3596 82.0135 50.8672 113.053 50.8672Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M209.43 124.772V102.096C209.43 98.103 206.756 94.5436 203.214 93.6581L182.76 87.4249C159.199 80.3235 136.975 74.0902 113.413 66.5374H112.979C109.42 65.6518 105.86 69.6453 107.649 73.2047C116.087 90.5328 124.977 115.431 124.977 115.431L154.754 126.995C153.417 126.995 58.3034 177.66 58.3034 177.66L98.3074 142.101V39.868C98.3074 35.8745 95.6336 31.8637 92.0915 30.9782C92.0915 30.9782 70.3012 22.5399 56.5324 18.095C55.6296 17.6436 54.744 17.6436 53.8585 17.6436C52.0875 17.6436 50.2992 18.095 48.5281 19.4146C46.3057 21.2029 44.9688 23.8595 44.9688 26.5333V180.768C44.9688 183.876 46.3057 186.549 48.9622 187.886C58.3034 194.554 68.0787 201.221 77.4199 207.888L90.7546 217.212C92.0915 218.115 93.8625 219.001 95.6336 219.001C97.4219 219.001 98.7589 218.549 100.078 217.664C119.195 206.1 138.763 194.554 157.862 182.99L204.985 154.984C207.659 153.213 209.43 150.539 209.43 147.431V124.772Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M60 30C43.5503 30 30 43.5503 30 60V180C30 196.45 43.5503 210 60 210H180C196.45 210 210 196.45 210 180V60C210 43.5503 196.45 30 180 30H60ZM120 70H140C140 80.05 154.71 90 160 90V110C153.95 110 146.68 107.342 140 102.852V140C140 156.54 126.54 170 110 170C93.46 170 80 156.54 80 140C80 123.46 93.46 110 110 110V130C104.48 130 100 134.49 100 140C100 145.51 104.48 150 110 150C115.52 150 120 145.51 120 140V70Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M217.564 165.157C191.555 160.869 179.67 133.933 179.285 133.057C179.233 132.9 179.11 132.62 179.04 132.462C178.253 130.887 177.465 128.664 178.13 127.089C179.268 124.394 184.676 122.678 187.914 121.646C189.052 121.278 190.137 120.946 190.977 120.613C198.836 117.498 202.756 113.437 202.669 108.501C202.599 104.528 199.553 100.888 195.073 99.3124C193.515 98.6473 191.73 98.3147 189.927 98.3147C188.702 98.3147 186.846 98.4898 185.061 99.3124C182.068 100.713 179.443 101.465 177.57 101.553C177.168 101.535 176.817 101.5 176.52 101.448L176.712 98.3673C177.588 84.4352 178.69 67.0726 173.982 56.5185C160.085 25.4163 130.646 23.001 121.947 23.001L117.991 23.036C109.31 23.036 79.923 25.4513 66.061 56.536C61.3528 67.0901 62.4379 84.4352 63.3306 98.3847L63.3656 98.9098C63.4181 99.7675 63.4706 100.625 63.5231 101.448C61.5803 101.798 57.7822 101.15 53.8441 99.3124C48.4883 96.8096 38.8444 100.118 37.5142 107.119C36.9191 110.217 37.6367 116.097 49.0484 120.596C49.9061 120.946 50.9737 121.278 52.1289 121.646C55.3494 122.678 60.7577 124.376 61.8954 127.089C62.5605 128.664 61.7729 130.887 60.8452 132.795C60.3552 133.933 48.5409 160.869 22.4795 165.157C19.154 165.7 16.7911 168.64 16.9661 172.036C17.0187 172.928 17.2462 173.821 17.6137 174.696C19.9766 180.245 28.5704 184.06 44.6028 186.668C44.8828 187.613 45.1979 189.013 45.3729 189.784C45.7055 191.376 46.073 192.986 46.5631 194.667C47.0357 196.259 48.6634 199.953 53.7392 199.953C55.2794 199.953 56.9597 199.62 58.7624 199.27C61.4228 198.745 64.7483 198.097 69.019 198.097C71.3993 198.097 73.8497 198.307 76.3176 198.71C80.8683 199.462 84.9814 202.385 89.7596 205.746C97.2157 211.032 105.669 217 118.779 217C119.129 217 119.479 216.983 119.812 216.965C120.284 216.983 120.774 217 121.264 217C134.374 217 142.828 211.014 150.301 205.746C154.852 202.508 159.157 199.48 163.726 198.71C166.194 198.307 168.644 198.097 171.024 198.097C175.137 198.097 178.393 198.622 181.298 199.2C183.364 199.602 185.009 199.795 186.532 199.795C189.927 199.795 192.535 197.852 193.48 194.597C193.97 192.951 194.32 191.359 194.67 189.748C194.81 189.153 195.143 187.648 195.44 186.65C211.473 184.043 220.067 180.227 222.412 174.731C222.797 173.856 223.007 172.946 223.077 172.001C223.252 168.658 220.889 165.717 217.564 165.157Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 240 240" fill="none">
+<path d="M120 20C64.77 20 20 64.77 20 120C20 162.37 46.36 198.55 83.56 213.12C82.69 205.21 81.89 193.07 83.91 184.44C85.73 176.64 95.63 134.73 95.63 134.73C95.63 134.73 92.64 128.74 92.64 119.89C92.64 105.98 100.7 95.61 110.73 95.61C119.26 95.61 123.38 102.02 123.38 109.69C123.38 118.27 117.92 131.1 115.1 142.98C112.74 152.94 120.09 161.05 129.91 161.05C147.68 161.05 161.34 142.31 161.34 115.26C161.34 91.32 144.14 74.58 119.57 74.58C91.12 74.58 74.42 95.92 74.42 117.98C74.42 126.57 77.73 135.79 81.86 140.8C82.68 141.79 82.79 142.66 82.55 143.67C81.79 146.83 80.11 153.62 79.78 155.01C79.35 156.84 78.33 157.23 76.44 156.34C63.95 150.52 56.14 132.26 56.14 117.6C56.14 86.06 79.06 57.08 122.22 57.08C156.91 57.08 183.87 81.8 183.87 114.84C183.87 149.31 162.14 177.04 131.98 177.04C121.85 177.04 112.32 171.77 109.06 165.56C109.06 165.56 104.04 184.65 102.83 189.34C100.57 198.02 94.48 208.92 90.4 215.56C99.75 218.43 109.69 220 120 220C175.22 220 220 175.22 220 120C220 64.78 175.23 20 120 20Z" fill="white"/>
+</svg></div><div class="c-header__pane__lg__item w-embed"><svg viewBox="0 0 300 300" fill="none"><path d="M173.618 131.023L265.957 26H244.083L163.871 117.171L99.8544 26H26L122.827 163.881L26 274H47.8736L132.524 177.699L200.146 274H274M55.7683 42.1396H89.3723L244.066 258.653H210.454" fill="currentcolor"/></svg></div></div></div><div class="c-header__pane__item u-3"><div class="o-nhg84">US Agency To Earn <br/>3 Badges from Meta</div></div><div class="c-header__pane__item u-2"><div class="o-nhg84">Over $1 Billion</div></div><div class="c-header__pane__item u-1"><div class="o-nhg84">Clients Raised Over $475M</div></div></div></div><div class="c-header__bline"></div></div></div></header>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "slug": "veed",
+  "url": "https://www.veed.io/",
+  "title": "VEED – AI Video Creation Platform | Idea to Video Workflow",
+  "description": "Generate and edit in one workflow. Create talking heads, edit with AI, dub videos, and add subtitles — all in VEED. Built for marketers and solopreneurs",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/marketing-pages-ap/_next/static/css/6dbd8c1d76b956be.css"
+  ],
+  "navbarHtmlSize": 6846
+}

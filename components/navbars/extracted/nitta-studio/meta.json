@@ -1,0 +1,15 @@
+{
+  "slug": "nitta-studio",
+  "url": "https://nitta.studio/",
+  "title": "ニッタスタジオ株式会社",
+  "description": "Crafting on the web「ウェブで“工芸”をする」by 新田聡一郎",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/fbaa4bf89093f121.css",
+    "/_next/static/css/a06fc18b8d47590f.css"
+  ],
+  "navbarHtmlSize": 3281
+}

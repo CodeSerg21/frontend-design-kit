@@ -1,0 +1,22 @@
+{
+  "slug": "cleanforms",
+  "url": "https://cleanforms.co/",
+  "title": "Cleanforms",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--gsc-rating-stars-color:#f49a13",
+    "--gsc-header-cart-icon-background-color:#f8d904",
+    "--gsc-header-cart-icon-text-color:#603e23",
+    "--gsc-tag-background-color:#f4eda8",
+    "--gsc-tag-text-color:#432918",
+    "--gsc-section-background: #fcfbf1",
+    "--gsc-section-text-color: #432918"
+  ],
+  "cssLinks": [
+    "https://cleanforms.co/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css"
+  ],
+  "navbarHtmlSize": 69593
+}

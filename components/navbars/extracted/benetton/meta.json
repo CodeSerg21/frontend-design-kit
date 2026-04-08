@@ -1,0 +1,23 @@
+{
+  "slug": "benetton",
+  "url": "https://www.benetton.com/",
+  "title": "United Colors of Benetton - Official Website | Shop Online",
+  "description": "Check out United Colors of Benetton's website for the Men's, Women's and Kid's Autumn Winter 2018 2019 Collection.",
+  "hasNavbar": true,
+  "type": "static",
+  "style": "light",
+  "features": [
+    "logo"
+  ],
+  "fontLinks": [
+    "https://gb.benetton.com/on/demandware.static/Sites-UCB_en-Site/-/default/dw4eaef60d/fonts/primeicons.woff2",
+    "https://gb.benetton.com/on/demandware.static/Sites-UCB_en-Site/-/default/dw786d2d4b/fonts/Project-Icon.woff2"
+  ],
+  "colorVars": [],
+  "cssLinks": [
+    "/on/demandware.static/Sites-UCB_en-Site/-/en_GB/v1775120485380/css/app.css",
+    "https://use.typekit.net/ptd3rhu.css",
+    "/on/demandware.static/Sites-UCB_en-Site/-/en_GB/v1775120485380/css/splash.css"
+  ],
+  "navbarHtmlSize": 1433
+}

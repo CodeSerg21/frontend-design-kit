@@ -1,0 +1,11 @@
+{
+  "slug": "skiff",
+  "url": "https://app.skiff.com/mail/inbox",
+  "title": "Skiff - Private, encrypted, secure email - 10 GB free",
+  "heroHtmlSize": 6022,
+  "fontLinks": [],
+  "cssLinks": [
+    "/styles/global.css",
+    "/_next/static/css/b71082df31b64d38.css"
+  ]
+}

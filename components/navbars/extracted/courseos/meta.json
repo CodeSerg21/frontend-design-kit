@@ -1,0 +1,22 @@
+{
+  "slug": "courseos",
+  "url": "https://www.framer.com/templates/courseos/",
+  "title": "CourseOS: Responsive Business Website Template by Cédric — Framer Marketplace",
+  "description": "The Course Operating System is a Framer template that lets you build &amp; host your online course directly in Framer and protect it with Outseta.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/creators-assets/_next/static/chunks/efebe001623ca3ca.css",
+    "/creators-assets/_next/static/chunks/ab346df99ecb3fef.css",
+    "/creators-assets/_next/static/chunks/b80374160522fff1.css",
+    "/creators-assets/_next/static/chunks/8443b5bcc4fc86c6.css",
+    "/creators-assets/_next/static/chunks/69f611ded53be150.css",
+    "/creators-assets/_next/static/chunks/a63e46ec4a2bfd20.css",
+    "/creators-assets/_next/static/chunks/bd0b6c96b58a22f3.css",
+    "/creators-assets/_next/static/chunks/2e42eee9f0de1ab0.css",
+    "/creators-assets/_next/static/chunks/8dd0e960ba8a4383.css"
+  ],
+  "navbarHtmlSize": 8587
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "rains",
+  "url": "https://www.rains.com/",
+  "title": "Rains® | Explore Our Outerwear &amp; Waterproof Clothing",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--color:#ffffff"
+  ],
+  "cssLinks": [
+    "https://www.rains.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css"
+  ],
+  "navbarHtmlSize": 82536
+}

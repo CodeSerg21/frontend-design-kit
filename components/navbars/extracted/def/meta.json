@@ -1,0 +1,16 @@
+{
+  "slug": "def",
+  "url": "https://www.defprojetos.com/",
+  "title": "DEF",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/5.0.19/fancybox/fancybox.min.css",
+    "https://www.defprojetos.com/build/assets/utils-fb968eb2.css",
+    "https://www.defprojetos.com/build/assets/app-be44a3b6.css"
+  ],
+  "navbarHtmlSize": 10145
+}

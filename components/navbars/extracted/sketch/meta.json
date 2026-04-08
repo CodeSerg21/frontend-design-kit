@@ -1,0 +1,14 @@
+{
+  "slug": "sketch",
+  "url": "https://www.sketch.com/",
+  "title": "Sketch · Design, prototype, collaborate and handoff",
+  "description": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://rsms.me/inter/inter.css"
+  ],
+  "navbarHtmlSize": 28996
+}

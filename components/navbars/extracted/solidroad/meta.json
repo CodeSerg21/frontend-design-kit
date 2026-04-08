@@ -1,0 +1,33 @@
+{
+  "slug": "solidroad",
+  "url": "https://www.solidroad.com/",
+  "title": "Solidroad | AI Optimization for Human and AI Agents",
+  "description": "The Automated Quality Management platform that optimizes human and AI agents to make every customer interaction better, faster, and more consistent.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-85d3183b-ff56-4595-b2c4-095cbe23b3f4:#fff",
+    "--token-1d0bbb43-4746-4bbe-a5ae-72a3c982584a:#fef2d1",
+    "--token-a5f38adb-e3a5-4c4f-b1bd-e4aedccbae62:#235524",
+    "--token-5cf15957-86be-48db-9ab7-eb1fed34486e:#d3ddd3",
+    "--token-d54af249-7986-48fb-8eb1-2056eb8be868:#a7bba7",
+    "--token-8b4b9d6f-3612-499a-8db6-1c67e202376e:#7b997c",
+    "--token-2de4e331-145a-4be2-ac6e-8e2dfe08b38c:#4f7750",
+    "--token-c17f2756-4919-4658-816b-9d03920edf0b:#0e220e",
+    "--token-76940339-ac85-4370-8448-b9722b085699:#f6d045",
+    "--token-b60f358a-9ac2-429f-80a1-efb8f6aa8e27:#fcf2cb",
+    "--token-d3b4efc5-05ef-4b65-ae72-752d5d5b4b3a:#fbe9a9",
+    "--token-af82cc7d-fab4-4ceb-9996-52d8fb31de0f:#f9e188",
+    "--token-4435fb82-d0dd-497c-9650-5d8e717049ee:#f8d866",
+    "--token-9c05c8b5-0ec1-4bc8-bd07-3eeb00ebb7ca:#47c163",
+    "--token-4d6de9e0-f330-4bad-a854-1ac71bfedd11:#cbeed3",
+    "--token-8ae3e06c-a29f-467a-9f72-0713676a4a5f:#aae2b7",
+    "--token-a53de02f-d16d-431e-8f09-75fa8d022c9a:#89d79b",
+    "--token-d8a4dce2-9cfb-477f-b4fb-7d28ec9f639a:#68cc7f",
+    "--token-3edb533c-e622-4bdf-88e5-d26c7bc56ad0:#1ba8a6",
+    "--token-11517f03-623d-45a4-8cbb-ebc6fbaf91eb:#bfe7e6"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 19832
+}

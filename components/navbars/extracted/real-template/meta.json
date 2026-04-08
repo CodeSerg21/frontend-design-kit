@@ -1,0 +1,25 @@
+{
+  "slug": "real-template",
+  "url": "https://realagent.framer.website/",
+  "title": "Real | Modern Real Estate Agent Website",
+  "description": "Modern business aesthetics — an elegant real estate agent website, designed for easy browsing, quick property discovery, and a seamless user experience across all devices.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-5c6d233d-1667-4ba0-87ce-8540c600778b:#fff",
+    "--token-df41efe3-3b06-4aec-a740-43df69c793df:#f0f2f3",
+    "--token-b711479a-cc47-40cf-a753-fc5ef4d81d54:#45aa3e",
+    "--token-5f18c1b5-513a-4b76-b6ad-b41f7d8e7fa8:#000",
+    "--token-cc8cc9d6-b478-4155-ac4e-db2d75b6bd33:#2bb1ff",
+    "--token-67e2eebc-f435-4b4c-aa0e-19d0b7e4fad1:#151819",
+    "--token-2d8eee63-5493-4479-bf28-14ea87fd2b2b:#1d2123",
+    "--token-2b8fb093-e7c0-401d-8443-97beab96ff9a:#8d9499",
+    "--token-e8d806da-5800-413f-b11d-f08689d57a67:#90969a66",
+    "--token-4f6e3922-fa7e-4556-ba76-86095435288f:#4e5257",
+    "--token-a3fdb390-adac-49f5-96e9-6f26315f9f08:#7d7f82",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 20061
+}

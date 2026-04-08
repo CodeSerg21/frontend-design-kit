@@ -1,0 +1,28 @@
+{
+  "slug": "inversa",
+  "url": "https://inversa.com/",
+  "title": "INVERSA - Home",
+  "description": "As a humane byproduct of ecosystem restoration that addresses the harm caused by non-native species, INVERSA™ ethical exotics restore balance to nature.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--color-white:#fff",
+    "--color-creme:#f4f3e8",
+    "--color-grey:#595a51",
+    "--color-grey-2:#404040",
+    "--color-black:#13140e",
+    "--color-black-2:#181813",
+    "--color-black-3:#171717",
+    "--color-black-4:#181815",
+    "--color-yellow:#ebfc72",
+    "--color-yellow-2:#bacd31",
+    "--color-red:#f1664d",
+    "--color-green:#00d399",
+    "--color-purple:#c084fc"
+  ],
+  "cssLinks": [
+    "/_nuxt/style.DMUfCNZ1.css"
+  ],
+  "navbarHtmlSize": 776
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "jitter",
+  "url": "https://jitter.video/",
+  "title": "Jitter ·  A fast and simple motion design tool on the web",
+  "description": "Jitter is a collaborative motion design tool that lets you create professional animations in minutes, no matter your experience with motion.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--bg-color:#fff",
+    "--primary-color:#19171c",
+    "--primary-color-alt:#fba6ec",
+    "--secondary-color:#6e6e73",
+    "--content-background:#2d2933",
+    "--item-color:#fff",
+    "--item-color:#fd3456",
+    "--check-color:#97979b",
+    "--plan-name-color:#f2f1f3",
+    "--no-cta-plan-name-color:#f2f1f3",
+    "--badge-color:#97979b",
+    "--badge-bg-color:#f2f1f3",
+    "--check-color:#50b8ff",
+    "--plan-name-color:#cce9ff",
+    "--no-cta-plan-name-color:#cce9ff",
+    "--badge-color:#29a9ff",
+    "--badge-bg-color:#e6f4ff",
+    "--check-color:#7a40ed",
+    "--plan-name-color:#e4d9fb",
+    "--no-cta-plan-name-color:#e4d9fb"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 28369
+}

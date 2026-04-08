@@ -1,0 +1,15 @@
+{
+  "slug": "humana-studio",
+  "url": "https://www.humanastudio.com/",
+  "title": "Humana Studio",
+  "description": "We design independent brands. Run by Ana Abreu and Tiago Narciso.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--bg-color:#b9b9b9",
+    "--bg-color:#ffffff"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 273
+}

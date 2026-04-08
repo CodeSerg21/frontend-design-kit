@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>polpis - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="8a4d0766-7257-01e0-b8cd-8468ff1c84dd"] {opacity:0;-webkit-transform:translate3d(0, 0, 0) scale3d(0.8, 0.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0.8, 0.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0.8, 0.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0.8, 0.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="7982dfcf-a723-9940-9d69-077156f6744f"] {opacity:0;}}@media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="8a4d0766-7257-01e0-b8cd-8468ff1c84dd"] {opacity:0;-webkit-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}}@media (max-width:767px) and (min-width:480px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="8a4d0766-7257-01e0-b8cd-8468ff1c84dd"] {opacity:0;-webkit-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}}@media (max-width:479px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="8a4d0766-7257-01e0-b8cd-8468ff1c84dd"] {opacity:0;-webkit-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}}
+
+
+.hero-overlay.is--lottie{
+	display: block;
+}
+	
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+
+.line-with-mask {
+  position: relative;
+}
+
+.line1 {
+  position: relative;
+}
+
+.line-mask {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #291F1F;
+  opacity: 0.65;
+  height: 100%;
+  width: 100%;
+  z-index: 2;
+}
+
+
+[text-split] {opacity: 0;}
+html.w-editor [text-split] {opacity: 1;}
+
+.word {
+	overflow: hidden;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+  transform-origin: bottom;
+}
+
+.mask
+{
+  overflow: hidden;
+}
+
+.w-nav-overlay{
+	max-height: 320px;
+}
+
+
+
+
+
+.horizontal-item:first-child .is--before {
+  opacity: 0;
+}
+
+.horizontal-item:last-child .is--after {
+  opacity: 0;
+}
+
+.is--after .timeline-bullet:first-child {
+  opacity: 0;
+}
+
+.is--before .timeline-bullet:last-child {
+  opacity: 0;
+}
+
+.timeline-icon {
+  transition-delay: 250ms;
+}
+
+.timeline-title {
+  transition-delay: 500ms;
+}
+
+.timeline-description {
+  transition-delay: 750ms;
+}
+
+.horizontal-item.is--active .timeline-icon__wrapper {
+  width: 15em;
+  height: 15em;
+}
+
+.horizontal-item.is--active .timeline-icon {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.horizontal-item.is--active .timeline-title {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.horizontal-item.is--active .timeline-description {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media screen and (max-width: 1024px) and (min-width: 478px) {
+  .img-tablet {
+    display: block;
+    height: 100%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .ramp-lottie {
+    display: none;
+  }
+}
+
+
+
+
+/* https://wizardry-technique.webflow.io/?designWidth=1440&maxWidthToggle=on&maxWidth=1920&scaleType=Proportional&bodyUnit=VW&minWidthToggle=on&minWidth=991&scaleDirection=Scale%20Down&desktopLargeS=&desktopLargeF=0&desktopSmallS=992&desktopSmallF=12&tabletS=991&tabletF=12&mobileS=0&mobileF=10&screenWidth=1200&emFontSize=1.2&classOrElement=&projectName= */
+body {
+ font-size: 1.1111111111111112vw;
+}
+/* Max Font Size */
+@media screen and (min-width:1920px) {
+ body {font-size: 21.333333333333332px;}
+}
+/* Container Max Width */
+.container {
+  max-width: 1920px;
+}
+/* Min Font Size */
+@media screen and (max-width:991px) {
+ body {font-size: 16px;}
+}
+
+/* Snippet gets rid of top margin on first element in any rich text*/
+.w-richtext>:first-child {
+	margin-top: 0;
+}
+
+/* Snippet gets rid of bottom margin on last element in any rich text*/
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0;
+}
+
+/* Snippet makes all link elements listed below to inherit color from their parent */
+a, 
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link
+{
+color: inherit;
+}
+
+/*Reset selects, buttons, and links styles*/
+.w-input, .w-select, a {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+input {
+    border-radius: 0;
+    -webkit-appearance: none;
+} 
+.overflow-hidden {
+	overflow: hidden;
+}
+
+body.overflow-hidden .nav-bg {
+	display: block;
+}
+body .nav-bg{
+	display: none;
+}
+
+video {
+  object-fit: cover;
+  height: 100%;
+}
+
+
+/*
+.signal-ellipse::before{
+  content:"";
+  position:absolute;
+  opacity: 0;
+  inset:0;
+  border-radius:50%;
+  animation-name:pulse;
+  animation-duration:16s;
+  animation-timing-function:linear;
+  animation-iteration-count:infinite;
+ 	box-shadow: 0px 0px 64px 24px #FF7033, 0px 0px 120px 80px rgba(255, 199, 89, 0.46);
+}
+
+.signal-ellipse::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  opacity: 0;
+  border-radius:50%;
+  animation-name:pulse;
+  animation-duration:16s;
+  animation-timing-function:linear;
+  animation-iteration-count:infinite;
+  box-shadow: 0px 0px 128px 48px #FF7033, 0px 0px 240px 160px rgba(255, 199, 89, 0.46);
+}
+
+.signal-ellipse:nth-child(1)::before {
+  animation-delay: 0s;
+}
+
+.signal-ellipse:nth-child(1)::after{
+  animation-delay: 2s;
+}
+
+.signal-ellipse:nth-child(2)::before {
+  animation-delay: 4s;
+}
+
+.signal-ellipse:nth-child(2)::after{
+  animation-delay: 6s;
+}
+
+.signal-ellipse:nth-child(3)::before {
+  animation-delay: 8s;
+}
+
+.signal-ellipse:nth-child(3)::after {
+  animation-delay: 10s;
+}
+
+.signal-ellipse:nth-child(4)::before {
+  animation-delay: 12s;
+}
+
+.signal-ellipse:nth-child(4)::after {
+  animation-delay: 14s;
+}
+
+@keyframes pulse{
+  0%{
+    transform:scale(.2);
+    opacity:.5;
+  }
+  100%{
+    transform:scale(3);
+    opacity:0;
+  }
+}
+*/
+
+
+
+
+  </style>
+  
+</head>
+<body>
+<nav role="navigation" class="navbar-menu w-nav-menu"><div class="navbar-menu-list"><a href="#technology" class="button-small-text is--navlink w-nav-link">Technology</a><a href="#platform" class="button-small-text is--navlink w-nav-link">Platform</a><a href="#uses" class="button-small-text is--navlink w-nav-link">Uses</a><a href="#about" class="button-small-text is--navlink w-nav-link">About</a><a href="#future" class="button-small-text is--navlink w-nav-link">Future</a></div><a href="#" class="navbar-button is-mobile is--navlink w-inline-block"><div class="button-small-text">Get started</div></a></nav>
+</body>
+</html>

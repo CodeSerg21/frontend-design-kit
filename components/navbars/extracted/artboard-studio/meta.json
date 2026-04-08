@@ -1,0 +1,33 @@
+{
+  "slug": "artboard-studio",
+  "url": "https://artboard.studio/",
+  "title": "Unified creative workspace",
+  "description": "Speed up content creation with powerful, focused features. A single place for creatives and agencies to create without switching tools.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-d6616c48-3053-4f92-81d9-e28b8c283c37:#c8ff62",
+    "--token-db5d24c9-843b-4eb2-9109-d05c0ce91140:#8dd500",
+    "--token-f077e5c0-3106-433b-a765-b7dcab4a9165:#af0",
+    "--token-25f1e5bf-5b75-4b00-b198-3eee4f9777a3:#b1fc03",
+    "--token-d887d1a9-b197-4e60-bf09-c1186d75b142:#5a8e20",
+    "--token-eeebf815-45da-4c1f-9149-f005bb693573:#e8feb3",
+    "--token-cf26553f-b73e-48bd-aeac-862a2bd6edb7:#a6eb05",
+    "--token-277539a4-c96a-4960-9196-21eab58c8cf8:#f1f2ed",
+    "--token-8a77f7dd-1e70-4b03-8b59-914e2f98f468:#f0f3e8",
+    "--token-e26c4aed-14a1-41f7-a170-bfca7528ad57:#dcedc8",
+    "--token-28367a44-116d-48a0-b0d9-ea7e87acffbf:#dce7ce",
+    "--token-e804a835-f260-4c40-8c1c-6be0322d17bd:#212121",
+    "--token-2f97d84f-fd89-4b2a-af92-4d57c7bd85a1:#1a1a1a",
+    "--token-87932b4a-8072-4cca-ad33-c0e76fc8638c:#8e8e8e",
+    "--token-77c4213b-eb03-46f8-8836-a6477f22f599:#d9d7d7",
+    "--token-0233d3f7-5bf4-4d77-85bd-76932d8df606:#f2f2f2",
+    "--token-fc627b2e-3f53-4788-8b58-38e9df9318cc:#fff",
+    "--token-80165985-8d0e-4978-b47a-9f0d2d6dcab8:#fcfcfc",
+    "--token-c639eaf2-eee2-4abe-88e4-a541c7638d87:#8e8e8e",
+    "--token-caeb4a1b-c43f-4bd9-8ba8-7e8d4f9499cd:#474747"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 12642
+}

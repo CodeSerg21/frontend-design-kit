@@ -1,0 +1,15 @@
+{
+  "slug": "descript",
+  "url": "https://www.descript.com/",
+  "title": "Descript – AI Video &amp; Podcast Editor | Free, Online",
+  "description": "Descript makes editing video and audio as easy as editing text. Record, transcribe, edit, and publish in one tool. Try for free, with powerful upgrades for creators &amp; teams.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://descript-website.vercel.app/_next/static/css/c94962161248015a.css",
+    "https://descript-website.vercel.app/_next/static/css/06c0485c4e07a29a.css"
+  ],
+  "navbarHtmlSize": 26388
+}

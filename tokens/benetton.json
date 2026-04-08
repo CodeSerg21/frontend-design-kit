@@ -1,0 +1,14 @@
+{
+  "slug": "benetton",
+  "url": "https://www.benetton.com/",
+  "colors": [],
+  "fonts": [
+    "https://gb.benetton.com/on/demandware.static/Sites-UCB_en-Site/-/default/dw4eaef60d/fonts/primeicons.woff2",
+    "https://gb.benetton.com/on/demandware.static/Sites-UCB_en-Site/-/default/dw786d2d4b/fonts/Project-Icon.woff2"
+  ],
+  "cssLinks": [
+    "/on/demandware.static/Sites-UCB_en-Site/-/en_GB/v1775120485380/css/app.css",
+    "https://use.typekit.net/ptd3rhu.css",
+    "/on/demandware.static/Sites-UCB_en-Site/-/en_GB/v1775120485380/css/splash.css"
+  ]
+}

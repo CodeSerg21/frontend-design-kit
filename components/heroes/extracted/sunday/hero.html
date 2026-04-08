@@ -1,0 +1,159 @@
+<section data-page-header="true" data-header-type="hero" class="[--border-radius:12px] [--container-padding:16px] [--entry-progress:0] [--exit-progress:0] lg:[--container-padding:24px]"><div class="top-0 flex flex-col items-center gap-3 pt-35 pb-16 text-primary lg:gap-6 sticky"><div><p class="max-w-xl px-6 text-center font-mono text-xs leading-[1.2] md:text-sm">The helpful home robot</p><p class="max-w-xl px-6 text-center font-mono text-xs leading-[1.2] text-secondary md:text-sm">Beta launching late 2026</p></div><h1 class="max-w-[24ch] px-4 text-center display-2 font-heading">Say hello to Memo</h1></div><div class="aspect-square h-[80svh] w-full overflow-hidden bg-black dark md:h-[120svh]" style="clip-path:inset(0px calc(var(--container-padding) * (1 - var(--entry-progress))) round calc(var(--border-radius)  * (1 - var(--entry-progress))));--entry-progress:0;--exit-progress:0"><div class="top-0 flex flex-col items-center gap-3 pt-35 pb-16 text-primary lg:gap-6 fixed z-10 w-full" style="opacity:calc(1 - var(--exit-progress));transform:scale(calc(1 - var(--exit-progress) / 40))"><div><p class="max-w-xl px-6 text-center font-mono text-xs leading-[1.2] md:text-sm">The helpful home robot</p><p class="max-w-xl px-6 text-center font-mono text-xs leading-[1.2] text-secondary md:text-sm">Beta launching late 2026</p></div><h1 class="max-w-[24ch] px-4 text-center display-2 font-heading">Say hello to Memo</h1></div><media-controller class="relative isolate overflow-hidden size-full"><template shadowrootmode="open">
+    <style>
+      
+      :host([mediaisfullscreen]) ::slotted([slot=media]) {
+        outline: none;
+      }
+
+      :host {
+        box-sizing: border-box;
+        position: relative;
+        display: inline-block;
+        line-height: 0;
+        background-color: var(--media-background-color, #000);
+        overflow: hidden;
+      }
+
+      :host(:not([audio])) [part~=layer]:not([part~=media-layer]) {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: start;
+        pointer-events: none;
+        background: none;
+      }
+
+      slot[name=media] {
+        display: var(--media-slot-display, contents);
+      }
+
+      
+      :host([audio]) slot[name=media] {
+        display: var(--media-slot-display, none);
+      }
+
+      
+      :host([audio]) [part~=layer][part~=gesture-layer] {
+        height: 0;
+        display: block;
+      }
+
+      
+      :host(:not([audio])[gesturesdisabled]) ::slotted([slot=gestures-chrome]),
+          :host(:not([audio])[gesturesdisabled]) media-gesture-receiver[slot=gestures-chrome] {
+        display: none;
+      }
+
+      
+      ::slotted(:not([slot=media]):not([slot=poster]):not(media-loading-indicator):not([role=dialog]):not([hidden])) {
+        pointer-events: auto;
+      }
+
+      :host(:not([audio])) *[part~=layer][part~=centered-layer] {
+        align-items: center;
+        justify-content: center;
+      }
+
+      :host(:not([audio])) ::slotted(media-gesture-receiver[slot=gestures-chrome]),
+      :host(:not([audio])) media-gesture-receiver[slot=gestures-chrome] {
+        align-self: stretch;
+        flex-grow: 1;
+      }
+
+      slot[name=middle-chrome] {
+        display: inline;
+        flex-grow: 1;
+        pointer-events: none;
+        background: none;
+      }
+
+      
+      ::slotted([slot=media]),
+      ::slotted([slot=poster]) {
+        width: 100%;
+        height: 100%;
+      }
+
+      
+      :host(:not([audio])) .spacer {
+        flex-grow: 1;
+      }
+
+      
+      :host(:-webkit-full-screen) {
+        
+        width: 100% !important;
+        height: 100% !important;
+      }
+
+      
+      ::slotted(:not([slot=media]):not([slot=poster]):not([noautohide]):not([hidden]):not([role=dialog])) {
+        opacity: 1;
+        transition: var(--media-control-transition-in, opacity 0.25s);
+      }
+
+      
+      :host([userinactive]:not([mediapaused]):not([mediaisairplaying]):not([mediaiscasting]):not([audio])) ::slotted(:not([slot=media]):not([slot=poster]):not([noautohide]):not([role=dialog])) {
+        opacity: 0;
+        transition: var(--media-control-transition-out, opacity 1s);
+      }
+
+      :host([userinactive]:not([noautohide]):not([mediapaused]):not([mediaiscasting]):not([audio])) ::slotted([slot=media]) {
+        cursor: none;
+      }
+
+      :host([userinactive][autohideovercontrols]:not([noautohide]):not([mediapaused]):not([mediaiscasting]):not([audio])) * {
+        --media-cursor: none;
+        cursor: none;
+      }
+
+
+      ::slotted(media-control-bar)  {
+        align-self: stretch;
+      }
+
+      
+      :host(:not([audio])[mediahasplayed]) slot[name=poster] {
+        display: none;
+      }
+
+      ::slotted([role=dialog]) {
+        width: 100%;
+        height: 100%;
+        align-self: center;
+      }
+
+      ::slotted([role=menu]) {
+        align-self: end;
+      }
+    </style>
+
+    <slot name="media" part="layer media-layer"></slot>
+    <slot name="poster" part="layer poster-layer"></slot>
+    <slot name="gestures-chrome" part="layer gesture-layer">
+      <media-gesture-receiver slot="gestures-chrome">
+        <template shadowrootmode="open">
+          
+    <style>
+      :host {
+        display: var(--media-control-display, var(--media-gesture-receiver-display, inline-block));
+        box-sizing: border-box;
+      }
+    </style>
+  
+        </template>
+      </media-gesture-receiver>
+    </slot>
+    <span part="layer vertical-layer">
+      <slot name="top-chrome" part="top chrome"></slot>
+      <slot name="middle-chrome" part="middle chrome"></slot>
+      <slot name="centered-chrome" part="layer centered-layer center centered chrome"></slot>
+      
+      <slot part="bottom chrome"></slot>
+    </span>
+    <slot name="dialog" part="layer dialog-layer"></slot>
+  </template><img alt="" fetchPriority="high" decoding="async" data-nimg="fill" class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-100 transition-none duration-0" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" sizes="(max-width: 768px) 100vw, 760px" srcSet="/_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=640&amp;q=75 640w, /_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=750&amp;q=75 750w, /_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=828&amp;q=75 828w, /_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=1080&amp;q=75 1080w, /_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=1200&amp;q=75 1200w, /_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=1920&amp;q=75 1920w, /_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=2048&amp;q=75 2048w, /_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=3840&amp;q=75 3840w" src="/_next/image?url=https%3A%2F%2Fimage.mux.com%2FxLLkokRSG7wrmPVmYfSE3Hz2TwlKI83Ohf8vHejgI4o%2Fthumbnail.webp%3Ftime%3D0&amp;w=3840&amp;q=75"/><video slot="media" muted="" loop="" draggable="false" playsInline="" crossorigin="true" class="relative z-10 h-full w-full cursor-pointer object-cover" tabindex="-1"></video></media-controller></div></section>

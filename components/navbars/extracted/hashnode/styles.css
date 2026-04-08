@@ -1,0 +1,16 @@
+
+        @keyframes card-stack {
+          0%, 100% {
+            transform: translateY(0) scale(1) rotate(0deg);
+          }
+          25% {
+            transform: translateY(-14px) scale(1.05) rotate(-1deg);
+          }
+          50% {
+            transform: translateY(-6px) scale(1.02) rotate(0.5deg);
+          }
+          75% {
+            transform: translateY(3px) scale(0.97) rotate(-0.5deg);
+          }
+        }
+      

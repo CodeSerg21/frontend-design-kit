@@ -1,0 +1,27 @@
+{
+  "slug": "pop-up-grocer",
+  "url": "https://popupgrocer.com/",
+  "title": "Pop Up Grocer",
+  "description": "Pop Up Grocer is the discovery destination for new, better-for-you products. We are open online and IRL—look for a pop-up in a city near you!",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--cr-black: #000000",
+    "--cr-white: #ffffff",
+    "--cr-subdued: #dddddd",
+    "--cr-subtle: #f9f9f9",
+    "--cr-red: #FF3C1E",
+    "--cr-tan: #C7875A",
+    "--cr-blue: #005CFF",
+    "--cr-blue-light: #C7E4FF",
+    "--cr-green: #029F58",
+    "--cr-lime: #E1EC00",
+    "--cr-yellow: #FFEA6D",
+    "--cr-yellow-light: #FFFBE3"
+  ],
+  "cssLinks": [
+    "https://popupgrocer.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css"
+  ],
+  "navbarHtmlSize": 57535
+}

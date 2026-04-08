@@ -1,0 +1,26 @@
+{
+  "slug": "artone-studio",
+  "url": "https://www.artone.studio/",
+  "title": "Artone Studio — The Design Partner for your Startup.",
+  "description": "A digital design agency built for early-stage startups. We deliver high-quality UI/UX, web and brand design for one monthly fee, without the overhead of hiring.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-30c66fdd-c1e0-48db-8b02-85686256d37a:#000",
+    "--token-146aa0f6-98bd-4d1a-8b05-2c105fce0358:#141414",
+    "--token-d72707e6-14dc-44a1-9e11-f83f7131d8d3:#292929",
+    "--token-e38cc423-4c0e-44ac-a821-73c75996d6c2:#8a8a8a",
+    "--token-ae6ed5d8-a0a0-4d4a-88bb-b3b8a94009f9:#adadad",
+    "--token-4ebe14fa-99b3-49d7-9cfc-959bf2e72c67:#d6d6d6",
+    "--token-86b9de05-eb87-4822-9a2a-9822e7ac65ec:#ebebeb",
+    "--token-751f9ca4-597d-481a-89e9-1c7950d0ce96:#f5f5f5",
+    "--token-524ebbc4-fce2-4e9c-809f-e6fd44e0bd68:#fff",
+    "--token-6c78c465-db38-4807-bad5-dc917364e0aa:#525252",
+    "--framer-link-text-color:#09f",
+    "--framer-input-icon-color:#999",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 22592
+}

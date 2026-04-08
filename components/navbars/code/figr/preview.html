@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>figr - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    html.w-mod-js:not(.w-mod-ix3) :is(.mobilenav, .story-part.number-1, .story-part.number-2, .story-part.number-3, .story-part.number-4, #bgblur, #highlight, #highlightBG, #source, .connectors, .connectorcontainer, .querybox, .querybox-search, .chip.chip-large, #text2, #text1, .gradient, .marquee, [data-wf-target*='["68bed0acd8101d63e30a38ff","be8a1015-531d-31cb-e531-91a0857ffe18"]'], [data-wf-target*='["68bed0acd8101d63e30a38ff","be8a1015-531d-31cb-e531-91a0857ffe13"]'], [data-wf-target*='["68bed0acd8101d63e30a38ff","be8a1015-531d-31cb-e531-91a0857ffe17"]'], [data-wf-target*='["68bed0acd8101d63e30a38ff","be8a1015-531d-31cb-e531-91a0857ffe19"]'], .mobilenav-item, .quotemarquee-container > .quotemarquee) {visibility: hidden !important;}
+.anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  	overflow-x: hidden;
+}
+
+
+ ::selection {color: #000000; background: #EEEBFF;}
+ 
+
+     table {
+      background-color: #FAF9F8;
+      border-collapse: separate;
+      border-spacing: 2px 2px;
+      line-height: 1.4;
+      text-align: left;
+    }
+ /* table header cell style */
+   th {
+      padding: 12px;
+      margin-bottom: 5px;
+      background-color: #F4F3F1;
+      color: #000000;
+      margin-right: 12px;
+      font-weight: 500;
+    }
+    
+    
+ /* table regular (data) cell style */
+   td {
+      padding: 10px;
+      background-color: #FAF9F8;
+    }
+    
+
+    
+
+ /* smaller breakpoints font size */
+    @media (max-width: 1250px){
+      table{
+        font-size: 1rem
+      }
+    }
+    
+    @media (max-width: 700px){
+      table{
+        font-size: 0.7rem
+      }
+    }
+   
+/* avoid flash of unstyled content */
+
+   markdown {
+      display: none;
+    }
+
+  
+  </style>
+  
+</head>
+<body>
+<nav class="dropdown-list w-dropdown-list"><div class="dropdownlist-container"><div><a data-wf-native-id-path="b118ca77-ebe0-d750-1a0d-019d22d5cb0a:9ef391e5-ccff-157c-66c7-2bb92d2106bc" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="9ef391e5-ccff-157c-66c7-2bb92d2106bc" data-wf-component-context="%5B%7B%22componentId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5caed%22%2C%22instanceId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5cb0a%22%7D%5D" href="/blog" class="dropdownlink w-inline-block"><img src="https://cdn.prod.website-files.com/68bed0abd8101d63e30a38dd/68c7feb0db31ef060a8f0b62_blogIcon.svg" loading="lazy" alt=""/><div class="content"><div class="color-text--black">Our blog</div><div class="navsmall">Actionable insights for designers and design teams to streamline their workflows and ship faster</div></div></a><a data-wf-native-id-path="b118ca77-ebe0-d750-1a0d-019d22d5cb0a:3aa2a669-7790-3620-b366-93dd9e99a786" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="3aa2a669-7790-3620-b366-93dd9e99a786" data-wf-component-context="%5B%7B%22componentId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5caed%22%2C%22instanceId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5cb0a%22%7D%5D" href="https://docs.figr.design/" target="_blank" class="dropdownlink w-inline-block"><img src="https://cdn.prod.website-files.com/68bed0abd8101d63e30a38dd/68c7feb020cf70982869c1f0_docIcon.svg" loading="lazy" alt=""/><div class="content"><div class="color-text--black">Learn</div><div class="navsmall">Experience Figr’s product-aware AI by creating your first design in just minutes</div></div></a><a data-wf-native-id-path="b118ca77-ebe0-d750-1a0d-019d22d5cb0a:f692c834-e9b8-3179-45ad-a5d6987f6244" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="f692c834-e9b8-3179-45ad-a5d6987f6244" data-wf-component-context="%5B%7B%22componentId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5caed%22%2C%22instanceId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5cb0a%22%7D%5D" href="https://docs.figr.design/changelog" target="_blank" class="dropdownlink w-inline-block"><img src="https://cdn.prod.website-files.com/68bed0abd8101d63e30a38dd/68c80f4260c963ca4eee6015_newIcon.svg" loading="lazy" alt=""/><div class="content"><div class="color-text--black">What&#x27;s new</div><div class="navsmall">Keep up to date with what’s new, improved and on the horizon for Figr</div></div></a></div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a data-wf-native-id-path="b118ca77-ebe0-d750-1a0d-019d22d5cb0a:f7c5c1b4-8535-7709-af79-7ea08f795d73_instance-0" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="f7c5c1b4-8535-7709-af79-7ea08f795d73" data-wf-cms-context="%5B%7B%22collectionId%22%3A%2268c176a959f47fae89088ba3%22%2C%22itemId%22%3A%2269d209958680b2038fc77bcf%22%7D%5D" data-wf-component-context="%5B%7B%22componentId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5caed%22%2C%22instanceId%22%3A%22b118ca77-ebe0-d750-1a0d-019d22d5cb0a%22%7D%5D" href="/blog/concept-testing-methods-cc1c8" class="dropdownblog w-inline-block"><div class="text-fineprint">Featured Blog</div><div class="color-text--black">Concept Testing Methods: How to Validate Product Ideas Before You Build</div><img src="https://cdn.prod.website-files.com/68c16ea7c1eae0d50ce60d98/69d209948680b2038fc77b74_concept-testing-methods.png" loading="lazy" alt="Concept Testing Methods: How to Validate Product Ideas Before You Build" class="dropdownblog-image"/></a></div></div></div></div></nav>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.gatsby-image-wrapper{position:relative;overflow:hidden}.gatsby-image-wrapper picture.object-fit-polyfill{position:static!important}.gatsby-image-wrapper img{bottom:0;height:100%;left:0;margin:0;max-width:none;padding:0;position:absolute;right:0;top:0;width:100%;object-fit:cover}.gatsby-image-wrapper [data-main-image]{opacity:0;transform:translateZ(0);transition:opacity .25s linear;will-change:opacity}.gatsby-image-wrapper-constrained{display:inline-block;vertical-align:top}
+.gatsby-image-wrapper noscript [data-main-image]{opacity:1!important}.gatsby-image-wrapper [data-placeholder-image]{opacity:0!important}
+
+    html {
+      --PageBg: #8d75e6;
+      --PageForegroundColor: #FFFFFF;
+      --FooterBackgroundColor: #7f69ce;
+      --FooterForegroundColor: #FFFFFF;
+      --ac10:rgba(141,117,230,0.1);--ac25:#f8f2f6;--ac50:#f3ecf7;--ac:#8d75e6;--ac100:#eadff8;--ac200:#d7c4fa;--ac300:#c2aafa;--ac400:#a990f5;--ac600:#7f69ce;--ac700:#6956a8;--ac800:#4d3e78;--ac900:#32274b;
+      --footerLinkHoverColor: #FFFFFF;
+      --GlobalNavBg:#231a32;--GlobalNavBgMobile:#8d75e6;--GlobalNavBgMobileBlurred:rgba(141,117,230,0.85);--GlobalNavBgTransparent:rgba(35,26,50,0);--GlobalNavFg:#FFFFFF;--GlobalNavFgHoverColor:#ffffff;--GlobalNavBgWhenBlurred:rgba(35,26,50,0.3);--GlobalNavLinkHighlight:rgba(255,255,255,0.06);--GlobalNavAccent:#FFFFFF;--GlobalNavAccentBrighter:#FFFFFF;--GlobalNavAccentContrast:#6956a8;--GlobalNavAccent20:rgba(255,255,255,0.2);--NavLogoColor:#FFFFFF;--BorderColor:rgba(255,255,255,0.1)
+      }
+    
+  

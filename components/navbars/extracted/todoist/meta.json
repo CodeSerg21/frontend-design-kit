@@ -1,0 +1,22 @@
+{
+  "slug": "todoist",
+  "url": "https://todoist.com/",
+  "title": "Todoist | A To-Do List to Organize Your Work &amp; Life",
+  "description": "Trusted by 30 million people and teams. Todoist is the world",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--bg-color:#f4fbf7",
+    "--bg-color:#f6faeb",
+    "--bg-color:#fff6f0",
+    "--bg-color:#fff9eb"
+  ],
+  "cssLinks": [
+    "/_astro/_slug_.-6Uo_yjt.css",
+    "/_astro/index.1pp5_YPP.css",
+    "/_astro/_slug_.CwMIkVzm.css",
+    "/_astro/index.DAfKt5uT.css"
+  ],
+  "navbarHtmlSize": 20162
+}

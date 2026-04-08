@@ -1,0 +1,166 @@
+<div class="am-home-hero-content"><div class="am-home-hero-content-top"><div data-animation="default" data-collapse="all" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="am-navbar w-nav"><div class="am-navbar-css w-embed"><style>
+	/* LIGHT MODE */
+  /* Logo */
+  [data-color-mode="light"] .am-logo-img.is-white {
+  	display: none;
+  }
+  [data-color-mode="light"] .am-logo-img.is-dark {
+  	display: block;
+  }
+  
+  /* Hamb */
+  [data-color-mode="light"] .am-burger-icon.is-white {
+  	display: none;
+  }
+  [data-color-mode="light"] .am-burger-icon.is-dark {
+  	display: block;
+  }
+  /* DARK MODE */
+  /* Logo */
+  [data-color-mode="dark"] .am-logo-img.is-dark {
+  	display: none;
+  }
+  [data-color-mode="dark"] .am-logo-img.is-white {
+  	display: block;
+  }
+  /* Hamb */
+  [data-color-mode="dark"] .am-burger-icon.is-dark {
+  	display: none;
+  }
+  [data-color-mode="dark"] .am-burger-icon.is-white {
+  	display: block;
+  }
+  /* Minified */
+  [data-color-mode="light"] .am-nav-content.is-minified {
+    background: rgba(251, 250, 249, 0.85);
+  }
+  [data-color-mode="dark"] .am-nav-content {
+  	border-color: rgba(73, 72, 70, 0.85);
+  }
+  [data-color-mode="dark"] .am-nav-content.is-minified {
+  	border-color: rgba(73, 72, 70, 0.85); /*var(--am--neutral--neutral-02);*/
+    background: rgba(39, 38, 37, 0.85);
+  }
+  /*[data-color-mode="dark"] .am-nav-content.is-minified {
+    background: rgba(39, 38, 37, 0.85);
+  }*/
+  [data-color-mode="dark"] .am-nav-content.is-minified .am-nav-btn.is-secondary {
+  	color: var(--am--secondary-white);
+    background-color: var(--am--neutral--neutral-02);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-content.is-minified .am-nav-btn.is-secondary:hover {
+    background-color: var(--am--neutral--neutral-03);
+  }
+  [data-color-mode="dark"] .am-nav-content.is-minified .am-nav-link:hover {
+    background-color: var(--am--neutral--neutral-02);
+  }
+  [data-color-mode="dark"] .am-nav-content.is-minified .am-nav-link.is-solo-link:hover {
+    background-color: transparent;
+  }
+  
+  /* Nav link */
+  [data-color-mode="dark"] .am-nav-link {
+  	color: var(--am--secondary-white);
+  }
+  [data-color-mode="dark"] .am-nav-link:hover {
+  	background-color: var(--am--secondary-dark);
+  }
+  
+  /* Main CTA */
+  [data-color-mode="dark"] .am-nav-btn {
+  	color: var(--am--primary-dark);
+    background-color: var(--am--neutral--neutral-08);
+  }
+  [data-color-mode="dark"] .am-nav-btn:hover {
+    background-color: var(--am--secondary-white);
+  }
+  [data-color-mode="dark"] .am-nav-btn:active {
+  	box-shadow: 0 6px 2px #11111103, 0 3px 2px #1111110D, 0 1px 1px #11111117, 0 0 1px #1111111f, inset 0 6px 12px #1111110D, inset 0 1px 1px #11111133;
+  }
+  
+  /* Secondary CTA */
+  [data-color-mode="dark"] .am-nav-btn.is-secondary {
+  	color: var(--am--secondary-white);
+    background-color: var(--am--secondary-dark);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-btn.is-secondary:hover {
+  	box-shadow: none;
+    background-color: var(--am--neutral--neutral-02);
+  }
+  
+  /* Dropdown */
+  [data-color-mode="dark"] .am-nav-dropdown-content {
+  	background-color: rgba(39, 38, 37, 0.85);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-link.is-dropdown.is-inner-link.is-selected {
+  	background-color: var(--am--neutral--neutral-02);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-link.is-dropdown.is-inner-link:hover {
+  	background-color: var(--am--neutral--neutral-02);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-link.is-dropdown.is-inner-inner-link.is-selected {
+  	background-color: var(--am--neutral--neutral-02);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-link.is-dropdown.is-inner-inner-link:hover {
+  	background-color: var(--am--neutral--neutral-02);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-link-description {
+  	color: var(--am--secondary-white-transparent);
+  }
+  [data-color-mode="dark"] .am-horizontal-divider {
+  	background-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-link-new-box {
+  	background-color: var(--am--secondary-dark);
+    border-color: var(--am--border-white);
+  }
+  [data-color-mode="dark"] .am-nav-link.is-solo-link:hover {
+  	color: var(--am--gradients--violet);
+    background-color: transparent;
+  }
+  [data-color-mode="dark"] .am-nav-link.is-solo-link.is-soon:hover {
+  	color: var(--am--secondary-white-transparent);
+  }
+  
+  @media only screen and (max-width: 991px) {
+  	[data-color-mode="dark"] .am-nav-content.is-minified {
+    	background-color: var(--am--secondary-dark);
+    }
+    [data-color-mode="dark"] .am-navbar-mobile-menu-wrapper {
+    	background-color: var(--am--primary-dark);
+      border-color: var(--am--border-white);
+    }
+    
+    [data-color-mode="dark"] .am-navbar-mobile-menu-wrapper .am-footer-link {
+    	color: var(--am--secondary-white);
+    }
+    [data-color-mode="dark"] .am-navbar-mobile-menu-wrapper .am-footer-link.is-new:hover {
+    	color: var(--am--secondary-white);
+    }
+    [data-color-mode="dark"] .am-navbar-mobile-menu-wrapper .am-footer-link.is-soon:hover {
+    	color: var(--am--secondary-white);
+    }
+    [data-color-mode="dark"] .am-navbar-mobile-menu-wrapper .am-footer-link.no-hover:hover {
+    	color: var(--am--secondary-white);
+    }
+    [data-color-mode="dark"] .am-paragraph-20.is-mobile-menu {
+    	color: var(--am--secondary-white);
+    }
+    [data-color-mode="dark"] .am-navbar-mobile-header-bg {
+    	background-color: var(--am--secondary-dark);
+      border-color: var(--am--border-white);
+    }
+    [data-color-mode="dark"] .am-footer-link-new-box.is-light {
+    	color: var(--am--secondary-white-transparent);
+    	background-color: var(--am--secondary-dark);
+      border-color: var(--am--border-white);
+    }
+  }
+</style></div>

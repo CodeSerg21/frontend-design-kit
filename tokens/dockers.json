@@ -1,0 +1,10 @@
+{
+  "slug": "dockers",
+  "url": "https://www.dockers.com/",
+  "colors": [],
+  "fonts": [],
+  "cssLinks": [
+    "/global/css/levi-global.min.css",
+    "/global/css/fe-styles.min.css"
+  ]
+}

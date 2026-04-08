@@ -1,0 +1,28 @@
+{
+  "slug": "mugen-studio",
+  "url": "https://mugenstudio.framer.website/",
+  "title": "Mugen Design Studio Framer Template",
+  "description": "Premium design studio Framer template. Dark mode portfolio with retainer pricing, case studies CMS &amp; conversion-focused layout. Launch in days.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-33c8dbd0-eb94-4e90-8099-e7a3fee4ad2f:#fff",
+    "--token-7354084b-2f3d-4256-9942-cf21fcb19d60:#f7f7f7",
+    "--token-bf8bd38a-4575-40c0-9459-6a86668113f1:#fafafa",
+    "--token-08cb0f10-6dc5-4949-913f-dbd7168f1cf0:#f0f0f0",
+    "--token-e3a90888-763b-420f-bb27-f2520e07d9b1:#dedede",
+    "--token-4d926bee-328f-497f-a3cd-ce0b138f5bc3:#b8b8b8",
+    "--token-46244ad7-86a7-41b8-b44b-214d95b54c13:#828282",
+    "--token-994646e0-68ea-49d7-897a-104048558f6f:#545454",
+    "--token-d1fa08ee-c247-459b-aaf3-d2091e9cede1:#050505",
+    "--token-2759885a-0605-4b0d-ae5f-9a938c3766f2:#000",
+    "--token-b507413b-2318-4ebd-ad1e-5cac9d4936ba:#363636",
+    "--token-f70aee92-91d6-40f5-b177-6fcda26a1867:#1c1c1c",
+    "--token-7354084b-2f3d-4256-9942-cf21fcb19d60:#f9fafb",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 4645
+}

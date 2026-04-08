@@ -1,0 +1,27 @@
+{
+  "slug": "swag-app",
+  "url": "https://swagapp.com/jobs/",
+  "title": "Employment Hero Jobs | Find Your Next Role in Australia",
+  "heroHtmlSize": 2736,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://employmenthero.com/wp-includes/blocks/image/style.min.css?ver=6.7.2",
+    "https://employmenthero.com/wp-includes/blocks/social-links/style.min.css?ver=6.7.2",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/navigation-search-button/style-index.css?ver=0.1.3",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/menu/style-index.css?ver=0.2.10",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/marketo-form/style-index.css?ver=0.1.15",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/breadcrumb-v2/style-index.css?ver=0.1.4",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/nlp-search-box/style-index.css?ver=0.1.2",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/jobs-filter/style-index.css?ver=0.1.3",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/job-list/style-index.css?ver=0.1.3",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/pseo-jobs-internal-linking/style-index.css?ver=0.1.0",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/pseo-company-grid/style-index.css?ver=0.1.0",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/assets/glide/glide.core.min.css?ver=0.1.1",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/assets/glide/glide.theme.min.css?ver=0.1.1",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/simple-accordion/style-index.css?ver=1.0.2",
+    "https://employmenthero.com/wp-content/plugins/employmentherocom2025-blocks/build/eh-accordion-item-block/style-index.css?ver=6.7.2",
+    "https://employmenthero.com/wp-content/themes/employmentherocom2025/assets/css/style.css?ver=1.3.3",
+    "https://employmenthero.com/wp-content/themes/employmentherocom2025/assets/css/global-patterns.css?ver=1.3.3",
+    "https://employmenthero.com/wp-content/themes/employmentherocom2025/assets/css/notification-banner.css?ver=1.3.3"
+  ]
+}

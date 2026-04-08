@@ -1,0 +1,14 @@
+{
+  "slug": "better-stack",
+  "url": "https://betterstack.com/community/guides/logging/",
+  "title": "Logging | Better Stack Community",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://betterstack.com/assets/articles-6e071f3c.css"
+  ],
+  "navbarHtmlSize": 23295
+}

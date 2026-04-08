@@ -1,0 +1,26 @@
+{
+  "slug": "profound",
+  "url": "https://www.tryprofound.com/",
+  "title": "Profound | Optimize Your Brand&#x27;s Visibility in AI Search",
+  "description": "Profound helps brands gain visibility in AI-generated answers, optimize their presence in LLM-based answer engines, and stay competitive in the zero-click world.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--background-color:#23FFBD33",
+    "--background-color:#67CAF233",
+    "--background-color:#ED3A7033",
+    "--background-color:#FFEA3533",
+    "--background-color:#935DFF33",
+    "--background-color:#E6E6E633",
+    "--focus-visible-outline-color:#505050",
+    "--xy-background-color:#0E0E10",
+    "--bg-color:#404040"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/14.5yiemnfo3k.css?dpl=dpl_8shEuZ45X6x9sZyGkDyBqqmYeYK5",
+    "/_next/static/chunks/0xps_p32pn1vt.css?dpl=dpl_8shEuZ45X6x9sZyGkDyBqqmYeYK5",
+    "/_next/static/chunks/0n1rzqb57p139.css?dpl=dpl_8shEuZ45X6x9sZyGkDyBqqmYeYK5"
+  ],
+  "navbarHtmlSize": 4323
+}

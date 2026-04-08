@@ -1,0 +1,194 @@
+<!-- Source: sutera.ch | Extracted: 2026-04-08 -->
+<!-- Asymmetric project card with unique per-project accent color, clip-path chamfer -->
+<!-- Each project gets unique sizing/position - NOT a uniform grid -->
+<!-- Font: PP Neue Montreal | Made by: Okey Studio -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #121212;
+    color: #fff;
+    font-family: 'PP Neue Montreal', system-ui, -apple-system, sans-serif;
+  }
+
+  .projects {
+    padding: 8vw;
+  }
+
+  .projects__heading {
+    font-size: max(10px, 2.54svw);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #9e9e9e;
+    margin-bottom: 4svw;
+  }
+
+  .projects__heading span {
+    font-style: italic;
+    color: #cbcbcb;
+  }
+
+  .projects__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2svw;
+  }
+
+  .project {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .project:hover {
+    transform: scale(0.98);
+  }
+
+  .project:hover .project__img {
+    transform: scale(1.05);
+  }
+
+  /* Clip-path chamfered corner */
+  .project__clip {
+    clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    position: relative;
+  }
+
+  .project__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .project__color-fill {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+  }
+
+  .project:hover .project__color-fill {
+    opacity: 0.15;
+  }
+
+  .project__info {
+    padding: 1.5svw 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .project__name {
+    font-size: 3.56svw;
+    line-height: 1.1;
+    font-weight: 400;
+  }
+
+  .project__nb {
+    font-size: max(10px, 2.54svw);
+    color: #9e9e9e;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Individual project sizing (the key to not looking like a template) */
+  .project--1 { grid-column: 1 / -1; }
+  .project--1 .project__clip { aspect-ratio: 21/9; }
+
+  .project--3 { margin-top: 8svw; }
+
+  .project--6 .project__clip {
+    width: 82%;
+  }
+
+  .project--large .project__name {
+    font-size: 5.08svw;
+  }
+</style>
+</head>
+<body>
+
+<section class="projects">
+  <h2 class="projects__heading">Some Project Examples <span>(Have fun exploring)</span></h2>
+
+  <div class="projects__grid">
+    <!-- Full-width hero project -->
+    <div class="project project--1 project--large">
+      <div class="project__clip">
+        <div class="project__color-fill" style="background: #BCD4FD;"></div>
+        <img class="project__img" src="https://placehold.co/1200x500/1a1a1a/333?text=Meta+Interaction+SDK" alt="Meta Interaction SDK">
+      </div>
+      <div class="project__info">
+        <h3 class="project__name">Meta Interaction SDK</h3>
+        <span class="project__nb">01</span>
+      </div>
+    </div>
+
+    <!-- Standard 2-col cards -->
+    <div class="project project--2">
+      <div class="project__clip">
+        <div class="project__color-fill" style="background: #E3C0A9;"></div>
+        <img class="project__img" src="https://placehold.co/600x450/1a1a1a/333?text=Meta+Horizon+OS" alt="Meta Horizon OS">
+      </div>
+      <div class="project__info">
+        <h3 class="project__name">Meta Horizon OS</h3>
+        <span class="project__nb">02</span>
+      </div>
+    </div>
+
+    <div class="project project--3">
+      <div class="project__clip">
+        <div class="project__color-fill" style="background: #C9C1FF;"></div>
+        <img class="project__img" src="https://placehold.co/600x450/1a1a1a/333?text=Reality+Labs" alt="Reality Labs">
+      </div>
+      <div class="project__info">
+        <h3 class="project__name">Meta Reality Labs</h3>
+        <span class="project__nb">03</span>
+      </div>
+    </div>
+
+    <div class="project project--4">
+      <div class="project__clip">
+        <div class="project__color-fill" style="background: #E88150;"></div>
+        <img class="project__img" src="https://placehold.co/600x450/1a1a1a/333?text=Hands+Research" alt="Hands Research">
+      </div>
+      <div class="project__info">
+        <h3 class="project__name">Hands Research</h3>
+        <span class="project__nb">04</span>
+      </div>
+    </div>
+
+    <div class="project project--5">
+      <div class="project__clip">
+        <div class="project__color-fill" style="background: #FFA796;"></div>
+        <img class="project__img" src="https://placehold.co/600x450/1a1a1a/333?text=afca.ag" alt="afca.ag">
+      </div>
+      <div class="project__info">
+        <h3 class="project__name">afca.ag</h3>
+        <span class="project__nb">05</span>
+      </div>
+    </div>
+
+    <div class="project project--6">
+      <div class="project__clip">
+        <div class="project__color-fill" style="background: #F9CCDD;"></div>
+        <img class="project__img" src="https://placehold.co/600x450/1a1a1a/333?text=Extending+Abilities" alt="Extending Abilities">
+      </div>
+      <div class="project__info">
+        <h3 class="project__name">Extending Abilities</h3>
+        <span class="project__nb">06</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

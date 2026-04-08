@@ -1,0 +1,28 @@
+{
+  "slug": "trifecta",
+  "url": "https://trifecta.framer.media/",
+  "title": "Trifecta — Creative Digital Studio Built with Framer",
+  "description": "Trifecta is a modern digital studio site crafted in Framer. Bold design, fast performance, and a clear focus on creative storytelling and web experience.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-ca8c0ac2-5150-4056-9637-089f4286d8a3:#1e1e1e",
+    "--token-0f52b39d-100c-4298-bbd4-de308a877f42:#fc3637",
+    "--token-5544bf32-2f71-4854-a73c-ec44d8ef56f1:#fff",
+    "--token-b3fae73b-e962-46b4-8310-f4a6d53c9c04:#1e1e1e99",
+    "--token-a5aaf519-2929-441d-9c06-220b490400e1:#ebe8e4",
+    "--token-88d5059b-bc5d-4e0a-ad79-b21e9a2c4948:#0a0a0a",
+    "--framer-text-color:#fff",
+    "--framer-text-color:#000",
+    "--framer-text-color:#1e1e1e",
+    "--border-color:#0000001c",
+    "--border-color:#5b1314",
+    "--framer-input-focused-border-color:#fff",
+    "--framer-link-current-text-color:#5b1314",
+    "--framer-link-hover-text-color:#fff",
+    "--framer-link-text-color:#5b1314"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 17632
+}

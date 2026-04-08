@@ -1,0 +1,18 @@
+{
+  "slug": "vimeo",
+  "url": "https://vimeo.com/",
+  "title": "Vimeo - All-in-One Video Platform",
+  "description": "The video platform trusted by 287 million creatives, entrepreneurs, and businesses. Everything you need to create, manage, and share stunning videos.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap"
+  ],
+  "colorVars": [],
+  "cssLinks": [
+    "https://f.vimeocdn.com/cms/_next/static/css/aa0ff437ede04585.css",
+    "https://f.vimeocdn.com/cms/_next/static/css/efc6d7ac74b805c3.css",
+    "https://f.vimeocdn.com/cms/_next/static/css/ae34698ad98c79d0.css"
+  ],
+  "navbarHtmlSize": 36310
+}

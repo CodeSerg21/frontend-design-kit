@@ -1,0 +1,16 @@
+{
+  "slug": "itscraft",
+  "url": "https://itscraft.com/",
+  "title": "Craft - Global Creative &amp; Design Recruitment Consultancy",
+  "heroHtmlSize": 2252,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://use.typekit.net/nqp3eij.css",
+    "/wp-content/themes/craft-2025/dist/main.43475fc9bb212447f09c.css",
+    "https://itscraft.com/wp-includes/css/dist/block-library/style.min.css?ver=6.9.4",
+    "https://itscraft.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+    "https://itscraft.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=598383a28ac5f9f156e4",
+    "https://itscraft.com/wp-includes/css/dist/components/style.min.css?ver=6.9.4",
+    "https://itscraft.com/wp-content/mu-plugins/vendor/wpex/godaddy-launch/includes/Dependencies/GoDaddy/Styles/build/latest.css?ver=2.0.2"
+  ]
+}

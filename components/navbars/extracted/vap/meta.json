@@ -1,0 +1,14 @@
+{
+  "slug": "vap",
+  "url": "https://www.vap.studio/",
+  "title": "VAP - Studio de Création Vidéo",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://vap-webflow.netlify.app/index.css"
+  ],
+  "navbarHtmlSize": 5572
+}

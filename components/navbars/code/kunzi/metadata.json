@@ -1,0 +1,15 @@
+{
+  "slug": "kunzi",
+  "category": "navbars",
+  "url": "https://www.kunzi.it/",
+  "title": "Home | I migliori prodotti per casa, cucina e outdoor | Künzi Group",
+  "type": "static",
+  "style": "dark",
+  "features": [
+    "logo",
+    "cta-button"
+  ],
+  "htmlSize": 12333,
+  "codeSize": 2277,
+  "generatedAt": "2026-04-05T16:55:24.908Z"
+}

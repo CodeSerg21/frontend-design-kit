@@ -1,0 +1,20 @@
+{
+  "slug": "workos",
+  "url": "https://workos.com",
+  "title": "WorkOS — Your app, Enterprise Ready.",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--light-1: #29363D",
+    "--light-2: #656B8A",
+    "--light-3: #8F96BD",
+    "--dark-2: #C5CAE8",
+    "--dark-3: #878CA6"
+  ],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 78721
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "zoox",
+  "url": "https://zoox.com/",
+  "title": "Zoox: It&#x27;s Not a Car | Zoox",
+  "description": "Zoox is a purpose-built autonomous vehicle designed for riders, not drivers. Learn more about the Zoox robotaxi and the future of ride-hailing.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/f455dc125d1131db.css",
+    "/_next/static/css/9af4a73436262ff6.css",
+    "/_next/static/css/02cbdb404b2b55c9.css"
+  ],
+  "navbarHtmlSize": 10301
+}

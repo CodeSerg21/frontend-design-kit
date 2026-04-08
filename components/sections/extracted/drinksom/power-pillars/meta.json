@@ -1,0 +1,47 @@
+{
+  "slug": "drinksom",
+  "section": "power-pillars",
+  "url": "https://www.drinksom.eu/",
+  "title": "SOM | Modern Elixir From Ancient Core",
+  "description": "Functional daily elixir for peak mental focus and physical stamina. Crafted from natural origins to deliver high-level cognitive performance.",
+  "hasNavbar": false,
+  "type": "next.js",
+  "style": "dark",
+  "features": [
+    "scroll-driven",
+    "sticky",
+    "icon-cards",
+    "animated-text",
+    "5-pillars",
+    "svg-icons"
+  ],
+  "fontLinks": [
+    "/fonts/ABCDiatype-Regular.woff2",
+    "/fonts/ABCDiatypeMono-Regular.woff2",
+    "/fonts/Druk-Heavy.woff2",
+    "/fonts/DrukWide-Heavy.woff2"
+  ],
+  "colorVars": [
+    "--som-black: #0e0f11",
+    "--som-black-30: #0e0f114d",
+    "--som-black-50: #0e0f1180",
+    "--som-orange-accent: #ff3a1f",
+    "--som-orange-light: #ffe6dc",
+    "--som-orange-light-16: #ffe6dc29",
+    "--som-orange-light-20: #ffe6dc33",
+    "--som-orange-light-32: #ffe6dc52",
+    "--som-orange-light-60: #ffe6dc99",
+    "--som-white: #fff",
+    "--som-white-16: #ffffff29",
+    "--som-white-20: #fff3",
+    "--som-white-30: #ffffff4d",
+    "--som-white-40: #fff6",
+    "--som-white-60: #fff9",
+    "--background: var(--som-white)",
+    "--foreground: var(--som-black)"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/a4656566251e57bd.css"
+  ],
+  "sectionHtmlSize": 12674
+}

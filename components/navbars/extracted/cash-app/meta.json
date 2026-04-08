@@ -1,0 +1,28 @@
+{
+  "slug": "cash-app",
+  "url": "https://cash.app/",
+  "title": "Send, Receive, Invest, &amp; Manage Your Money with Cash App",
+  "description": "Download Cash App to send &amp; receive money instantly, spend with the Cash App Card, buy bitcoin, invest in stocks, &amp; manage your finances.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--background-color:#FFFFFF",
+    "--text-color:#000000",
+    "--promo-pill-bg-color:#FFFFFF",
+    "--button-background-color:#00E013",
+    "--button-text-color:#000000",
+    "--button-background-color:#000000",
+    "--button-text-color:#FFFFFF"
+  ],
+  "cssLinks": [
+    "https://cash-f.squarecdn.com/web/marketing/4b20b8878f1ad57c0e935104e7b14b92f51a3743/_next/static/chunks/6d3319e2092534fa.css",
+    "https://cash-f.squarecdn.com/web/marketing/4b20b8878f1ad57c0e935104e7b14b92f51a3743/_next/static/chunks/3ff4bb99d913abcb.css",
+    "https://cash-f.squarecdn.com/web/marketing/4b20b8878f1ad57c0e935104e7b14b92f51a3743/_next/static/chunks/73cc48d9142b0b59.css",
+    "https://cash-f.squarecdn.com/web/marketing/4b20b8878f1ad57c0e935104e7b14b92f51a3743/_next/static/chunks/c8f01422b004c592.css",
+    "https://cash-f.squarecdn.com/web/marketing/4b20b8878f1ad57c0e935104e7b14b92f51a3743/_next/static/chunks/7e2761ac1edf718a.css",
+    "https://cash-f.squarecdn.com/web/marketing/4b20b8878f1ad57c0e935104e7b14b92f51a3743/_next/static/chunks/5f7bc7d87f18ccfe.css",
+    "https://cash-f.squarecdn.com/web/marketing/4b20b8878f1ad57c0e935104e7b14b92f51a3743/_next/static/chunks/9854bff3cc9516a7.css"
+  ],
+  "navbarHtmlSize": 3902
+}

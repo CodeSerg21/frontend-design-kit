@@ -1,0 +1,29 @@
+{
+  "slug": "frame-io",
+  "url": "https://frame.io/",
+  "title": "Frame.io | Home",
+  "description": "Frame.io centralizes all of your files, feedback, and people on one secure platform, so you can deliver exceptional creative faster.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/e3fcb1a409db69d5.css",
+    "/_next/static/css/fd808a0b7f6c4a8d.css",
+    "/_next/static/css/6a72ca3d10165ef6.css",
+    "/_next/static/css/adf6364fb72268e9.css",
+    "/_next/static/css/5575305dfe967083.css",
+    "/_next/static/css/f4b84578af81e71b.css",
+    "/_next/static/css/4df11a92ed8f70ff.css",
+    "/_next/static/css/234fe9b5f2b92772.css",
+    "/_next/static/css/7c6f72ad614673ff.css",
+    "/_next/static/css/fb76c7d44527bf86.css",
+    "/_next/static/css/a772fe9e3a0e1729.css",
+    "/_next/static/css/45349de4f27892c9.css",
+    "/_next/static/css/eac7c05a9826d4fd.css",
+    "/_next/static/css/18cc8c635e5e9e69.css",
+    "/_next/static/css/f3afabd8744a3602.css",
+    "/_next/static/css/b76768f3c61f0805.css"
+  ],
+  "navbarHtmlSize": 38304
+}

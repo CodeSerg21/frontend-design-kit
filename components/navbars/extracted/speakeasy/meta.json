@@ -1,0 +1,17 @@
+{
+  "slug": "speakeasy",
+  "url": "https://www.speakeasy.com/",
+  "title": "A single platform to power all your agents | SDKs, CLIs &amp; MCP | Speakeasy",
+  "description": "Your API available everywhere. Generate MCP servers, SDKs, docs &amp; Terraform providers all from OpenAPI",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/816fbeb241b4eecc.css",
+    "/_next/static/css/883ffd4aedfb5458.css",
+    "/_next/static/css/bfd943206b9b5287.css",
+    "/_next/static/css/0ecea4af920f0c9e.css"
+  ],
+  "navbarHtmlSize": 61544
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "alex-pierce",
+  "url": "https://thegeekdesigner.com/",
+  "title": "Alex Pierce – Designer. Creative Director. Geek.",
+  "description": "I",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://use.typekit.net/kxm7alv.css",
+    "css/normalize.css?v=24",
+    "css/featherlight2.css?v=29",
+    "css/main.css?v=29",
+    "css/animate.css?v=28"
+  ],
+  "navbarHtmlSize": 3908
+}

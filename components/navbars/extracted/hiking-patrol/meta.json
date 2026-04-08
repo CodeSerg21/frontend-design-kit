@@ -1,0 +1,14 @@
+{
+  "slug": "hiking-patrol",
+  "url": "https://hikingpatrol.com/",
+  "title": "Hiking Patrol Official Store",
+  "description": "From documentation to design, Hiking Patrol is a Norwegian lifestyle brand founded in Oslo by Wai Tsui. Inspired by hiking and the outdoors, it began in 2019 as a digital platform dedicated to observing and documenting the outdoor lifestyle. In 2023, it evolved into a full-fledged brand.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://hikingpatrol.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css"
+  ],
+  "navbarHtmlSize": 18990
+}

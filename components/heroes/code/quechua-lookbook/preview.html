@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>quechua-lookbook - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }
+
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: rgb(var(--color-black) / 1);--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: rgb(var(--color-white) / 1);--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--grid: rgb(var(--color-grid) / 1);--wp--preset--color--blue: rgb(var(--color-blue) / 1);--wp--preset--color--sand-100: rgb(var(--color-sand-100) / 1);--wp--preset--color--sand-150: rgb(var(--color-sand-150) / 1);--wp--preset--color--sand-200: rgb(var(--color-sand-200) / 1);--wp--preset--color--sand-300: rgb(var(--color-sand-300) / 1);--wp--preset--color--sand-400: rgb(var(--color-sand-400) / 1);--wp--preset--color--sand-500: rgb(var(--color-sand-500) / 1);--wp--preset--color--sand-600: rgb(var(--color-sand-600) / 1);--wp--preset--color--transparent: transparent;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--12: 1.2rem;--wp--preset--font-size--14: 1.4rem;--wp--preset--font-size--16: 1.6rem;--wp--preset--font-size--18: 1.8rem;--wp--preset--font-size--20: 2rem;--wp--preset--font-size--24: 2.4rem;--wp--preset--font-size--32: 3.2rem;--wp--preset--font-size--44: 4.4rem;--wp--preset--font-size--52: 5.2rem;--wp--preset--font-size--68: 6.8rem;--wp--preset--font-size--90: 9rem;--wp--preset--font-size--110: 11rem;--wp--preset--font-family--heading: Decathlon-Brand,sans-serif;--wp--preset--font-family--body: Decathlon-Display,sans-serif;--wp--preset--font-family--text: Decathlon-Text,sans-serif;--wp--preset--font-family--hand: Casey,sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-grid-color{color: var(--wp--preset--color--grid) !important;}.has-blue-color{color: var(--wp--preset--color--blue) !important;}.has-sand-100-color{color: var(--wp--preset--color--sand-100) !important;}.has-sand-150-color{color: var(--wp--preset--color--sand-150) !important;}.has-sand-200-color{color: var(--wp--preset--color--sand-200) !important;}.has-sand-300-color{color: var(--wp--preset--color--sand-300) !important;}.has-sand-400-color{color: var(--wp--preset--color--sand-400) !important;}.has-sand-500-color{color: var(--wp--preset--color--sand-500) !important;}.has-sand-600-color{color: var(--wp--preset--color--sand-600) !important;}.has-transparent-color{color: var(--wp--preset--color--transparent) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-grid-background-color{background-color: var(--wp--preset--color--grid) !important;}.has-blue-background-color{background-color: var(--wp--preset--color--blue) !important;}.has-sand-100-background-color{background-color: var(--wp--preset--color--sand-100) !important;}.has-sand-150-background-color{background-color: var(--wp--preset--color--sand-150) !important;}.has-sand-200-background-color{background-color: var(--wp--preset--color--sand-200) !important;}.has-sand-300-background-color{background-color: var(--wp--preset--color--sand-300) !important;}.has-sand-400-background-color{background-color: var(--wp--preset--color--sand-400) !important;}.has-sand-500-background-color{background-color: var(--wp--preset--color--sand-500) !important;}.has-sand-600-background-color{background-color: var(--wp--preset--color--sand-600) !important;}.has-transparent-background-color{background-color: var(--wp--preset--color--transparent) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-grid-border-color{border-color: var(--wp--preset--color--grid) !important;}.has-blue-border-color{border-color: var(--wp--preset--color--blue) !important;}.has-sand-100-border-color{border-color: var(--wp--preset--color--sand-100) !important;}.has-sand-150-border-color{border-color: var(--wp--preset--color--sand-150) !important;}.has-sand-200-border-color{border-color: var(--wp--preset--color--sand-200) !important;}.has-sand-300-border-color{border-color: var(--wp--preset--color--sand-300) !important;}.has-sand-400-border-color{border-color: var(--wp--preset--color--sand-400) !important;}.has-sand-500-border-color{border-color: var(--wp--preset--color--sand-500) !important;}.has-sand-600-border-color{border-color: var(--wp--preset--color--sand-600) !important;}.has-transparent-border-color{border-color: var(--wp--preset--color--transparent) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-12-font-size{font-size: var(--wp--preset--font-size--12) !important;}.has-14-font-size{font-size: var(--wp--preset--font-size--14) !important;}.has-16-font-size{font-size: var(--wp--preset--font-size--16) !important;}.has-18-font-size{font-size: var(--wp--preset--font-size--18) !important;}.has-20-font-size{font-size: var(--wp--preset--font-size--20) !important;}.has-24-font-size{font-size: var(--wp--preset--font-size--24) !important;}.has-32-font-size{font-size: var(--wp--preset--font-size--32) !important;}.has-44-font-size{font-size: var(--wp--preset--font-size--44) !important;}.has-52-font-size{font-size: var(--wp--preset--font-size--52) !important;}.has-68-font-size{font-size: var(--wp--preset--font-size--68) !important;}.has-90-font-size{font-size: var(--wp--preset--font-size--90) !important;}.has-110-font-size{font-size: var(--wp--preset--font-size--110) !important;}.has-heading-font-family{font-family: var(--wp--preset--font-family--heading) !important;}.has-body-font-family{font-family: var(--wp--preset--font-family--body) !important;}.has-text-font-family{font-family: var(--wp--preset--font-family--text) !important;}.has-hand-font-family{font-family: var(--wp--preset--font-family--hand) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+
+  </style>
+  
+</head>
+<body>
+<section class="product" data-id="jackets">
+    <c-fullwidth-image class="fullwidth-image  dark-section relative  block w-full h-screen-mobile xl:h-[calc(100vh+1px)] overflow-hidden" >
+    <div class="fullwidth-image-wrapper absolute-full">
+      <div class="fullwidth-image-inner absolute-full">
+        <div class="fullwidth-image-bg absolute-full">
+          <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy-manual opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-Background-V2-480x320.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-Background-V2-480x320.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-Background-V2-768x512.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-Background-V2-1200x800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-Background-V2-1600x1067.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-Background-V2-1920x1280.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      100vw" >
+  </figure>
+</div>        </div>
+    
+        <div class="absolute-center w-full px-container text-center text-sand-100 will-change-transform">
+          <h2 class="heading-52 md:heading-68 lg:heading-90 xl:heading-110 -translate-y-[82%]">
+            <span class="fullwidth-image-title inline-block">Conquer<br />
+new peaks</span>
+          </h2>
+        </div>
+    
+                  <div class="fullwidth-image-bg absolute-full select-none pointer-events-none">
+            <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy-manual opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-PNG-V2-480x320.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-PNG-V2-480x320.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-PNG-V2-768x512.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-PNG-V2-1200x800.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-PNG-V2-1600x1067.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Jacket-Intersection-PNG-V2-1920x1280.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      100vw" >
+  </figure>
+</div>          </div>
+              </div>
+              <div class="absolute left-1/2 bottom-20 md:bottom-40 hand-16 text-sand-100 text-center w-[90%] -translate-x-1/2 will-change-transform">
+          <span class="wiggle inline-block relative" data-text="Biescas  42,69724° N, 0,35672° O">Biescas  42,69724° N, 0,35672° O</span>
+        </div>
+          </div>
+  </c-fullwidth-image>
+     <c-gallery class="gallery relative block w-full h-[calc(var(--vh)*4)] xl:h-[400vh] z-1">
+    <div class="sticky top-0 w-full h-screen-mobile xl:h-screen -mt-vh xl:-mt-[90vh] overflow-hidden max-xl:will-change-transform" style="perspective: 1500px;">
+      <div class="gallery-items w-full h-full" style="transform-style: preserve-3d;">
+        <div class="card-gallery gallery-item -bottom-[20%] left-[30%] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-3-480x320.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-3-480x320.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-3-768x512.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-3-1200x800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-3-1600x1067.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-3-1920x1280.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      30vw" >
+  </figure>
+</div>          </div>
+  </div>
+        <div class="card-gallery gallery-item -top-[30rem] left-[80%] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <video class="card-gallery-video" data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Jacket-01_compressed.mp4" muted playsinline loop></video>
+          </div>
+  </div>
+        <div class="card-gallery gallery-item bottom-[70%] left-[20%] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-04-480x720.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-04-480x720.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-04-768x1152.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-04-1200x1800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-04.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-04.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      30vw" >
+  </figure>
+</div>          </div>
+  </div>
+        <div class="card-gallery gallery-item top-[50%] left-[90%] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/01/2024_10_09_MANONGUENOT_QUECHUA_DSC06005-480x320.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/01/2024_10_09_MANONGUENOT_QUECHUA_DSC06005-480x320.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/01/2024_10_09_MANONGUENOT_QUECHUA_DSC06005-768x512.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/01/2024_10_09_MANONGUENOT_QUECHUA_DSC06005-1200x800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/01/2024_10_09_MANONGUENOT_QUECHUA_DSC06005-1600x1067.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/01/2024_10_09_MANONGUENOT_QUECHUA_DSC06005-1920x1280.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      30vw" >
+  </figure>
+</div>          </div>
+  </div>
+        <div class="card-gallery gallery-item -bottom-[20%] left-[0] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-4-480x720.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-4-480x720.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-4-768x1152.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-4-1200x1800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-4.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-4.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      30vw" >
+  </figure>
+</div>          </div>
+  </div>
+        <div class="card-gallery gallery-item -top-[20%] left-[70%] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <video class="card-gallery-video" data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Jacket-02_compressed.mp4" muted playsinline loop></video>
+          </div>
+  </div>
+        <div class="card-gallery gallery-item top-[30%] left-[10%] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-06-480x720.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-06-480x720.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-06-768x1152.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-06-1200x1800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-06.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-06.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      30vw" >
+  </figure>
+</div>          </div>
+  </div>
+        <div class="card-gallery gallery-item -bottom-[20%] xl:-bottom-[40%] left-[65%] absolute w-auto max-[90vw] xl:max-w-[60vw] min-w-[60vw] xl:min-w-[40vw] h-auto">
+    <div class="rounded-16 overflow-hidden -translate-x-1/2">
+              <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-05-480x320.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-05-480x320.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-05-768x512.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-05-1200x801.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-05-1600x1067.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-05-1920x1281.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      30vw" >
+  </figure>
+</div>          </div>
+  </div>
+                      </div>
+    </div>
+    <div class="gallery-title-wrapper absolute-full -z-1">
+      <div class="sticky top-0 w-full h-screen-mobile xl:h-screen -mt-[100vh] pointer-events-none overflow-hidden">
+        <h2 class="absolute-full flex items-center body-32 md:body-68 xl:body-90 font-medium">
+          <span class="gallery-title relative max-xl:flex max-xl:justify-center xl:inline-block w-full">
+            <span class="gallery-title-left inline-block xl:absolute xl:top-1/2 xl:right-1/2 pr-5 xl:pr-10 xl:-translate-y-1/2 overflow-hidden">MH500</span>
+            <span class="gallery-title-right inline-block xl:absolute xl:top-1/2 xl:left-1/2 pl-5 xl:pl-10 xl:-translate-y-1/2 overflow-hidden">Jacket</span>
+          </span>
+        </h2>
+      </div>
+    </div>
+  </c-gallery>
+    <c-product-details class="product-details relative block w-full -mt-[calc(var(--vh)*1.3)] xl:-mt-[205vh] z-1" data-has-variant="1" style="--details-height: 350vh;">
+    <div class="sticky top-0 w-full overflow-hidden">
+      <div class="w-full h-[calc(var(--vh)-8rem)] xl:h-screen max-xl:flex max-xl:gap-x-10 max-xl:flex-nowrap p-container">
+        <div class="product-details-wrapper relative  basis-[calc(100%-1rem)]  shrink-0 xl:w-full h-full bg-sand-300 max-xl:rounded-16 max-xl:overflow-hidden">
+  
+                      <div class="product-details-detail-wrapper max-xl:hidden absolute top-1/2 left-20 w-[41.1rem] flex gap-x-20 pl-10 pr-20 py-10 bg-sand-100 rounded-16 overflow-hidden -translate-y-1/2 z-1">
+              <div class="relative w-[11.2rem] min-h-[11.2rem] h-full">
+                                  <div class="absolute-full">
+                    <div class="product-details-detail-img absolute-full rounded-12 overflow-hidden">
+                      <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500noire-480x480.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500noire-480x480.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500noire-768x768.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500noire-1200x1200.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500noire-1600x1600.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500noire-1920x1920.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      10vw" >
+  </figure>
+</div>                      <div class="product-details-detail-overlay absolute-full bg-black opacity-0 rounded-12 pointer-events-none"></div>
+                    </div>
+                  </div>
+                                  <div class="absolute-full">
+                    <div class="product-details-detail-img absolute-full rounded-12 overflow-hidden">
+                      <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-6-480x720.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-6-480x720.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-6-768x1152.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-6-1200x1800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-6-1600x2400.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-6-1920x2880.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      10vw" >
+  </figure>
+</div>                      <div class="product-details-detail-overlay absolute-full bg-black opacity-0 rounded-12 pointer-events-none"></div>
+                    </div>
+                  </div>
+                                  <div class="absolute-full">
+                    <div class="product-details-detail-img absolute-full rounded-12 overflow-hidden">
+                      <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-5-480x320.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-5-480x320.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-5-768x512.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-5-1200x800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-5-1600x1067.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-5-1920x1280.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      10vw" >
+  </figure>
+</div>                      <div class="product-details-detail-overlay absolute-full bg-black opacity-0 rounded-12 pointer-events-none"></div>
+                    </div>
+                  </div>
+                              </div>
+              <div class="flex-1">
+                <div class="relative">
+                                      <div class="product-details-detail-content flex flex-col gap-y-10 py-[0.8rem] ">
+                      <div class="detail-default-title body-24 !leading-[120%] font-medium">Ultimate waterproofing</div>
+                      <div class="detail-default-description body-14 text-sand-600/80">Stay dry with a 20,000 mm water column, thanks to a smart three-layer construction.</div>
+                    </div>
+                                      <div class="product-details-detail-content flex flex-col gap-y-10 py-[0.8rem]  absolute top-0 left-0 w-full ">
+                      <div class="detail-default-title body-24 !leading-[120%] font-medium">Breathable  performance</div>
+                      <div class="detail-default-description body-14 text-sand-600/80">Keep cool on both hikes and city walks with a breathability rating (RET) of 8.</div>
+                    </div>
+                                      <div class="product-details-detail-content flex flex-col gap-y-10 py-[0.8rem]  absolute top-0 left-0 w-full ">
+                      <div class="detail-default-title body-24 !leading-[120%] font-medium">Lightweight  performance</div>
+                      <div class="detail-default-description body-14 text-sand-600/80">Weighing just 665g (men’s size L) and 540g (women’s size M), the MH500 offers maximum protection without the added bulk.</div>
+                    </div>
+                                  </div>
+              </div>
+              
+            </div>
+          
+                      <div class="product-details-v-wrapper max-xl:hidden absolute top-1/2 left-20 w-[41.1rem] flex gap-x-20 pl-10 pr-20 py-10 bg-sand-100 rounded-16 overflow-hidden -translate-y-1/2 z-1">
+              <div class="relative w-[11.2rem] min-h-[11.2rem] h-full">
+                                  <div class="absolute-full">
+                    <div class="detail-v-img absolute-full rounded-12 overflow-hidden">
+                      <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-5-480x480.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-5-480x480.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-5-768x768.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-5-1200x1200.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-5-1600x1600.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-01-5-1920x1920.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      10vw" >
+  </figure>
+</div>                      <div class="detail-v-overlay absolute-full bg-black rounded-12 opacity-0 pointer-events-none"></div>
+                    </div>
+                  </div>
+                                  <div class="absolute-full">
+                    <div class="detail-v-img absolute-full rounded-12 overflow-hidden">
+                      <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-4-480x720.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-4-480x720.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-4-768x1152.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-4-1200x1800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-4-1600x2400.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-02-4-1920x2880.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      10vw" >
+  </figure>
+</div>                      <div class="detail-v-overlay absolute-full bg-black rounded-12 opacity-0 pointer-events-none"></div>
+                    </div>
+                  </div>
+                                  <div class="absolute-full">
+                    <div class="detail-v-img absolute-full rounded-12 overflow-hidden">
+                      <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-5-480x320.jpg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-5-480x320.jpg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-5-768x512.jpg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-5-1200x800.jpg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-5-1600x1067.jpg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/Image-03-5-1920x1280.jpg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      10vw" >
+  </figure>
+</div>                      <div class="detail-v-overlay absolute-full bg-black rounded-12 opacity-0 pointer-events-none"></div>
+                    </div>
+                  </div>
+                              </div>
+              <div class="flex-1">
+                <div class="relative">
+                                      <div class="detail-v-content flex flex-col gap-y-10 py-[0.8rem] ">
+                      <div class="detail-v-title body-24 !leading-[120%] font-medium">Top-tier waterproofing</div>
+                      <div class="detail-v-description body-14 text-sand-600/80">Equipped with a high-performance 3-layer membrane, the MH900 offers 20,000 mm waterproofing.</div>
+                    </div>
+                                      <div class="detail-v-content flex flex-col gap-y-10 py-[0.8rem]  absolute top-0 left-0 w-full ">
+                      <div class="detail-v-title body-24 !leading-[120%] font-medium">Featherlight</div>
+                      <div class="detail-v-description body-14 text-sand-600/80">Weighing just 464g (men&#039;s size L) and 429g (women&#039;s size M), it is effortlessly portable and folds down to nothing.</div>
+                    </div>
+                                      <div class="detail-v-content flex flex-col gap-y-10 py-[0.8rem]  absolute top-0 left-0 w-full ">
+                      <div class="detail-v-title body-24 !leading-[120%] font-medium">Expert craftsmanship</div>
+                      <div class="detail-v-description body-14 text-sand-600/80">Featuring a YKK FLATKNIT® Aquaguard® zipper, sealed seams, and run-off flaps over the ventilation zips, this jacket guarantees top-tier water resistance from all angles.</div>
+                    </div>
+                                  </div>
+              </div>
+            </div>
+            
+          
+          <div class="absolute-full flex flex-col justify-between xl:items-center max-xl:gap-y-20 pt-20 xl:pt-80 pb-20 xl:pb-container px-20 xl:px-container">
+            <div class="product-details-title-wrapper relative xl:w-[64%]">
+              <div class="flex flex-col gap-y-5 md:gap-y-10 items-center">
+                <div class="detail-default-main-title relative body-24 max-md:!leading-[115%] md:body-44 font-medium text-sand-600 text-center">The MH500 Jacket</div>
+                                  <div class="detail-default-subtitle body-20 md:body-32 text-sand-500 text-center">A waterproof classic that’s built to last.</div>
+                              </div>
+                              <div class="absolute top-0 w-full flex flex-col gap-y-5 md:gap-y-10 items-center">
+                  <div class="detail-v-main-title relative body-24 max-md:!leading-[115%] md:body-44 font-medium text-sand-600 text-center">The MH900 Jacket</div>
+                                      <div class="detail-v-subtitle body-20 md:body-32 text-sand-500 text-center">Ultra-light, high-tech performance to gear up for the unexpected.</div>
+                                  </div>
+                          </div>
+            
+            
+            <div class="flex relative max-xl:flex-1 h-full xl:absolute-full">
+              <div class="product-details-packshot-wrapper max-xl:flex-1 max-xl:flex max-xl:items-center absolute left-0 max-xl:w-full max-xl:h-full xl:left-1/2 xl:bottom-0  xl:w-[29vw] hd:w-[34vw]  xl:-translate-x-1/2">
+                <div class="product-details-packshot w-full h-full">
+                  <div class="w-full h-full  2xl:translate-y-[6rem] hd:translate-y-[23%] ">
+                    <div class="product-details-default-packshot h-full max-xl:!opacity-100 max-xl:!visible">
+                      <div class="image max-xl:image-contain-center w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500-Homme-PNG-1-480x717.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500-Homme-PNG-1-480x717.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500-Homme-PNG-1-768x1147.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500-Homme-PNG-1-1200x1791.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500-Homme-PNG-1.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH500-Homme-PNG-1.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      100vw" >
+  </figure>
+</div>                    </div>
+                                          <div class="product-details-variant-packshot absolute-full max-xl:hidden">
+                        <div class="image  w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-contain object-top "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG-480x763.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG-480x763.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      100vw" >
+  </figure>
+</div>                      </div>
+                                      </div>
+                </div>
+              </div>
+                          </div>
+
+            
+            <div class="w-full flex justify-between items-end">
+              <div class="w-full flex gap-x-10 mt-20 body-24 md:body-32 !leading-[115%] font-medium">
+                                  <div class="relative">
+                    <div class="product-details-switcher-default a cursor-pointer overflow-hidden">
+                      <span class="switcher-title inline-block">MH500</span>
+                    </div>
+                                          <div class="product-details-indicative-default absolute bottom-full left-4 mb-15 flex flex-col gap-y-8 max-xl:hidden">
+                        <div class="product-details-indicative-text-default wiggle font-hand text-16 leading-[100%] whitespace-nowrap rotate-2" data-text="Back to the other version">Back to the other version</div>
+                        <div class="wiggle-icon svg-wrapper relative w-[3.8rem] left-[23%] text-sand-600">
+                          <span><svg width="39" height="44" viewBox="0 0 39 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.9297 41.1711C13.1902 29.7769 13.9551 19.8212 23.0619 11.471C30.0473 5.06589 28.9457 4.8325 37.8902 3.19313" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M1.21025 28.8409C4.57097 32.5426 7.76616 36.8603 11.4935 40.2243C11.7802 40.4831 12.2635 41.199 12.6826 41.1988C15.67 41.1974 15.819 33.958 17.7391 32.4204" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</svg></span>
+                          <span class="wiggle-icon-after"><svg width="39" height="44" viewBox="0 0 39 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.9297 41.1711C13.1902 29.7769 13.9551 19.8212 23.0619 11.471C30.0473 5.06589 28.9457 4.8325 37.8902 3.19313" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M1.21025 28.8409C4.57097 32.5426 7.76616 36.8603 11.4935 40.2243C11.7802 40.4831 12.2635 41.199 12.6826 41.1988C15.67 41.1974 15.819 33.958 17.7391 32.4204" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</svg></span>
+                        </div>
+                      </div>
+                                      </div>
+                                                  <div class="relative">
+                    <div class="product-details-switcher-variant cursor-pointer overflow-hidden">
+                      <span class="switcher-title inline-block">MH900</span>
+                    </div>
+                                          <div class="product-details-indicative-variant absolute bottom-full left-1/2 -translate-x-1/2 mb-15 flex flex-col gap-y-8 max-xl:hidden">
+                        <div class="product-details-indicative-text-variant wiggle font-hand text-16 leading-[100%] whitespace-nowrap -rotate-2 -translate-x-10" data-text="Ready for the lighter version?">Ready for the lighter version?</div>
+                        <div class="wiggle-icon svg-wrapper relative w-[3.8rem] left-1/2 -translate-x-1/2 text-sand-600 -scale-x-100">
+                          <span><svg width="39" height="44" viewBox="0 0 39 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.9297 41.1711C13.1902 29.7769 13.9551 19.8212 23.0619 11.471C30.0473 5.06589 28.9457 4.8325 37.8902 3.19313" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M1.21025 28.8409C4.57097 32.5426 7.76616 36.8603 11.4935 40.2243C11.7802 40.4831 12.2635 41.199 12.6826 41.1988C15.67 41.1974 15.819 33.958 17.7391 32.4204" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</svg></span>
+                          <span class="wiggle-icon-after"><svg width="39" height="44" viewBox="0 0 39 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.9297 41.1711C13.1902 29.7769 13.9551 19.8212 23.0619 11.471C30.0473 5.06589 28.9457 4.8325 37.8902 3.19313" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M1.21025 28.8409C4.57097 32.5426 7.76616 36.8603 11.4935 40.2243C11.7802 40.4831 12.2635 41.199 12.6826 41.1988C15.67 41.1974 15.819 33.958 17.7391 32.4204" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+</svg></span>
+                        </div>
+                      </div>
+                                      </div>
+                              </div>
+              <div class="flex flex-col">
+                <div class="relative">
+                                      <div class="flex flex-col gap-y-15 max-xl:hidden pointer-events-none">
+                                              <div class="detail-default-icon-w">
+                          <div class="detail-default-icon  a  w-52 h-52 flex justify-center items-center rounded-full bg-sand-150 cursor-pointer pointer-events-auto">
+                            <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="26" viewBox="0 0 27 26" fill="none">
+  <g clip-path="url(#clip0_3527_2622)">
+    <path d="M6.58594 2.60081C7.3765 3.64325 8.41406 5.06025 9.33706 6.5455C11.1855 9.52087 11.4609 10.9842 11.4609 11.5919C11.4609 14.1602 9.27369 16.25 6.58594 16.25C3.89819 16.25 1.71094 14.1602 1.71094 11.5919C1.71094 10.9842 1.98719 9.52006 3.83481 6.54469C4.75781 5.05944 5.79456 3.64325 6.58594 2.60081ZM6.58594 0C6.55181 0 6.51687 0.0154375 6.49494 0.0463125C5.70681 1.13587 0.0859375 7.89831 0.0859375 11.5919C0.0859375 15.0621 2.99631 17.875 6.58594 17.875C10.1756 17.875 13.0859 15.0621 13.0859 11.5919C13.0859 7.89831 7.46506 1.13587 6.67694 0.0463125C6.655 0.0154375 6.62006 0 6.58594 0Z" fill="#F5F4EF"></path>
+    <path d="M21.6448 19.263L24.7404 19.2776L24.7486 17.6526L18.8011 17.625L18.7734 23.5693L20.3984 23.5774L20.4139 20.3298L26.0867 25.9994V23.7025L21.6448 19.263Z" fill="#F5F4EF"></path>
+    <path d="M15.5665 15.2251C12.8861 17.7649 11.5064 21.3887 11.4609 25.9964H13.0859C13.1298 21.8591 14.3356 18.6351 16.6739 16.4137C20.136 13.1247 25.0979 12.9947 26.0851 13.0037V11.3779C24.8363 11.3616 19.4762 11.5209 15.5665 15.2251Z" fill="#F5F4EF"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_3527_2622">
+      <rect width="26" height="26" fill="white" transform="translate(0.0859375)"></rect>
+    </clipPath>
+  </defs>
+</svg></div>
+                          </div>
+                        </div>
+                                              <div class="detail-default-icon-w">
+                          <div class="detail-default-icon  w-52 h-52 flex justify-center items-center rounded-full bg-sand-150 cursor-pointer pointer-events-auto">
+                            <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="27" viewBox="0 0 26 27" fill="none">
+  <g clip-path="url(#clip0_3527_2616)">
+    <path d="M25.7936 11.2692C25.2614 8.31333 23.7493 5.68734 21.4914 3.75359H23.677V2.13184H18.5648V7.2189H20.1946V4.7879C22.2982 6.49577 23.7054 8.8699 24.1889 11.5544C25.2955 17.7001 21.1721 23.5965 14.9954 24.6982C14.2349 24.8339 13.4614 24.8932 12.6961 24.8745L12.6562 26.4955C12.7611 26.4979 12.8659 26.4995 12.9707 26.4995C13.7417 26.4995 14.5185 26.4305 15.2823 26.2948C22.3429 25.0354 27.057 18.2949 25.7919 11.2692H25.7936Z" fill="#AFA592"></path>
+    <path d="M5.58581 19.7799V22.0297C3.53912 20.2812 2.19362 17.8876 1.76949 15.2112C0.792057 9.0435 5.03899 3.23413 11.2376 2.26157C11.9509 2.14944 12.6749 2.10394 13.3907 2.12751L13.4427 0.506568C12.6245 0.480568 11.7974 0.531756 10.9841 0.660131C3.89824 1.77163 -0.957256 8.413 0.159931 15.4639C0.644181 18.5173 2.17656 21.2481 4.50843 23.246H2.10506V24.8686L7.21731 24.8669L7.21568 19.7799H5.58581Z" fill="#AFA592"></path>
+    <path d="M13.7849 23.2498V14.9209C13.8417 14.8884 13.8962 14.8526 13.949 14.8136C14.5104 16.6515 16.2264 17.9921 18.252 17.9921C20.7317 17.9921 22.7492 15.982 22.7492 13.5104V12.6955H14.3934C14.3585 12.6345 14.3187 12.576 14.2764 12.5208C16.1249 11.9642 17.4744 10.2515 17.4744 8.23077C17.4744 5.75996 15.457 3.74902 12.9773 3.74902H12.1599V12.0966C12.1192 12.1202 12.0803 12.1446 12.0421 12.1706C11.4725 10.3473 9.76219 9.01971 7.74719 9.01971C5.26744 9.01971 3.25 11.0298 3.25 13.5015V14.3164H11.5602C11.5927 14.3725 11.6293 14.4269 11.6683 14.4789C9.82069 15.0363 8.47112 16.7482 8.47112 18.7689C8.47112 21.2397 10.4886 23.2506 12.9683 23.2506H13.7857L13.7849 23.2498ZM20.9942 14.3253C20.6416 15.5018 19.5455 16.3623 18.2512 16.3623C16.9569 16.3623 15.8608 15.5018 15.5082 14.3253H20.9942ZM5.00256 12.6865C5.35519 11.51 6.45125 10.6496 7.74556 10.6496C9.03987 10.6496 10.1359 11.51 10.4886 12.6865H5.00256ZM13.7938 5.49752C14.9744 5.84934 15.8381 6.94134 15.8381 8.23077C15.8381 9.52021 14.9744 10.6122 13.7938 10.964V5.49752ZM12.1493 21.5013C10.9687 21.1495 10.1051 20.0575 10.1051 18.7681C10.1051 17.4786 10.9687 16.3866 12.1493 16.0348V21.5013Z" fill="#AFA592"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_3527_2616">
+      <rect width="26" height="26" fill="white" transform="translate(0 0.5)"></rect>
+    </clipPath>
+  </defs>
+</svg></div>
+                          </div>
+                        </div>
+                                              <div class="detail-default-icon-w">
+                          <div class="detail-default-icon  w-52 h-52 flex justify-center items-center rounded-full bg-sand-150 cursor-pointer pointer-events-auto">
+                            <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+  <g clip-path="url(#clip0_3527_2611)">
+    <path d="M24.6886 16.5413C24.5724 16.4925 23.9557 16.2618 23.2375 16.5194C23.2326 16.521 23.2278 16.5226 23.2229 16.5242L18.5932 18.2825C18.5421 18.1752 18.4844 18.0753 18.4234 17.9859C18.1049 17.3798 17.3087 17.1718 16.9504 17.1076C16.4222 16.9963 12.3094 16.1513 10.5836 16.3268C9.38437 16.4487 8.68319 16.9419 8.1705 17.3018C7.87556 17.509 7.66269 17.6585 7.42381 17.7113C6.66981 17.877 2.37981 18.5717 0.21775 18.9154L0 18.9504V20.5957L0.473687 20.5201C0.73125 20.4795 6.78519 19.5159 7.774 19.2981C8.33056 19.1754 8.7425 18.8862 9.10569 18.631C9.55094 18.3182 9.97181 18.0225 10.7486 17.9429C12.0112 17.8145 15.4212 18.4458 16.6294 18.6993C16.6367 18.7009 16.6473 18.7025 16.6546 18.7042C16.7789 18.7269 16.9414 18.7789 17.0259 18.8212C17.0381 18.8399 17.0511 18.8594 17.0674 18.8797C17.0869 18.9089 17.1836 19.0633 17.2087 19.2534C17.2274 19.3924 17.2177 19.5784 16.9877 19.8043C16.8594 19.8725 16.6554 19.9473 16.5262 19.9319L12.2078 19.4013L12.0096 21.0141L16.3321 21.5447C16.4092 21.5536 16.4848 21.5577 16.5596 21.5577C17.2372 21.5577 17.8002 21.2172 17.9164 21.1425C17.9506 21.1205 17.9831 21.0954 18.0139 21.0685C18.4031 20.7232 18.6314 20.3422 18.7452 19.9619L23.7924 18.0452C23.9224 18.0005 24.0524 18.0363 24.0776 18.0444C24.2686 18.1265 24.3311 18.2841 24.3482 18.3377C24.3498 18.3532 24.3498 18.3426 24.3555 18.3694C24.3856 18.497 24.3815 18.6067 24.3677 18.6879C23.3521 19.2973 19.4334 21.6251 17.9018 22.1622C16.6156 22.6131 12.9667 22.618 10.5519 22.6212C9.71344 22.622 8.9895 22.6229 8.43781 22.6391C6.10187 22.7074 0.381875 24.2154 0.13975 24.2795L0.001625 24.3161V25.9972L0.554937 25.8509C0.612625 25.8355 6.33425 24.3267 8.48494 24.2633C9.01469 24.2479 9.72806 24.247 10.5536 24.2454C13.3778 24.2414 16.8927 24.2373 18.4389 23.6954C20.3564 23.0234 25.2468 20.0554 25.454 19.9294C25.8903 19.6605 26.1154 18.7692 25.9382 18.0046C25.8952 17.8047 25.6547 16.9337 24.6894 16.5389L24.6886 16.5413ZM24.0638 18.042C24.0638 18.042 24.0646 18.042 24.0662 18.0428C24.0687 18.0436 24.0711 18.0444 24.0727 18.0452C24.0671 18.0428 24.063 18.042 24.0638 18.042Z" fill="#AFA592"></path>
+    <path d="M25.4176 1.43813C25.299 0.853125 25.1966 0.34775 25.1633 0L24.8448 0.030875C24.7977 0.0325 24.7481 0.0333125 24.6961 0.0349375C22.4837 0.0950625 17.2243 0.23725 14.2092 2.84944C14.2075 2.84944 14.2067 2.84944 14.2051 2.84944V2.85431C13.5933 3.38406 13.0741 4.01537 12.6922 4.76775C11.8367 6.45206 10.8113 8.92369 10.3555 13.2202C6.36528 14.0107 2.90647 13.8491 2.43359 13.8214V15.4497C2.68466 15.4635 3.18272 15.4854 3.87009 15.4854C5.52353 15.4854 8.26328 15.3603 11.2484 14.7054C12.3112 14.7932 13.3203 14.8379 14.2725 14.8379C16.2274 14.8379 17.9434 14.6526 19.3978 14.2829C21.4168 13.7694 22.9972 12.8871 24.0948 11.6586C26.8606 8.56294 25.9571 4.10394 25.4168 1.43975L25.4176 1.43813ZM23.3571 1.71194C22.2968 4.97331 20.7985 7.18006 19.674 8.49794C18.8063 9.51519 18.0352 10.1579 17.5916 10.4902C17.9889 9.43962 18.0832 8.27612 17.863 7.11425C17.5843 5.64444 16.8482 4.3875 15.8918 3.61969C18.0385 2.20025 21.2617 1.82731 23.3571 1.71194ZM14.0645 12.2062C13.3902 12.4483 12.7101 12.6555 12.0357 12.8334C12.4891 9.14225 13.3869 6.98831 14.1417 5.50225C14.2839 5.22194 14.4553 4.96356 14.6503 4.72306C15.4011 5.2 16.0422 6.22862 16.2672 7.41569C16.4468 8.36469 16.5865 10.7193 14.0653 12.2054L14.0645 12.2062ZM16.0836 13.1519C16.7409 12.8611 17.3885 12.5344 18.0173 12.168C18.0864 12.1274 18.6771 11.7707 19.5156 11.0069C19.8113 11.0313 20.0925 11.0427 20.3606 11.0427C21.3315 11.0427 22.1278 10.8956 22.7835 10.6819C21.4396 12.1054 19.1963 12.9318 16.0844 13.1528L16.0836 13.1519ZM24.1623 8.05025C24.1273 8.07706 24.0924 8.10388 24.0558 8.1315C23.4603 8.59138 22.6234 9.2365 21.0577 9.386C22.1123 8.11931 23.2693 6.37 24.2322 4.04138C24.4093 5.33975 24.471 6.74456 24.1623 8.05025Z" fill="#AFA592"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_3527_2611">
+      <rect width="26" height="26" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg></div>
+                          </div>
+                        </div>
+                                          </div>
+                  
+                                      <div class="absolute bottom-0 left-0 flex flex-col gap-y-15 max-xl:hidden pointer-events-none">
+                                              <div class="detail-variant-icon-w">
+                          <div class="detail-v-icon  a  w-52 h-52 flex justify-center items-center rounded-full bg-sand-150 cursor-pointer pointer-events-auto">
+                            <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="26" viewBox="0 0 27 26" fill="none">
+  <g clip-path="url(#clip0_3527_2646)">
+    <path d="M6.58594 2.60081C7.3765 3.64325 8.41406 5.06025 9.33706 6.5455C11.1855 9.52087 11.4609 10.9842 11.4609 11.5919C11.4609 14.1602 9.27369 16.25 6.58594 16.25C3.89819 16.25 1.71094 14.1602 1.71094 11.5919C1.71094 10.9842 1.98719 9.52006 3.83481 6.54469C4.75781 5.05944 5.79456 3.64325 6.58594 2.60081ZM6.58594 0C6.55181 0 6.51687 0.0154375 6.49494 0.0463125C5.70681 1.13587 0.0859375 7.89831 0.0859375 11.5919C0.0859375 15.0621 2.99631 17.875 6.58594 17.875C10.1756 17.875 13.0859 15.0621 13.0859 11.5919C13.0859 7.89831 7.46506 1.13587 6.67694 0.0463125C6.655 0.0154375 6.62006 0 6.58594 0Z" fill="#AFA592"></path>
+    <path d="M21.6448 19.263L24.7404 19.2776L24.7486 17.6526L18.8011 17.625L18.7734 23.5693L20.3984 23.5774L20.4139 20.3298L26.0867 25.9994V23.7025L21.6448 19.263Z" fill="#AFA592"></path>
+    <path d="M15.5665 15.2251C12.8861 17.7649 11.5064 21.3887 11.4609 25.9964H13.0859C13.1298 21.8591 14.3356 18.6351 16.6739 16.4137C20.136 13.1247 25.0979 12.9947 26.0851 13.0037V11.3779C24.8363 11.3616 19.4762 11.5209 15.5665 15.2251Z" fill="#AFA592"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_3527_2646">
+      <rect width="26" height="26" fill="white" transform="translate(0.0859375)"></rect>
+    </clipPath>
+  </defs>
+</svg></div>
+                          </div>
+                        </div>
+                                              <div class="detail-variant-icon-w">
+                          <div class="detail-v-icon  w-52 h-52 flex justify-center items-center rounded-full bg-sand-150 cursor-pointer pointer-events-auto">
+                            <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+  <g clip-path="url(#clip0_3527_2633)">
+    <path d="M24.6886 16.5413C24.5724 16.4925 23.9557 16.2618 23.2375 16.5194C23.2326 16.521 23.2278 16.5226 23.2229 16.5242L18.5932 18.2825C18.5421 18.1752 18.4844 18.0753 18.4234 17.9859C18.1049 17.3798 17.3087 17.1718 16.9504 17.1076C16.4222 16.9963 12.3094 16.1513 10.5836 16.3268C9.38437 16.4487 8.68319 16.9419 8.1705 17.3018C7.87556 17.509 7.66269 17.6585 7.42381 17.7113C6.66981 17.877 2.37981 18.5717 0.21775 18.9154L0 18.9504V20.5957L0.473687 20.5201C0.73125 20.4795 6.78519 19.5159 7.774 19.2981C8.33056 19.1754 8.7425 18.8862 9.10569 18.631C9.55094 18.3182 9.97181 18.0225 10.7486 17.9429C12.0112 17.8145 15.4212 18.4458 16.6294 18.6993C16.6367 18.7009 16.6473 18.7025 16.6546 18.7042C16.7789 18.7269 16.9414 18.7789 17.0259 18.8212C17.0381 18.8399 17.0511 18.8594 17.0674 18.8797C17.0869 18.9089 17.1836 19.0633 17.2087 19.2534C17.2274 19.3924 17.2177 19.5784 16.9877 19.8043C16.8594 19.8725 16.6554 19.9473 16.5262 19.9319L12.2078 19.4013L12.0096 21.0141L16.3321 21.5447C16.4092 21.5536 16.4848 21.5577 16.5596 21.5577C17.2372 21.5577 17.8002 21.2172 17.9164 21.1425C17.9506 21.1205 17.9831 21.0954 18.0139 21.0685C18.4031 20.7232 18.6314 20.3422 18.7452 19.9619L23.7924 18.0452C23.9224 18.0005 24.0524 18.0363 24.0776 18.0444C24.2686 18.1265 24.3311 18.2841 24.3482 18.3377C24.3498 18.3532 24.3498 18.3426 24.3555 18.3694C24.3856 18.497 24.3815 18.6067 24.3677 18.6879C23.3521 19.2973 19.4334 21.6251 17.9018 22.1622C16.6156 22.6131 12.9667 22.618 10.5519 22.6212C9.71344 22.622 8.9895 22.6229 8.43781 22.6391C6.10187 22.7074 0.381875 24.2154 0.13975 24.2795L0.001625 24.3161V25.9972L0.554937 25.8509C0.612625 25.8355 6.33425 24.3267 8.48494 24.2633C9.01469 24.2479 9.72806 24.247 10.5536 24.2454C13.3778 24.2414 16.8927 24.2373 18.4389 23.6954C20.3564 23.0234 25.2468 20.0554 25.454 19.9294C25.8903 19.6605 26.1154 18.7692 25.9382 18.0046C25.8952 17.8047 25.6547 16.9337 24.6894 16.5389L24.6886 16.5413ZM24.0638 18.042C24.0638 18.042 24.0646 18.042 24.0662 18.0428C24.0687 18.0436 24.0711 18.0444 24.0727 18.0452C24.0671 18.0428 24.063 18.042 24.0638 18.042Z" fill="#AFA592"></path>
+    <path d="M25.4176 1.43813C25.299 0.853125 25.1966 0.34775 25.1633 0L24.8448 0.030875C24.7977 0.0325 24.7481 0.0333125 24.6961 0.0349375C22.4837 0.0950625 17.2243 0.23725 14.2092 2.84944C14.2075 2.84944 14.2067 2.84944 14.2051 2.84944V2.85431C13.5933 3.38406 13.0741 4.01537 12.6922 4.76775C11.8367 6.45206 10.8113 8.92369 10.3555 13.2202C6.36528 14.0107 2.90647 13.8491 2.43359 13.8214V15.4497C2.68466 15.4635 3.18272 15.4854 3.87009 15.4854C5.52353 15.4854 8.26328 15.3603 11.2484 14.7054C12.3112 14.7932 13.3203 14.8379 14.2725 14.8379C16.2274 14.8379 17.9434 14.6526 19.3978 14.2829C21.4168 13.7694 22.9972 12.8871 24.0948 11.6586C26.8606 8.56294 25.9571 4.10394 25.4168 1.43975L25.4176 1.43813ZM23.3571 1.71194C22.2968 4.97331 20.7985 7.18006 19.674 8.49794C18.8063 9.51519 18.0352 10.1579 17.5916 10.4902C17.9889 9.43962 18.0832 8.27612 17.863 7.11425C17.5843 5.64444 16.8482 4.3875 15.8918 3.61969C18.0385 2.20025 21.2617 1.82731 23.3571 1.71194ZM14.0645 12.2062C13.3902 12.4483 12.7101 12.6555 12.0357 12.8334C12.4891 9.14225 13.3869 6.98831 14.1417 5.50225C14.2839 5.22194 14.4553 4.96356 14.6503 4.72306C15.4011 5.2 16.0422 6.22862 16.2672 7.41569C16.4468 8.36469 16.5865 10.7193 14.0653 12.2054L14.0645 12.2062ZM16.0836 13.1519C16.7409 12.8611 17.3885 12.5344 18.0173 12.168C18.0864 12.1274 18.6771 11.7707 19.5156 11.0069C19.8113 11.0313 20.0925 11.0427 20.3606 11.0427C21.3315 11.0427 22.1278 10.8956 22.7835 10.6819C21.4396 12.1054 19.1963 12.9318 16.0844 13.1528L16.0836 13.1519ZM24.1623 8.05025C24.1273 8.07706 24.0924 8.10388 24.0558 8.1315C23.4603 8.59138 22.6234 9.2365 21.0577 9.386C22.1123 8.11931 23.2693 6.37 24.2322 4.04138C24.4093 5.33975 24.471 6.74456 24.1623 8.05025Z" fill="#AFA592"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_3527_2633">
+      <rect width="26" height="26" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg></div>
+                          </div>
+                        </div>
+                                              <div class="detail-variant-icon-w">
+                          <div class="detail-v-icon  w-52 h-52 flex justify-center items-center rounded-full bg-sand-150 cursor-pointer pointer-events-auto">
+                            <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+  <path d="M21.5589 19.265L24.6546 19.2796L24.6628 17.6546L18.7151 17.627L18.6875 23.5713L20.3125 23.5795L20.328 20.3318L26.001 26.0016V23.7046L21.5589 19.265Z" fill="#AFA592"></path>
+  <path d="M15.4806 15.2251C12.8002 17.7651 11.4205 21.3889 11.375 25.9967H13C13.0439 21.8593 14.2497 18.6353 16.5881 16.4139C20.0502 13.1248 25.0123 12.9948 25.9995 13.0037V11.3779C24.7507 11.3616 19.3905 11.5209 15.4806 15.2251Z" fill="#AFA592"></path>
+  <path d="M6.61681 22.127C5.46223 22.3196 4.3832 22.0661 3.58125 21.4136C2.9158 20.8725 2.51523 20.112 2.48273 19.3271C2.46729 19.0557 2.38766 16.5076 4.65865 13.6086L5.13478 13L5.76611 13.4453C5.80023 13.4696 6.6095 14.0425 7.48377 14.8818C8.71555 16.0648 9.45494 17.1731 9.68082 18.1757C9.8612 18.9769 9.68569 19.8511 9.19818 20.5743C8.64811 21.3901 7.74052 21.9393 6.64119 22.1229L6.61681 22.127ZM6.36168 20.5223C7.03445 20.4102 7.54633 20.116 7.85022 19.6667C8.08503 19.3189 8.17685 18.8956 8.09478 18.5341C7.84128 17.4087 6.434 16.0551 5.46548 15.2629C4.01513 17.4388 4.09964 19.1532 4.10451 19.2312L4.10614 19.2564C4.11832 19.5733 4.3052 19.908 4.60665 20.1534C5.04216 20.5077 5.66211 20.6385 6.35437 20.5239L6.36168 20.5223Z" fill="#AFA592"></path>
+  <path d="M18.0804 10.7634C17.029 11.2769 15.9223 11.3419 14.9668 10.9454C14.1746 10.6163 13.5741 10.002 13.319 9.25858C13.2264 9.00264 12.4236 6.58296 13.774 3.15658L14.0576 2.4375L14.7897 2.68451C14.8295 2.69751 15.7679 3.01601 16.8453 3.57177C18.3631 4.35423 19.3877 5.20575 19.8906 6.10276C20.292 6.8194 20.3725 7.70749 20.1116 8.5395C19.8167 9.47796 19.1033 10.2637 18.1023 10.7528L18.0804 10.7634ZM17.3783 9.29758C17.991 8.99858 18.398 8.57038 18.5605 8.05281C18.6865 7.65223 18.6532 7.22079 18.472 6.89741C17.9081 5.89151 16.1734 4.9953 15.0188 4.51186C14.2485 7.01116 14.8189 8.62969 14.8457 8.70363L14.8538 8.72719C14.9554 9.02701 15.2309 9.29514 15.5892 9.44465C16.1076 9.65996 16.7397 9.60878 17.3702 9.30164L17.3775 9.29839L17.3783 9.29758Z" fill="#AFA592"></path>
+  <path d="M2.3785 8.53874C1.29623 8.0943 0.51215 7.31022 0.174143 6.33276C-0.106176 5.52187 -0.0460495 4.66547 0.339896 3.98052C0.469899 3.74164 1.74474 1.53403 5.202 0.265693L5.92758 0L6.22983 0.710952C6.24608 0.749141 6.63203 1.66241 6.93266 2.8365C7.35679 4.49078 7.40067 5.8225 7.06429 6.79427C6.79534 7.57022 6.18514 8.22105 5.3905 8.57856C4.49348 8.98238 3.43234 8.971 2.40125 8.54768L2.3785 8.53874ZM3.00739 7.04046C3.6379 7.29965 4.2286 7.31997 4.72343 7.09734C5.10612 6.92508 5.40675 6.61389 5.52863 6.26369C5.90564 5.17411 5.423 3.28176 5.01756 2.09792C2.63851 3.18344 1.8073 4.68497 1.76993 4.75404L1.75774 4.77598C1.60092 5.05142 1.58305 5.43493 1.71061 5.80219C1.89424 6.33276 2.3525 6.77071 3.00089 7.03802L3.0082 7.04127L3.00739 7.04046Z" fill="#AFA592"></path>
+</svg></div>
+                          </div>
+                        </div>
+                                          </div>
+                                  </div>
+              </div>
+
+                          </div>
+
+            
+                          <div class="product-details-popup-default absolute-full flex z-1 pointer-events-none">
+  <div class="product-details-popup-overlay absolute-full bg-sand-600 opacity-0 pointer-events-none"></div>
+  <div class="product-details-popup-left relative basis-1/2 flex justify-center items-center z-1 max-xl:hidden">
+          <div class="relative xl:w-[50%] hd:w-[45%] h-auto">
+                  <div class="absolute -right-30 top-0 flex flex-col gap-y-4 max-xl:hidden">
+            <div class="absolute -top-15 left-1/2 -translate-x-[40%] hand-14 whitespace-nowrap text-sand-100">
+              <span class="wiggle inline-block relative" data-text="Less than 700 g*">Less than 700 g*</span>
+            </div>
+            <div class="svg-wrapper relative w-[4rem] text-sand-600">
+              <span><svg width="41" height="42" viewBox="0 0 41 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9561 32.6992C18.5882 27.8248 22.89 27.8213 28.0276 20.9574C30.0625 14.636 30.459 15.4746 29.2787 8.21575" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M12.5624 24.3192C11.6472 27.434 10.9545 27.7379 11.9682 31.7581C12.0462 32.0673 12.0492 32.7806 12.3369 32.9729C16.5945 34.3458 17.1765 35.159 19.3779 36.0439" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+              <span class="wiggle-icon-after"><svg width="41" height="42" viewBox="0 0 41 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9561 32.6992C18.5882 27.8248 22.89 27.8213 28.0276 20.9574C30.0625 14.636 30.459 15.4746 29.2787 8.21575" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M12.5624 24.3192C11.6472 27.434 10.9545 27.7379 11.9682 31.7581C12.0462 32.0673 12.0492 32.7806 12.3369 32.9729C16.5945 34.3458 17.1765 35.159 19.3779 36.0439" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+            </div>
+          </div>
+                          <div class="absolute left-30 top-[calc(100%_+_1.5rem)] flex flex-col gap-y-4 max-xl:hidden">
+            <div class="absolute top-[calc(100%_+_1.5rem)] left-1/2 -translate-x-[40%] hand-14 whitespace-nowrap text-sand-100">
+              <span class="wiggle inline-block relative" data-text="20,000 mm water column">20,000 mm water column</span>
+            </div>
+            <div class="svg-wrapper relative w-[4rem] text-sand-600">
+              <span><svg width="36" height="37" viewBox="0 0 36 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 6.77275C18.1803 10.8983 13.3785 14.2714 13.1758 22.9265C13.0203 29.5655 12.402 28.8741 15.5956 35.4986" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M14.9916 5.38715C19.0474 6.15823 18.6724 5.699 22.6485 6.87388C22.9543 6.96426 23.6669 6.99596 23.8475 7.29122C25.1343 9.39576 23.9042 12.7273 23.6491 14.7425" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+              <span class="wiggle-icon-after"><svg width="36" height="37" viewBox="0 0 36 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 6.77275C18.1803 10.8983 13.3785 14.2714 13.1758 22.9265C13.0203 29.5655 12.402 28.8741 15.5956 35.4986" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M14.9916 5.38715C19.0474 6.15823 18.6724 5.699 22.6485 6.87388C22.9543 6.96426 23.6669 6.99596 23.8475 7.29122C25.1343 9.39576 23.9042 12.7273 23.6491 14.7425" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+            </div>
+          </div>
+                <div class="image product-details-popup-default w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/MH500-Drawing.svg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/MH500-Drawing.svg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/MH500-Drawing.svg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/MH500-Drawing.svg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/MH500-Drawing.svg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/MH500-Drawing.svg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      50vw" >
+  </figure>
+</div>      </div>
+      </div>
+  <div class="product-details-popup-right relative basis-full xl:basis-1/2 xl:bg-sand-300 h-full max-xl:px-20 xl:pl-5 grid grid-cols-8 gap-x-grid z-1">
+    <div class="absolute left-0 top-1/2 -translate-x-1/2 -translate-y-1/2 max-xl:hidden">
+      <div class="product-details-popup-close w-52 h-52 cursor-pointer scale-0">
+        <div class="flex justify-center items-center w-full h-full rounded-full bg-sand-500 transition-transform duration-smooth ease-out xl:hover:scale-110">
+          <span class="svg-wrapper w-[1.4rem] h-[1.4rem] text-sand-100 rotate-45"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6 6V0H8V6H14V8H8V14H6V8H0V6H6Z" fill="currentColor"/>
+</svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="col-span-full xl:col-start-2 xl:col-end-8 pt-20 pb-75 xl:py-75 flex flex-col overflow-y-scroll nsb" data-lenis-prevent>
+      <div class="flex flex-col xl:justify-center flex-1 max-xl:text-sand-100">
+        <div class="body-24 md:body-44 font-medium mb-20 xl:mb-40">The MH500 Jacket</div>
+                  <div class="body-18 md:body-24 font-medium mb-20">Engineered for explorers, the MH500 jacket combines top-tier performance with sleek design, keeping you ready for any adventure, rain or shine.</div>
+                          <div class="body-16">Whether you’re hitting the trails or adding an outdoor edge to your everyday look, this jacket is built to keep you dry, comfortable and stylish whatever the weather. <br />
+<br />
+*Less than 700g for the men's model and less than 600g for the women's model.</div>
+              </div>
+    </div>
+  </div>
+</div>            
+            
+                          <div class="product-details-popup-variant absolute-full flex z-1 pointer-events-none">
+  <div class="product-details-popup-overlay absolute-full bg-sand-600 opacity-0 pointer-events-none"></div>
+  <div class="product-details-popup-left relative basis-1/2 flex justify-center items-center z-1 max-xl:hidden">
+          <div class="relative xl:w-[50%] hd:w-[45%] h-auto">
+                  <div class="absolute -right-30 top-0 flex flex-col gap-y-4 max-xl:hidden">
+            <div class="absolute -top-15 left-1/2 -translate-x-[40%] hand-14 whitespace-nowrap text-sand-100">
+              <span class="wiggle inline-block relative" data-text="Less than 500 g">Less than 500 g</span>
+            </div>
+            <div class="svg-wrapper relative w-[4rem] text-sand-600">
+              <span><svg width="41" height="42" viewBox="0 0 41 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9561 32.6992C18.5882 27.8248 22.89 27.8213 28.0276 20.9574C30.0625 14.636 30.459 15.4746 29.2787 8.21575" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M12.5624 24.3192C11.6472 27.434 10.9545 27.7379 11.9682 31.7581C12.0462 32.0673 12.0492 32.7806 12.3369 32.9729C16.5945 34.3458 17.1765 35.159 19.3779 36.0439" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+              <span class="wiggle-icon-after"><svg width="41" height="42" viewBox="0 0 41 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9561 32.6992C18.5882 27.8248 22.89 27.8213 28.0276 20.9574C30.0625 14.636 30.459 15.4746 29.2787 8.21575" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M12.5624 24.3192C11.6472 27.434 10.9545 27.7379 11.9682 31.7581C12.0462 32.0673 12.0492 32.7806 12.3369 32.9729C16.5945 34.3458 17.1765 35.159 19.3779 36.0439" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+            </div>
+          </div>
+                          <div class="absolute left-30 top-[calc(100%_+_1.5rem)] flex flex-col gap-y-4 max-xl:hidden">
+            <div class="absolute top-[calc(100%_+_1.5rem)] left-1/2 -translate-x-[40%] hand-14 whitespace-nowrap text-sand-100">
+              <span class="wiggle inline-block relative" data-text="20,000 mm water column">20,000 mm water column</span>
+            </div>
+            <div class="svg-wrapper relative w-[4rem] text-sand-600">
+              <span><svg width="36" height="37" viewBox="0 0 36 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 6.77275C18.1803 10.8983 13.3785 14.2714 13.1758 22.9265C13.0203 29.5655 12.402 28.8741 15.5956 35.4986" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M14.9916 5.38715C19.0474 6.15823 18.6724 5.699 22.6485 6.87388C22.9543 6.96426 23.6669 6.99596 23.8475 7.29122C25.1343 9.39576 23.9042 12.7273 23.6491 14.7425" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+              <span class="wiggle-icon-after"><svg width="36" height="37" viewBox="0 0 36 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 6.77275C18.1803 10.8983 13.3785 14.2714 13.1758 22.9265C13.0203 29.5655 12.402 28.8741 15.5956 35.4986" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M14.9916 5.38715C19.0474 6.15823 18.6724 5.699 22.6485 6.87388C22.9543 6.96426 23.6669 6.99596 23.8475 7.29122C25.1343 9.39576 23.9042 12.7273 23.6491 14.7425" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+            </div>
+          </div>
+                <div class="image product-details-popup-variant w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      50vw" >
+  </figure>
+</div>      </div>
+      </div>
+  <div class="product-details-popup-right relative basis-full xl:basis-1/2 xl:bg-sand-300 h-full max-xl:px-20 xl:pl-5 grid grid-cols-8 gap-x-grid z-1">
+    <div class="absolute left-0 top-1/2 -translate-x-1/2 -translate-y-1/2 max-xl:hidden">
+      <div class="product-details-popup-close w-52 h-52 cursor-pointer scale-0">
+        <div class="flex justify-center items-center w-full h-full rounded-full bg-sand-500 transition-transform duration-smooth ease-out xl:hover:scale-110">
+          <span class="svg-wrapper w-[1.4rem] h-[1.4rem] text-sand-100 rotate-45"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6 6V0H8V6H14V8H8V14H6V8H0V6H6Z" fill="currentColor"/>
+</svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="col-span-full xl:col-start-2 xl:col-end-8 pt-20 pb-75 xl:py-75 flex flex-col overflow-y-scroll nsb" data-lenis-prevent>
+      <div class="flex flex-col xl:justify-center flex-1 max-xl:text-sand-100">
+        <div class="body-24 md:body-44 font-medium mb-20 xl:mb-40">The MH900 Jacket</div>
+                  <div class="body-18 md:body-24 font-medium mb-20">The MH900 jacket isn’t just a rain protector, it’s the result of countless hours of design and testing to create the ultimate outdoor companion.</div>
+                          <div class="body-16">With a sleek, balanced fit, the MH900 blends high-tech features with timeless design, ensuring it’s not only a piece of gear but a stylish go-to staple for every adventure. <br />
+Featherlight, compact, and always ready to face the elements, this jacket redefines what it means to be prepared.</div>
+              </div>
+    </div>
+  </div>
+</div>            
+            
+                          <div class="product-details-popup-button absolute max-xl:bottom-20 xl:top-1/2 right-20 xl:-translate-y-1/2 cursor-pointer max-xl:z-1">
+                <div class="product-details-popup-text absolute right-[90%] bottom-[80%] flex flex-col items-end gap-y-10 max-xl:hidden">
+                  <div class="wiggle font-hand text-16 leading-[100%] whitespace-nowrap rotate-[11deg]" data-text="Learn more">Learn more</div>
+                  <span class="wiggle-icon relative svg-wrapper w-[2.6rem] text-sand-600 mr-20">
+                    <span><svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.2953 24.0434C18.7544 22.4446 12.9948 21.3211 9.28257 13.4999C6.43508 7.50053 6.15213 8.38389 6.36897 1.03291" stroke="#2A2928" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M18.0884 28.7778C21.478 26.4208 21.3226 26.993 24.4748 24.2998C24.7173 24.0926 25.3551 23.7733 25.3997 23.4301C25.7172 20.9838 23.2362 18.4427 22.182 16.7064" stroke="#2A2928" stroke-width="1.5" stroke-linecap="round"/>
+</svg></span>
+                    <span class="wiggle-icon-after"><svg width="30" height="31" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.2953 24.0434C18.7544 22.4446 12.9948 21.3211 9.28257 13.4999C6.43508 7.50053 6.15213 8.38389 6.36897 1.03291" stroke="#2A2928" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M18.0884 28.7778C21.478 26.4208 21.3226 26.993 24.4748 24.2998C24.7173 24.0926 25.3551 23.7733 25.3997 23.4301C25.7172 20.9838 23.2362 18.4427 22.182 16.7064" stroke="#2A2928" stroke-width="1.5" stroke-linecap="round"/>
+</svg></span>
+                  </span>
+                </div>
+                <div class="detail-default-popup">
+                  <div class="w-52 h-52 flex justify-center items-center rounded-full bg-sand-500 transition-transform duration-smooth ease-out xl:hover:scale-110">
+                    <span class="product-details-popup-plus svg-wrapper w-[1.4rem] h-[1.4rem] text-sand-100"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6 6V0H8V6H14V8H8V14H6V8H0V6H6Z" fill="currentColor"/>
+</svg></span>
+                  </div>
+                </div>
+              </div>
+                      </div>
+        </div>
+
+        
+                  <div class="product-details-variant relative basis-[calc(100%-1rem)] shrink-0 h-full flex flex-col gap-y-20 pt-20 pb-20 px-20 bg-sand-300 rounded-16 overflow-hidden xl:hidden">
+            <div class="flex flex-col gap-y-5 md:gap-y-10 items-center">
+              <div class="detail-v-main-title-mobile body-24 max-md:!leading-[115%] md:body-44 font-medium text-sand-600 text-center">The MH900 Jacket</div>
+                              <div class="">
+                                      <div class="detail-v-subtitle-mobile body-20 md:body-32 text-sand-500 text-center">Ultra-light, high-tech performance to gear up for the unexpected.</div>
+                                                    </div>
+                          </div>
+            
+            
+            <div class="flex  relative  flex-1 h-full">
+              <div class="flex-1 flex items-center absolute top-0 left-0 w-full h-full pointer-events-none">
+                <div class="product-details-variant-packshot-mobile  w-full h-full ">
+                  <div class="image image-contain-center w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG-480x763.png"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG-480x763.png 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/02/MH900-Women-PNG.png 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      100vw" >
+  </figure>
+</div>                </div>
+              </div>
+            </div>
+
+            
+            <div class="w-full flex gap-x-10 mt-20 body-24 md:body-32 !leading-[115%] font-medium">
+               <div class="product-details-switcher-default cursor-pointer">MH500</div>                <div class="product-details-switcher-variant a cursor-pointer">MH900</div>             </div>
+
+                          
+              <div class="product-details-popup-variant-mobile absolute-full flex z-1 pointer-events-none">
+  <div class="product-details-popup-overlay absolute-full bg-sand-600 opacity-0 pointer-events-none"></div>
+  <div class="product-details-popup-left relative basis-1/2 flex justify-center items-center z-1 max-xl:hidden">
+          <div class="relative xl:w-[50%] hd:w-[45%] h-auto">
+                  <div class="absolute -right-30 top-0 flex flex-col gap-y-4 max-xl:hidden">
+            <div class="absolute -top-15 left-1/2 -translate-x-[40%] hand-14 whitespace-nowrap text-sand-100">
+              <span class="wiggle inline-block relative" data-text="Less than 500 g">Less than 500 g</span>
+            </div>
+            <div class="svg-wrapper relative w-[4rem] text-sand-600">
+              <span><svg width="41" height="42" viewBox="0 0 41 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9561 32.6992C18.5882 27.8248 22.89 27.8213 28.0276 20.9574C30.0625 14.636 30.459 15.4746 29.2787 8.21575" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M12.5624 24.3192C11.6472 27.434 10.9545 27.7379 11.9682 31.7581C12.0462 32.0673 12.0492 32.7806 12.3369 32.9729C16.5945 34.3458 17.1765 35.159 19.3779 36.0439" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+              <span class="wiggle-icon-after"><svg width="41" height="42" viewBox="0 0 41 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.9561 32.6992C18.5882 27.8248 22.89 27.8213 28.0276 20.9574C30.0625 14.636 30.459 15.4746 29.2787 8.21575" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M12.5624 24.3192C11.6472 27.434 10.9545 27.7379 11.9682 31.7581C12.0462 32.0673 12.0492 32.7806 12.3369 32.9729C16.5945 34.3458 17.1765 35.159 19.3779 36.0439" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+            </div>
+          </div>
+                          <div class="absolute left-30 top-[calc(100%_+_1.5rem)] flex flex-col gap-y-4 max-xl:hidden">
+            <div class="absolute top-[calc(100%_+_1.5rem)] left-1/2 -translate-x-[40%] hand-14 whitespace-nowrap text-sand-100">
+              <span class="wiggle inline-block relative" data-text="20,000 mm water column">20,000 mm water column</span>
+            </div>
+            <div class="svg-wrapper relative w-[4rem] text-sand-600">
+              <span><svg width="36" height="37" viewBox="0 0 36 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 6.77275C18.1803 10.8983 13.3785 14.2714 13.1758 22.9265C13.0203 29.5655 12.402 28.8741 15.5956 35.4986" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M14.9916 5.38715C19.0474 6.15823 18.6724 5.699 22.6485 6.87388C22.9543 6.96426 23.6669 6.99596 23.8475 7.29122C25.1343 9.39576 23.9042 12.7273 23.6491 14.7425" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+              <span class="wiggle-icon-after"><svg width="36" height="37" viewBox="0 0 36 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 6.77275C18.1803 10.8983 13.3785 14.2714 13.1758 22.9265C13.0203 29.5655 12.402 28.8741 15.5956 35.4986" stroke="#F5F4EF" stroke-linecap="round"/>
+<path d="M14.9916 5.38715C19.0474 6.15823 18.6724 5.699 22.6485 6.87388C22.9543 6.96426 23.6669 6.99596 23.8475 7.29122C25.1343 9.39576 23.9042 12.7273 23.6491 14.7425" stroke="#F5F4EF" stroke-linecap="round"/>
+</svg></span>
+            </div>
+          </div>
+                <div class="image product-details-popup-variant-mobile w-full h-full">
+  <figure class="w-full h-full">
+      <img         class=" lazy opacity-0  w-full h-full  object-cover "
+        width="150" height="150" alt=""
+          data-src="https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg"
+      data-srcset="
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 480w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 768w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 1200w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 1600w,
+                  https://quechua-lookbook.com/ss25/wp-content/uploads/2025/03/Mh900-Jacket.svg 1920w,
+              "
+      data-sizes="
+      (max-width: 1023px) 100vw,
+      50vw" >
+  </figure>
+</div>      </div>
+      </div>
+  <div class="product-details-popup-right relative basis-full xl:basis-1/2 xl:bg-sand-300 h-full max-xl:px-20 xl:pl-5 grid grid-cols-8 gap-x-grid z-1">
+    <div class="absolute left-0 top-1/2 -translate-x-1/2 -translate-y-1/2 max-xl:hidden">
+      <div class="product-details-popup-close w-52 h-52 cursor-pointer scale-0">
+        <div class="flex justify-center items-center w-full h-full rounded-full bg-sand-500 transition-transform duration-smooth ease-out xl:hover:scale-110">
+          <span class="svg-wrapper w-[1.4rem] h-[1.4rem] text-sand-100 rotate-45"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6 6V0H8V6H14V8H8V14H6V8H0V6H6Z" fill="currentColor"/>
+</svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="col-span-full xl:col-start-2 xl:col-end-8 pt-20 pb-75 xl:py-75 flex flex-col overflow-y-scroll nsb" data-lenis-prevent>
+      <div class="flex flex-col xl:justify-center flex-1 max-xl:text-sand-100">
+        <div class="body-24 md:body-44 font-medium mb-20 xl:mb-40">The MH900 Jacket</div>
+                  <div class="body-18 md:body-24 font-medium mb-20">The MH900 jacket isn’t just a rain protector, it’s the result of countless hours of design and testing to create the ultimate outdoor companion.</div>
+                          <div class="body-16">With a sleek, balanced fit, the MH900 blends high-tech features with timeless design, ensuring it’s not only a piece of gear but a stylish go-to staple for every adventure. <br />
+Featherlight, compact, and always ready to face the elements, this jacket redefines what it means to be prepared.</div>
+              </div>
+    </div>
+  </div>
+</div>
+              
+              <div class="product-details-popup-button-mobile absolute max-xl:bottom-20 xl:top-1/2 right-20 xl:-translate-y-1/2 cursor-pointer z-1">
+                <div class="w-52 h-52 flex justify-center items-center rounded-full bg-sand-500">
+                  <span class="product-details-popup-plus svg-wrapper w-[1.4rem] h-[1.4rem] text-sand-100"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6 6V0H8V6H14V8H8V14H6V8H0V6H6Z" fill="currentColor"/>
+</svg></span>
+                </div>
+              </div>
+                      </div>
+              </div>
+      <div class="w-full flex flex-col xl:hidden">
+                  <div class="w-full flex justify-center gap-x-4">
+            <div class="pager a w-6 h-6 rounded-full bg-sand-400 transition-colors duration-smooth ease-out"></div>
+            <div class="pager w-6 h-6 rounded-full bg-sand-400 transition-colors duration-smooth ease-out"></div>
+          </div>
+                <div class="product-details-mobile relative px-10 mt-40">
+
+          
+                      <div class="product-details-default-mobile flex flex-col gap-y-40 ">
+                              <div class="detail-wrapper-mobile flex gap-x-20">
+                  <div class="detail-default-icon-mobile w-52 h-52 flex justify-center items-center rounded-full bg-sand-200 cursor-pointer">
+                    <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="26" viewBox="0 0 27 26" fill="none">
+  <g clip-path="url(#clip0_3527_2622)">
+    <path d="M6.58594 2.60081C7.3765 3.64325 8.41406 5.06025 9.33706 6.5455C11.1855 9.52087 11.4609 10.9842 11.4609 11.5919C11.4609 14.1602 9.27369 16.25 6.58594 16.25C3.89819 16.25 1.71094 14.1602 1.71094 11.5919C1.71094 10.9842 1.98719 9.52006 3.83481 6.54469C4.75781 5.05944 5.79456 3.64325 6.58594 2.60081ZM6.58594 0C6.55181 0 6.51687 0.0154375 6.49494 0.0463125C5.70681 1.13587 0.0859375 7.89831 0.0859375 11.5919C0.0859375 15.0621 2.99631 17.875 6.58594 17.875C10.1756 17.875 13.0859 15.0621 13.0859 11.5919C13.0859 7.89831 7.46506 1.13587 6.67694 0.0463125C6.655 0.0154375 6.62006 0 6.58594 0Z" fill="#F5F4EF"></path>
+    <path d="M21.6448 19.263L24.7404 19.2776L24.7486 17.6526L18.8011 17.625L18.7734 23.5693L20.3984 23.5774L20.4139 20.3298L26.0867 25.9994V23.7025L21.6448 19.263Z" fill="#F5F4EF"></path>
+    <path d="M15.5665 15.2251C12.8861 17.7649 11.5064 21.3887 11.4609 25.9964H13.0859C13.1298 21.8591 14.3356 18.6351 16.6739 16.4137C20.136 13.1247 25.0979 12.9947 26.0851 13.0037V11.3779C24.8363 11.3616 19.4762 11.5209 15.5665 15.2251Z" fill="#F5F4EF"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_3527_2622">
+      <rect width="26" height="26" fill="white" transform="translate(0.0859375)"></rect>
+    </clipPath>
+  </defs>
+</svg></div>
+                  </div>
+                  <div class="flex-1 flex flex-col gap-y-10 pr-10">
+                    <div class="detail-title-mobile body-18 font-medium">Ultimate waterproofing</div>
+                    <div class="detail-description-mobile body-14 text-sand-600/80">Stay dry with a 20,000 mm water column, thanks to a smart three-layer construction.</div>
+                  </div>
+                </div>
+                              <div class="detail-wrapper-mobile flex gap-x-20">
+                  <div class="detail-default-icon-mobile w-52 h-52 flex justify-center items-center rounded-full bg-sand-200 cursor-pointer">
+                    <div class="svg-wrapper w-26 h-26"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="27" viewBox="0 0 26 27" fill="none">
+  <g clip-path="url(#clip0_3527_2616)">
+    <path d="M25.7936 11.2692C25.2614 8.31333 23.7493 5.68734 21.4914 3.75359H23.677V2.13184H18.5648V7.2189H20.1946V4.7879C22.2982 6.49577 23.7054 8.8699 24.1889 11.5544C25.2955 17.7001 21.1721 23.5965 14.9954 24.6982C14.2349 24.8339 13.4614 24.8932 12.6961 24.8745L12.6562 26.4955C12.7611 26.4979 12.8659 26.4995 12.9707 26.4995C13.7417 26.4995 14.5185 26.4305 15.2823 26.2948C22.3429 25.0354 27.057 18.2949 25.7919 11.2692H25.7936Z" fill="#AFA592"></path>
+    <path d="M5.58581 19.7799V22.0297C3.53912 20.2812 2.19362 17.8876 1.76949 15.2112C0.792057 9.0435 5.03899 3.23413 11.2376 2.26157C11.9509 2.14944 12.6749 2.10394 13.3907 2.12751L1
+</body>
+</html>

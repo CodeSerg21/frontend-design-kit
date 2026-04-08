@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gladia - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+  .w-webflow-badge { display: none !important; }
+
+
+  body { -webkit-font-smoothing: antialiased; }
+
+  /* highlight.js couleurs custom */
+  .hljs-keyword,.hljs-selector-tag,.hljs-literal,.hljs-name{ color:#947AFC !important; }
+  .hljs-attr,.hljs-meta,.hljs-number,.hljs-regexp,.hljs-link,.hljs-string,
+  .hljs-symbol,.hljs-bullet,.hljs-subst,.hljs-built_in,.hljs-variable,
+  .hljs-string.constant_,.hljs-symbol.constant_,.hljs-bullet.constant_,
+  .hljs-subst.constant_,.hljs-built_in.constant_,.hljs-variable.constant_,
+  .hljs-string.language_,.hljs-symbol.language_,.hljs-bullet.language_,
+  .hljs-subst.language_,.hljs-built_in.language_,.hljs-variable.language_{
+    color:#F9FFB0 !important;
+  }
+
+  /* carrousel */
+  .logo-carrousel-wrapper{ overflow:hidden; width:100%; }
+  .logo-carrousel{
+    --speed:25s;
+    display:flex; flex-wrap:nowrap; align-items:center;
+    will-change:transform;
+    animation:logo-marquee var(--speed) linear infinite;
+  }
+  .logo-carrousel > *{ flex:0 0 auto; opacity:.9; transition:opacity .2s ease; }
+  .logo-carrousel > *:hover{ opacity:1; }
+  .logo-carrousel-wrapper:hover .logo-carrousel{ animation-play-state:paused; }
+  @media (prefers-reduced-motion: reduce){ .logo-carrousel{ animation:none; } }
+  @keyframes logo-marquee{ from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+  /* titre animé */
+  .text-sm.is-animated{
+    background:linear-gradient(90deg,#fff 0%,#d9d9d9 44%,#666 50%,#d9d9d9 76%,#fff 100%);
+    background-size:200% 100%; background-repeat:repeat;
+    -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    animation:sweep 4s linear infinite; will-change:background-position;
+  }
+  @keyframes sweep{ from{background-position:0% 0} to{background-position:200% 0} }
+
+  </style>
+  
+</head>
+<body>
+<nav class="dropdown-list w-dropdown-list"><div class="dropdown_wrapper_category"><div class="dropdown_wrapper_mega-menu"><div class="w-layout-vflex dropdown_menu-items"><div class="w-layout-vflex menu-title"><div class="dropdown_item-text is-title">APIs</div></div><a href="/product/async-transcription" class="dropdown_item w-inline-block"><img loading="lazy" src="https://cdn.prod.website-files.com/6458f30fed157c01444bd0b2/6701339915ea5801d561ceca_speech-to-text.svg" alt="" class="dropdown_item-image"/><div class="w-layout-vflex flex-block-4"><div class="dropdown_item-text">Async STT</div><div class="dropdown_item-subtext">High-accuracy transcription for recordings &amp; long-form audio</div></div></a><a href="/product/real-time" class="dropdown_item w-inline-block"><img loading="lazy" src="https://cdn.prod.website-files.com/6458f30fed157c01444bd0b2/670133a15f6d846c26faaebd_streaming.svg" alt="" class="dropdown_item-image"/><div class="w-layout-vflex flex-block-4"><div class="dropdown_item-text">Real-time STT</div><div class="dropdown_item-subtext">Sub-300ms latency for live voice applications</div></div></a></div><div class="w-layout-vflex dropdown_menu-items"><div class="w-layout-vflex menu-title"><div class="dropdown_item-text is-title">MODELS</div></div><a href="/solaria" class="dropdown_item w-inline-block"><img loading="lazy" src="https://cdn.prod.website-files.com/6458f30fed157c01444bd0b2/68483882aea1ee17000f0ea8_speech-to-text.svg" alt="" class="dropdown_item-image"/><div class="w-layout-vflex flex-block-4"><div class="dropdown_item-text">Solaria-1</div><div class="dropdown_item-subtext">The first truly universal STT — fluent in any language</div></div></a></div><div class="w-layout-vflex dropdown_menu-items"><div class="w-layout-vflex menu-title"><div class="dropdown_item-text is-title">COMPARE</div></div><a href="/competitors/benchmarks" class="dropdown_item w-inline-block"><img loading="lazy" height="Auto" alt="" src="https://cdn.prod.website-files.com/6458f30fed157c01444bd0b2/68fb940739c35f3532b6c6e8_57a2498cffabdeda34c188ed09655907_Gauge.svg" class="dropdown_item-image"/><div class="w-layout-vflex flex-block-4"><div class="dropdown_item-text">STT API Benchmarks</div><div class="dropdown_item-subtext">See our performance agains 8 leading providers</div></div></a><a href="/competitors/gladia-vs-deepgram" class="dropdown_item w-inline-block"><img loading="lazy" height="Auto" alt="" src="https://cdn.prod.website-files.com/6458f30fed157c01444bd0b2/69a944d13552144a4f79381b_6fa2df25afb91d30e9bcdb9ac4e35df6_Trophy.svg" class="dropdown_item-image"/><div class="w-layout-vflex flex-block-4"><div class="dropdown_item-text">Gladia vs Deepgram</div><div class="dropdown_item-subtext">Multilingual accuracy, latency, and performance compared</div></div></a><a href="/competitors/gladia-vs-assemblyai" class="dropdown_item w-inline-block"><img loading="lazy" src="https://cdn.prod.website-files.com/6458f30fed157c01444bd0b2/69a944d13552144a4f79381b_6fa2df25afb91d30e9bcdb9ac4e35df6_Trophy.svg" alt="" class="dropdown_item-image"/><div class="w-layout-vflex flex-block-4"><div class="dropdown_item-text">Gladia vs Assembly AI</div><div class="dropdown_item-subtext">Real-time accuracy and audio intelligence compared</div></div></a></div><div class="featured_story-container"><div class="featured_story is_product"><div class="story mega-menu"><div class="w-layout-vflex story_title"><h4 class="heading_h4">New feature: PII Redaction</h4></div><div class="text-sm is-grey">Automatically redact sensitive information from transcripts.</div><a href="/blog/what-is-pii-redaction" class="pill_button secondary w-inline-block"><div class="button_text-invert">Learn more</div></a></div></div></div></div></div></nav>
+</body>
+</html>

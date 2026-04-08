@@ -1,0 +1,15 @@
+{
+  "slug": "adaline",
+  "url": "https://www.adaline.ai/",
+  "title": "Adaline",
+  "description": "Adaline is the end-to-end AI agent platform for world-class teams. Iterate with prompt engineering, evaluate with AI-powered testing, and monitor with comprehensive observability. Build, test, and deploy AI agents faster with LLMOps tools.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/49fc9ea898639142.css",
+    "/_next/static/css/b00b73f3d897e0a7.css"
+  ],
+  "navbarHtmlSize": 9943
+}

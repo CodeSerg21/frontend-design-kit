@@ -1,0 +1,19 @@
+{
+  "slug": "drinksom",
+  "category": "cta",
+  "url": "https://www.drinksom.eu/",
+  "title": "SOM | Modern Elixir From Ancient Core",
+  "type": "next.js",
+  "style": "light",
+  "features": [
+    "email-signup",
+    "product-image",
+    "privacy-checkbox",
+    "white-background",
+    "call-to-action",
+    "bottle-visual"
+  ],
+  "htmlSize": 6465,
+  "codeSize": 6799,
+  "generatedAt": "2026-04-05T16:55:48.401Z"
+}

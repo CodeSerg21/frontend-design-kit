@@ -1,0 +1,10 @@
+{
+  "slug": "distributional",
+  "url": "https://www.distributional.com/",
+  "title": "Distributional | Understand your AI products",
+  "heroHtmlSize": 1245,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"
+  ]
+}

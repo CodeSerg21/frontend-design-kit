@@ -1,0 +1,24 @@
+{
+  "slug": "sutera",
+  "category": "heroes",
+  "url": "https://www.sutera.ch/",
+  "title": "Sutéra - Reality By Design",
+  "type": "static",
+  "style": "light",
+  "features": [
+    "h1-serif",
+    "svg-illustrations",
+    "canvas-3d",
+    "animated-text",
+    "social-links",
+    "full-height",
+    "grid-overlay",
+    "custom-cursor",
+    "discipline-list",
+    "tooltip-descriptions",
+    "responsive-breakpoints"
+  ],
+  "htmlSize": 47822,
+  "codeSize": 27511,
+  "generatedAt": "2026-04-05T16:55:36.811Z"
+}

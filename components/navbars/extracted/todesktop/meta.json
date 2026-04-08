@@ -1,0 +1,27 @@
+{
+  "slug": "todesktop",
+  "url": "https://www.todesktop.com/",
+  "title": "ToDesktop",
+  "description": "ToDesktop is your end-to-end Electron partner — offering effortless deployment, robust security and seamless auto-updates.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--tw-ring-offset-color: #fff",
+    "--body-dark-muted: #FFFFFF99",
+    "--body-dark-loud: #FFFFFFCC",
+    "--body-light-bg-ghost: #37373707",
+    "--body-light-bg-muted: #3737371F",
+    "--body-light-muted: #656565",
+    "--body-light-loud: #141414",
+    "--body-stroke-lighter: #1616160F",
+    "--body-light-ghost: #A4A4A4",
+    "--body-stroke-muted: #1616161F",
+    "--body-light-loud:#141414",
+    "--body-light-ghost:#A4A4A4",
+    "--body-light-muted:#656565",
+    "--status-dot:#14A362"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 24991
+}

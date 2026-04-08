@@ -1,0 +1,17 @@
+{
+  "slug": "drinksom",
+  "category": "navbars",
+  "url": "https://www.drinksom.eu/",
+  "title": "SOM | Modern Elixir From Ancient Core",
+  "type": "static",
+  "style": "light",
+  "features": [
+    "logo",
+    "cta-button",
+    "sticky",
+    "animated"
+  ],
+  "htmlSize": 6934,
+  "codeSize": 8385,
+  "generatedAt": "2026-04-05T16:55:23.276Z"
+}

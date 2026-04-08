@@ -1,0 +1,72 @@
+
+        @keyframes m0slide-1 {
+          from {
+            transform: translateX(-100%);
+          }
+          to {
+            transform: translateX(0%);
+          }
+        }
+
+        @-webkit-keyframes m0slide-1 {
+          from {
+            transform: translateX(-100%);
+          }
+          to {
+            transform: translateX(0%);
+          }
+        }
+
+        @media (prefers-reduced-motion) {
+            animation: none;
+            -webkit-animation: none;
+        }
+      
+
+        @keyframes m0slide0 {
+          from {
+            transform: translateX(0%);
+          }
+          to {
+            transform: translateX(100%);
+          }
+        }
+
+        @-webkit-keyframes m0slide0 {
+          from {
+            transform: translateX(0%);
+          }
+          to {
+            transform: translateX(100%);
+          }
+        }
+
+        @media (prefers-reduced-motion) {
+            animation: none;
+            -webkit-animation: none;
+        }
+      
+
+        @keyframes m0slide1 {
+          from {
+            transform: translateX(100%);
+          }
+          to {
+            transform: translateX(200%);
+          }
+        }
+
+        @-webkit-keyframes m0slide1 {
+          from {
+            transform: translateX(100%);
+          }
+          to {
+            transform: translateX(200%);
+          }
+        }
+
+        @media (prefers-reduced-motion) {
+            animation: none;
+            -webkit-animation: none;
+        }
+      

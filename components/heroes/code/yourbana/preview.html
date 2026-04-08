@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yourbana - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+		:where(:not(html,iframe,canvas,img,svg,video):not(svg *,symbol *)) {
+			all: unset;
+			display: revert;
+		}
+		
+		html {
+			-webkit-tap-highlight-color: transparent;
+			-webkit-user-select: none;
+			-moz-user-select: none;
+			user-select: none
+		}
+		
+		body,html {
+			overscroll-behavior: none
+		}
+		
+		body::-webkit-scrollbar,
+		html::-webkit-scrollbar {
+			display: none;
+		}
+		
+		@font-face {
+			font-family: 'Flak';
+			font-style: normal;
+			font-weight: 400;
+			font-display: swap;
+			src: url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/flak-regular.woff) format('woff'),
+				 url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/flak-regular.woff2) format('woff2');
+		}
+		
+		@font-face {
+			font-family: 'Mark Pro';
+			font-style: normal;
+			font-weight: 400;
+			font-display: swap;
+			src: url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/markoffcformc.woff) format('woff'),
+				 url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/markoffcformc.woff2) format('woff2');
+		}
+		
+		@font-face {
+			font-family: 'Mark Pro';
+			font-style: normal;
+			font-weight: 500;
+			font-display: swap;
+			src: url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/markoffcformc-medium.woff) format('woff'),
+				 url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/markoffcformc-medium.woff2) format('woff2');
+		}
+		
+		@font-face {
+			font-family: 'Mark Pro';
+			font-style: normal;
+			font-weight: 700;
+			font-display: swap;
+			src: url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/markoffcformc-bold.woff) format('woff'),
+				 url(https://yourbana.com/wp-content/themes/wp-blank-special/assets/fonts/markoffcformc-bold.woff2) format('woff2');
+		}
+		
+	
+
+		
+    	#page__preload {
+        	height: 100vh;
+        	position: fixed;
+        	width: 100%;
+        	z-index: 1000;
+			clip-path: inset(0 0 0 0);
+        	top: 0;
+        	left: 0;
+		}
+	
+		.preload__wrp {
+			height: 100%;
+			left: 0;
+			position: absolute;
+			top: 0;
+			width: 100%;
+		}
+	
+		.loader {
+			color: var(--color-white);
+			overflow: hidden;
+			position: absolute;
+			font-family: 'Flak';
+			font-weight: 400;
+			line-height: 1;
+		}
+	
+		.preload--out .prcnt-loader {
+			transition: transform 1.2s var(--mask-handle);
+		}
+	
+		.preload--out #page__preload {
+			pointer-events: none;
+		}
+		
+	
+
+	
+		.loader {
+			left: 4.762vh;
+			bottom: 4.762vh;
+			font-size: 16.2vh;
+			height: calc(16.2vh * 0.64);
+		}
+		
+		.prcnt-loader {
+			margin-top: -1.7vh;
+		}
+		
+		.preload--out .prcnt-loader {
+			transform: translate3d(0, calc(-16.2vh * 0.64 - 2px), 0);
+		}
+		
+		.windows .prcnt-loader {
+			margin-top: -3.45vh;
+		}
+		
+	
+
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+
+
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+
+  </style>
+  
+</head>
+<body>
+<section id="section__hero" class="h__section section--black">
+	<div class="section__inner">
+		<div class="hero__main">	
+			<div class="layout__grid">
+				<div class="hero__top subgrid">
+					<h1 class="hero__title subgrid">
+						<span class="visually--hidden">Yourbana Roma 25</span>
+						<span class="title__line title__line--1 mask">
+							<span class="title__inner">
+								<span class="hero__letter hero__letter--y">
+									<svg class="hero__yourbana--y" viewBox="0 0 224.3 400.5">
+										<polygon id="yourbana--y-1" points="0,399.2 0,293.9 0,0.5 114,0.5 214.3,293.9 214.3,399.2"/>
+										<polygon id="yourbana--y-2" points="214.3,293.9 114,0.5 127.1,0.5 214.3,0.5"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--o">
+									<svg class="hero__yourbana--o" viewBox="0 0 196.2 400.5">
+										<polygon id="yourbana--o-1" points="0,399.8 0,358.7 0,0.5 39.3,0.5 78.5,0.5 78.5,399.8"/>
+										<polygon id="yourbana--o-2" points="171.3,399.8 77.5,399.8 77.5,0.5 132.1,0.5 171.3,0.5 171.3,358.7"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--u">
+									<svg class="hero__yourbana--u" viewBox="0 0 196.2 400.5">
+										<polygon id="yourbana--u-1" points="0,399.8 0,358.7 0,0.5 78.5,0.5 78.5,399.8"/>
+										<polygon id="yourbana--u-2" points="171.3,399.8 77.5,399.8 77.5,0.5 171.3,0.5 171.3,358.7"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--r">
+									<svg class="hero__yourbana--r" viewBox="0 0 193.8 400.5">
+										<polygon id="yourbana--r-1" points="0,0.5 78.5,0.5 78.5,399.9 0,399.9 0,399.9"/>
+										<polygon id="yourbana--r-2" points="171.3,200.5 171.3,231.6 171.3,400.5 132.1,400.5 77.5,399.9 77.5,0.5 132.1,0.5 171.3,0.5 171.3,169.9"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--b">
+									<svg class="hero__yourbana--b" viewBox="0 0 175.4 400.5">
+										<polygon id="yourbana--b-1" points="0,0.5 78.5,0.5 78.5,399.3 0,399.3 0,399.3"/>
+										<polygon id="yourbana--b-2" points="170.1,399.2 77.5,399.2 77.5,0.5 170.1,0.5 170.1,41 170.1,169.3 170.1,199.2 170.1,230.4 170.1,358.1"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--a1">
+									<svg class="hero__yourbana--a1" viewBox="0 0 200.6 400.5">
+										<polygon id="yourbana--a1-1" points="78.5,399.2 0,399.2 0,0.5 78.5,399.2"/>
+										<polygon id="yourbana--a1-2" points="77.5,399.2 0,0.5 193.1,0.5 193.1,399.2"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--n">
+									<svg class="hero__yourbana--n" viewBox="0 0 192.5 400.5">
+										<polygon id="yourbana--n-1" points="78.5,399.8 0,399.8 0.6,0.5 79.1,399.8"/>
+										<polygon id="yourbana--n-2" points="79.1,399.8 0.6,0.5 79.8,0.5 183.8,399.8"/>
+										<polygon id="yourbana--n-3" points="183.8,399.8 79.8,0.5 79.8,0.5 185,0.5"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--a2">
+									<svg class="hero__yourbana--a2" viewBox="0 0 193.1 400.5">
+										<polygon id="yourbana--a2-1" points="78.5,399.2 0,399.2 0,0.5 78.5,399.2"/>
+										<polygon id="yourbana--a2-2" points="77.5,399.2 0,0.5 193.1,0.5 193.1,399.2"/>
+									</svg>
+								</span>
+							</span>
+						</span>
+						<span class="title__line title__line--2 mask">
+							<span class="title__inner">
+								<span class="hero__letter hero__letter--r">
+									<svg class="hero__roma--r" viewBox="0 0 193.8 400.5">
+										<polygon id="roma--r-1" points="0,0.5 78.5,0.5 78.5,399.9 0,399.9 0,399.9"/>
+										<polygon id="roma--r-2" points="171.3,200.5 171.3,231.6 171.3,400.5 132.1,400.5 77.5,399.9 77.5,0.5 132.1,0.5 171.3,0.5 171.3,169.9"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--o">
+									<svg class="hero__roma--o" viewBox="0 0 196.5 400.5">
+										<polygon id="roma--o-1" points="39.3,399.9 0,399.9 0,0 39.3,0 78.6,0 78.6,399.9"/>
+										<polygon id="roma--o-2" points="132.3,399.9 77.6,399.9 77.6,0 132.3,0 171.6,0 171.6,399.9"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--m">
+									<svg class="hero__roma--m" viewBox="0 0 260.8 400.5">
+										<polygon id="roma--m-1" points="177.5,336.2 177.5,399.9 79.9,399.9 0,0 78.6,0 126,0 177.5,0 "/>
+										<polygon id="roma--m-2" points="1.3,399.9 0.6,0 79.9,399.9 79.9,399.9 "/>
+										<polygon id="roma--m-3" points="176.5,399.9 176.5,0 255.8,0 255.8,0 255.8,399.9 "/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--a">
+									<svg class="hero__roma--a" viewBox="0 0 193.1 400.5">
+										<polygon id="roma--a-1" points="78.5,399.2 0,399.2 0,0.5 78.5,399.2"/>
+										<polygon id="roma--a-2" points="77.5,399.2 0,0.5 193.1,0.5 193.1,399.2"/>
+									</svg>
+								</span>
+							</span>
+						</span>
+						<span class="title__line title__line--3 mask">
+							<span class="title__inner">
+								<span class="hero__letter hero__letter--2">
+									<svg class="hero__number--2" viewBox="0 0 186.3 400.5">
+										<polygon id="number--2-1" points="79.3,263.4 79.3,399.9 40,399.9 0.1,399.9 0.7,232.9 92.9,136.9 92.9,0.5 132.2,0.5 171.5,0.5 171.5,166.9"/>
+										<polygon id="number--2-2" points="0.7,233.9 0.7,233.9 0.8,0.5 0.8,0.5 93.9,0.5 93.9,137.9"/>
+										<polygon id="number--2-3" points="171.5,399.9 78.3,399.9 78.3,263.4 171.5,165.9 171.5,399.9"/>
+									</svg>
+								</span>
+								<span class="hero__letter hero__letter--5">
+									<svg class="hero__number--5" viewBox="0 0 170.7 400.5">
+										<polygon id="number--5-1" points="170.7,399.4 92.2,399.4 92.2,239.3 0,239.3 0,198.1 0,0 78.5,0 78.5,160.8 170.7,160.8 170.7,201.9 170.7,281 170.7,358.9"/>
+										<polygon id="number--5-2" points="0,399.4 0,358.9 0,238.3 93.2,238.3 93.2,319.6 93.2,399.4"/>
+										<polygon id="number--5-3" points="77.5,161.8 77.5,0 170.7,0 170.7,0 170.7,161.8"/>
+									</svg>
+								</span>
+							</span>
+						</span>
+					</h1>
+				</div>
+</body>
+</html>

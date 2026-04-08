@@ -1,0 +1,16 @@
+{
+  "slug": "southern-guild",
+  "url": "https://southernguild.com/",
+  "title": "Southern Guild - Contemporary art gallery in Cape Town and New York",
+  "description": "Established in 2008 by Trevyn and Julian McGowan, Southern Guild empowering practices that expand contemporary art’s formal and conceptual possibilities.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--color: #000",
+    "--color: #fff",
+    "--color: #767676"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9298
+}

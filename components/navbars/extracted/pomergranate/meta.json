@@ -1,0 +1,15 @@
+{
+  "slug": "pomergranate",
+  "url": "https://pomegranate.health/",
+  "title": "Pomegranate",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@200;300;400;600&amp;display=swap",
+    "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@200;300;400;600&amp;display=swap"
+  ],
+  "colorVars": [],
+  "cssLinks": [],
+  "navbarHtmlSize": 511
+}

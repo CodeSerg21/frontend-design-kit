@@ -1,0 +1,47 @@
+{
+  "slug": "robertocollina",
+  "url": "https://www.robertocollina.com/",
+  "colors": [
+    "--sidebar-width: 37rem",
+    "--narrow-content-width: 65rem",
+    "--normal-content-width: 75rem",
+    "--wide-content-width: 85rem",
+    "--narrow-page-width: 144rem",
+    "--normal-page-width: 192rem",
+    "--wide-page-width: 240rem",
+    "--section-height-small: 24rem",
+    "--section-height-medium: 40rem",
+    "--section-height-large: 56rem",
+    "--section-height-small: 40svh",
+    "--section-height-medium: 55svh",
+    "--section-height-large: 70svh",
+    "--section-height-small: 50svh",
+    "--section-height-medium: 65svh",
+    "--section-height-large: 80svh",
+    "--font-body--family: Folio Std Light, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+    "--font-body--style: normal",
+    "--font-body--weight: 300",
+    "--font-subheading--family: Folio Std Light, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+    "--font-subheading--style: normal",
+    "--font-subheading--weight: 300",
+    "--font-heading--family: Folio Std Light, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+    "--font-heading--style: normal",
+    "--font-heading--weight: 300",
+    "--font-accent--family: Folio Std Light, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+    "--font-accent--style: normal",
+    "--font-accent--weight: 300",
+    "--font-h1--spacing: 0.25em",
+    "--font-h2--spacing: 0.25em"
+  ],
+  "fonts": [
+    "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766",
+    "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766",
+    "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766",
+    "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766"
+  ],
+  "cssLinks": [
+    "//www.robertocollina.com/cdn/shop/t/9/assets/base.css?v=76337699925205257011774271437",
+    "https://www.robertocollina.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+    "//www.robertocollina.com/cdn/shop/t/9/compiled_assets/styles.css?v=119803194386083954501775046172"
+  ]
+}

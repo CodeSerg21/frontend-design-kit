@@ -1,0 +1,10 @@
+{
+  "slug": "pop-up-grocer",
+  "url": "https://popupgrocer.com/",
+  "title": "Pop Up Grocer",
+  "heroHtmlSize": 413,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://popupgrocer.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css"
+  ]
+}

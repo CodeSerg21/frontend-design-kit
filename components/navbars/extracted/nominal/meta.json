@@ -1,0 +1,16 @@
+{
+  "slug": "nominal",
+  "url": "https://nominal.io/",
+  "title": "Home Page | Nominal - Unified Industrial Data Stack",
+  "description": "Nominal powers mission-critical engineering with advanced data infrastructure, real-time observability, and analysis tools — all in one collaborative platform.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/ea7d800c8a680295.css?dpl=dpl_7ckT6ghU5j23X3aJ2ShbG5LDTh3k",
+    "/_next/static/css/3325fdf7495f679a.css?dpl=dpl_7ckT6ghU5j23X3aJ2ShbG5LDTh3k",
+    "/_next/static/css/632c055c3d8bf624.css?dpl=dpl_7ckT6ghU5j23X3aJ2ShbG5LDTh3k"
+  ],
+  "navbarHtmlSize": 53035
+}

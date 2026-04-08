@@ -1,0 +1,10 @@
+{
+  "slug": "amplemarket",
+  "url": "https://www.amplemarket.com/",
+  "title": "Amplemarket: AI Sales Copilot for sales teams",
+  "heroHtmlSize": 5967,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+  ]
+}

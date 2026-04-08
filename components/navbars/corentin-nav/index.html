@@ -1,0 +1,104 @@
+<!-- Source: corentinbernadou.com | Extracted: 2026-04-08 -->
+<!-- Fixed 3-column header: availability dot (left), nav links (center), locale time (right) -->
+<!-- Editorial, magazine-like. Pulse animation on availability dot. -->
+<!-- Font: Custom variable "H" (woff2-variations) | Colors: #070304 bg, #ff4401 accent, #6d6d6d body -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #070304;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1.5rem 3rem;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+  }
+
+  .header__left {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .header__dot {
+    width: 8px;
+    height: 8px;
+    background: #ff4401;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .header__status {
+    font-size: 0.75rem;
+    color: #858585;
+    font-weight: 300;
+    letter-spacing: 0.02em;
+  }
+
+  .header__nav {
+    display: flex;
+    gap: 2.5rem;
+  }
+
+  .header__link {
+    color: #6d6d6d;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 400;
+    transition: color 0.3s ease;
+  }
+
+  .header__link:hover,
+  .header__link--active {
+    color: #CACACA;
+  }
+
+  .header__right {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    color: #858585;
+    font-weight: 300;
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header__left">
+    <div class="header__dot"></div>
+    <span class="header__status">Available April 2026</span>
+  </div>
+
+  <nav class="header__nav">
+    <a href="/" class="header__link header__link--active">Featured Works</a>
+    <a href="/archive" class="header__link">Archive</a>
+    <a href="/about" class="header__link">About</a>
+  </nav>
+
+  <div class="header__right">
+    <span>Paris, FR</span>
+    <span>14:32</span>
+  </div>
+</header>
+
+</body>
+</html>

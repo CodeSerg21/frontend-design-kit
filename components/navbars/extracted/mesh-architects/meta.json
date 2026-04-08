@@ -1,0 +1,15 @@
+{
+  "slug": "mesh-architects",
+  "url": "https://www.mesharchitects.co.uk/",
+  "title": "Mesh Architects - Chapel Allerton, Leeds",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--dark: #1a1a1a",
+    "--light: #f7f2e0"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9447
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "ease-health",
+  "url": "https://easehealth.com/",
+  "title": "Ease Health | AI-Native CRM, EHR &amp; RCM for Behavioral Health",
+  "description": "The #1 EHR and billing platform for behavioral health. $2.5B+ claims processed, 99% FPAR, AI-powered documentation, integrated telehealth.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/2e14613408c4d976.css?dpl=dpl_3dwapbPrigikHPFbRXeaGuBAS2p8",
+    "/assets/css/ease-health.webflow.shared.ceb48b3bb.min.css",
+    "/assets/css/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 5345
+}

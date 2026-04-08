@@ -1,0 +1,30 @@
+{
+  "slug": "vorta-studio",
+  "url": "https://vorta.framer.website/",
+  "title": "Vorta Studio | Digital Design &amp; Brand Development Agency",
+  "description": "Transform your brand with Vorta expert digital design, UX/UI, and development services. We create stunning websites that drive results with 24/7 priority support.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-7b800380-ffbf-46d5-835b-32fb9c2807db:#000",
+    "--token-84f7d693-94e3-4be1-85a1-a05f58530b1b:#000000bf",
+    "--token-c0c6589c-f21e-4c0d-a7e5-a805358cce5c:#0009",
+    "--token-75e70171-f8cc-4861-bc45-10e211d5bb44:#0000007a",
+    "--token-af748e49-c110-44a0-ba32-744baa575064:#00000029",
+    "--token-05cb718f-67d7-4d4e-8cbe-64fe98780beb:#fff",
+    "--token-84e2539d-47e1-4c6a-b501-f16f815bc170:#fafafa",
+    "--token-7ecde0f1-e7bb-41b9-b710-d3109ba7d4fd:#f6f6f6",
+    "--token-3048fc87-12ca-43cc-8827-e3cbabcf31cb:#ededed",
+    "--token-c4b57959-0260-437a-a8e5-f4b292de99f0:#ddd",
+    "--token-c115a518-9d52-4d85-bb86-efed9da038b3:#a5a5a5",
+    "--token-e0b4fb79-0cf6-4d3a-86e4-3a8728312d89:#efa105",
+    "--token-8f3ba008-2ae6-4d06-aff7-bb6e10ff988d:#ffe4e0",
+    "--token-7225821b-7500-4a0d-a1b8-20ca6f9df41b:#e7341b",
+    "--token-222c5e1a-7f1e-46cb-a4fe-ec47bacedb1b:#fff0",
+    "--framer-text-color:#000",
+    "--framer-input-focused-border-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 11671
+}

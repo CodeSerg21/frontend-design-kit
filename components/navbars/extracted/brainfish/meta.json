@@ -1,0 +1,16 @@
+{
+  "slug": "brainfish",
+  "url": "https://www.brainfishai.com/",
+  "title": "Brainfish | AI Knowledge for your Product",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--controls-backdrop-color: #c5f3f8"
+  ],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+  ],
+  "navbarHtmlSize": 3383
+}

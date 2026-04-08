@@ -1,0 +1,33 @@
+{
+  "slug": "atoll-digital",
+  "url": "https://atolldigital.com/",
+  "title": "Montreal Web Design Agency | 10+ Years Experience • Atoll Digital",
+  "description": "Atoll Digital, a Montreal Web Design Agency, delivers high-impact websites that modernize brands and strengthen corporate online presence.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--wp--preset--color--black: #000000",
+    "--wp--preset--color--cyan-bluish-gray: #abb8c3",
+    "--wp--preset--color--white: #ffffff",
+    "--wp--preset--color--pale-pink: #f78da7",
+    "--wp--preset--color--vivid-red: #cf2e2e",
+    "--wp--preset--color--luminous-vivid-orange: #ff6900",
+    "--wp--preset--color--luminous-vivid-amber: #fcb900",
+    "--wp--preset--color--light-green-cyan: #7bdcb5",
+    "--wp--preset--color--vivid-green-cyan: #00d084",
+    "--wp--preset--color--pale-cyan-blue: #8ed1fc",
+    "--wp--preset--color--vivid-cyan-blue: #0693e3",
+    "--wp--preset--color--vivid-purple: #9b51e0"
+  ],
+  "cssLinks": [
+    "https://atolldigital.com/wp-includes/css/dist/block-library/style.min.css?ver=6.9.4",
+    "https://atolldigital.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.1",
+    "https://atolldigital.com/wp-content/plugins/wpcf7-redirect/build/assets/frontend-script.css?ver=2c532d7e2be36f6af233",
+    "https://atolldigital.com/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css?ver=1763502076",
+    "https://atolldigital.com/wp-content/themes/atoll/style.css?ver=1.0.425",
+    "https://atolldigital.com/wp-content/themes/atoll/dist/app-CHx12itT.css?ver=6.9.4",
+    "https://atolldigital.com/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css?ver=1"
+  ],
+  "navbarHtmlSize": 465
+}

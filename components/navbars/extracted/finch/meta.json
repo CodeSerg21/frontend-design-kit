@@ -1,0 +1,14 @@
+{
+  "slug": "finch",
+  "url": "https://www.tryfinch.com/",
+  "title": "Integrate with HRIS &amp; Payroll Systems | Finch API",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 6719
+}

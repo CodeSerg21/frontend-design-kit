@@ -1,0 +1,10 @@
+{
+  "slug": "jasper-2025",
+  "url": "https://www.jasper.ai/",
+  "title": "Put AI agents to work for marketing | Jasper",
+  "heroHtmlSize": 6682,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.3.4/dist/lenis.css"
+  ]
+}

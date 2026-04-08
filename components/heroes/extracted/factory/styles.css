@@ -1,0 +1,116 @@
+
+          body * { 
+            visibility: visible !important;
+            opacity: 1 !important;
+          }
+        
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      
+
+        @keyframes progress-slide {
+          0% { transform: translateX(-100%); }
+          50% { transform: translateX(0%); }
+          100% { transform: translateX(100%); }
+        }
+        .progress-loader {
+          animation: progress-slide 2s linear infinite;
+        }
+      

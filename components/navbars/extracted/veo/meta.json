@@ -1,0 +1,15 @@
+{
+  "slug": "veo",
+  "url": "https://www.veo.co/",
+  "title": "Veo Sports Cameras | Record, Stream and Analyse",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.0/build/css/intlTelInput.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11.2.6/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 15770
+}

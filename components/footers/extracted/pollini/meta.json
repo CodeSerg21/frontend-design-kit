@@ -1,0 +1,24 @@
+{
+  "slug": "pollini",
+  "url": "https://www.pollini.com/",
+  "title": "Pollini | Scarpe e Borse di Lusso con Stile Unico e Pregiato dal 1953 | Pollini",
+  "description": "Vendita online di Scarpe, Borse e Accessori di Lusso per Donna e Uomo. Stile classico e raffinato per ogni occasione ✓ Spedizione veloce e resi facili",
+  "hasFooter": true,
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/css/app.css?id=37ff8746e3264a1dff4a",
+    "/css/new_nav.css?id=90d38a66c3c7be670919",
+    "/css/section_collection.css?id=9eb1810079c646780b1c",
+    "/css/modal__geoip.css?id=836e0b7fdeafe8f4f077",
+    "/css/section_drawer.css?id=4fc83912721e2374a9f8",
+    "/css/section_images.css?id=71a08c386afae76efa05",
+    "/css/instafeed.css?id=0f0cca875abb49d4edef",
+    "/css/new_newsletter.css?id=d0ad4c3866c0e9fa3bf8",
+    "/css/new_footer.css?id=0065926b56d2726875ea"
+  ],
+  "footerHtmlSize": 4727
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "owner",
+  "url": "https://www.owner.com/",
+  "title": "Online Ordering and Restaurant Marketing System | Owner.com",
+  "heroHtmlSize": 80,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+  ]
+}

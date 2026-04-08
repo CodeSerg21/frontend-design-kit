@@ -1,0 +1,12 @@
+{
+  "slug": "arc",
+  "url": "https://arc.net/",
+  "title": "Arc from The Browser Company",
+  "heroHtmlSize": 7515,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Space+Mono&display=swap"
+  ],
+  "cssLinks": [
+    "/_next/static/css/df28c1bc1b1a6c7d.css"
+  ]
+}

@@ -1,0 +1,177 @@
+<!-- Source: corentinbernadou.com | Extracted: 2026-04-08 -->
+<!-- Editorial portfolio hero with availability status, issue numbering, and locale time -->
+<!-- Tech: Vite + Three.js (Rubik's cube) + GSAP + Lenis -->
+<!-- Font: Custom variable font "H" (woff2-variations, weight 100-900) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  @font-face {
+    font-family: 'H';
+    src: url('/fonts/H.woff2') format('woff2-variations');
+    font-weight: 100 900;
+    font-display: swap;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #070304;
+    color: #CACACA;
+    font-family: 'H', system-ui, sans-serif;
+    font-size: calc(100vw / 1512 * 10);
+  }
+
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 2rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .availability {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #858585;
+  }
+
+  .availability__dot {
+    width: 8px;
+    height: 8px;
+    background: #ff4401;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .header-navigation {
+    display: flex;
+    gap: 3rem;
+  }
+
+  .header-navigation__link {
+    color: #6d6d6d;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 400;
+    transition: color 0.3s ease;
+  }
+
+  .header-navigation__link:hover,
+  .header-navigation__link--active {
+    color: #CACACA;
+  }
+
+  .locale-time {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #858585;
+  }
+
+  /* Featured Works Section */
+  .fw-works {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 12rem 3rem 6rem;
+  }
+
+  .fw-works__item {
+    border-top: 1px solid rgba(255, 68, 1, 0.15);
+    padding: 2rem 0;
+    cursor: pointer;
+    transition: opacity 0.4s ease;
+  }
+
+  .fw-works__item:last-child {
+    border-bottom: 1px solid rgba(255, 68, 1, 0.15);
+  }
+
+  .fw-works__item:hover {
+    opacity: 0.6;
+  }
+
+  .fw-works__item-link {
+    text-decoration: none;
+    color: #CACACA;
+    font-size: 5rem;
+    font-weight: 300;
+    line-height: 1.1;
+    display: block;
+  }
+
+  /* Footer reference */
+  .editorial-ref {
+    position: fixed;
+    bottom: 2rem;
+    left: 3rem;
+    font-size: 1rem;
+    color: #767676;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="availability">
+    <div class="availability__dot"></div>
+    <span>Available April 2026</span>
+  </div>
+
+  <nav class="header-navigation">
+    <a href="/" class="header-navigation__link header-navigation__link--active">Featured Works</a>
+    <a href="/archive" class="header-navigation__link">Archive</a>
+    <a href="/about" class="header-navigation__link">About</a>
+  </nav>
+
+  <div class="locale-time">
+    <span>Paris, FR</span>
+    <span>14:32</span>
+  </div>
+</header>
+
+<!-- Three.js Rubik's cube would render here as the main interactive element -->
+<!-- Each face of the cube shows a project preview image -->
+<!-- Rotating/clicking faces navigates to projects -->
+
+<section class="fw-works">
+  <div class="fw-works__item">
+    <a href="/work/moving-portraits" class="fw-works__item-link">Moving Portraits</a>
+  </div>
+  <div class="fw-works__item">
+    <a href="/work/issey-miyake" class="fw-works__item-link">Issey Miyake SS25</a>
+  </div>
+  <div class="fw-works__item">
+    <a href="/work/studies-in-motion" class="fw-works__item-link">Studies in Motion</a>
+  </div>
+  <div class="fw-works__item">
+    <a href="/work/ruby-campbell" class="fw-works__item-link">Ruby Campbell</a>
+  </div>
+  <div class="fw-works__item">
+    <a href="/work/shaped-by-earth" class="fw-works__item-link">Shaped by Earth</a>
+  </div>
+  <div class="fw-works__item">
+    <a href="/work/echoes-in-light" class="fw-works__item-link">Echoes in Light</a>
+  </div>
+</section>
+
+<div class="editorial-ref">Issue N°003 / Coll. 2026 / Ref. EDI-032026-R02</div>
+
+</body>
+</html>

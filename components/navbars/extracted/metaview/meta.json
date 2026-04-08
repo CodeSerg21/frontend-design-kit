@@ -1,0 +1,35 @@
+{
+  "slug": "metaview",
+  "url": "https://www.metaview.ai/",
+  "title": "Metaview: AI recruiting platform | Notetaker, Reports, Job Posts &amp; Candidate Search",
+  "description": "Metaview is purpose-built AI for recruiting—bringing radical efficiency and precision from sourcing to offer with Notetaker, Reports, Job Posts, and Candidate Search.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--mv-color-white:#FFFFFF",
+    "--mv-color-whiteFaded:#FFFFFF80",
+    "--mv-color-black:#000000",
+    "--mv-color-background:#FBF8F4",
+    "--mv-color-backgroundAccent:#F7F1E9",
+    "--mv-color-backgroundAccent80:#F9EFE2CC",
+    "--mv-color-backgroundAlt:#EDF0F7",
+    "--mv-color-metaviewDark:#020416",
+    "--mv-color-text:#01051B",
+    "--mv-color-textFaded:#01051B8F",
+    "--mv-color-textLight:#FFFFFF",
+    "--mv-color-alpha2Secondary:#0008058F",
+    "--mv-color-color0Bg:#F1FCFF",
+    "--mv-color-color1:#D4F7FF",
+    "--mv-color-color2:#AEEBFF",
+    "--mv-color-color3:#00CFFF",
+    "--mv-color-color4:#00FFA5",
+    "--mv-color-color8Primary:#FFFFFF",
+    "--mv-color-offText:#0F1329",
+    "--mv-color-brandBlue1:#E3F6FF"
+  ],
+  "cssLinks": [
+    "/_next/static/css/f5b35ba3e77ee72c.css"
+  ],
+  "navbarHtmlSize": 7166
+}

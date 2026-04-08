@@ -1,0 +1,12 @@
+{
+  "slug": "stripe-customers",
+  "category": "navbars",
+  "url": "https://stripe.com/en-es/customers/instacart",
+  "title": "Behind the scenes: How Instacart powers online grocery delivery with Stripe",
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "htmlSize": 50000,
+  "codeSize": 10191,
+  "generatedAt": "2026-04-05T16:55:27.709Z"
+}

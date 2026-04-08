@@ -1,0 +1,18 @@
+{
+  "slug": "madeinevolve",
+  "category": "navbars",
+  "url": "https://madeinevolve.com/",
+  "title": "Evolve | Direction, Tech, Marketing",
+  "type": "search-bar",
+  "style": "light",
+  "features": [
+    "mobile-menu",
+    "logo",
+    "cta-button",
+    "search-bar",
+    "animated"
+  ],
+  "htmlSize": 11855,
+  "codeSize": 6475,
+  "generatedAt": "2026-04-05T16:55:25.381Z"
+}

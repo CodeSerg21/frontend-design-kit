@@ -1,0 +1,15 @@
+{
+  "slug": "huly",
+  "url": "https://huly.io/",
+  "title": "Everything App for your teams",
+  "description": "Huly, an open-source platform, serves as an all-in-one replacement of Linear, Jira, Slack, and Notion.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/256cc48a980f9a66.css",
+    "/_next/static/css/2cfc5f73f17d6511.css"
+  ],
+  "navbarHtmlSize": 13329
+}

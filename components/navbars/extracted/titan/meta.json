@@ -1,0 +1,19 @@
+{
+  "slug": "titan",
+  "url": "https://www.titan.com/",
+  "title": "Titan | A Dedicated Financial Advisor for Your Wealth",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap",
+    "https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap",
+    "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap",
+    "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap"
+  ],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 23924
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "daylight",
+  "url": "https://daylightcomputer.com/",
+  "title": "Daylight | A More Caring Computer",
+  "description": "Daylight Computer (DC1) is a new kind of calm computer, designed for deep work and health.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/8f866e8551357ccc.css",
+    "/_next/static/css/395c3a4bd386f1e5.css",
+    "/_next/static/css/a1de3b4d72c8dbff.css"
+  ],
+  "navbarHtmlSize": 4489
+}

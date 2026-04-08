@@ -1,0 +1,17 @@
+{
+  "slug": "yucca-packaging",
+  "url": "https://yucca.co.za/about/",
+  "title": "About us | Yucca Packaging",
+  "heroHtmlSize": 760,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Koh+Santepheap:wght@400;700&display=swap"
+  ],
+  "cssLinks": [
+    "https://yucca.co.za/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=10.5.2",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=10.5.2",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=10.5.2",
+    "https://yucca.co.za/wp-content/themes/yucca/dist/style.css?ver=6.9.4",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-10.5.2"
+  ]
+}

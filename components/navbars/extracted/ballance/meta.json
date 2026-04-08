@@ -1,0 +1,33 @@
+{
+  "slug": "ballance",
+  "url": "https://ballance.framer.website/",
+  "title": "Ballance - Move payments without friction",
+  "description": "Ballance is a modern spend management platform for growing teams. This Framer template is built to showcase payments, cards, and real-time visibility with a clean, conversion-focused layout designed for clarity and scale.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-da07df9b-ff40-45ff-a09e-e74b76360d78:#fff",
+    "--token-6c14d33d-5292-443c-9d9c-84f21b75c6d7:#101010",
+    "--token-b97289fd-b261-4d7b-b865-4fe3d3320488:#f93f28",
+    "--token-5cb40f73-7d8a-4f64-93cd-1e34e495b055:#f5f5f51a",
+    "--token-56e78c24-34a2-4c8d-a0c9-0895434e1524:#333",
+    "--token-ea76a0bd-b700-4372-b710-0bbbc431ca33:#fff",
+    "--token-719aa925-a2eb-4a94-967c-add74443a87a:#101010",
+    "--token-1df70ccc-d271-4eed-b777-70986802d7aa:#ffe8e8",
+    "--token-4fcacd55-582f-44bb-8d3a-e978649a7125:#b01c1c",
+    "--token-23e61ed7-8ef3-4ee5-a21e-63166088b215:#1c78b0",
+    "--token-0a7450cf-c805-4f55-9a67-fb17627e85c3:#e8f5fe",
+    "--token-072b0067-cbbd-4913-847f-35a1a4c529f6:#f3f4ee",
+    "--token-be0b72af-57e4-420f-8414-d353f0a4bb2d:#c3c3c3",
+    "--token-4a248394-dcc0-4d22-8033-7f64977f7e68:#3333334d",
+    "--token-97f780ef-1fe9-43c9-bb3f-82031f23d6aa:#000",
+    "--token-026040fb-83ac-4bf6-ab84-adc61399351e:#575d3c",
+    "--token-b74723e3-e036-466c-85d8-a33c26b4dc14:#dee1d1",
+    "--token-fcfbd67f-9368-4a51-8800-da62322738d3:#0000004d",
+    "--token-703ff24a-05bf-4a38-92e5-05be62602c9f:#ffffff1a",
+    "--token-2b6308bb-8c93-40fb-834d-2fc303e3720a:#f5f4ef"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 26544
+}

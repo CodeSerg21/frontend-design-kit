@@ -1,0 +1,29 @@
+{
+  "slug": "24-7-artists",
+  "url": "https://247artists.com/",
+  "title": "24/7 Artists - Making the Music Business Better",
+  "heroHtmlSize": 1187,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://247artists.com/wp-content/plugins/incredibles-cookie-consent/assets/css/front.css?ver=1.1.1",
+    "https://247artists.com/wp-includes/css/dist/components/style.min.css?ver=73bd9b573c0c2803781ede18d5fd5535",
+    "https://247artists.com/wp-content/mu-plugins/vendor/wpex/godaddy-launch/includes/Dependencies/GoDaddy/Styles/build/latest.css?ver=2.0.2",
+    "https://247artists.com/wp-content/themes/creatorspc/static/fonts/gellix.css?ver=1.0.0",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/main.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/site-head-home.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/b-nav-wrapper.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/btn-cta.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/site-foot-alt.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/s-hero-events.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/s-hero-article.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/s-hero-home.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/site-foot.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/s-hero-event.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/s-hero-lp.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/site-scrollbar.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/site-head.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/components/btn-simple.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/layouts/front-page.css?ver=698085328",
+    "https://247artists.com/wp-content/themes/creatorspc/build/css/no-script.css?ver=698085328"
+  ]
+}

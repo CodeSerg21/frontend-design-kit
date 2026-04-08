@@ -1,0 +1,25 @@
+{
+  "slug": "life-time",
+  "url": "https://www.lifetime.life/?ref=navbar.gallery",
+  "title": "Life Time Healthy Way of Life | Join Life Time",
+  "description": "From upscale athletic country clubs and well-appointed work spaces to chic living options and 24-hour digital access, live the Life Time way.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css",
+    "/etc/designs/ltnext/lt-kumiko-components/css/kumiko-product-language.min.css?1.0.0-alpha.708",
+    "/etc.clientlibs/ltnext/components/structure/header/local-expanded-nav/clientlibs.min.7385f0ba67a9aaab29ce457c37e2ccdb.css",
+    "/etc.clientlibs/ltnext/clientlibs/marquee/publish.min.53567c6ef2679c6ef49f6db845a42b65.css",
+    "/etc.clientlibs/ltnext/components/content/parsys/utility-block/clientlibs/hidebreakpoint.min.6bcb89938fc5893c09652024b9141233.css",
+    "/etc.clientlibs/ltnext/components/content/button-bootstrap5/clientlibs.min.d6486c426864d76e95846e8446d55a09.css",
+    "/etc.clientlibs/ltnext/components/content/carousel-stepped-slider/clientlibs.min.18ca0693e42e0c88fbc8664e6815c887.css",
+    "/etc.clientlibs/ltnext/components/content/newsroom-card/clientlibs/newsroom-card.min.293cd67fe6496fcde8720f664dc282ea.css",
+    "/etc.clientlibs/ltnext/components/content/marquee-find-your-club/clientlibs/find-your-clubs.min.871a342cb1f82866c535c178941cfea4.css",
+    "/etc.clientlibs/ltnext/components/content/experience-fragment-drawer/clientlibs.min.c25571799bba68875670b4da3eac59a5.css",
+    "/etc.clientlibs/ltnext/components/structure/footer-ltnext/clientlibs.min.5213b7f6f22f459738cd97460dbd63de.css",
+    "/etc.clientlibs/ltnext/components/content/encore-gradient/clientlibs.min.ed52c4945cedfe98e7e01a8c426e41bb.css"
+  ],
+  "navbarHtmlSize": 11336
+}

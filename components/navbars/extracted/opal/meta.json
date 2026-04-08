@@ -1,0 +1,14 @@
+{
+  "slug": "opal",
+  "url": "https://opalcamera.com/",
+  "title": "Opal Camera Inc.",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/19d8313f62074930.css"
+  ],
+  "navbarHtmlSize": 2200
+}

@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>heva-health - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+     
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+  }
+
+  /*Text Selection Color*/
+  ::selection {
+    background: #E5E586;
+    color: #39442B;
+  }
+  ::-moz-selection {
+    background: #E5E586;
+    color: #39442B;
+  }
+
+  /*Reset apple form styles*/
+  input, textarea, select { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; 
+    border-radius: 0; 
+    background-image: none; 
+  }
+  
+  /*lenis -- IMPORTANT*/
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .w-editor .nav_bar_dropdown_main {
+    height: 0px !important;
+  }
+
+  .transition_wrap {
+    display: flex;
+  }
+
+  [data-a-split] > div {
+    overflow: hidden;
+  }
+
+  .nav_menu_main,
+  .nav_menu_main_wrap,
+  .nav_menu_overlay {
+    position: fixed !important;
+    height: 100vh !important;
+    min-height: 100svh !important;
+  }
+
+  .link_button_bg {
+    transform: translate(0px, 100%);
+  }
+
+
+:root {
+	/* Reset Font Weight variable values */
+	--type-weight--100: 100;
+	--type-weight--200: 200;
+	--type-weight--300: 300;
+	--type-weight--400: 400;
+	--type-weight--500: 500;
+	--type-weight--600: 600;
+	--type-weight--700: 700;
+	--type-weight--800: 800;
+	--type-weight--900: 900;
+  /* Set layout system gap from variable */
+	--grid-gap-split: calc(var(--spacing-layout--row-col-gap)/2);
+}
+
+/* Override for tablet and below */
+@media (max-width: 991px) {  /* Assuming tablets are 992px and below */
+  :root {
+    --spacing-layout--row-col-gap: 30px;
+  }
+}
+
+/* Override for mobile landscape and below */
+@media (max-width: 767px) {  /* Common breakpoint for mobile landscape */
+  :root {
+    --spacing-layout--row-col-gap: 20px;
+  }
+}
+
+/* Specific setting for mobile portrait can be the same as landscape */
+@media (max-width: 575px) {  /* Adjust if your mobile portrait breakpoint differs */
+  :root {
+    --spacing-layout--row-col-gap: 20px;
+  }
+}
+
+
+
+
+/* Sets the default font size for the root element (html) */
+html { 
+    font-size: 1.125rem;  /* 1.125 times the browser default font size, typically 18px if the default is 16px */
+}
+
+/* Responsive font size adjustments based on viewport width */
+@media screen and (max-width: 1920px) {
+    /* Adjusts font size dynamically for viewports up to 1920px wide */
+    html { 
+        font-size: calc(0.625rem + 0.41666666666666674vw); 
+        /* Base size of 0.625rem plus a variable component based on viewport width */
+    }
+}
+
+@media screen and (max-width: 1440px) {
+    /* Adjusts font size for viewports up to 1440px wide */
+    html { 
+        font-size: calc(0.8126951092611863rem + 0.20811654526534862vw); 
+        /* Base size of 0.8126951092611863rem with a smaller viewport width component */
+    }
+}
+
+@media screen and (max-width: 479px) {
+    /* Targets very small screens, such as mobile devices in portrait orientation */
+    html { 
+        font-size: calc(0.7494769874476988rem + 0.8368200836820083vw); 
+        /* Increases the viewport width component significantly for better legibility on small screens */
+    }
+}
+
+
+
+/* Remove top margin on rich text first child */
+.w-richtext>:first-child {
+	margin-top: 0;
+}
+
+/* Remove bottom margin of rich text last child */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0;
+}
+
+
+/*NM*/
+*,
+::after,
+::before {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+body {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: subpixel-antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-overflow-scrolling: touch;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-scroll-chaining: none;
+    overscroll-behavior: none;
+}
+@media (min-width: 991px) {
+    * {
+       
+    }
+}
+input,
+textarea {
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+}
+::-webkit-scrollbar {
+    -ms-overflow-style: none;
+    display: none;
+    overflow: -moz-scrollbars-none;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -ms-overflow-style: -ms-autohiding-scrollbar;
+}
+/*NM End*/
+
+.w-editor .transition_wrap {
+	display: none !important;
+}
+
+
+.word, .line, .char {
+	overflow: hidden;
+}
+
+
+.link_btn {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.media_marquee_box {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.img_child_g {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.home_intro_img_child {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.media_marquee_sphere {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.home_hero_btn {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  isolation: isolate;
+}
+
+.home_question_bg_wrap {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.product_cta_vid_wrap {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+
+.info_card_1_img_1 {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.info_card_1_img_2 {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.info_card_2_img_1 {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.info_card_2_img_2 {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.info_card_3_img_1 {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.info_card_3_img_2 {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.product_cta_vid_mob {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  transform: translateZ(0);
+  isolation: isolate;
+}
+
+.legit_script_embed img {
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+}
+
+.cc-home_product_list {
+    user-select: none;
+    -webkit-user-select: none; /* Safari */
+    -ms-user-select: none;     /* IE 10+ */
+}
+
+.ingredients_card_head {
+	overflow-wrap: break-word;
+    word-break: break-word;
+    white-space: normal; /* Allows text wrapping */
+    overflow: hidden; /* To ensure overflow is hidden */
+    text-overflow: ellipsis; /* Optional: adds ellipsis for overflowing text */
+}
+
+.u-line-clamp-1, .u-line-clamp-2, .u-line-clamp-3, .u-line-clamp-4 {
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+.u-line-clamp-2 { -webkit-line-clamp: 2; }
+.u-line-clamp-3 { -webkit-line-clamp: 3; }
+.u-line-clamp-4 { -webkit-line-clamp: 4; }
+
+/* Hide */
+.u-hide-if-empty:empty,
+.u-hide-if-empty:not(:has(> :not(.w-condition-invisible))),
+.u-hide-if-empty-cms:not(:has(.w-dyn-item)),
+.u-embed-js,
+.u-embed-css {
+  display: none !important;
+}
+
+/* Global / Clickable Component */
+.wf-design-mode .g_clickable_wrap {
+  z-index: 0;
+}
+.g_clickable_wrap a[href="#"] {
+  display: none;
+}
+.g_clickable_wrap a[href="#"] ~ button {
+  display: block;
+}
+
+/* Added a hightlight description for treatment and product page */
+.highlight-badge {
+  background-color: #39442b;
+  color: white;
+  padding: 0.5em 1em;
+  border-radius: 100vw;
+  font-size: 1em;
+  font-weight: 400;
+  display: inline-block;
+
+  /* Font size adjustment for mobile screens */
+  @media (max-width: 480px) {
+    .highlight-badge {
+      font-size: 0.45em !important;
+      padding: 0.5em 0.5em !important;
+    }
+  }
+}
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+html:not(.wf-design-mode) .styleguide_guide_wrap {
+	display: none;
+}
+.styleguide_guide_list {
+	counter-reset: gridguides;
+}
+.styleguide_guide_list > div::before {
+  counter-increment: gridguides;
+  content: counter(gridguides);
+}
+
+
+.c-nav {
+  height: var(--nav-height);
+  overflow: hidden;
+  transition: height 0.7s cubic-bezier(.19, 1, .22, 1);
+}
+
+.c-menu__link {
+  cursor: pointer;
+}
+
+.c-menu__content {
+  overflow: hidden;
+  transition: all 0.8s cubic-bezier(.19, 1, .22, 1);
+}
+
+.c-menu__content__inner.active {
+  display: flex;
+}
+
+
+
+[data-menu][menu-status="active"] {
+  visibility: visible;
+  opacity: 1;
+  height: 100%;
+  overflow: hidden;
+  transform: translate(0px, 0px);
+}
+
+[data-menu][menu-status="hidden"] {
+  visibility: visible;
+  opacity: 0;
+  height: 0px;
+  overflow: hidden;
+  transform: translate(0px, 50px);
+}
+
+[data-nav-overlay="active"] {
+	display: block;
+  visibility: visible;
+  opacity: 1;
+}
+
+
+[data-nav-link="menu-trigger-active"] .nav_bar_link_icon_v {
+	transform: rotate(90deg);
+}
+
+[data-product-component="image"]:hover .u-img-cover {
+	transform: scale(1.04);
+}
+
+
+[data-modal="treatment-route-modal"].is--open {
+  	display: flex;
+    justify-content: center;
+    align-items: center; 
+    z-index: 1000;
+  }
+
+
+	.home_hero_btn:hover .home_hero_btn_bg{
+  	transform: scale(0.97);
+  }
+  
+  
+  .blink {
+  animation: blink-animation 1s steps(2, start) infinite;
+}
+
+@keyframes blink-animation {
+  to { visibility: hidden; }
+}
+
+
+
+.hiw_card_rt_list ol {
+  list-style: none;    /* remove default marker */
+  counter-reset: my-counter;
+  padding-left: 0rem;
+}
+
+.hiw_card_rt_list ol li {
+  counter-increment: my-counter;
+  position: relative;
+  padding-left: 3rem;
+}
+
+.hiw_card_rt_list ol li::before {
+  content: "/0" counter(my-counter); /* no dot */
+  font-family: var(--type-eyebrow--font), sans-serif;
+  font-size: 0.875rem;
+  font-weight: bold;
+  line-height: 1.1;
+
+  /* Position it to the left and center on first line*/
+  position: absolute;
+  left: 0rem;
+  top: calc(0.5lh + 1.55rem);
+  transform: translateY(-50%);
+}
+/* Remove leading zero for 10 and above */
+.hiw_card_rt_list ol li:nth-child(n+10)::before {
+  content: "/" counter(my-counter);
+}
+/* Remove leading zero for 10 and above */
+.hiw_card_rt_list ol li:first-child {
+  border-top: solid 1px currentColor;
+}
+
+
+/* smooth scrolling on iOS devices */
+.fs-cc-prefs_content{-webkit-overflow-scrolling: touch}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+
+/* Animate Line */
+:root {
+  --animate-line-color: currentColor;
+  --animate-line-speed: 0.2s;
+  --animate-line-w-current-speed: 0.4s;
+  --animate-line-ease: cubic-bezier(0.12, 0, 0.39, 0);
+}
+.animate-line {
+	display: inline-block;
+  position: relative;
+  overflow-x: hidden;
+}
+.animate-line::after {
+	pointer-events: none;
+	background-color: var(--animate-line-color);
+  content: "";
+  height: 1.5px;
+  position: absolute;
+  left: auto;
+  top: auto;
+  right: 0%;
+  bottom: 0%;
+  width: 0%;
+  transition: width var(--animate-line-ease) var(--animate-line-speed);
+}
+.animate-line:hover::after {
+	width: 100%;
+  right: auto;
+  left: 0%;
+}
+
+/* Styles for parent link with w--current */
+.w--current .animate-line::after {
+  width: 100%;
+   transition: width var(--animate-line-ease) var(--animate-line-w-current-speed);
+}
+
+.w--current .animate-line:hover::after {
+  animation: hover-animate var(--animate-line-w-current-speed) forwards;
+}
+
+@keyframes hover-animate {
+  0%, 100% {
+    width: 100%;
+    left: 0%;
+    right: 0%;
+  }
+  50% {
+    width: 80%;
+    left: 10%;
+    right: 10%;
+  }
+}
+
+  </style>
+  
+</head>
+<body>
+<section class="section cc_home_hero"><div class="container-md"><div class="row row-justify-center"><div class="col"><div class="home_hero__content"><div data-delay="4000" data-animation="slide" class="slider w-slider" data-autoplay="true" data-easing="ease" data-hide-arrows="true" data-disable-swipe="true" data-autoplay-limit="0" data-nav-spacing="0" data-duration="1500" data-infinite="true"><div class="vertical-slider w-slider-mask"><div class="vertical-slide w-slide"><div class="home_slider_h1 h1 u-text-center u-text-white w-richtext"><h1>Sustainable Weight Loss</h1></div>
+</body>
+</html>

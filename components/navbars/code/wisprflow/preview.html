@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wisprflow - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+.nav_bottom {
+	transform: translateY(100%);
+}
+
+
+.fs-rangeslider_handle:focus-visible {
+    outline: 0rem solid transparent !important;
+}
+
+
+@font-face {
+  font-family: "Twemoji Country Flags";
+  unicode-range: U+1F1E6-1F1FF, U+1F3F4, U+E0062-E0063, U+E0065, U+E0067, U+E006C, U+E006E, U+E0073-E0074, U+E0077, U+E007F;
+  src: url('https://cdn.jsdelivr.net/npm/country-flag-emoji-polyfill@0.1/dist/TwemojiCountryFlags.woff2') format('woff2');
+}
+
+.is-windows .flag {
+  font-family:
+    "Twemoji Country Flags",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    sans-serif;
+}
+
+
+.splide__sr {
+	display: none !important;
+}
+
+
+/* alter underline width based on breakpoint */
+/* Desktop (default) */
+#heading-underline {
+  stroke-width: 8 !important;
+}
+
+/* Mobile Landscape and smaller */
+@media (max-width: 1024px) {
+  #heading-underline {
+    stroke-width: 12 !important;
+  }
+}
+
+/* Mobile Portrait and smaller */
+@media (max-width: 768px) {
+  #heading-underline {
+    stroke-width: 12 !important;
+    ;
+  }
+}
+
+.flag {
+  font-family:
+    /* Apple */
+    "Apple Color Emoji",
+    /* Windows */
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    /* Android/Linux */
+    "Noto Color Emoji",
+    /* Last fallback */
+    sans-serif;
+}
+
+[promo-wrap] {
+	display: none;
+}
+
+
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Set color style to inherit */
+.inherit-color * {
+    color: inherit;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.text-wrap-balance{
+	text-wrap: balance !important;
+}
+
+
+
+.footer_link-block .icon-embed-xxsmall{
+ opacity: 0;
+ transform: translateX(-10px);
+ transition: all 300ms
+}
+
+.footer_link-block:hover .icon-embed-xxsmall{
+ opacity: 1;
+ transform: translateX(0);
+}
+
+
+.w-nav-overlay{
+ margin-top: -10px !important;
+ z-index: 1;
+}
+
+
+@media screen and (max-width: 992px) {
+  .w-dropdown-toggle.w--open .nav_menu-dropdown-arrow {
+    transform: rotate(180deg);
+  }
+}
+
+.dropdown1_border-radius-wrap, .dropdown-border-right-overlay {
+	opacity: 0;
+}
+
+.dropdown-link:hover .dropdown-link-text {
+	color: #034f46;
+}
+
+@media (min-width: 992px) {
+  .nav_component:has([apple-icon]),
+  .nav_component:has([windows-icon]) {
+    max-width: 66rem;
+  }
+}
+
+@media (max-width: 991px) {
+	.nav_container-v2:has(.nav_button.w--open) {
+	  border-bottom-color: transparent;
+	  border-bottom-left-radius: 0;
+	  border-bottom-right-radius: 0;
+	}
+  
+  .nav_container-v2:has(.nav_button.w--open) .nav_left-line, .nav_container-v2:has(.nav_button.w--open) .nav_right-line {
+  	opacity: 1;
+  }
+}
+
+.text-link:hover .text-link-arrow {
+	transform: translateX(100%);
+}
+
+/* nav v2 */
+@media (min-width:992px) and (max-width:1199px) {
+	[nav-dropdown="resources"]  .dropdown-link {
+  	min-width: 13rem !important;
+  }
+}
+
+@media (min-width:992px) {
+	.nav-link-wrap.research {
+	  padding-left: 0.5rem;
+	  align-items: center;
+	  /* gap: 3.5rem; */
+    gap: 2.25rem;
+	}
+}
+
+@media (max-width:991px) {
+	.nav_mobile-btn:has([android-icon]) {
+		font-size: 0.75rem;
+	}
+  
+  .nav_mobile-btn [android-icon] {
+		width: 14px;
+    height: 14px;
+    margin-right: 4px;
+	}
+}
+
+.nav_menu-dropdown-toggle-v2.force-reset,
+.nav_menu-dropdown-toggle-v2.force-reset:hover {
+  background-color: rgba(228, 228, 208, 0) !important;
+}
+
+
+.use-cases_card:hover .use-cases_arrow-icon{
+ transform: translate(10px, -10px);
+}
+
+@media (min-width:992px) and (max-width:1281px) {
+	.banner {
+  	padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+  
+  .nav_spacer {
+  	height: 3.5rem;
+  }
+  
+  .spacer-custom {
+  	padding-top: 15vw;
+  }
+  
+  .hero_animation-wrapper-v2 {
+  	margin-top: -23vw;
+  }
+}
+
+.nav_mobile-btn [apple-icon], .nav_mobile-btn [windows-icon] {
+  width: 0.875rem;
+  height: 0.875rem;
+  margin-right: 4px;
+}
+
+@media (min-width:992px) and (max-width:1150px) {
+	.spacer-custom {
+  	padding-bottom: 2rem;
+  }
+}
+
+
+/*
+.banner_mega-wrapper{
+    animation: bannerTicker 10s linear infinite;
+  }
+  @keyframes bannerTicker {
+    from {
+      transform:  translateX(0%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+*/
+
+
+.hamburger_12_wrap {
+	--thickness: 0.125rem;
+	--gap: 0.375rem;
+	--rotate: 45;
+  --width: 100%;
+}
+.hamburger_12_wrap:hover .hamburger_12_line {
+	width: 65%;
+}
+.hamburger_12_wrap:hover .hamburger_12_line:first-child {
+	width: 85%;
+}
+.hamburger_12_wrap:hover .hamburger_12_line:last-child {
+	width: 100%;
+}
+.w--open .hamburger_12_line {
+	width: 100% !important;
+	transform: scaleX(0);
+}
+.w--open .hamburger_12_line:first-child {
+	transform: translateY(calc(var(--thickness) + var(--gap))) rotate(calc(var(--rotate) * 3 * 1deg));
+}
+.w--open .hamburger_12_line:last-child {
+	transform: translateY(calc(var(--thickness) * -1 + var(--gap) * -1)) rotate(calc(var(--rotate) * 1deg));
+}
+
+
+#hero-svg path {
+    fill: transparent;
+}
+
+#marquee-text-hero1{
+ font-size: inherit;
+ font-weight: 400;
+ fill: #1A1A1A;
+ baseline-shift: -20%;
+ opacity: 0.4;
+}
+
+
+
+#marquee-text-hero2{
+ font-size: inherit;
+ font-weight: 600;
+ fill: #fff;
+ baseline-shift: -30%;
+}
+
+
+.clients_cms-wrapper{
+    animation: logoTicker1 60s linear infinite;
+  }
+  @keyframes logoTicker1 {
+    from {
+      transform:  translateX(0%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+
+@media (min-width:992px) {
+	.clients_logo-image[alt="Superhuman"] {
+	    max-width: 15rem;
+	}
+
+	.clients_logo-image[alt="Just Injury Lawyers"] {
+	    max-width: 9rem;
+	}
+}
+
+@media (max-width:991px) {
+	.clients_logo-image[alt="Superhuman"] {
+	    max-width: 11rem;
+	}
+}
+
+@media (min-width:992px) {
+	.clients_logo-image[alt="Clay"] {
+	    max-width: 5rem;
+	}
+  
+	.clients_logo-image[alt="Nuuly"] {
+	    max-width: 7rem;
+	}
+}
+
+@media (max-width:991px) {
+	.clients_logo-image[alt="Clay"] {
+	    max-width: 4rem;
+	}
+  
+  .clients_logo-image[alt="Nuuly"] {
+	    max-width: 6rem;
+	}
+  
+	.clients_logo-image[alt="Just Injury Lawyers"] {
+	    max-width: 8rem;
+	}
+}
+
+
+#svg-trail path {
+    fill: transparent;
+}
+
+#marquee-text-str{
+ font-size: inherit;
+ font-weight: 600;
+ fill: #8d8d83;
+}
+
+
+#svg-trail path {
+    fill: transparent;
+}
+
+#marquee-text{
+ font-size: inherit;
+ font-weight: 600;
+ fill: #FFFFEB;
+}
+
+
+@media (min-width:1085px) {
+	.features_grid-bottom .home_integrations_chips-div {
+    flex-flow: nowrap;
+  }
+  
+  .features_grid-bottom .home_integrations_chip {
+  	flex: 0 0 auto;
+  }
+}
+
+  </style>
+  
+</head>
+<body>
+<nav role="navigation" id="w-node-_74e8b1ce-5aa8-4ef6-e6f9-f898264bfae6-63dfdea9" class="nav_menu v2 w-nav-menu"><div class="nav_menu-wrapper grid v2"><div data-delay="200" data-hover="true" data-w-id="74e8b1ce-5aa8-4ef6-e6f9-f898264bfae8" class="nav_menu-dropdown-toggle-v2 w-dropdown"><div class="dropdown1_toggle v2 w-dropdown-toggle"><div>Product</div><img loading="lazy" src="https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/6832181fdb427a83a4270c9a_dropdown_arrow.svg" alt="" class="nav_menu-dropdown-arrow"/><div class="dropdown-border-overlay"></div><div class="dropdown-border-right-overlay hide"></div><div class="dropdown1_border-radius-wrap hide"><div class="dropdown1_border-radius"></div></div></div><nav class="dropdown-list-v2 w-dropdown-list"><div class="dropdown-inside-wrap"><div class="dropdown-wrap"><div class="dropdown-list-heading hide-tablet">GET STARTED</div><a nav-link="features" href="/features" class="dropdown-link w-inline-block"><img alt="" src="https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/6985066f81584cc3d6676b3d_ni-toggles.svg" class="dropdown-link-icon"/><div><div class="dropdown-link-text">Features</div><div class="dropdown-link-description">Do more with your voice</div></div></a><a nav-link="pricing" href="/pricing" class="dropdown-link w-inline-block"><img alt="" src="https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/6985066f520e4076bbf2d4ef_ni-dollar-circle.svg" class="dropdown-link-icon"/><div><div class="dropdown-link-text">Pricing</div><div class="dropdown-link-description">Flow Pro free for 14 days — No card required</div></div></a><div class="hide"><a nav-link="android_waitlist" href="/android-waitlist" class="dropdown-link w-inline-block"><img alt="" src="https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/698253c37a362938d982d229_android-icon.svg" class="dropdown-link-icon bigger"/><div><div class="dropdown-link-text">Android Waitlist</div><div class="dropdown-link-description">Get early access to Flow for Android</div></div></a></div><a nav-link="privacy" href="/privacy" class="dropdown-link w-inline-block"><img alt="" src="https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/6985066fecbc15fdf3640fac_ni-lock.svg" class="dropdown-link-icon more-big"/><div><div class="dropdown-link-text">Privacy &amp; Security</div><div class="dropdown-link-description">Your data, your control</div></div></a><a nav-link="web_demo" href="/demo" class="dropdown-link w-inline-block"><img alt="" src="https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/6985066f0e48d2f8dd8cc148_ni-browser.svg" class="dropdown-link-icon"/><div><div class="dropdown-link-text">Web Demo</div><div class="dropdown-link-description">Try Flow on browser</div></div></a></div></div></nav>
+</body>
+</html>

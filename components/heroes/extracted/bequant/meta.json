@@ -1,0 +1,12 @@
+{
+  "slug": "bequant",
+  "url": "https://www.bequant.com/",
+  "title": "Bequant – Maximize your network",
+  "heroHtmlSize": 145,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.1.16/dist/lenis.css",
+    "https://unpkg.com/flickity@2/dist/flickity.min.css",
+    "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/style.css"
+  ]
+}

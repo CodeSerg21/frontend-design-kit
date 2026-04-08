@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kaizen-labs - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+        @keyframes m0slide-1 {
+          from {
+            transform: translateX(-100%);
+          }
+          to {
+            transform: translateX(0%);
+          }
+        }
+
+        @-webkit-keyframes m0slide-1 {
+          from {
+            transform: translateX(-100%);
+          }
+          to {
+            transform: translateX(0%);
+          }
+        }
+
+        @media (prefers-reduced-motion) {
+            animation: none;
+            -webkit-animation: none;
+        }
+      
+
+        @keyframes m0slide0 {
+          from {
+            transform: translateX(0%);
+          }
+          to {
+            transform: translateX(100%);
+          }
+        }
+
+        @-webkit-keyframes m0slide0 {
+          from {
+            transform: translateX(0%);
+          }
+          to {
+            transform: translateX(100%);
+          }
+        }
+
+        @media (prefers-reduced-motion) {
+            animation: none;
+            -webkit-animation: none;
+        }
+      
+
+        @keyframes m0slide1 {
+          from {
+            transform: translateX(100%);
+          }
+          to {
+            transform: translateX(200%);
+          }
+        }
+
+        @-webkit-keyframes m0slide1 {
+          from {
+            transform: translateX(100%);
+          }
+          to {
+            transform: translateX(200%);
+          }
+        }
+
+        @media (prefers-reduced-motion) {
+            animation: none;
+            -webkit-animation: none;
+        }
+      
+  </style>
+  
+</head>
+<body>
+<header class=" fixed left-0 right-0 top-0 z-[1001] -mb-[77px] w-full px-[15px] md:px-[30px] bg-transparent transition-colors duration-300" style="transform:none"><div class="flex w-full items-center justify-between py-4 xl:pl-5 xl:pr-[10px]"><div class="fixed inset-0 z-[90] flex h-screen w-full flex-col justify-between bg-white pb-10 pt-20 md-large:pointer-events-none md-large:hidden" style="pointer-events:none;opacity:0"><div class="px-6 "><div style="opacity:1;transform:none"><div class="border-black/0.05 border-b  font-medium"><button type="button" class="group flex w-full items-center justify-between gap-[6px] border-none pb-6 pt-6 focus:outline-none focus:ring-0"><span>Solutions</span><span class="mt-[1px] "><svg width="7" height="12" viewBox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 11L6 6L1 1" stroke="#292626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="border-black/0.05 border-b  font-medium"><a href="/working-with-kaizen/"><button type="button" aria-label="Close menu" class="w-full pb-6 pt-6 text-left"><span>Working with Kaizen</span></button></a></div><div class="border-black/0.05 border-b  font-medium"><a href="/customer-stories/"><button type="button" aria-label="Close menu" class="w-full pb-6 pt-6 text-left"><span>Our Communities</span></button></a></div><div class="border-black/0.05 border-b  font-medium"><button type="button" class="group flex w-full items-center justify-between gap-[6px] border-none pb-6 pt-6 focus:outline-none focus:ring-0"><span>Resources</span><span class="mt-[1px] "><svg width="7" height="12" viewBox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 11L6 6L1 1" stroke="#292626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div><div class="border-black/0.05 border-b  font-medium"><button type="button" class="group flex w-full items-center justify-between gap-[6px] border-none pb-6 pt-6 focus:outline-none focus:ring-0"><span>Company</span><span class="mt-[1px] "><svg width="7" height="12" viewBox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 11L6 6L1 1" stroke="#292626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div></div><div class="mob absolute inset-0 w-full pt-20" style="pointer-events:none;opacity:0;transform:translateX(100px) translateZ(0)"><div class="flex h-full flex-col overflow-auto pt-2"></div></div></div><div class="space-y-3 px-6" style="opacity:1"><a class="block" href="/contact/"><button class="inline-block w-full" type="button" tabindex="0"><div class="w-full text-tertiary bg-light-grey font-bold inline-block  px-8 py-4 md:px-[60px] md:py-5 rounded-lg t-18 select-none appearance-none transition-opacity duration-[400ms] hover:opacity-90 leading-[1.4] tracking-[0.01em]  ">Contact us</div></button></a><a class="block" href="/book-a-demo/"><button class="inline-block w-full" type="button" tabindex="0"><div class="w-full text-white bg-tertiary font-bold inline-block  px-8 py-4 md:px-[60px] md:py-5 rounded-lg t-18 select-none appearance-none transition-opacity duration-[400ms] hover:opacity-90 leading-[1.4] tracking-[0.01em]  ">Get started</div></button></a></div></div><div class="text-tertiary o relative z-[100] w-[118px] md:w-[134px] xl:pl-1"><div class="absolute left-0 right-0 top-[-20px] z-[110] h-[20px] w-full bg-gradient-to-b from-white/100 to-white/0" style="opacity:0"></div><div style="pointer-events:auto;opacity:1;transform:none"><a class="md:w-[134px]" href="/"><span aria-label="Home" class="md:w-[134px]"><svg width="100%" height="auto" viewBox="0 0 134 37" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_1159_27418)"><path d="M66.7803 28.8727C66.9006 29.0539 66.8605 29.1949 66.8204 29.2553C66.7602 29.3559 66.6398 29.4365 66.4993 29.4365H63.3289C63.0279 29.4365 62.9075 29.2754 62.6868 28.913L55.724 17.9603L53.3361 20.5374V29.0137C53.3361 29.2754 53.2157 29.4163 52.9348 29.4163H50.266C50.0052 29.4163 49.8647 29.2955 49.8647 29.0137V7.3499C49.8647 7.08816 49.9851 6.94722 50.266 6.94722H52.9348C53.1956 6.94722 53.3361 7.08816 53.3361 7.3499V15.8865L61.3825 7.22909C61.5631 7.04789 61.6434 6.96736 61.8842 6.96736H65.1951C65.4559 6.96736 65.5562 7.08816 65.5763 7.14856C65.6164 7.26936 65.5763 7.4103 65.4358 7.55123L58.1921 15.2825L66.7803 28.8727ZM81.2879 13.6719V29.0137C81.2879 29.2754 81.1474 29.4163 80.8866 29.4163H78.5188C78.2579 29.4163 78.1175 29.2754 78.1175 29.0137V28.0674C76.9135 28.9734 75.5089 29.3962 73.6629 29.3962C69.429 29.3962 66.4592 26.0742 66.4592 21.3428C66.4592 16.6114 69.429 13.2893 73.6629 13.2893C75.5089 13.2893 76.9135 13.7121 78.1175 14.6181V13.6719C78.1175 13.4101 78.2579 13.2692 78.5188 13.2692H80.8665C81.1474 13.2692 81.2879 13.4101 81.2879 13.6719ZM78.3382 21.3629C78.3382 18.3831 76.5724 16.3698 74.0441 16.3698C71.5158 16.3698 69.8102 18.363 69.8102 21.3629C69.8102 24.3628 71.5158 26.356 74.0441 26.356C76.5724 26.356 78.3382 24.3427 78.3382 21.3629ZM86.2843 13.2692H83.7961C83.5754 13.2692 83.3948 13.4504 83.3948 13.6719V29.0338C83.3948 29.2553 83.5754 29.4365 83.7961 29.4365H86.2843C86.505 29.4365 86.6856 29.2553 86.6856 29.0338V13.6719C86.6656 13.4504 86.485 13.2692 86.2843 13.2692ZM86.5251 6.94722H83.5553C83.3547 6.94722 83.1741 7.10829 83.1741 7.30963V10.2894C83.1741 10.4907 83.3346 10.6518 83.5553 10.6518H86.5251C86.7258 10.6518 86.9063 10.4907 86.9063 10.2894V7.32976C86.8863 7.12843 86.7258 6.94722 86.5251 6.94722ZM102.036 26.2755H93.0064L101.534 16.7523C101.815 16.4503 101.815 16.2691 101.815 16.0275V13.6719C101.815 13.4101 101.695 13.2692 101.414 13.2692H89.5952C89.3343 13.2692 89.1939 13.4101 89.1939 13.6719V16.0275C89.1939 16.2892 89.3143 16.4302 89.5952 16.4302H97.7219L88.9932 26.1547C88.8929 26.2755 88.7925 26.4366 88.7925 26.6782V29.0338C88.7925 29.2955 88.9129 29.4365 89.1939 29.4365H102.036C102.297 29.4365 102.437 29.3157 102.437 29.0338V26.6782C102.417 26.4164 102.297 26.2755 102.036 26.2755ZM118.55 21.4032V21.987C118.55 22.2488 118.43 22.3696 118.169 22.3696H106.31C106.671 24.846 108.357 26.3359 110.825 26.3359C112.912 26.3359 114.156 25.6514 114.898 24.0809C115.039 23.8192 115.159 23.7588 115.4 23.7588H117.988C118.189 23.7588 118.269 23.8595 118.269 24.0407C118.269 24.0608 118.269 24.0809 118.269 24.0809C118.269 24.1413 118.269 24.2017 118.209 24.3628C116.925 27.7452 114.577 29.3157 110.845 29.3157C106.31 29.3157 103.019 25.9332 103.019 21.2824C103.019 16.6315 106.29 13.249 110.825 13.249C115.34 13.2692 118.53 16.6114 118.55 21.4032ZM115.119 19.4703C114.617 17.4771 112.992 16.2892 110.785 16.2892C109.159 16.2892 107.073 17.1147 106.451 19.4703H115.119ZM128.423 13.2692C126.516 13.2692 124.931 13.8933 123.446 15.2423V13.994C123.446 13.7323 123.306 13.2692 123.045 13.2692H120.557C120.296 13.2692 120.156 13.4101 120.156 13.6719V29.0338C120.156 29.2955 120.296 29.4365 120.557 29.4365H123.045C123.306 29.4365 123.446 29.3157 123.446 29.0338V21.8058C123.446 17.8395 125.694 16.4302 127.62 16.4302C129.667 16.4302 130.71 17.5778 130.71 19.8529V29.0338C130.71 29.2955 130.851 29.4365 131.112 29.4365H133.58C133.84 29.4365 133.981 29.3157 133.981 29.0338V18.9267C134.001 15.3228 131.974 13.2692 128.423 13.2692ZM16.9366 23.94C16.8563 23.8393 16.8764 23.6984 16.9968 23.6179L20.0468 21.987C20.0869 21.9669 20.1271 21.9266 20.1471 21.8662L22.4748 14.7389C22.5149 14.6181 22.3744 14.5376 22.2942 14.598L12.7027 21.7656C12.5422 21.8864 12.3214 21.7052 12.4017 21.524L15.7326 14.3765C15.7326 14.3564 15.7527 14.3363 15.7527 14.3161L16.5553 8.77938C16.5754 8.65858 16.4349 8.59818 16.3547 8.67871L0.342102 26.0138C0.261838 26.0943 0.221706 26.195 0.241772 26.3158C0.342102 28.1882 0.482563 30.0606 0.663156 31.933C0.944078 33.886 2.52928 35.4766 4.47567 35.7584C4.65627 35.7786 4.83686 35.7987 4.99739 35.7987C5.15791 35.8188 5.31844 35.7182 5.37864 35.5772L9.51221 27.7251C9.55234 27.6446 9.61254 27.6043 9.67274 27.564L11.3181 26.6782C11.4586 26.5976 11.6191 26.6983 11.6191 26.8594L11.8198 35.8994C11.8198 36.1208 12.0004 36.2819 12.201 36.302C17.3379 36.5235 22.4748 36.443 27.6317 36.1208C27.7922 36.1007 27.8725 35.8994 27.7722 35.7786C27.7722 35.7383 16.9366 23.94 16.9366 23.94ZM31.8255 0.645403C22.6754 -0.220343 13.6057 -0.220343 4.45561 0.645403C2.50922 0.927273 0.924013 2.51783 0.64309 4.47079C0.141443 9.7458 -0.059216 15.0007 0.0210475 20.2757C0.0210475 20.4367 0.221706 20.5374 0.342102 20.4367L16.5553 7.10829C16.7159 6.98749 16.9366 6.98749 17.0771 7.12843L22.856 12.3229C22.9363 12.4034 23.0567 12.4437 23.1771 12.4236L25.7856 12.0813C25.906 12.0612 26.0264 12.1014 26.1067 12.182L35.8989 21.2018C36.0193 21.3226 36.24 21.222 36.24 21.0609C36.3403 15.5443 36.1396 10.0478 35.6179 4.51106C35.3571 2.51783 33.7518 0.927273 31.8255 0.645403Z" fill="currentColor"></path></g><defs><clipPath id="clip0_1159_27418"><rect width="134" height="36.4016" fill="white"></rect></clipPath></defs></svg></span></a></div><div class="absolute inset-0 flex cursor-pointer items-center gap-[14px] text-[1.125rem] font-medium" style="opacity:0;transform:translateY(80px) translateZ(0)"><span><svg width="7" height="12" viewBox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 11L1 6L6 1" stroke="#292626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Back</span></div></div><div class=" hidden items-center font-medium leading-[1.4] tracking-[0.01em] text-tertiary  md-large:flex"><div class="pr-[30px] cursor-pointer"><div class="relative"><div class="group flex items-center gap-[6px]"><span>Solutions</span><span class="mt-[1px] "><svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div><div style="opacity:0"></div></div></div><div class="pr-[30px] cursor-pointer"><div class="relative"><a href="/working-with-kaizen/"><div><span>Working with Kaizen</span></div></a><div style="opacity:0"></div></div></div><div class="pr-[30px] cursor-pointer"><div class="relative"><a href="/customer-stories/"><div><span>Our Communities</span></div></a><div style="opacity:0"></div></div></div><div class="pr-[30px] cursor-pointer"><div class="relative"><div class="group flex items-center gap-[6px]"><span>Resources</span><span class="mt-[1px] "><svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div><div style="opacity:0"></div></div></div><div class=" cursor-pointer"><div class="relative"><div class="group flex items-center gap-[6px]"><span>Company</span><span class="mt-[1px] "><svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div><div style="opacity:0"></div></div></div><div class="absolute  left-0 top-[65%] z-[1001] w-full  will-change-transform pointer-events-none" style="opacity:0"><div class="relative z-[115] mx-auto mt-[2rem] w-full max-w-[822px] rounded-10 bg-white text-tertiary shadow-xl will-change-transform pointer-events-none"><div class="flex justify-between gap-4 p-5 will-change-transform" style="opacity:0"><div class="w-full max-w-[300px] space-y-[30px]"></div><div class="w-full max-w-[442px]"><div class="bg-light-brown_ relative aspect-[442/401] min-h-[410px] w-full overflow-hidden rounded-md will-change-transform"></div></div></div></div></div></div><a href="/book-a-demo/"><div class="hidden md-large:block"><button class="inline-block " type="button" tabindex="0"><div class=" text-white bg-tertiary font-bold inline-block  px-5 py-3 md:px-[30px] rounded t-15 select-none appearance-none transition-opacity duration-[400ms] hover:opacity-90 leading-[1.4] tracking-[0.01em]  " aria-label="Home">Get started</div></button></div></a><button aria-label="Menu" type="button" class="relative z-[100] block focus:border-none focus:outline-none focus:ring-0 md-large:hidden"><svg class="overflow-visible will-change-transform" width="29" height="14" viewBox="0 0 29 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.0136719 2.39004C0.0136719 2.93437 0.0136719 3.20654 0.116799 3.41566C0.214162 3.61309 0.373951 3.77288 0.571383 3.87024C0.780505 3.97337 1.05267 3.97337 1.59701 3.97337H26.9303C27.4747 3.97337 27.7468 3.97337 27.956 3.87024C28.1534 3.77288 28.3132 3.61309 28.4105 3.41566C28.5137 3.20654 28.5137 2.93437 28.5137 2.39004V2.39004C28.5137 1.8457 28.5137 1.57353 28.4105 1.36441C28.3132 1.16698 28.1534 1.00719 27.956 0.909829C27.7468 0.806702 27.4747 0.806702 26.9303 0.806702H1.59701C1.05267 0.806702 0.780505 0.806702 0.571383 0.909829C0.373951 1.00719 0.214162 1.16698 0.116799 1.36441C0.0136719 1.57353 0.0136719 1.8457 0.0136719 2.39004V2.39004Z" fill="#292626" class="!origin-[14.2637px_2.39004px] "></path><path d="M0.0136719 12.3067C0.0136719 12.851 0.0136719 13.1232 0.116799 13.3323C0.214162 13.5297 0.373951 13.6895 0.571383 13.7869C0.780505 13.89 1.05267 13.89 1.59701 13.89H26.9303C27.4747 13.89 27.7468 13.89 27.956 13.7869C28.1534 13.6895 28.3132 13.5297 28.4105 13.3323C28.5137 13.1232 28.5137 12.851 28.5137 12.3067V12.3067C28.5137 11.7623 28.5137 11.4902 28.4105 11.281C28.3132 11.0836 28.1534 10.9238 27.956 10.8265C27.7468 10.7233 27.4747 10.7233 26.9303 10.7233H1.59701C1.05267 10.7233 0.780505 10.7233 0.571383 10.8265C0.373951 10.9238 0.214162 11.0836 0.116799 11.281C0.0136719 11.4902 0.0136719 11.7623 0.0136719 12.3067V12.3067Z" fill="#292626" class="!origin-[14.2637px_12.3067px] " style="transform-origin:14.2637px 12.3067px !important"></path></svg></button></div></header>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "slug": "hex-2026",
+  "url": "https://hex.tech/",
+  "title": "The AI Analytics Platform for your whole team | Hex",
+  "description": "Hex is the AI Analytics Platform that connects AI-powered analysis, conversational self-serve, and data apps in one system. Trusted by Ramp, Figma, Anthropic, and thousands of data teams.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,500,600,700|IBM+Plex+Mono:400,500,700|IBM+Plex+Serif:300,400,500,600,700&amp;display=swap",
+    "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap"
+  ],
+  "colorVars": [
+    "--black:#01011b",
+    "--white:#ffffff",
+    "--obsidian:#14141C",
+    "--roseQuartz:#F5C0C0",
+    "--amethyst:#A477B2",
+    "--minsk:#473982",
+    "--eggplant:#31263B",
+    "--jade:#5CB198",
+    "--citrine:#CDA849",
+    "--opal:#FBF9F9",
+    "--violetTopaz:#5F509D",
+    "--cement:#717A94",
+    "--fg100:#14141C",
+    "--fg200:#191820",
+    "--fg300:#201d25",
+    "--fg400:#252128",
+    "--fg500:#2b252c",
+    "--fg600:#312a31",
+    "--fg700:#3a3138",
+    "--fg800:#4c3e44"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 89051
+}

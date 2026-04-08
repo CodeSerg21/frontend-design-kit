@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fly-io - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+  html:not(.motion-on) * { 
+    transition: none !important; 
+    animation: none !important;
+  }
+
+
+  @font-face {
+    font-family: 'Fricolage Grotesque';
+    font-weight: 100 900;
+    font-display: block;
+    font-style: normal;
+    font-named-instance: 'Regular';
+    src: url(/phx/ui/fonts/fricolage-grotesque.var.woff2) format('woff2')
+  }
+
+  @font-face {
+    font-family: 'Mackinac';
+    src: url("/phx/ui/fonts/mackinac-medium.woff2") format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: block;
+  }
+
+  @font-face {
+    font-family: 'Mackinac';
+    src: url("/phx/ui/fonts/mackinac-medium-italic.woff2") format('woff2');
+    font-weight: 500;
+    font-style: italic;
+    font-display: block;
+  }
+
+  @font-face {
+    font-family: 'Mackinac';
+    src: url("/phx/ui/fonts/mackinac-bold.woff2") format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: block;
+  }
+
+  @font-face {
+    font-family: 'Mackinac';
+    src: url("/phx/ui/fonts/mackinac-bold-italic.woff2") format('woff2');
+    font-weight: 700;
+    font-style: italic;
+    font-display: block;
+  }
+
+  @font-face {
+    font-family: 'Fragment Mono';
+    src: url("/phx/ui/fonts/fragment-mono-regular.woff2") format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+  }
+
+  @font-face {
+    font-family: 'Fragment Mono';
+    src: url("/phx/ui/fonts/fragment-mono-italic.woff2") format('woff2');
+    font-weight: 400;
+    font-style: italic;
+    font-display: block;
+  }
+
+
+      .no-js [data-src] {
+        display: none;
+      }
+    
+  </style>
+  
+</head>
+<body>
+<section class="relative bg-white overflow-hidden">
+    <div class="rotate-3 absolute -inset-x-12 -top-6 h-12 bg-gradient-to-r from-sky-300 via-indigo-300 to-pink-300 blur-3xl">
+    </div>
+    <div class="absolute inset-0 bg-gradient-[100deg] from-sky-300/10 via-indigo-300/10 to-pink-300/10 [-webkit-mask-image:linear-gradient(to_bottom,rgba(255,255,255,1)_75%,rgba(255,255,255,0))]">
+    </div>
+    <div class="relative container mx-auto py-24 xl:py-32 px-4 sm:px-6 lg:px-8 grid gap-20 items-center">
+      <div class="lg:grid grid-cols-2 gap-x-8 xl:gap-x-16 items-start">
+        <div class="relative lg:max-w-xl space-y-4 lg:pb-20">
+          <h2 class="font-heading text-2xl md:text-3xl lg:text-4xl text-navy">
+            Modern Compute Without the Complexity
+          </h2>
+          <p class="text-lg">
+            For builders who need compute that keeps up with their ideas, Fly Machines are hardware-virtualized containers that launch instantly and run only when you need them. Deploy an app in minutes or run untrusted code in isolated sandboxes.
+          </p>
+          <div class="hidden lg:block w-full h-px absolute bottom-0 bg-gradient-to-r from-navy-400 via-navy-400/[0.35] via-10% to-transparent">
+            <svg viewBox="0 0 6 3" width="6" height="3" class="-mt-px fill-navy-400">
+              <path d="M2.594 2.525A1.501 1.501 0 112.635.519c.274.295.665.479 1.098.479H6v1.004H3.733a1.5 1.5 0 00-1.108.489l-.017.02-.013.015-.001-.001z">
+              </path>
+            </svg>
+          </div>
+        </div>
+        <img width="400" src="/phx/images/autoscale3-db93aeaddd7d758fcfe644548248427c.webp?vsn=d" class="w-full max-w-sm -mb-12 mx-auto relative lg:-mt-4" alt="">
+      </div>
+    </div>
+  </section>
+</body>
+</html>

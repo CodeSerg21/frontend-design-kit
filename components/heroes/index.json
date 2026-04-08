@@ -1,0 +1,316 @@
+[
+  {
+    "slug": "trucknroll",
+    "url": "https://trucknroll.com/",
+    "title": "Entertainment logistics - Truck'N Roll",
+    "description": "Truck’n Roll® is a logistics compagnie built for the fast, demanding world of live entertainment. For over three decades, we’ve been trusted to move the gear behind the biggest tours across North America.",
+    "hasHeroe": true,
+    "type": "centered",
+    "style": "light",
+    "features": [
+      "parallax",
+      "cta-button"
+    ],
+    "fontLinks": [],
+    "colorVars": [],
+    "cssLinks": [
+      "/dist/main-DRDZlMXm.css",
+      "/dist/main-DNytOK0W.css"
+    ],
+    "heroeHtmlSize": 4434,
+    "path": "extracted/trucknroll/"
+  },
+  {
+    "slug": "drinksom",
+    "url": "https://www.drinksom.eu/",
+    "title": "SOM | Modern Elixir From Ancient Core",
+    "description": "Functional daily elixir for peak mental focus and physical stamina. Crafted from natural origins to deliver high-level cognitive performance.",
+    "hasHeroe": true,
+    "type": "centered",
+    "style": "light",
+    "features": [],
+    "fontLinks": [
+      "/fonts/ABCDiatype-Regular.woff2",
+      "/fonts/ABCDiatypeMono-Regular.woff2",
+      "/fonts/Druk-Heavy.woff2",
+      "/fonts/DrukWide-Heavy.woff2",
+      "/fonts/ABCDiatype-Regular.woff2",
+      "/fonts/ABCDiatypeMono-Regular.woff2",
+      "/fonts/Druk-Heavy.woff2",
+      "/fonts/DrukWide-Heavy.woff2"
+    ],
+    "colorVars": [],
+    "cssLinks": [
+      "/_next/static/chunks/a4656566251e57bd.css"
+    ],
+    "heroeHtmlSize": 5964,
+    "path": "extracted/drinksom/"
+  },
+  {
+    "slug": "sutera",
+    "url": "https://www.sutera.ch/",
+    "title": "Sutéra - Reality By Design",
+    "description": "I design systems that shape how humans and machines connect. From robotic extensions to perceptual interfaces, my work lives at the intersection of biology and technology.",
+    "hasNavbar": true,
+    "type": "static",
+    "style": "light",
+    "features": [
+      "h1-serif",
+      "svg-illustrations",
+      "canvas-3d",
+      "animated-text",
+      "social-links",
+      "full-height",
+      "grid-overlay",
+      "custom-cursor",
+      "discipline-list",
+      "tooltip-descriptions",
+      "responsive-breakpoints"
+    ],
+    "fontLinks": [],
+    "colorVars": [
+      "--color-grey: #9e9e9e",
+      "--color-dark-grey: #cbcbcb",
+      "--color-black: #000",
+      "--color-white: #fff",
+      "--color-blue: #344dbb",
+      "--color-green: #59e7ca",
+      "--color-dark: #121212"
+    ],
+    "cssLinks": [
+      "https://www.sutera.ch/_nuxt/entry.BR_myX4x.css",
+      "https://www.sutera.ch/_nuxt/index.aNrS333K.css"
+    ],
+    "heroHtmlSize": 47822,
+    "path": "extracted/sutera/"
+  },
+  {
+    "slug": "farmminerals",
+    "url": "https://www.farmminerals.com/promo",
+    "title": "CropTab™ – High-Efficiency NPK Fertilizer | Farm Minerals",
+    "description": "Explore the science behind CropTab™: carbon-encapsulated NPK for direct nutrient uptake, improved soil reserves, and measurable yield gains backed by real data.",
+    "hasHeroe": true,
+    "type": "centered",
+    "style": "light",
+    "features": [
+      "cta-button"
+    ],
+    "fontLinks": [],
+    "colorVars": [],
+    "cssLinks": [
+      "https://cdn.prod.website-files.com/68b5b8542c5c0a63b1d91b3b/css/farm-minerals.webflow.shared.cd9f2d94d.min.css"
+    ],
+    "heroeHtmlSize": 3111,
+    "path": "extracted/farmminerals/"
+  },
+  {
+    "slug": "madeinevolve",
+    "url": "https://madeinevolve.com/",
+    "title": "Evolve | Direction, Tech, Marketing",
+    "description": "Siamo nati developer. Il design ce lo siamo costruiti addosso. La tensione tra queste due anime è il nostro metodo. E il nostro vantaggio.",
+    "hasHeroe": true,
+    "type": "carousel",
+    "style": "light",
+    "features": [
+      "carousel",
+      "animated",
+      "cta-button"
+    ],
+    "fontLinks": [],
+    "colorVars": [],
+    "cssLinks": [
+      "https://cdn.prod.website-files.com/68b55abdec0d2d0e60bc766c/css/made-in-evolve.webflow.shared.a5bd8667f.min.css",
+      "https://assets.slater.app/slater/18382/54365.css"
+    ],
+    "heroeHtmlSize": 11822,
+    "path": "extracted/madeinevolve/"
+  },
+  {
+    "slug": "champion",
+    "url": "https://www.champion.com/",
+    "title": "Champion® Official Site | What Do You Champion?",
+    "description": "Discover authentic, high-quality athletic and lifestyle apparel at Champion.com. Shop classic hoodies, sweatshirts, joggers, and performance gear designed for comfort and durability. Elevate your style with timeless sportswear from the brand that defines authentic athletic heritage.",
+    "hasHeroe": true,
+    "type": "static",
+    "style": "light",
+    "features": [],
+    "fontLinks": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "colorVars": [
+      "--COLOR-VIDEO-BG: #f2f2f2",
+      "--COLOR-BG: #ffffff",
+      "--COLOR-BG-ACCENT: #ffffff",
+      "--ATC-BTN-BG-COLOR: #bd161c",
+      "--BODY-BG-COLOR-MOBILE: #fdfdfc",
+      "--BODY-BG-COLOR-DESKTOP: #fdfdfc",
+      "--shimmerColor: rgba(255, 255, 255, 0.6)",
+      "--PLP-PRELOAD-IMAGE-VISIBILITY: 0",
+      "--COLOR-TEXT-DARK: #000000",
+      "--COLOR-TEXT: #000000",
+      "--COLOR-TEXT-LIGHT: #4d4d4d",
+      "--MEMBER-PRICE-TEXT-COLOR: #1560AA",
+      "--COLOR-PRIMARY: #232d64",
+      "--COLOR-PRIMARY-HOVER: #0b1030",
+      "--COLOR-PRIMARY-FADE: rgba(35, 45, 100, 0.05)",
+      "--COLOR-PRIMARY-FADE-HOVER: rgba(35, 45, 100, 0.1)",
+      "--COLOR-PRIMARY-OPPOSITE: #ffffff",
+      "--ATC-BTN-TEXT-COLOR: #ffffff",
+      "--COLOR-SECONDARY: #bd161c",
+      "--COLOR-SECONDARY-HOVER: #830408"
+    ],
+    "cssLinks": [
+      "//www.champion.com/cdn/shop/t/202/assets/theme.css?v=168718944859539594731775145479",
+      "//www.champion.com/cdn/shop/t/202/assets/gm-vendor.css?v=73015562079112742561774635930?v=995ac09c2c57",
+      "//www.champion.com/cdn/shop/t/202/assets/gm-main.css?v=7059888097295306231775145471?v=995ac09c2c57",
+      "https://www.champion.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+      "https://cdn.shopify.com/extensions/019d2ae1-48b3-7fc8-8e8c-3d2d3e299e64/authentic-membership-1109/assets/member-price-block.css",
+      "https://cdn.shopify.com/extensions/019d2ae1-48b3-7fc8-8e8c-3d2d3e299e64/authentic-membership-1109/assets/member-price-popup.css",
+      "https://cdn.shopify.com/extensions/019d0d92-5195-7988-a022-c82f2fc5df45/dual-checkout-buttons-ch-16/assets/membership-checkout.css"
+    ],
+    "heroeHtmlSize": 160,
+    "path": "extracted/champion/"
+  },
+  {
+    "slug": "masons",
+    "url": "https://www.masons.it/",
+    "title": "Mason's | Pantaloni di Eccellenza Sartoriale | Official Store",
+    "description": "Mason's: eccellenza sartoriale italiana dal 1974 fatta di pantaloni che racconteranno anche la tua storia. Tessuti pregiati, cura del dettaglio. -10% sul primo acquisto.",
+    "hasHeroe": true,
+    "type": "static",
+    "style": "light",
+    "features": [],
+    "fontLinks": [
+      "Southera.woff2",
+      "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/HelveticaNeue-Roman.woff2?v=1762768667",
+      "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/HelveticaNeue-Medium.woff2?v=1762769252",
+      "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/HelveticaNeue-Bold.woff2?v=1762769252",
+      "https://cdn.shopify.com/s/files/1/0569/4010/1806/files/Bull-5-Typewriter.woff2?v=1762768519"
+    ],
+    "colorVars": [
+      "--color-background: rgb(242 242 242 / 1.0)",
+      "--color-background-rgb: 242 242 242",
+      "--opacity-5-15: 0.05",
+      "--opacity-10-25: 0.1",
+      "--opacity-35-55: 0.35",
+      "--opacity-40-60: 0.4",
+      "--opacity-30-60: 0.3",
+      "--color-foreground: rgb(0 0 0 / 1.0)",
+      "--color-foreground-rgb: 0 0 0",
+      "--color-foreground-heading: rgb(0 0 0 / 1.0)",
+      "--color-foreground-heading-rgb: 0 0 0",
+      "--color-accent: rgb(255 80 49 / 1.0)",
+      "--color-primary: rgb(0 0 0 / 1.0)",
+      "--color-primary-rgb: 0 0 0",
+      "--color-primary-hover: rgb(0 0 0 / 1.0)",
+      "--color-primary-hover-rgb: 0 0 0",
+      "--color-border: rgb(229 229 229 / 1.0)",
+      "--color-border-rgb: 229 229 229",
+      "--color-shadow: rgb(128 125 125 / 1.0)",
+      "--color-shadow-rgb: 128 125 125"
+    ],
+    "cssLinks": [
+      "//masons.it/cdn/shop/t/61/assets/base.css?v=93635534528581913371774290125",
+      "https://masons.it/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+      "//masons.it/cdn/shop/t/61/compiled_assets/styles.css?v=138805714691417166521774290129",
+      "https://cdn.shopify.com/extensions/019a1460-f72e-7cbc-becc-90116917fae9/rt-whats-app-chat-live-chat-2/assets/whatsapp.css"
+    ],
+    "heroeHtmlSize": 1931,
+    "path": "extracted/masons/"
+  },
+  {
+    "slug": "robertocollina",
+    "url": "https://www.robertocollina.com/",
+    "title": "Roberto Collina®",
+    "description": "Roberto Collina® has been representing the excellence of Made in Italy for over 70 years, designing and creating collections with an authentic knitwear spirit in Italy.",
+    "hasHeroe": true,
+    "type": "static",
+    "style": "light",
+    "features": [],
+    "fontLinks": [
+      "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766",
+      "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766",
+      "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766",
+      "https://cdn.shopify.com/s/files/1/0965/2541/8883/files/FolioStd-Light.woff2?v=1770290766"
+    ],
+    "colorVars": [
+      "--sidebar-width: 37rem",
+      "--narrow-content-width: 65rem",
+      "--normal-content-width: 75rem",
+      "--wide-content-width: 85rem",
+      "--narrow-page-width: 144rem",
+      "--normal-page-width: 192rem",
+      "--wide-page-width: 240rem",
+      "--section-height-small: 24rem",
+      "--section-height-medium: 40rem",
+      "--section-height-large: 56rem",
+      "--section-height-small: 40svh",
+      "--section-height-medium: 55svh",
+      "--section-height-large: 70svh",
+      "--section-height-small: 50svh",
+      "--section-height-medium: 65svh",
+      "--section-height-large: 80svh",
+      "--font-body--family: Folio Std Light, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+      "--font-body--style: normal",
+      "--font-body--weight: 300",
+      "--font-subheading--family: Folio Std Light, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'"
+    ],
+    "cssLinks": [
+      "//www.robertocollina.com/cdn/shop/t/9/assets/base.css?v=76337699925205257011774271437",
+      "https://www.robertocollina.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+      "//www.robertocollina.com/cdn/shop/t/9/compiled_assets/styles.css?v=119803194386083954501775046172"
+    ],
+    "heroeHtmlSize": 20988,
+    "path": "extracted/robertocollina/"
+  },
+  {
+    "slug": "pollini",
+    "url": "https://www.pollini.com/",
+    "title": "Pollini | Scarpe e Borse di Lusso con Stile Unico e Pregiato dal 1953 | Pollini",
+    "description": "Vendita online di Scarpe, Borse e Accessori di Lusso per Donna e Uomo. Stile classico e raffinato per ogni occasione ✓ Spedizione veloce e resi facili",
+    "hasHeroe": true,
+    "type": "static",
+    "style": "light",
+    "features": [],
+    "fontLinks": [],
+    "colorVars": [],
+    "cssLinks": [
+      "/css/app.css?id=37ff8746e3264a1dff4a",
+      "/css/new_nav.css?id=90d38a66c3c7be670919",
+      "/css/section_collection.css?id=9eb1810079c646780b1c",
+      "/css/modal__geoip.css?id=836e0b7fdeafe8f4f077",
+      "/css/section_drawer.css?id=4fc83912721e2374a9f8",
+      "/css/section_images.css?id=71a08c386afae76efa05",
+      "/css/instafeed.css?id=0f0cca875abb49d4edef",
+      "/css/new_newsletter.css?id=d0ad4c3866c0e9fa3bf8",
+      "/css/new_footer.css?id=0065926b56d2726875ea"
+    ],
+    "heroeHtmlSize": 1085,
+    "path": "extracted/pollini/"
+  },
+  {
+    "slug": "kunzi",
+    "url": "https://www.kunzi.it/",
+    "title": "Home | I migliori prodotti per casa, cucina e outdoor | Künzi Group",
+    "description": "Una storia infinita dal 1936 ad oggi. Vendiamo i migliori articoli per la casa, cucina, outdoor e professionali. Visita il nostro  ecommerce.",
+    "hasHeroe": true,
+    "type": "static",
+    "style": "light",
+    "features": [],
+    "fontLinks": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com",
+      "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap"
+    ],
+    "colorVars": [],
+    "cssLinks": [
+      "https://www.kunzigroup.com/hubfs/hub_generated/template_assets/1/52139744476/1772029898206/template_main.min.css",
+      "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap",
+      "https://www.kunzigroup.com/hubfs/hub_generated/template_assets/1/52139630019/1744276376565/template_modules.min.css",
+      "https://www.kunzigroup.com/hubfs/hub_generated/module_assets/1/52139829239/1759243657176/module_Dmep_-_2021_-_Navigation_--_Hover_Drop_Nav.min.css"
+    ],
+    "heroeHtmlSize": 2109,
+    "path": "extracted/kunzi/"
+  }
+]

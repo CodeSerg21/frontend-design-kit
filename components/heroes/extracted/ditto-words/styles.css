@@ -1,0 +1,45 @@
+
+  [text-split] {opacity: 0;}
+  html.w-editor [text-split] {opacity: 1;}
+
+
+
+  @media (min-width: 992px) and (max-width: 1160px) {
+    .itto {
+      display: none !important;
+    }
+  }
+
+
+  body {
+    font-feature-settings: "ss07" 1;
+  }
+
+
+
+  .is-dimmed{
+    color: var(--beige) !important; /* This will change the text color to a dimmed gray */
+     transition: color 0.4s ease; /* Keep this to ensure smooth transition to un-dimmed */
+  }
+  
+  .is-dimmed-text {
+    color: var(--graphite) !important; /* This will change the text color to a dimmed gray */
+  }
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 1rem));
+  }
+}
+
+.scroll {
+  animation: scroll 60s linear infinite;
+}
+
+.marquee-image {
+  -webkit-transform: translateZ(0);
+}

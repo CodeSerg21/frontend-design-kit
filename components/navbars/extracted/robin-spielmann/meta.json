@@ -1,0 +1,33 @@
+{
+  "slug": "robin-spielmann",
+  "url": "https://www.iamrob.in/",
+  "title": "iamrobin",
+  "description": "robins own little space on the internet",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--bg-color: #3b82f6",
+    "--bg-color-dark: #3b82f6",
+    "--bg-color: #282A2E",
+    "--bg-color-dark: #282A2E",
+    "--bg-color: #64b89d",
+    "--bg-color-dark: #64b89d",
+    "--bg-color: #6e69cb",
+    "--bg-color-dark: #6e69cb",
+    "--bg-color: #121f36",
+    "--bg-color-dark: #121f36",
+    "--bg-color: #2d2e36",
+    "--bg-color-dark: #2d2e36",
+    "--bg-color: #e8b046",
+    "--bg-color-dark: #e8b046",
+    "--bg-color: #5961eb",
+    "--bg-color-dark: #5961eb",
+    "--bg-color: #7E6AD3",
+    "--bg-color-dark: #7E6AD3"
+  ],
+  "cssLinks": [
+    "/_astro/_category_.CfgfmUqe.css"
+  ],
+  "navbarHtmlSize": 32110
+}

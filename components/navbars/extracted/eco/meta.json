@@ -1,0 +1,14 @@
+{
+  "slug": "eco",
+  "url": "https://eco.com/",
+  "title": "Eco: The Stablecoin Network That Makes Money Programmable",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 1339
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "niccolo-miranda",
+  "url": "https://www.niccolomiranda.com/",
+  "title": "Miranda — Paper Portfolio",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/gh/locomotivemtl/locomotive-scroll/dist/locomotive-scroll.min.css"
+  ],
+  "navbarHtmlSize": 9105
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "plasticity",
+  "url": "https://www.plasticity.xyz/",
+  "title": "Plasticity",
+  "description": "Plasticity is a 3D modeling and CAD program that is easy to use and has a focus on artistic workflows.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/cf63296def70eecc.css"
+  ],
+  "navbarHtmlSize": 8870
+}

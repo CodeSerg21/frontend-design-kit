@@ -1,0 +1,990 @@
+<section class='mx-auto mb-24 md:mb-48 max-w-[1110px]' data-controller='search' data-parent='guides' data-search-url='/search'>
+<div class='pt-40 pb-10 px-5 relative -top-20 bg-category-index-hero flex flex-col items-center'>
+<h1 class='ad-title-text text-transparent text-center font-helveticaDisplay font-bold text-[40px] md:text-[48px] lg:text-[56px] leading-[110%]'>
+Guides library
+</h1>
+<div class='mt-8 lg:text-xl text-center max-w-[550px]'>Explore our in-depth technical guides and tutorials and learn about scaling apps, observability, DevOps and more.</div>
+<div class='mt-10 relative w-full max-w-[580px]'>
+<input class='pl-12 pr-2 py-4 w-full border rounded-lg text-white placeholder:text-neutral-300 bg-[#4E576E]/[0.21] border-[#2F3647]' data-search-target='input' placeholder='Search the community...'>
+<svg alt='' width='20' height='20' class='opacity-60 absolute top-[20px] left-[18px] pointer-events-none' style='--currentColor: currentColor;'><use href='/assets/articles/search-4c103404.svg#root' /></svg>
+<div class='absolute bg-neutral-600 rounded flex justify-center items-center pointer-events-none w-[30px] h-[30px] top-[14px] right-[14px]'>/</div>
+<button class='hidden absolute bg-neutral-600 rounded flex justify-center items-center px-2 text-white h-[30px] top-[14px] right-[14px]' data-action='click-&gt;search#clear' data-search-target='clear'>
+<svg class='sm:mr-1 text-white w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/x-mark-1a7d1e94.svg#root' /></svg>
+<div class='hidden sm:block'>Clear</div>
+</button>
+</div>
+</div>
+<div class='container mx-auto md:mt-8'>
+<div class='category-index-divider'></div>
+<div class='relative xl:-mr-16 xl:pr-16 flex flex-col lg:flex-row gap-20 xl:bg-category-index' data-search-target='originalContent'>
+<div aria-hidden class='absolute -top-20 right-0 flex-col px-10 pt-8 pb-6 scale-[0.35] w-[calc(33%-48px)] aspect-357/443 rotate-[15deg] hidden xl:flex'>
+<div class='absolute inset-0 -z-10'><img class="rounded-[10px] lazyload" alt="" data-src="https://imagedelivery.net/xZXo0QFi-1_4Zimer-T0XQ/0049d95d-ff07-42ec-3410-eed3c45e5500/public" src="" /></div>
+<svg width='22' height='22' alt='' style='--currentColor: currentColor;'><use href='/assets/articles/betterstack-logo-small-5b4fa72c.svg#root' /></svg>
+<div class='grow'></div>
+<p class='mt-2 line-clamp-3'>Learn everything you want to know about logging. Go from basics to best practices in no time.</p>
+<div class='mt-5 text-base text-neutral-300'><span class='hidden md:inline'>Updated on </span>February  4, 2026</div>
+</div>
+<div class='mt-8 md:mt-16 grow max-w-[272px] text-[#C9D3EE]'>
+<div class='text-13 ml-3'>Navigation</div>
+<ul class='mt-4'>
+<li>
+<a class='block px-3 py-2 rounded bg-[#7C87F7]/20 text-[#7C87F7]' href='/community/guides/logging/'>Logging</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/observability/'>Observability</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/monitoring/'>Monitoring</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/incident-management/'>Incident management</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/scaling-docker/'>Scaling containers</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/scaling-nodejs/'>Scaling Node.js applications</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/scaling-php/'>Scaling PHP applications</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/scaling-python/'>Scaling Python applications</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/scaling-ruby/'>Scaling Ruby applications</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/scaling-go/'>Scaling Go applications</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/scaling-elastic-stack/'>Scaling Elastic stack</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/testing/testing2/'>Testing</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/linux/'>Linux</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/web-servers/'>Web servers</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/ai/'>AI</a>
+</li>
+<li>
+<a class='block px-3 py-2 rounded' href='/community/guides/databases/'>Databases</a>
+</li>
+</ul>
+</div>
+<div class='mt-8 md:mt-16 grow max-w-[700px]'>
+<h2 class='ml-2 text-white font-bold text-[36px] leading-[110%]'>Logging</h2>
+<div class='mt-4 ml-2 max-w-[450px]'><p>Everything about logging. From essentials like log levels and frameworks to advanced language specific guides.</p></div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Explainers</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='logging-essentials'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/log-management/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>What is Log Management?</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>12 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/log-aggregation/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>What is Log Aggregation?</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/log-visualization/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>What is Log Visualization?</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/log-monitoring/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>What is Log Monitoring?</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>6 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/logging-framework/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>How to Choose a Logging Framework</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/logfmt/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Introduction to Logfmt</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>4 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/json-logging/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Introduction to JSON Logging</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/structured-logging/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>What is Structured Logging?</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>10 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/log-levels-explained/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Understanding Log Levels</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>14 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/change-log-levels-dynamically/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Changing Log Levels Dynamically</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>6 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/logging-microservices/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Microservices</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Best practices</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='best-practices-logging'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/logging-best-practices/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>12 Logging Best Practices</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>13 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/log-formatting/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Log Formatting Best Practices</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>10 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/sensitive-data/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Keeping Sensitive Data From Logs</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>16 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/log-sampling/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Log Sampling Explained</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>6 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/reduce-logging-costs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Reducing Logging Costs</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>5 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Linux</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='linux'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-view-and-configure-linux-logs-on-ubuntu-20-04/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Administering System Logs on Linux</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>11 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-manage-log-files-with-logrotate-on-ubuntu-20-04/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Rotating Logs with Logrotate</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>21 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-control-journald-with-journalctl/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Journalctl Log Management</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>18 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-view-and-configure-apache-access-and-error-logs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Apache</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>14 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-view-and-configure-nginx-access-and-error-logs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Nginx Logging</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>20 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/monitoring-linux-auth-logs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Monitoring Linux Authentication Logs</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>16 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/caddy-logging/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Caddy</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>12 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/crontab-logs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Understanding Crontab Logs</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>8 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/ssh-logging/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Mastering SSH Logs</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Node.js</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='node-js'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-install-setup-and-use-pino-to-log-node-js-applications/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Pino</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>23 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-install-setup-and-use-winston-and-morgan-to-log-node-js-applications/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Winston</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>21 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/nodejs-logging-best-practices/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Node.js Logging Best Practices</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>11 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/best-nodejs-logging-libraries/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>8 Best Node.js Logging Libraries</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>12 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/morgan-logging-nodejs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Morgan Logging in Node.js</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Python</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='python'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-python/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Python</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>29 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/loguru/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Loguru</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>26 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/structlog/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Structlog</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>24 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-django/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Django</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>21 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-flask/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Flask</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>19 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/python/python-logging-best-practices/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Python Logging Best Practices</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>20 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/best-python-logging-libraries/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Best Python Logging Libraries</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>17 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/logging-with-fastapi/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in FastAPI</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>13 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Go</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='go'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/logging-in-go/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Go (Slog)</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>21 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/golang-contextual-logging/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Contextual Logging in Go</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>14 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/zerolog/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Zerolog</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>30 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/go/zap/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Zap</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>19 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/logrus/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logrus Logging in Go</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>16 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/best-golang-logging-libraries/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>9 Best Go Logging Libraries</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>14 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Ruby</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='ruby'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-view-and-configure-ruby-logs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Ruby</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>15 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-ruby-on-rails/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Ruby on Rails</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>10 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/best-ruby-logging-libraries/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Best Ruby Logging Libraries</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>11 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/semantic-logger/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Semantic Logger</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>15 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>.NET</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='net'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-net/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in .NET</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>13 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-serilog/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Serilog</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-nlog/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with NLog</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-log4net/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Log4net</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/best-dotnet-logging-libraries/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Best .NET Logging Libraries</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>11 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Java</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='java'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-java/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Java Logging Best Practices</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>15 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-log4j/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Log4j</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>17 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/java/logback/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Logback</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>17 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/best-java-logging-libraries/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Best Java Logging Libraries</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>PHP</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='php'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-php/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in PHP</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>18 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-monolog/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Monolog</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>19 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-laravel/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Laravel</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>16 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-log4php/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging with Log4php</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/best-php-logging-libraries/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Best PHP Logging Libraries</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>7 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/php-logging-opentelemetry/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>PHP Logging with OpenTelemetry</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>34 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Database</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='database'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-mysql/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in MySQL</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-postgresql/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in PostgreSQL</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>23 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-mariadb/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in MariaDB</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>16 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-redis/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Redis</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/database/how-to-start-logging-with-mongodb/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in MongoDB</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Docker</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='docker'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-docker/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Docker</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>6 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/docker-logs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Docker Container Logs</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>13 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/docker-compose-logs/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Docker Compose Logs</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>8 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+
+</div>
+<div class='mt-12 ml-2 font-medium text-[#C9D3EE]'>Platforms</div>
+<div class='mt-5 p-4 rounded-lg border max-w-[700px] bg-[#171824]/80 border-[#727DA1]/20 [scroll-margin-top:_80px]' id='platforms'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/how-to-start-logging-with-heroku/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Heroku</p>
+<div class='hidden mr-2 sm:flex items-center shrink-0 text-neutral-300'>
+<svg class='w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/clock-e8cfaf12.svg#root' /></svg>
+<span class='ml-1 text-neutral-300 text-base w-[54px]'>9 min</span>
+</div>
+<svg class='shrink-0 text-neutral-300 w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/mini/chevron-right-03b53609.svg#root' /></svg>
+</a>
+<hr class='border-t -mt-[1px] border-white/[0.05]'>
+<a class='flex items-center rounded-lg p-2 py-[10px] hover:bg-[#7C87F7]/10' href='/community/guides/logging/platforms/vercel-logging/'>
+<div class='mr-3 w-8 h-8 rounded shrink-0 flex justify-center items-center bg-brand-primary-100/20'>
+<svg width='22' height='22' class='fill-brand-primary-100' style='--currentColor: currentColor;'><use href='/assets/articles/document-text-8cd044d0.svg#root' /></svg>
+</div>
+<p class='mr-2 grow text-white truncate'>Logging in Vercel</p>
+<div class='hidden mr-2 sm:flex items-cente

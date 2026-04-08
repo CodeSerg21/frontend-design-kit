@@ -1,0 +1,33 @@
+{
+  "slug": "gocardless",
+  "url": "https://gocardless.com/",
+  "title": "Online Payment Processing Solution | GoCardless",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--input-hover-border-color:#000",
+    "--PhoneInput-color--focus:#03b2cb",
+    "--btn-text-on-light-fg-default:#1c1b18",
+    "--btn-text-on-light-bg-hover:#a49e9536",
+    "--btn-text-on-light-fg-hover:#383530",
+    "--btn-text-on-dark-fg-default:#faf9f7",
+    "--btn-text-on-dark-fg-hover:#e4dfd6",
+    "--btn-primary-on-light-bg-default:#1c1b18",
+    "--btn-primary-on-light-fg-default:#faf9f7",
+    "--btn-primary-on-light-bg-hover:#383530",
+    "--btn-primary-on-light-fg-hover:#faf9f7",
+    "--btn-primary-on-dark-bg-default:#f1f252",
+    "--btn-primary-on-dark-fg-default:#1c1b18",
+    "--btn-primary-on-dark-bg-hover:#f4f57d",
+    "--btn-primary-on-dark-fg-hover:#1c1b18",
+    "--btn-primary-white-on-dark-bg-default:#ffffff",
+    "--btn-primary-white-on-dark-fg-default:#1c1b18",
+    "--btn-primary-white-on-dark-bg-hover:#faf9f7",
+    "--btn-primary-white-on-dark-fg-hover:#1c1b18",
+    "--tag-bg:#dfddda"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 43325
+}

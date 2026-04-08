@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>athleats - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="6fe5b862-e318-a35f-c7b4-3a8b97ea95f7"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="6fe5b862-e318-a35f-c7b4-3a8b97ea960f"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="6fe5b862-e318-a35f-c7b4-3a8b97ea95f9"] {opacity:0;}}
+
+.w-select {
+
+-webkit-appearance: none;
+
+-moz-appearance: none;
+}
+
+
+
+.filter-sidebar-block::-webkit-scrollbar {
+display: none;
+}
+
+
+
+
+.home-categories-wrapper::-webkit-scrollbar,
+.vp-tabs-menu::-webkit-scrollbar {
+display: none;
+}
+
+
+
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Set color style to inherit */
+.inherit-color * {
+    color: inherit;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.like-button.is-true svg{
+ color: #d97070;
+}
+
+select {
+	appearance: none;
+}
+
+
+
+/* ============================================
+   SPLIDE SLIDER - CORE STYLES ONLY
+   ============================================ */
+
+.splide {
+  visibility: hidden;
+  max-width: 100%;
+}
+
+.splide.is-initialized {
+  visibility: visible;
+}
+
+.splide__track {
+  overflow: visible;
+  cursor: default;
+}
+
+.splide__list {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Slide Base */
+.splide__slide {
+  transition: transform 0.6s cubic-bezier(0.6, 0.6, 0, 1), opacity 0.6s cubic-bezier(0.6, 0.6, 0, 1);
+  opacity: 0.5;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.splide__slide .slide-content-wrapper {
+  transform: scale(0.85);
+  transition: transform 0.6s cubic-bezier(0.6, 0.6, 0, 1);
+}
+
+/* Active Slide - Clickable */
+.splide__slide.is-active {
+  opacity: 1;
+  z-index: 10;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.splide__slide.is-active .slide-content-wrapper {
+  transform: scale(1);
+}
+
+/* Slide Content */
+.slide-content-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.recipe-image {
+  width: 100%;
+}
+
+/* Recipe Details - Reserve space but hide visually */
+.recipe-details {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+  text-align: center;
+  padding-top: 4px;
+  width: 100%;
+  min-height: 100px;
+}
+
+/* Show Details ONLY on Active Slide */
+.splide__slide.is-active .recipe-details {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ============================================
+   RESPONSIVE - TABLET
+   ============================================ */
+
+@media (max-width: 991px) {
+  .splide__slide {
+    opacity: 0.5;
+  }
+  
+  .splide__slide .slide-content-wrapper {
+    transform: scale(0.8);
+  }
+  
+  .splide__slide.is-active {
+    opacity: 1;
+  }
+  
+  .splide__slide.is-active .slide-content-wrapper {
+    transform: scale(1);
+  }
+}
+
+/* ============================================
+   RESPONSIVE - MOBILE
+   ============================================ */
+
+@media (max-width: 767px) {
+  
+  .splide__slide {
+    opacity: 1;
+  }
+  
+  .splide__slide .slide-content-wrapper {
+    transform: scale(1);
+  }
+  
+  .recipe-details {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 1rem));
+  }
+}
+
+.scroll-ask {
+  animation: scroll 60s linear infinite;
+}
+
+.reverse-ask {
+  animation-direction: reverse;
+}
+
+  </style>
+  
+</head>
+<body>
+<div class="home-hero-wrapper"><div class="container-large"><div class="padding-global"><div class="padding-section-start-hero"><div class="home-hero-content-wrapper"><div class="home-hero-heading-wrapper"><h1 class="heading-style-h1-lg">Performance driven recipes for athletes.</h1></div>
+</body>
+</html>

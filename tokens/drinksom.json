@@ -1,0 +1,18 @@
+{
+  "slug": "drinksom",
+  "url": "https://www.drinksom.eu/",
+  "colors": [],
+  "fonts": [
+    "/fonts/ABCDiatype-Regular.woff2",
+    "/fonts/ABCDiatypeMono-Regular.woff2",
+    "/fonts/Druk-Heavy.woff2",
+    "/fonts/DrukWide-Heavy.woff2",
+    "/fonts/ABCDiatype-Regular.woff2",
+    "/fonts/ABCDiatypeMono-Regular.woff2",
+    "/fonts/Druk-Heavy.woff2",
+    "/fonts/DrukWide-Heavy.woff2"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/a4656566251e57bd.css"
+  ]
+}

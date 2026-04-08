@@ -1,0 +1,18 @@
+{
+  "slug": "customer-io",
+  "url": "https://customer.io/",
+  "title": "Customer.io Platform: Automation, Data, Content Creation",
+  "description": "Explore Customer.io, the data-driven platform for personalized customer journeys across all channels, fueled by first-party data.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--color-from:#76D5BF",
+    "--color-to:#19b387"
+  ],
+  "cssLinks": [
+    "/_next/static/css/7192f503b0f3bcea.css",
+    "/_next/static/css/d4bbcd804e59c6d9.css"
+  ],
+  "navbarHtmlSize": 14853
+}

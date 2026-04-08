@@ -1,0 +1,20 @@
+{
+  "slug": "superheroes",
+  "url": "https://hellosuperheroes.com/",
+  "title": "",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/e555454f231f3a34.css",
+    "/_next/static/css/219d2883363ae456.css",
+    "/_next/static/css/a28a9a33feb11f1f.css",
+    "/_next/static/css/3974829449019d7d.css",
+    "/_next/static/css/72fdda11b5252d04.css",
+    "/_next/static/css/28604cd466a0a93a.css",
+    "/_next/static/css/5cf56e4087fcffcd.css"
+  ],
+  "navbarHtmlSize": 844
+}

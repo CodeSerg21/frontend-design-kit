@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cake-equity - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="240ed3fd-5f73-40cc-6105-ce4494848846"] {opacity:0;}}@media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="240ed3fd-5f73-40cc-6105-ce4494848846"] {opacity:0;}}
+ .eesel-widget-v2 { background: white; } 
+
+  /* ── Scope + reset ── */
+  .hpc-widget {
+    --lemon:      #e7ff6e;
+    --berry:      #99cefe;
+    --tangerine:  #ffa360;
+    --plum:       #7e78ff;
+    --blackberry: #18161a;
+    --card-bg:    #1e1b22;
+    --insight-bg: #2a2630;
+    --text:       #ffffff;
+    --text-muted: #9e99ab;
+    --pill-bg:    rgba(126,120,255,0.18);
+    --bar-bg:     rgba(255,255,255,0.08);
+
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .hpc-widget *, .hpc-widget *::before, .hpc-widget *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* ── Card ── */
+  .hpc-widget .card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* ── Header row ── */
+  .hpc-widget .card-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hpc-widget .card-label {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  .hpc-widget .proactive-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--pill-bg);
+    border: 1px solid rgba(126,120,255,0.3);
+    border-radius: 999px;
+    padding: 4px 10px 4px 8px;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--plum);
+    white-space: nowrap;
+  }
+
+  .hpc-widget .proactive-pill-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--plum);
+    flex-shrink: 0;
+    animation: hpc-pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes hpc-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: 0.5; transform: scale(0.75); }
+  }
+
+  /* ── Equity rows ── */
+  .hpc-widget .eq-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hpc-widget .eq-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hpc-widget .eq-face {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blackberry);
+    letter-spacing: -0.02em;
+  }
+
+  .hpc-widget .eq-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    width: 80px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hpc-widget .eq-bar-wrap {
+    flex: 1;
+    height: 8px;
+    background: var(--bar-bg);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .hpc-widget .eq-bar {
+    height: 100%;
+    border-radius: 999px;
+    animation: hpc-grow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes hpc-grow {
+    from { width: 0 !important; }
+  }
+
+  .hpc-widget .eq-pct {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    width: 30px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  /* ── Insight card ── */
+  .hpc-widget .insight-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--insight-bg);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+
+  .hpc-widget .insight-icon {
+    font-size: 16px;
+    line-height: 1;
+    color: var(--plum);
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .hpc-widget .insight-text {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--text-muted);
+  }
+
+  .hpc-widget .insight-text strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 3px;
+  }
+
+
+
+.track-horizontal {
+  position: absolute;
+  white-space: nowrap;
+  will-change: transform;
+  animation: marquee-horizontal 40s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+
+  
+.marquee-track {
+  position: absolute;
+  will-change: transform;
+  animation: marquee-horizontal 40s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media only screen and (min-width: 992px) {
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+}
+
+
+.marquee-track {
+  position: absolute;
+  will-change: transform;
+  animation: marquee-horizontal 40s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media only screen and (min-width: 992px) {
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+}
+
+
+
+.w-lightbox-frame, .w-lightbox-embed {
+width: 85vw;
+height: 85vh;
+}
+
+
+
+
+.w-lightbox-frame, .w-lightbox-embed {
+width: 85vw;
+height: 85vh;
+}
+
+
+
+
+.w-lightbox-frame, .w-lightbox-embed {
+width: 85vw;
+height: 85vh;
+}
+
+
+  </style>
+  
+</head>
+<body>
+<section class="homepage-v2-hero-section warm-white"><div class="main-wrapper-v2 new-hp-hero"><div class="w-layout-grid home-grid-v2"><div id="w-node-b0aa042d-f977-962c-16eb-4117d9721f10-31b75100" class="hero-heading-wrap"><div class="breadcrumbs"><div class="breadcrumb-text-allcaps cake-way">Equity Management for scaling founders</div>
+</body>
+</html>

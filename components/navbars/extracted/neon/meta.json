@@ -1,0 +1,15 @@
+{
+  "slug": "neon",
+  "url": "http://www.neonrated.com",
+  "title": "NEON",
+  "description": "Welcome to NEON",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/4da32ebfc6f65366.css?dpl=dpl_Dk7nrXYhazLPVZCP8fpBdp39x36b",
+    "/_next/static/css/aa1ff60c5f0d0771.css?dpl=dpl_Dk7nrXYhazLPVZCP8fpBdp39x36b"
+  ],
+  "navbarHtmlSize": 11222
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "linie",
+  "url": "https://linie.framer.website/",
+  "title": "Home | Linie — Digital Agency Website Template",
+  "description": "A refined and high-end Framer website template crafted for agencies that want to look sharp and professional. \tPerfect for digital agencies and creative studios.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-97f1c743-6c42-4db8-b2f7-6063ade41f23:#0e0e0e",
+    "--token-f0c3d6d0-175a-46ac-8c3f-5288507a8f2e:#0e0e0ee0",
+    "--token-a3e95f1b-f9d7-4bf1-bc25-36f5137e7213:#0e0e0ea3",
+    "--token-396ac92c-7ae7-46ee-bb70-5239ab0c43a1:#0e0e0e7a",
+    "--token-71f88acf-4d7b-458a-8599-e85b1fec42a3:#0e0e0e52",
+    "--token-5e49472d-f5a1-4ec6-88a0-565bb9f71902:#0e0e0e29",
+    "--token-08f9cbc9-bc9c-40ed-a96c-445a99cb2702:#0e0e0e14",
+    "--token-334a0f18-7f5a-43ab-bcf9-e9b9fc75c889:#0e0e0e0a",
+    "--token-978cfeec-6085-40b8-98e7-c5953426ab50:#0e0e0e00",
+    "--token-0e0f7618-57c5-4b58-80b9-dda27afe6c09:#fff0",
+    "--token-5f2b854c-7b6f-413d-99b8-0ae7401cb188:#fff",
+    "--token-0520ac73-4c75-442d-93cd-b3aa223f9377:#fffc",
+    "--token-b56ba45f-8b9f-4c64-a264-80bb343f838c:#ffffffa3",
+    "--token-3ed48d2c-2243-4f50-bacc-ab234fb9c927:#ffffff7a",
+    "--token-d8340f8a-3c6d-4667-bdde-3508bf644a5e:#ffffff52",
+    "--token-1cf8533b-eb5e-4027-b541-615ae5f36a3e:#ffffff29",
+    "--token-e153ee55-fb12-4a4e-b6bd-88c30a02f923:#ffffff14",
+    "--token-28669dbf-a1c1-48cf-a809-67c66a648bf9:#ffffff0a",
+    "--token-0583fced-831e-43cd-9643-5bc807c5fbf2:#f5f5f5",
+    "--token-9f56aa21-fee1-4a8b-8a09-8fd10b2b53b9:#ebebeb"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 6551
+}

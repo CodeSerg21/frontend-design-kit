@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>alex-pierce - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+        
+        
+        #awwwards {
+        animation: award-notice .1s linear;
+        fill: #361900;
+        animation-delay: 3.2s;
+        animation-fill-mode: forwards;
+        overflow: hidden;
+        }
+        
+    @keyframes award-notice {
+        0% {
+            display: block;
+        opacity: 1;
+        }
+        75% {
+            display: block;
+            opacity: 0;
+        }
+        100% {
+          /*display: none!important;*/
+            transform: translateX(100%) translateY(-50%)  scale(.8);
+        opacity: 0;
+        }
+    }
+        
+@media only screen 
+  and (max-device-width: 767px) { 	  
+        #awwwards {
+        display: none !important;
+        animation: none;
+        }
+}
+        
+    
+  </style>
+  
+</head>
+<body>
+<header class="hero-wrapper">
+
+		<div class="homehero" >
+			
+			<div class="marquee-wrapper" id="scene2">
+                <a href="#" data-featherlight="#navigation" class="hero-link menu-open" onclick="playAudio2()">
+				<div class="designer marquee-title marquee-title1 animated bounceInRight"> 
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+				</div>
+                </a>
+                
+                <a href="#" data-featherlight="#navigation" class="hero-link menu-open" onclick="playAudio2()">
+                    <div class="artdirector marquee-title marquee-title2 animated bounceInLeft">
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+					<span class="marquee-title-text">CREATIVE Director</span>
+				</div>
+                </a>
+                
+                <a href="about/" class="hero-link" onclick="playAudio2()">
+				<div class="geek marquee-title marquee-title1 animated bounceInUp"> 
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+					<span class="marquee-title-text">Geek</span>
+				</div>
+                </a>
+				
+				<div id="scene" class="animated bounceInDown">
+					<div class="homehero-bg layer" >
+						<div class="homehero-bg-inset" >
+						</div>
+					</div>
+				</div>
+				
+				<!-- ANIMATED CASE STUDY GRAPHIC -->
+				<div class="floating-alex invisible layer" data-depth="2">
+				</div>
+
+				<!-- END ANIMATED CASE STUDY GRAPHIC -->
+
+			</div>
+			
+		</div>
+		
+		<h1 class="animated fadeIn faster">
+			I’m <a href="about/" onmouseenter="playAudio()" onclick="playAudio2()"  class="squiggle about-link" >Alex Pierce</a>.<br/> 
+			I like <a href="#" class="squiggle menu-open transition work-link" data-featherlight="#navigation"  onmouseenter="playAudio()" onclick="playAudio2()">making stuff</a> on the internet.
+		</h1>
+		
+	</header>
+</body>
+</html>

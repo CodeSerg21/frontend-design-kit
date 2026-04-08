@@ -1,0 +1,15 @@
+{
+  "slug": "half-past-nine",
+  "url": "https://www.halfpastnine.io/",
+  "title": "dysrupt - We Make the Impossible Profitable",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://lazarev.kiev.ua/dysrupt/home/home__fcp.min.css?000",
+    "https://lazarev.kiev.ua/dysrupt/home/home__lcp.min.css?000"
+  ],
+  "navbarHtmlSize": 11375
+}

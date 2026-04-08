@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>agile-by-design - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+   pointer-events: none;
+}
+.loading {
+	display: flex;
+}
+.load-hidden{
+	opacity: 0;
+}
+
+
+html {
+	font-size: 14px;
+}
+
+@media screen and (min-width: 768px) {
+	html { font-size: 15px; }
+}
+
+@media screen and (min-width: 992px) {
+	html { font-size: 0.9vw; }
+}
+
+html.wf-design-mode .eraser-mask,
+html.wf-design-mode .metrics-mask {
+	visibility: hidden;
+}
+
+.nav-link-current {
+	display: none;
+}
+.nav-link.w--current .nav-link-current {
+	display: block;
+}
+.nav-link.w--current .nav-link-lottie {
+	display: none;
+}
+
+.text-color-dark strong,
+.text-color-dark bold{
+	font-weight: inherit;
+  color: var(--orange);
+}
+[normalize-stroke] svg path {
+	stroke-width: .5rem !important;
+}
+
+.post-content figure.w-richtext-figure-type-video {
+	width: 100%;
+  margin: 5rem 0;
+  max-width: none; 
+  padding-bottom: 56.5% !important;
+}
+.post-content > *:first-child {
+	margin-top: 0px !important;
+}
+.post-content .key-concept-highlight {
+	color: #111;
+  background-color: #FFDBA5;
+  cursor: pointer;
+}
+.has-sharpie strong,
+.has-sharpie b {
+	font-weight: 400 !important;
+}
+
+
+/* Zoho forms */
+.zoho-form > div {
+	width: 100% !important;
+  margin-top: -2rem;
+}
+.zoho-form form > br {
+	display: none;
+}
+.zoho-form form table {
+	background-color: transparent;
+  color: inherit !important;
+  width: 100% !important;
+}
+.zoho-form form table tbody {
+	display: flex;
+  flex-direction: column;  
+}
+.zoho-form form table tbody tr {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.zoho-form form table tr > td {
+	width: 100% !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  text-align: left !important;
+}
+.zoho-form form table tr > td:first-child {
+	color: var(--gray);
+  padding-top: 1rem;
+}
+
+.zoho-form form table tr > td input[type="text"],
+.zoho-form form table tr > td input[type="email"],
+.zoho-form form table tr > td input[type="password"],
+.zoho-form form table tr > td select,
+.zoho-form form table tr > td textarea{
+	height: 2rem;
+  width: 100% !important;
+  border: none;
+  border-bottom: 2px solid var(--black);
+  color: var(--black);
+  outline: none;
+}
+
+.zoho-form form table tr > td input[type="text"]:focus,
+.zoho-form form table tr > td input[type="email"]:focus,
+.zoho-form form table tr > td input[type="password"]:focus,
+.zoho-form form table tr > td select:focus,
+.zoho-form form table tr > td textarea:focus{
+	border-color: var(--orange);
+}
+
+.zoho-form form table tr > td input[type="submit"] {
+	font-size: 1.5rem !important;
+  padding: 1rem 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+  color: var(--white) !important;
+  background-color: var(--orange);
+  border: none;
+  border-radius: 10rem;
+  text-align: center;
+  width: 100%;
+  display: block;
+  cursor: pointer;
+  transition: all .15s ease-in-out;
+  outline: none;
+}
+
+.zoho-form form table tr > td input[type="submit"]:hover,
+.zoho-form form table tr > td input[type="submit"]:focus {
+	background-color: #EE7200;
+}
+
+.zoho-form form table tr > td input[type="reset"] {
+	border: none;
+  font-size: 1rem !important;
+  color: var(--gray) !important;
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: .5rem;
+  outline: none;
+  cursor: pointer;
+  margin-top: 1rem;
+  background-color: var(--gray-light);
+  border-radius: 10rem;
+}
+
+  </style>
+  
+</head>
+<body>
+<header class="header"><div class="page-padding"><div class="container header-nav"><a href="/" aria-current="page" class="logo w-inline-block w--current"><img src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e0bdf7a0d815df3e4eae1d_abd-logo.svg" loading="eager" alt=""/></a><nav class="nav"><a id="w-node-ab198242-5f66-356b-df4b-7fe60664ffa2-0664ff9b" href="/" aria-current="page" class="nav-link w-inline-block w--current"><div class="nav-link-inner"><div>Home</div><div data-is-ix2-target="1" class="nav-link-lottie" data-w-id="ab198242-5f66-356b-df4b-7fe60664ffa5" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e1fabc5c200276b49696b0_menu-sharpie.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 66 39" fill="none" preserveAspectRatio="none meet" class="nav-link-current"><path d="M47.6933 8.97338C32.2599 6.35381 10.1095 6.48289 3.63879 18.8108C-1.00186 27.6521 1.72618 41.409 45.3177 35.6217C77.4153 31.3603 63.378 2 38.9883 2" stroke="currentColor" stroke-width="3" STYLE="vector-effct: non-scaling-stroke;"></path></svg></div></a><a id="w-node-_9baaf028-4339-8b91-85c3-4a64925fda2f-0664ff9b" href="/ai-enablement" class="nav-link w-inline-block"><div class="nav-link-inner"><div>Unlock AI</div><div data-is-ix2-target="1" class="nav-link-lottie" data-w-id="9baaf028-4339-8b91-85c3-4a64925fda33" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e1fabc5c200276b49696b0_menu-sharpie.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 66 39" fill="none" preserveAspectRatio="none meet" class="nav-link-current"><path d="M47.6933 8.97338C32.2599 6.35381 10.1095 6.48289 3.63879 18.8108C-1.00186 27.6521 1.72618 41.409 45.3177 35.6217C77.4153 31.3603 63.378 2 38.9883 2" stroke="currentColor" stroke-width="3" STYLE="vector-effct: non-scaling-stroke;"></path></svg></div></a><a id="w-node-ea768805-442f-00f9-9528-528934de496e-0664ff9b" href="/about" class="nav-link w-inline-block"><div class="nav-link-inner"><div>About</div><div data-is-ix2-target="1" class="nav-link-lottie" data-w-id="ea768805-442f-00f9-9528-528934de4972" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e1fabc5c200276b49696b0_menu-sharpie.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 66 39" fill="none" preserveAspectRatio="none meet" class="nav-link-current"><path d="M47.6933 8.97338C32.2599 6.35381 10.1095 6.48289 3.63879 18.8108C-1.00186 27.6521 1.72618 41.409 45.3177 35.6217C77.4153 31.3603 63.378 2 38.9883 2" stroke="currentColor" stroke-width="3" STYLE="vector-effct: non-scaling-stroke;"></path></svg></div></a><a id="w-node-ab198242-5f66-356b-df4b-7fe60664ffa6-0664ff9b" href="/approach" class="nav-link w-inline-block"><div class="nav-link-inner"><div>Approach</div><div data-is-ix2-target="1" class="nav-link-lottie" data-w-id="ab198242-5f66-356b-df4b-7fe60664ffa9" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e1fabc5c200276b49696b0_menu-sharpie.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 66 39" fill="none" preserveAspectRatio="none meet" class="nav-link-current"><path d="M47.6933 8.97338C32.2599 6.35381 10.1095 6.48289 3.63879 18.8108C-1.00186 27.6521 1.72618 41.409 45.3177 35.6217C77.4153 31.3603 63.378 2 38.9883 2" stroke="currentColor" stroke-width="3" STYLE="vector-effect: non-scaling-stroke;"></path></svg></div></a><a id="w-node-bdca4763-a52a-d485-306c-67e1e325d7a0-0664ff9b" href="/case-studies" class="nav-link w-inline-block"><div class="nav-link-inner"><div>Case Studies</div><div data-is-ix2-target="1" class="nav-link-lottie" data-w-id="bdca4763-a52a-d485-306c-67e1e325d7a4" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e1fabc5c200276b49696b0_menu-sharpie.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 66 39" fill="none" preserveAspectRatio="none meet" class="nav-link-current"><path d="M47.6933 8.97338C32.2599 6.35381 10.1095 6.48289 3.63879 18.8108C-1.00186 27.6521 1.72618 41.409 45.3177 35.6217C77.4153 31.3603 63.378 2 38.9883 2" stroke="currentColor" stroke-width="3" STYLE="vector-effect: non-scaling-stroke;"></path></svg></div></a><a id="w-node-ab198242-5f66-356b-df4b-7fe60664ffae-0664ff9b" href="/blog" class="nav-link w-inline-block"><div class="nav-link-inner"><div>Blog</div><div data-is-ix2-target="1" class="nav-link-lottie" data-w-id="ab198242-5f66-356b-df4b-7fe60664ffb1" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e1fabc5c200276b49696b0_menu-sharpie.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 66 39" fill="none" preserveAspectRatio="none meet" class="nav-link-current"><path d="M47.6933 8.97338C32.2599 6.35381 10.1095 6.48289 3.63879 18.8108C-1.00186 27.6521 1.72618 41.409 45.3177 35.6217C77.4153 31.3603 63.378 2 38.9883 2" stroke="currentColor" stroke-width="3" STYLE="vector-effect: non-scaling-stroke;"></path></svg></div></a><a id="w-node-ab198242-5f66-356b-df4b-7fe60664ffb2-0664ff9b" data-w-id="ab198242-5f66-356b-df4b-7fe60664ffb2" href="#" class="nav-link dropdown-trigger w-inline-block"><div class="nav-link-inner"><div>Resources</div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 16 16" fill="none" class="nav-link-icon"><path fill-rule="evenodd" clip-rule="evenodd" d="M6.99999 10.5858V2H8.99999V10.5858L11.9596 7.62623L13.3738 9.04044L8.7071 13.7071H7.29289L2.62622 9.04044L4.04043 7.62623L6.99999 10.5858Z" fill="currentColor"></path></svg></div></a><div class="nav-cta"><div data-target="" class="form-trigger button"><div class="button-label">Let&#x27;s talk</div><div data-is-ix2-target="1" class="button-bg-hover" data-w-id="b39e74e1-4c5f-5feb-25d4-037d7a79ab66" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/65e07d823c274a9b6bee37f5/65e5f26c74bdf74bef57efad_eraser_mask_orange.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="0.5" data-duration="0" data-ix2-initial-state="0"></div></div></div></nav><div data-w-id="ab198242-5f66-356b-df4b-7fe60664ffb9" class="menu-trigger"><div class="menu-bar top"></div><div class="menu-bar middle"></div><div class="menu-bar bottom"></div></div></div></div><div class="header-bg"></div></header>
+</body>
+</html>

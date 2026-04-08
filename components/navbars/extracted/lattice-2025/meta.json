@@ -1,0 +1,22 @@
+{
+  "slug": "lattice-2025",
+  "url": "https://lattice.com/",
+  "title": "Lattice | The HR platform that people love",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--step-1: #00A3A3",
+    "--step-2: #33b88c",
+    "--step-3: #a9eba9",
+    "--step-1: #7070FF",
+    "--step-2: #AD67EB",
+    "--step-3: #FAB8FF",
+    "--stop-1: #d0ff64",
+    "--stop-2: #52e5ff",
+    "--stop-3: #fbe3ff"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 29575
+}

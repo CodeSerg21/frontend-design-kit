@@ -1,0 +1,14 @@
+{
+  "slug": "burner",
+  "url": "https://burner.pro/",
+  "title": "Burner",
+  "description": "This is crypto for the rest of us",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/45baa5cd78dd5116.css?dpl=dpl_DiUGedMsQfNP1BsGKpEhXPar5Gra"
+  ],
+  "navbarHtmlSize": 3252
+}

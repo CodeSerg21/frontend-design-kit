@@ -1,0 +1,15 @@
+{
+  "slug": "factory-2",
+  "url": "https://factory.ai/",
+  "title": "Factory | Agent-Native Software Development",
+  "description": "Build faster with AI coding agents. Factory Droids automate coding, testing, and deployment for startups and enterprises.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/c0b9e503ca791cd8.css?dpl=dpl_6xxYqXBnjrc4akk7kyMMzmT8Rnbo",
+    "/_next/static/css/de70bee13400563f.css?dpl=dpl_6xxYqXBnjrc4akk7kyMMzmT8Rnbo"
+  ],
+  "navbarHtmlSize": 29889
+}

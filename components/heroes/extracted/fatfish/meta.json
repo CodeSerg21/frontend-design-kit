@@ -1,0 +1,18 @@
+{
+  "slug": "fatfish",
+  "url": "https://fatfish.ca/en/",
+  "title": "fatfish [identity + web + strategy]",
+  "heroHtmlSize": 5375,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap",
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap",
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap"
+  ],
+  "cssLinks": [
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400&#038;display=swap",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/plugins/ff-wp-maintenance/assets/dist/css/styles.css?ver=1774874289",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/plugins/ff-wp-tracking/assets/dist/css/styles.css?ver=1774874289",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/themes/fatfish/dist/styles/plugins.min.css?ver=1774874289",
+    "https://fatfish.ca/wp-content/cache/min/1/wp-content/themes/fatfish/dist/styles/frontend.min.css?ver=1774874289"
+  ]
+}

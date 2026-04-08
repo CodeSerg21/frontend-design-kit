@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>better-stack - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+  @font-face {
+    font-family: 'Helvetica Now Text';
+    src: local('Helvetica Now Text  Regular'),
+         local('HelveticaNowText-Regular'),
+         url('/static/fonts/Helvetica/HelveticaNowText-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Text';
+    src: local('Helvetica Now Text  Medium'),
+      local('HelveticaNowText-Medium'),
+      url('/static/fonts/Helvetica/HelveticaNowText-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Text';
+    src: local('Helvetica Now Text  Bold'),
+      local('HelveticaNowText-Bold'),
+      url('/static/fonts/Helvetica/HelveticaNowText-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Display';
+    src: local('Helvetica Now Display Medium'),
+      local('HelveticaNowDisplay-Medium'),
+      url('/static/fonts/Helvetica/HelveticaNowDisplay-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Display';
+    src: local('Helvetica Now Display Bold'),
+      local('HelveticaNowDisplay-Bold'),
+      url('/static/fonts/Helvetica/HelveticaNowDisplay-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+
+  @supports (-webkit-hyphens:none) {
+    .book, .book:hover {
+      filter: unset;
+    }
+  }
+
+
+  @font-face {
+    font-family: "Roobert";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src:
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-Regular.woff2") format("woff2"),
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-Regular.woff") format("woff");
+  }
+  @font-face {
+    font-family: "Roobert";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src:
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-Medium.woff2") format("woff2"),
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-Medium.woff") format("woff");
+  }
+  
+  @font-face {
+    font-family: "Roobert";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src:
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-SemiBold.woff2") format("woff2"),
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-SemiBold.woff") format("woff");
+  }
+  @font-face {
+    font-family: "Roobert";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src:
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-Bold.woff2") format("woff2"),
+      url("https://betterstack.com/static/fonts/Roobert/Roobert-Bold.woff") format("woff");
+  }
+
+
+  @font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("https://betterstack.com/static/fonts/Inter/Inter-latin.woff2") format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+
+  @font-face {
+    font-family: 'Helvetica Now Text';
+    src: local('Helvetica Now Text  Regular'),
+         local('HelveticaNowText-Regular'),
+         url('/static/fonts/Helvetica/HelveticaNowText-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Text';
+    src: local('Helvetica Now Text  Medium'),
+      local('HelveticaNowText-Medium'),
+      url('/static/fonts/Helvetica/HelveticaNowText-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Text';
+    src: local('Helvetica Now Text  Bold'),
+      local('HelveticaNowText-Bold'),
+      url('/static/fonts/Helvetica/HelveticaNowText-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Display';
+    src: local('Helvetica Now Display Medium'),
+      local('HelveticaNowDisplay-Medium'),
+      url('/static/fonts/Helvetica/HelveticaNowDisplay-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Helvetica Now Display';
+    src: local('Helvetica Now Display Bold'),
+      local('HelveticaNowDisplay-Bold'),
+      url('/static/fonts/Helvetica/HelveticaNowDisplay-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  </style>
+  
+</head>
+<body>
+<header class='z-40 top-0 left-0 right-0 flex justify-center helvetica bg-[#0B0C14]/80 relative before:absolute before:-z-10 before:inset-0 before:backdrop-blur-2xl' data-controller='header' id='navbar'>
+<nav class='grow flex justify-between border-b mx-5 max-w-[1110px] h-[52px] text-[13px] leading-[100%] text-[#C9D3EE] border-[#727DA1]/15'>
+<div class='flex items-stretch gap-3'>
+<a aria-label='Go to homepage' class='flex items-center py-3' href='/'>
+<svg width='154' height='21' class='scale-[65%] -mx-6' alt='Better Stack' style='--currentColor: currentColor;'><use href='/assets/v2/better-stack-logo-f5a76de1.svg#root' /></svg>
+</a>
+<div class='hidden md:flex items-stretch gap-4'>
+<button aria-controls='platform-menu' aria-haspopup='menu' class='pl-3 py-3 pr-6 -mr-3 group relative flex items-center'>
+<div class='transition group-hover:text-white'>Platform</div>
+<span class='absolute right-2 text-[#656A7B]'><svg class='group-hover:rotate-180 transition  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-down-f42404b3.svg#root' /></svg></span>
+<div class='hidden group-hover:block absolute z-40 top-full left-0 text-left' id='platform-menu' role='menu' tabindex='-1'>
+<div class='rounded-lg border backdrop-blur-2xl flex w-[667px] min-[1100px]:w-[950px] xl:w-[1005px] bg-[#181926]/80 border-[#1F2433]/75'>
+<div class='grid md:grid-cols-2 w-full min-[1100px]:grid-cols-3'>
+<div class='flex-1 py-3 flex flex-col gap-1 border-b md:border-r relative md:pl-[17px] md:pr-[17px] border-[#727DA112] min-[1100px]:border-b-0'>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/ai-sre"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='scale-[85%]' style='--currentColor: currentColor;'><use href='/assets/v2/ai-sre-9ed692c8.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>AI SRE</div>
+<div class='mt-1 text-xs text-neutral-200'>Agentic root cause analysis</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/incident-management"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-2px] scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/calendar-f8fa6928.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Incident management &amp; on-call</div>
+<div class='mt-1 text-xs text-neutral-200'>Move fast when things break</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/uptime"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-2px] scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/radar-4182d855.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Uptime monitoring</div>
+<div class='mt-1 text-xs text-neutral-200'>The most reliable uptime monitoring</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/status-page"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-1px] left-[2px]' style='--currentColor: currentColor;'><use href='/assets/v2/page-a4cac846.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Status page</div>
+<div class='mt-1 text-xs text-neutral-200'>Communicate downtime &amp; build trust</div>
+</div>
+</a>
+</div>
+<div class='flex-1 py-3 flex flex-col gap-1 border-b relative md:pl-[17px] md:pr-[17px] border-[#727DA112] min-[1100px]:border-b-0 min-[1100px]:border-r'>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/tracing"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative' style='--currentColor: currentColor;'><use href='/assets/v2/telescope-bf9dc2b9.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Tracing</div>
+<div class='mt-1 text-xs text-neutral-200'>eBPF-based OpenTelemetry-native tracing</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/log-management"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-2px] scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/code-insert-dbc41857.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Log management</div>
+<div class='mt-1 text-xs text-neutral-200'>Collect insights across your stack</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/infrastructure-monitoring"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/server-f03364f4.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Infrastructure monitoring</div>
+<div class='mt-1 text-xs text-neutral-200'>OpenTelemetry-native infrastructure monitoring</div>
+</div>
+</a>
+</div>
+<div class='flex-1 mt-2 md:mt-0 py-3 flex flex-col gap-1 md:pl-[17px] md:pr-5'>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/real-user-monitoring"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative' style='--currentColor: currentColor;'><use href='/assets/v2/rum-dbe53d43.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Real user monitoring</div>
+<div class='mt-1 text-xs text-neutral-200'>Session replay, web vitals &amp; product analytics</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/error-tracking"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative scale-[75%] top-px left-px' style='--currentColor: currentColor;'><use href='/assets/v2/exclamation-circle-de67a698.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Error tracking</div>
+<div class='mt-1 text-xs text-neutral-200'>AI‑native error tracking built on Better Stack</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/warehouse"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/warehouse-52df23d8.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Data warehouse</div>
+<div class='mt-1 text-xs text-neutral-200'>Time series data warehouse as an API</div>
+</div>
+</a>
+</div>
+</div>
+
+</div>
+</div>
+</button>
+<a class='hidden lg:flex p-3 hover:text-white transition items-center' href='https://betterstack.com/docs/'>
+<span>Documentation</span>
+</a>
+<a class='hidden lg:flex p-3 hover:text-white transition items-center' href='/pricing'>
+<span>Pricing</span>
+</a>
+<form action='https://betterstack.com/community' class='m-0 flex items-stretch'>
+<button aria-controls='community-menu' aria-haspopup='menu' class='p-3 group relative flex items-center' type='submit'>
+<div class='transition group-hover:text-white'>Community</div>
+<span class='absolute -right-1 text-[#656A7B]'><svg class='group-hover:rotate-180 transition  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-down-f42404b3.svg#root' /></svg></span>
+<div class='hidden group-hover:block absolute z-40 top-full left-0 text-left' id='community-menu' role='menu' tabindex='-1'>
+<div class='rounded-lg border backdrop-blur-2xl flex flex-col gap-1 w-[174px] p-[6px] bg-[#181926]/80 border-[#1F2433]/75'>
+<a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%] md:hidden" href="https://betterstack.com/community"><span class='text-neutral-200'><svg class='mx-[2px]  w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/solid/users-c09a1e92.svg#root' /></svg></span>
+Community home
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/guides"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/guides-fa8300b6.svg#root' /></svg></span>
+Guides
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/questions"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/questions-ae0ab73b.svg#root' /></svg></span>
+Questions
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/comparisons"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/comparisons-e0f4ca1e.svg#root' /></svg></span>
+Comparisons
+</a>
+</div>
+</div>
+</button>
+</form>
+<button aria-controls='company-menu' aria-haspopup='menu' class='p-3 group relative flex items-center'>
+<div class='transition group-hover:text-white'>Company</div>
+<span class='absolute -right-1 text-[#656A7B]'><svg class='group-hover:rotate-180 transition  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-down-f42404b3.svg#root' /></svg></span>
+<div class='hidden group-hover:block absolute z-40 top-full left-0 text-left' id='company-menu' role='menu' tabindex='-1'>
+<div class='rounded-lg border backdrop-blur-2xl flex flex-col gap-1 w-[190px] p-[6px] bg-[#181926]/80 border-[#1F2433]/75'>
+<a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="/careers"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/ship-38e68322.svg#root' /></svg></span>
+Work at Better Stack
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="/careers/engineering"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/code-05597a86.svg#root' /></svg></span>
+Engineering
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="/security"><span class='text-neutral-200'><svg width='20' height='20' alt='' class='w-5 h-5 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/solid/shield-check-f947ade1.svg#root' /></svg></span>
+Security
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/blog"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/blog-0647ef17.svg#root' /></svg></span>
+Blog
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/tag/changelog"><span class='text-neutral-200'><svg class='w-5 h-5 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/solid/newspaper-ea89647a.svg#root' /></svg></span>
+Changelog
+</a>
+</div>
+</div>
+</button>
+<a class='hidden lg:flex p-3 hover:text-white transition items-center' href='/enterprise'>
+<span>Enterprise</span>
+</a>
+</div>
+</div>
+<div class='flex items-center sm:gap-2 whitespace-nowrap -mr-3 md:mr-0'>
+<a class="p-2 transition hover:text-white" data-turbo="false" href="/users/sign-in">Sign in</a>
+<a class="px-2 h-[27px] flex items-center rounded bg-button-gradient text-white font-medium" data-turbo="false" href="/users/sign-up">Sign up</a>
+<button aria-label='Open menu' class='p-2 group relative md:hidden text-neutral-300' id='open-menu'>
+<svg class='w-5 h-5 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/bars-3-4a440a20.svg#root' /></svg>
+</button>
+<button aria-label='Close menu' class='hidden p-2 group relative md:hidden text-neutral-300' id='close-menu'>
+<svg class='w-5 h-5 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/x-mark-1a7d1e94.svg#root' /></svg>
+</button>
+</div>
+<div class='hidden md:hidden p-5 fixed z-40 left-0 right-0 backdrop-blur-2xl top-[52px] bg-[#181926]/80 text-[#C9D3EE] max-h-[calc(100dvh-52px)] overflow-y-scroll' id='mobile-menu'>
+<div class='js-menu-section flex flex-col gap-1' data-section='root'>
+<button class='p-3 group relative flex items-center' data-section='platform'>
+Platform
+<span class='text-[#656A7B]'><svg class='ml-[6px]  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-right-46102eb0.svg#root' /></svg></span>
+</button>
+<a class="p-3" href="https://betterstack.com/docs/">Documentation</a>
+<a class="p-3" href="/pricing">Pricing</a>
+<button class='p-3 group relative flex items-center' data-section='community'>
+Community
+<span class='text-[#656A7B]'><svg class='ml-[6px]  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-right-46102eb0.svg#root' /></svg></span>
+</button>
+<button class='p-3 group relative flex items-center' data-section='company'>
+Company
+<span class='text-[#656A7B]'><svg class='ml-[6px]  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-right-46102eb0.svg#root' /></svg></span>
+</button>
+<a class="p-3" href="/enterprise">Enterprise</a>
+</div>
+<div class='js-menu-section hidden' data-section='platform'>
+<button class='mb-2 p-3 group relative flex items-center' data-section='root'>
+<svg class='mr-[6px]  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-left-57aa5924.svg#root' /></svg>
+Back
+</button>
+
+<div class='grid md:grid-cols-2 w-full min-[1100px]:grid-cols-3'>
+<div class='flex-1 py-3 flex flex-col gap-1 border-b md:border-r relative md:pl-[17px] md:pr-[17px] border-[#727DA112] min-[1100px]:border-b-0'>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/ai-sre"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='scale-[85%]' style='--currentColor: currentColor;'><use href='/assets/v2/ai-sre-9ed692c8.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>AI SRE</div>
+<div class='mt-1 text-xs text-neutral-200'>Agentic root cause analysis</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/incident-management"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-2px] scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/calendar-f8fa6928.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Incident management &amp; on-call</div>
+<div class='mt-1 text-xs text-neutral-200'>Move fast when things break</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/uptime"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-2px] scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/radar-4182d855.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Uptime monitoring</div>
+<div class='mt-1 text-xs text-neutral-200'>The most reliable uptime monitoring</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/status-page"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-1px] left-[2px]' style='--currentColor: currentColor;'><use href='/assets/v2/page-a4cac846.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Status page</div>
+<div class='mt-1 text-xs text-neutral-200'>Communicate downtime &amp; build trust</div>
+</div>
+</a>
+</div>
+<div class='flex-1 py-3 flex flex-col gap-1 border-b relative md:pl-[17px] md:pr-[17px] border-[#727DA112] min-[1100px]:border-b-0 min-[1100px]:border-r'>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/tracing"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative' style='--currentColor: currentColor;'><use href='/assets/v2/telescope-bf9dc2b9.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Tracing</div>
+<div class='mt-1 text-xs text-neutral-200'>eBPF-based OpenTelemetry-native tracing</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/log-management"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative top-[-2px] scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/code-insert-dbc41857.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Log management</div>
+<div class='mt-1 text-xs text-neutral-200'>Collect insights across your stack</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/infrastructure-monitoring"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/server-f03364f4.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Infrastructure monitoring</div>
+<div class='mt-1 text-xs text-neutral-200'>OpenTelemetry-native infrastructure monitoring</div>
+</div>
+</a>
+</div>
+<div class='flex-1 mt-2 md:mt-0 py-3 flex flex-col gap-1 md:pl-[17px] md:pr-5'>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/real-user-monitoring"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative' style='--currentColor: currentColor;'><use href='/assets/v2/rum-dbe53d43.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Real user monitoring</div>
+<div class='mt-1 text-xs text-neutral-200'>Session replay, web vitals &amp; product analytics</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/error-tracking"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative scale-[75%] top-px left-px' style='--currentColor: currentColor;'><use href='/assets/v2/exclamation-circle-de67a698.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Error tracking</div>
+<div class='mt-1 text-xs text-neutral-200'>AI‑native error tracking built on Better Stack</div>
+</div>
+</a>
+<a class="block px-2 flex gap-2 transition py-[10px] hover:bg-[#727DA1]/15 rounded leading-[145%]" href="/warehouse"><span class='text-[#7C87F7]'><svg width='25' height='24' alt='' class='relative scale-[90%]' style='--currentColor: currentColor;'><use href='/assets/v2/warehouse-52df23d8.svg#root' /></svg></span>
+<div>
+<div class='font-medium'>Data warehouse</div>
+<div class='mt-1 text-xs text-neutral-200'>Time series data warehouse as an API</div>
+</div>
+</a>
+</div>
+</div>
+
+</div>
+<div class='js-menu-section hidden flex flex-col gap-1' data-section='community'>
+<button class='mb-2 p-3 group relative flex items-center' data-section='root'>
+<svg class='mr-[6px]  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-left-57aa5924.svg#root' /></svg>
+Back
+</button>
+
+<a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%] md:hidden" href="https://betterstack.com/community"><span class='text-neutral-200'><svg class='mx-[2px]  w-4 h-4 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/solid/users-c09a1e92.svg#root' /></svg></span>
+Community home
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/guides"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/guides-fa8300b6.svg#root' /></svg></span>
+Guides
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/questions"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/questions-ae0ab73b.svg#root' /></svg></span>
+Questions
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/comparisons"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/comparisons-e0f4ca1e.svg#root' /></svg></span>
+Comparisons
+</a>
+</div>
+<div class='js-menu-section hidden pb-5 flex flex-col gap-1' data-section='company'>
+<button class='mb-2 p-3 group relative flex items-center' data-section='root'>
+<svg class='mr-[6px]  w-[11px] h-[11px] inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/outline/chevron-left-57aa5924.svg#root' /></svg>
+Back
+</button>
+
+<a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="/careers"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/ship-38e68322.svg#root' /></svg></span>
+Work at Better Stack
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="/careers/engineering"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/code-05597a86.svg#root' /></svg></span>
+Engineering
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="/security"><span class='text-neutral-200'><svg width='20' height='20' alt='' class='w-5 h-5 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/solid/shield-check-f947ade1.svg#root' /></svg></span>
+Security
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/community/blog"><span class='text-neutral-200'><svg width='20' height='20' alt='' style='--currentColor: currentColor;'><use href='/assets/v2/blog-0647ef17.svg#root' /></svg></span>
+Blog
+</a><a class="block px-2 flex items-center gap-2 transition py-[6px] hover:bg-[#727DA1]/15 rounded-[6px] leading-[145%]" href="https://betterstack.com/tag/changelog"><span class='text-neutral-200'><svg class='w-5 h-5 inline' style='--currentColor: currentColor;'><use href='/assets/icons/heroicons_v2/solid/newspaper-ea89647a.svg#root' /></svg></span>
+Changelog
+</a>
+</div>
+</div>
+</nav>
+</header>
+</body>
+</html>

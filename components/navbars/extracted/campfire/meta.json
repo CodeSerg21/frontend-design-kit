@@ -1,0 +1,36 @@
+{
+  "slug": "campfire",
+  "url": "https://meetcampfire.com/",
+  "title": "Campfire | The AI-Native ERP",
+  "description": "Campfire is the AI-native ERP built for high-growth finance teams. Automate reconciliations, close faster, and scale revenue without adding headcount.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--white:#F9F9F8",
+    "--purewhite:#FFFFFF",
+    "--pureblack:#000000",
+    "--charcoal700:#101012",
+    "--charcoal500:#535353",
+    "--charcoal300:#9B9B9B",
+    "--charcoal200:#D2D2D2",
+    "--charcoal100:#101012",
+    "--greenblack:#111816",
+    "--greendark01:#142D25",
+    "--greendark02:#0A4733",
+    "--greengray01:#52644D",
+    "--greengray015:#52644D20",
+    "--greengray02:#869C80",
+    "--greensaturated01:#8BEC5C",
+    "--greensaturated02:#B3ED97",
+    "--greenpastel01:#DAECDE",
+    "--greenpastel02:#ECF6EF",
+    "--orangeblack:#1C1209",
+    "--orangedark01:#301805"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/b9e2a743ee108698.css",
+    "/_next/static/chunks/b79b2a424ab49d3c.css"
+  ],
+  "navbarHtmlSize": 103126
+}

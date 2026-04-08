@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>energy-park - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+
+
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/heading/style.min.css */
+
+
+/*!********************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/pages/style.css ***!
+  \********************************************************************************************************************************************************************************/
+.pages-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: calc(var(--wp--preset--spacing--48) * 2) var(--wp--preset--spacing--24);
+}
+
+.pages-item {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--24);
+}
+
+.pages-link {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--24);
+	text-decoration: none;
+	color: inherit;
+}
+
+.pages-link:hover {
+	text-decoration: none;
+}
+
+.pages-image-wrapper {
+	overflow: hidden;
+	display: flex;
+	border-radius: 24px;
+	width: 100%;
+	aspect-ratio: 16/9;
+}
+
+.pages-image,
+.pages-image-placeholder {
+	width: 100%;
+	height: 100%;
+	-o-object-fit: cover;
+	   object-fit: cover;
+	transition: transform 0.3s ease;
+}
+
+.pages-item:hover .pages-image {
+	transform: scale(1.1);
+	border-radius: 24px;
+}
+
+.pages-image-placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #f0f0f0;
+	color: #666;
+}
+
+.pages-title {
+	margin: 0;
+	color: var(--wp--preset--color--black);
+}
+
+.pages-excerpt {
+	color: var(--wp--preset--color--dark-gray);
+}
+
+.pages-excerpt p {
+	margin: 0;
+}
+
+.pages-content {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--16);
+}
+
+.pages-grid.columns-2 h3 {
+	font-size: var(--wp--preset--font-size--headline-3);
+}
+
+.pages-grid.columns-3 h3 {
+	font-size: var(--wp--preset--font-size--headline-5);
+}
+
+.pages-grid.columns-4 h3 {
+	font-size: var(--wp--preset--font-size--headline-6);
+}
+
+.pages-grid.columns-5 h3 {
+	font-size: var(--wp--preset--font-size--headline-6);
+}
+
+.pages-grid.columns-6 h3 {
+	font-size: var(--wp--preset--font-size--headline-6);
+}
+
+@media (min-width: 840px) {
+	.pages-grid.columns-4 {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.pages-grid.columns-5 {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.pages-grid.columns-6 {
+		grid-template-columns: repeat(4, 1fr);
+	}
+}
+
+@media (min-width: 1200px) {
+	.pages-grid.columns-3 {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.pages-grid.columns-4 {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.pages-grid.columns-5 {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.pages-grid.columns-6 {
+		grid-template-columns: repeat(5, 1fr);
+	}
+}
+
+@media (min-width: 1600px) {
+	.pages-grid.columns-2 {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.pages-grid.columns-3 {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.pages-grid.columns-4 {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.pages-grid.columns-5 {
+		grid-template-columns: repeat(5, 1fr);
+	}
+
+	.pages-grid.columns-6 {
+		grid-template-columns: repeat(6, 1fr);
+	}
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/pages/style-index.css */
+
+
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/group/style.min.css */
+
+
+/*!*******************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/logo/style.css ***!
+  \*******************************************************************************************************************************************************************************/
+.wp-block-epb-logo {
+	--logo--width: clamp(7.5rem, 6rem + 4vw, 10rem);
+	--logo--height: clamp(2.125rem, 1.6rem + 1.4vw, 3rem);
+}
+
+.block-editor-block-list__block.wp-block-epb-logo,
+.energy-park-logo-link {
+	color: inherit;
+	display: inline-flex !important;
+	align-items: center !important;
+	gap: var(--wp--preset--spacing--16);
+}
+
+.wp-block-epb-logo a svg:first-child {
+	width: var(--logo--width);
+	height: auto;
+	fill: currentColor;
+}
+
+.wp-block-epb-logo a svg:last-child {
+	height: auto;
+	fill: currentColor;
+	height: clamp(3rem, 2.25rem + 2vw, 4.25rem);
+	width: auto;
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/logo/style-index.css */
+
+
+.wp-block-button__link{align-content:center;box-sizing:border-box;cursor:pointer;display:inline-block;height:100%;text-align:center;word-break:break-word}.wp-block-button__link.aligncenter{text-align:center}.wp-block-button__link.alignright{text-align:right}:where(.wp-block-button__link){border-radius:9999px;box-shadow:none;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-button[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons>.wp-block-button.has-custom-width{max-width:none}.wp-block-buttons>.wp-block-button.has-custom-width .wp-block-button__link{width:100%}.wp-block-buttons>.wp-block-button.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons>.wp-block-button.wp-block-button__width-25{width:calc(25% - var(--wp--style--block-gap, .5em)*.75)}.wp-block-buttons>.wp-block-button.wp-block-button__width-50{width:calc(50% - var(--wp--style--block-gap, .5em)*.5)}.wp-block-buttons>.wp-block-button.wp-block-button__width-75{width:calc(75% - var(--wp--style--block-gap, .5em)*.25)}.wp-block-buttons>.wp-block-button.wp-block-button__width-100{flex-basis:100%;width:100%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-25{width:25%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-50{width:50%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-75{width:75%}.wp-block-button.is-style-squared,.wp-block-button__link.wp-block-button.is-style-squared{border-radius:0}.wp-block-button.no-border-radius,.wp-block-button__link.no-border-radius{border-radius:0!important}:root :where(.wp-block-button .wp-block-button__link.is-style-outline),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link){border:2px solid;padding:.667em 1.333em}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-text-color)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color)){color:currentColor}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-background)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-background)){background-color:initial;background-image:none}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/button/style.min.css */
+
+
+.wp-block-buttons{box-sizing:border-box}.wp-block-buttons.is-vertical{flex-direction:column}.wp-block-buttons.is-vertical>.wp-block-button:last-child{margin-bottom:0}.wp-block-buttons>.wp-block-button{display:inline-block;margin:0}.wp-block-buttons.is-content-justification-left{justify-content:flex-start}.wp-block-buttons.is-content-justification-left.is-vertical{align-items:flex-start}.wp-block-buttons.is-content-justification-center{justify-content:center}.wp-block-buttons.is-content-justification-center.is-vertical{align-items:center}.wp-block-buttons.is-content-justification-right{justify-content:flex-end}.wp-block-buttons.is-content-justification-right.is-vertical{align-items:flex-end}.wp-block-buttons.is-content-justification-space-between{justify-content:space-between}.wp-block-buttons.aligncenter{text-align:center}.wp-block-buttons:not(.is-content-justification-space-between,.is-content-justification-right,.is-content-justification-left,.is-content-justification-center) .wp-block-button.aligncenter{margin-left:auto;margin-right:auto;width:100%}.wp-block-buttons[style*=text-decoration] .wp-block-button,.wp-block-buttons[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons .wp-block-button__link{width:100%}.wp-block-button.aligncenter{text-align:center}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/buttons/style.min.css */
+
+
+/*!**********************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/buttons/style.css ***!
+  \**********************************************************************************************************************************************************************************/
+.wp-block-epb-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	max-width: 100%;
+	width: 100%;
+}
+.justify-center {
+	justify-content: center;
+}
+.justify-start {
+	justify-content: flex-start;
+}
+.justify-end {
+	justify-content: flex-end;
+}
+.justify-space-between {
+	justify-content: space-between;
+}
+@media (min-width: 600px) {
+	.tablet--justify-center {
+		justify-content: center;
+	}
+	.tablet--justify-start {
+		justify-content: flex-start;
+	}
+	.tablet--justify-end {
+		justify-content: flex-end;
+	}
+	.tablet--justify-space-between {
+		justify-content: space-between;
+	}
+}
+@media (min-width: 840px) {
+	.desktop--justify-center {
+		justify-content: center;
+	}
+	.desktop--justify-start {
+		justify-content: flex-start;
+	}
+	.desktop--justify-end {
+		justify-content: flex-end;
+	}
+	.desktop--justify-space-between {
+		justify-content: space-between;
+	}
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/buttons/style-index.css */
+
+
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/paragraph/style.min.css */
+
+
+.safe-svg-cover{text-align:center}.safe-svg-cover .safe-svg-inside{display:inline-block;max-width:100%}.safe-svg-cover svg{fill:currentColor;height:100%;max-height:100%;max-width:100%;width:100%}
+
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/safe-svg/dist/safe-svg-block-frontend.css */
+
+
+/*!***************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/large-button/style.css ***!
+  \***************************************************************************************************************************************************************************************/
+.wp-block-epb-large-button {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	width: 100%;
+	position: relative;
+	text-decoration: none !important;
+	padding-block: var(--wp--preset--spacing--24);
+}
+
+.wp-block-epb-large-button:before {
+	background-color: #fff555;
+	content: "";
+	height: 100%;
+	left: 0;
+	position: absolute;
+	top: 0;
+	transform: scaleY(0);
+	transform-origin: bottom;
+	transition: transform 0.75s cubic-bezier(0.19, 1, 0.22, 1);
+	width: 100%;
+	z-index: -1;
+}
+
+.wp-block-epb-large-button:hover:before {
+	transform: scaleY(1);
+}
+
+.wp-block-epb-large-button .btn__number {
+	display: none;
+}
+
+.wp-block-epb-large-button .btn__label {
+	grid-column: span 10 / span 10;
+}
+
+.wp-block-epb-large-button .btn__arrow {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	grid-column: span 2 / span 2;
+}
+
+.wp-block-epb-large-button .btn__arrow svg {
+	width: 40px;
+	height: 31px;
+	fill: var(--wp--preset--color--black);
+}
+
+@media (min-width: 600px) {
+	.wp-block-epb-large-button .btn__number {
+		display: block;
+		grid-column: span 2 / span 2;
+	}
+
+	.wp-block-epb-large-button .btn__label {
+		grid-column: span 9 / span 9;
+	}
+
+	.wp-block-epb-large-button .btn__arrow {
+		grid-column: span 1 / span 1;
+	}
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.wp-block-epb-large-button .btn__number {
+		transition: transform 0.75s cubic-bezier(0.19, 1, 0.22, 1);
+	}
+	.wp-block-epb-large-button:hover .btn__number {
+		transform: translateX(2rem);
+	}
+
+	.wp-block-epb-large-button .item__icon {
+		transition: transform 0.75s cubic-bezier(0.19, 1, 0.22, 1);
+	}
+
+	.wp-block-epb-large-button:hover .item__icon {
+		transform: translateX(-2rem);
+	}
+
+	.wp-block-epb-large-button .mask-icon {
+		transition: transform 0.75s cubic-bezier(0.19, 1, 0.22, 1);
+		transition-delay: 0s;
+	}
+
+	.wp-block-epb-large-button .mask-icon:first-child {
+		transition-delay: 0.1s;
+	}
+
+	.wp-block-epb-large-button .mask-icon:last-child {
+		transform: translateX(-100%);
+		transition-delay: 0s;
+	}
+
+	.wp-block-epb-large-button:hover .mask-icon:first-child {
+		transform: translateX(100%);
+		transition-delay: 0s;
+	}
+
+	.wp-block-epb-large-button:hover .mask-icon:last-child {
+		transform: translateX(0);
+		transition-delay: 0.1s;
+	}
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/large-button/style-index.css */
+
+
+/*!****************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/large-buttons/style.css ***!
+  \****************************************************************************************************************************************************************************************/
+.wp-block-epb-large-buttons {
+	display: flex;
+	width: 100%;
+}
+
+.wp-block-epb-large-buttons .wp-block-epb-large-button:first-child {
+	border-top: 1px solid var(--wp--preset--color--light-gray);
+}
+
+.wp-block-epb-large-buttons .wp-block-epb-large-button {
+	border-bottom: 1px solid var(--wp--preset--color--light-gray);
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/large-buttons/style-index.css */
+
+
+/*!**************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/testimonial/style.css ***!
+  \**************************************************************************************************************************************************************************************/
+.testimonial-block {
+	display: flex;
+	flex-direction: column;
+	/* justify-content: space-between; */
+	justify-content: flex-end;
+	border: 1px solid var(--wp--preset--color--light-gray);
+	padding: var(--wp--preset--spacing--24);
+	border-radius: var(--wp--preset--spacing--24);
+}
+
+.testimonial-rating {
+	display: flex;
+	align-items: center;
+	margin-bottom: 1rem;
+	gap: 2px;
+	display: none !important;
+}
+
+.testimonial-rating svg {
+	width: 20px;
+	height: 20px;
+	color: #ffd700;
+}
+
+.testimonial-text {
+	margin: 0 0 1rem 0;
+	padding: 0;
+	border: none;
+	background: none;
+	color: var(--wp--preset--color--dark-gray);
+}
+
+.testimonial-name {
+	display: block;
+	font-style: normal;
+	margin-top: 1rem;
+	color: var(--wp--preset--color--black);
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/testimonial/style-index.css */
+
+
+/*!********************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/slide/style.css ***!
+  \********************************************************************************************************************************************************************************/
+.swiper-wrapper .wp-block-epb-slide {
+	flex-shrink: 0;
+	width: 100%;
+	height: auto;
+	position: relative;
+	transition-property: transform;
+	display: flex !important;
+	align-items: stretch !important;
+}
+
+.wp-block-epb-slide .wp-block-cover {
+	min-height: 360px;
+}
+
+.wp-block-epb-slide > .wp-block-group {
+	position: relative;
+	height: 100%;
+}
+
+.slider-right .wp-block-epb-slide > .wp-block-group:before,
+.slider-left .wp-block-epb-slide > .wp-block-group:before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #000000;
+	opacity: 0.4;
+	z-index: 1;
+	transition: var(--wp--custom--transition);
+}
+
+.slider-right .wp-block-epb-slide:hover > .wp-block-group:before,
+.slider-left .wp-block-epb-slide:hover > .wp-block-group:before {
+	opacity: 0.6;
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/slide/style-index.css */
+
+
+/*!*********************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/slider/style.css ***!
+  \*********************************************************************************************************************************************************************************/
+.wp-block-epb-slider {
+	overflow: hidden;
+}
+
+.wp-block-epb-slider-wrapper {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+}
+
+.swiper-wrapper {
+	display: flex !important;
+	gap: 0 !important;
+	flex-wrap: nowrap !important;
+	align-items: stretch !important;
+}
+
+.wp-block-epb-slider-navigation-wrapper {
+	position: relative;
+	display: flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	gap: var(--wp--preset--spacing--48);
+	padding-block: var(--wp--preset--spacing--24);
+}
+
+.wp-block-epb-slider-swiper-pagination {
+	position: relative !important;
+	height: 1px !important;
+	background-color: var(--wp--preset--color--light-gray) !important;
+}
+
+.swiper-pagination-progressbar-fill {
+	background-color: var(--wp--preset--color--black) !important;
+}
+
+.wp-block-epb-slider-navigation {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--24);
+}
+
+.wp-block-epb-slider-button-prev,
+.wp-block-epb-slider-button-next {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: var(--wp--preset--spacing--08);
+	cursor: pointer;
+}
+
+.wp-block-epb-slider-button-prev svg,
+.wp-block-epb-slider-button-next svg {
+	display: block;
+	overflow: hidden;
+	width: 1rem;
+	height: 1rem;
+	fill: var(--wp--preset--color--primary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.wp-block-epb-slider-button-prev svg path,
+	.wp-block-epb-slider-button-next svg path {
+		transition-delay: 0.1s;
+		transition: transform 0.65s cubic-bezier(0.785, 0.135, 0.15, 0.86);
+	}
+
+	.wp-block-epb-slider-button-next svg path:last-child {
+		transform: translateX(-100%);
+		transition-delay: 0s;
+	}
+
+	.wp-block-epb-slider-button-prev svg path:last-child {
+		transform: translateX(100%);
+		transition-delay: 0s;
+	}
+
+	.wp-block-epb-slider-button-next:hover svg path:first-child,
+	.wp-block-epb-slider-button-prev:hover svg path:first-child {
+		transform: translateX(100%);
+		transition-delay: 0s;
+	}
+
+	.wp-block-epb-slider-button-prev:hover svg path:first-child {
+		transform: translateX(-100%);
+		transition-delay: 0s;
+	}
+
+	.wp-block-epb-slider-button-next:hover svg path:last-child,
+	.wp-block-epb-slider-button-prev:hover svg path:last-child {
+		transform: translateX(0);
+		transition-delay: 0.1s;
+	}
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/slider/style-index.css */
+
+
+/*!********************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/accordion-trigger/style.css ***!
+  \********************************************************************************************************************************************************************************************/
+.block-editor-block-list__block.wp-block-epb-accordion-trigger {
+	width: 100%;
+	display: flex !important;
+}
+
+.wp-block-epb-accordion-trigger {
+	display: grid !important;
+	grid-template-columns: 1fr 64px;
+	width: 100%;
+	box-sizing: border-box !important;
+	transition: var(--wp--custom--transition);
+	cursor: pointer;
+	font-weight: 400;
+}
+
+.wp-block-epb-accordion-trigger-id {
+	display: none;
+}
+
+.wp-block-epb-accordion-trigger-inner {
+	grid-column: span 1;
+	display: flex;
+	min-height: 4rem;
+	align-items: center;
+}
+
+.wp-block-epb-accordion-trigger-arrow {
+	display: flex;
+	justify-content: flex-end;
+	grid-column: span 1;
+}
+
+.wp-block-epb-accordion-trigger-plus {
+	position: relative;
+	width: 4rem;
+	height: 4rem;
+	border-radius: 4rem;
+	background-color: var(--wp--preset--color--primary);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--wp--preset--color--black);
+	font-size: 20px;
+}
+
+.wp-block-epb-accordion-trigger-plus span,
+.wp-block-epb-accordion-trigger-minus span {
+	font-size: 28px;
+	line-height: 28px;
+}
+
+.wp-block-epb-accordion-trigger-minus {
+	position: absolute;
+	inset: -1px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--wp--preset--color--white);
+	background-color: var(--wp--preset--color--black);
+	z-index: 2;
+	clip-path: circle(0 at 50% 50%);
+	transition: clip-path 0.65s cubic-bezier(0.19, 1, 0.22, 1);
+	font-size: 20px;
+}
+
+.wp-block-epb-accordion-trigger[aria-expanded="true"]
+	.wp-block-epb-accordion-trigger-minus {
+	clip-path: circle(50% at 50% 50%);
+}
+
+@media (max-width: 839px) {
+	.wp-block-epb-accordion-trigger {
+		gap: 0.5rem !important;
+	}
+}
+
+@media (min-width: 840px) {
+	.wp-block-epb-accordion-trigger {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+	}
+
+	.wp-block-epb-accordion-trigger-id {
+		grid-column: span 1;
+		display: flex;
+		align-items: center;
+	}
+
+	.wp-block-epb-accordion-trigger-inner {
+		grid-column: span 9;
+	}
+
+	.wp-block-epb-accordion-trigger-arrow {
+		grid-column: span 2;
+	}
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/accordion-trigger/style-index.css */
+
+
+/*!********************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/accordion-content/style.css ***!
+  \********************************************************************************************************************************************************************************************/
+.wp-block-epb-accordion-content {
+	display: grid !important;
+	grid-template-rows: 0fr;
+	transition: all 0.65s cubic-bezier(0.19, 1, 0.22, 1);
+	width: 100%;
+	box-sizing: border-box !important;
+	border-top: 1px solid var(--wp--preset--color--secondary-60);
+}
+
+.wp-block-epb-accordion-content[aria-expanded="false"] {
+	padding-block: 0 !important;
+	border-color: transparent !important;
+	opacity: 0;
+	visibility: hidden;
+}
+
+.wp-block-epb-accordion-content[aria-expanded="true"] {
+	grid-template-rows: 1fr;
+	opacity: 1;
+	visibility: visible;
+	padding-bottom: var(--wp--preset--spacing--16) !important;
+}
+
+.wp-block-epb-accordion-content-inner {
+	display: grid !important;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	transition: all 0.65s cubic-bezier(0.19, 1, 0.22, 1);
+	overflow: hidden;
+	gap: var(--wp--preset--spacing--24) !important;
+}
+
+.wp-block-epb-accordion-content-inner > * {
+	width: 100%;
+	grid-column: span 5;
+}
+
+@media (min-width: 840px) {
+	.wp-block-epb-accordion-content-inner {
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+	}
+
+	.wp-block-epb-accordion-content-inner > * {
+		grid-column: 2 / span 9;
+	}
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/accordion-content/style-index.css */
+
+
+/*!*****************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/accordion-item/style.css ***!
+  \*****************************************************************************************************************************************************************************************/
+/* .block-editor-block-list__block.wp-block-epb-accordion-item {
+	border: none !important;
+	padding: 0 !important;
+} */
+
+.wp-block-epb-accordion .wp-block-epb-accordion-item {
+	gap: 0 !important;
+}
+
+.wp-block-epb-accordion .wp-block-epb-accordion-item {
+	border-top: 1px solid var(--wp--preset--color--light-gray) !important;
+}
+
+.wp-block-epb-accordion .wp-block-epb-accordion-item:last-child {
+	border-bottom: 1px solid var(--wp--preset--color--light-gray) !important;
+}
+
+.wp-block-epb-accordion.is-small .wp-block-epb-accordion-item {
+	padding-top: var(--wp--preset--spacing--24) !important;
+	padding-bottom: var(--wp--preset--spacing--24) !important;
+}
+
+.wp-block-epb-accordion.is-large .wp-block-epb-accordion-item {
+	padding-top: var(--wp--preset--spacing--48) !important;
+	padding-bottom: var(--wp--preset--spacing--48) !important;
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/accordion-item/style-index.css */
+
+
+/*!********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/blocks/accordion/style.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************/
+.wp-block-epb-accordion {
+  align-items: stretch !important;
+  width: 100% !important;
+}
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/accordion/style-index.css */
+
+
+/*!**************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/video-modal/style.css ***!
+  \**************************************************************************************************************************************************************************************/
+.video-modal-wrapper {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+	cursor: pointer;
+}
+
+.video-modal-mask {
+	display: block;
+	width: 100%;
+	height: auto;
+	z-index: 2;
+	position: relative;
+}
+
+.video-modal-video {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 100%;
+	height: 100%;
+	-o-object-fit: cover;
+	   object-fit: cover;
+	z-index: 1;
+}
+
+.video-modal-play-icon {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	z-index: 3;
+	opacity: 0.8;
+	transition: opacity 0.3s ease;
+}
+
+.video-modal-wrapper:hover .video-modal-play-icon {
+	opacity: 1;
+}
+
+.video-modal-placeholder {
+	padding: 40px;
+	text-align: center;
+	background: #f0f0f0;
+	border: 2px dashed #ccc;
+	border-radius: 4px;
+}
+
+.video-modal-placeholder p {
+	margin: 0;
+	color: #666;
+}
+
+.video-modal-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.9);
+	z-index: 9999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	transition: opacity 0.3s ease;
+}
+
+.video-modal-overlay.show {
+	opacity: 1;
+}
+
+.video-modal-content {
+	position: relative;
+	max-width: 70vw;
+	width: 100%;
+	aspect-ratio: 16/9;
+	transform: scale(0.8);
+	transition: transform 0.3s ease;
+}
+
+.video-modal-overlay.show .video-modal-content {
+	transform: scale(1);
+}
+
+.video-modal-player {
+	width: 100%;
+	height: 100%;
+	border-radius: 12px;
+	-o-object-fit: cover;
+	   object-fit: cover;
+}
+
+.video-modal-close {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	background: rgba(0, 0, 0, 0.7);
+	border: none;
+	color: white;
+	font-size: 24px;
+	cursor: pointer;
+	padding: 8px;
+	line-height: 1;
+	z-index: 10000;
+	border-radius: 50%;
+	width: 40px;
+	height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: background-color 0.2s ease;
+}
+
+.video-modal-close:hover {
+	background: rgba(0, 0, 0, 0.9);
+}
+
+@media (max-width: 768px) {
+	.video-modal-content {
+		max-width: 90vw;
+	}
+}
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/video-modal/style-index.css */
+
+
+/*!***********************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/cta-item/style.css ***!
+  \***********************************************************************************************************************************************************************************/
+.cta-item,
+.wp-block-epb-cta-item {
+	padding-block: var(--wp--preset--spacing--16);
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--16);
+}
+
+.wp-block-epb-cta {
+	width: 100%;
+}
+
+.cta-item-icon {
+	padding: 0.75rem;
+	border: 2px solid var(--wp--preset--color--white);
+	border-radius: 3rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.cta-item-icon img {
+	width: 32px;
+	height: 32px;
+	-o-object-fit: cover;
+	   object-fit: cover;
+}
+
+.cta-item-content {
+	color: var(--wp--preset--color--white);
+	font-size: var(--wp--preset--font-size--headline-6);
+	line-height: 1.3;
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/cta-item/style-index.css */
+
+
+.wp-block-spacer{clear:both}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/spacer/style.min.css */
+
+
+/*!******************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/cta/style.css ***!
+  \******************************************************************************************************************************************************************************/
+.block-editor-block-list__block.wp-block-epb-cta {
+	border-radius: var(--wp--preset--spacing--24);
+}
+
+.cta-background {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	z-index: -1;
+	transition: none;
+	border-radius: var(--wp--preset--spacing--24);
+}
+
+.cta-wrapper {
+	display: flex;
+	flex-direction: column !important;
+	gap: var(--wp--preset--spacing--48);
+	border-radius: var(--wp--preset--spacing--24);
+	padding: var(--wp--preset--spacing--60) !important;
+}
+
+.cta-wrapper > * {
+	margin: 0 !important;
+	margin-left: 0 !important;
+	margin-right: 0 !important;
+	width: 100% !important;
+}
+
+.cta-wrapper > div:first-child {
+	display: none !important;
+	opacity: 0 !important;
+	visibility: hidden !important;
+}
+
+@media (min-width: 840px) {
+	.cta-wrapper {
+		flex-direction: row !important;
+		padding: calc(var(--wp--preset--spacing--60) * 2) !important;
+	}
+}
+
+@media (min-width: 1600px) {
+	.cta-wrapper > div:first-child {
+		display: flex !important;
+		flex: 1;
+		max-width: 20%;
+	}
+
+	.cta-wrapper > div:nth-child(2) {
+		flex: 2;
+		max-width: 50%;
+	}
+
+	.cta-wrapper > div:last-child {
+		max-width: 30%;
+	}
+}
+
+@media (min-width: 1800px) {
+	.cta-wrapper > div:first-child {
+		max-width: 30%;
+	}
+
+	.cta-wrapper > div:nth-child(2) {
+		max-width: 40%;
+	}
+
+	.cta-wrapper > div:last-child {
+		flex: 2;
+		max-width: 30%;
+	}
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/cta/style-index.css */
+
+
+.wp-block-post-content{display:flow-root}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/post-content/style.min.css */
+
+
+.wp-block-navigation .wp-block-navigation-item__label{overflow-wrap:break-word}.wp-block-navigation .wp-block-navigation-item__description{display:none}.link-ui-tools{outline:1px solid #f0f0f0;padding:8px}.link-ui-block-inserter{padding-top:8px}.link-ui-block-inserter__back{margin-left:8px;text-transform:uppercase}
+/*# sourceURL=https://energy-park.co.uk/wp-includes/blocks/navigation-link/style.min.css */
+
+
+/*!**************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/social-link/style.css ***!
+  \**************************************************************************************************************************************************************************************/
+.wp-block-epb-social-link {
+	display: inline-flex;
+	align-items: center;
+}
+
+
+/*# sourceMappingURL=style-index.css.map*/
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/social-link/style-index.css */
+
+
+/*!***************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/blocks/social-links/style.css ***!
+  \***************************************************************************************************************************************************************************************/
+
+
+/*# sourceURL=https://energy-park.co.uk/wp-content/plugins/energy-park-blocks/build/blocks/social-links/style-index.css */
+
+
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+
+
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+
+
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #FFFFFF;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--primary: #FFF555;--wp--preset--color--light-gray: #E6E6E6;--wp--preset--color--dark-gray: #9E9E9E;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--gradient--hero: linear-gradient(135deg,rgb(0,0,0) 0%, rgba(0,0,0,0.27) 48%, rgba(255,255,255,0) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.469), 20px);--wp--preset--font-size--large: clamp(22.041px, 1.378rem + ((1vw - 3.2px) * 1.091), 36px);--wp--preset--font-size--x-large: clamp(25.014px, 1.563rem + ((1vw - 3.2px) * 1.327), 42px);--wp--preset--font-size--body: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.313), 1.25rem);--wp--preset--font-size--headline-6: clamp(1.25rem, 1.25rem + ((1vw - 0.2rem) * 0.625), 1.75rem);--wp--preset--font-size--headline-5: clamp(1.5rem, 1.5rem + ((1vw - 0.2rem) * 1.25), 2.5rem);--wp--preset--font-size--headline-4: clamp(2rem, 2rem + ((1vw - 0.2rem) * 1.25), 3rem);--wp--preset--font-size--headline-3: clamp(2.5rem, 2.5rem + ((1vw - 0.2rem) * 1.25), 3.5rem);--wp--preset--font-size--headline-2: clamp(3rem, 3rem + ((1vw - 0.2rem) * 3.75), 6rem);--wp--preset--font-size--headline-1: clamp(3.5rem, 3.5rem + ((1vw - 0.2rem) * 5.625), 8rem);--wp--preset--font-family--aeonik-regular: Aeonik, sans-serif;--wp--preset--font-family--aeonik-medium: Aeonik, sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: clamp(3rem, 1.875vw + 2.297rem, 3.75rem);--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: clamp(4.5rem, 1.875vw + 3.797rem, 5.25rem);--wp--preset--spacing--08:  clamp(0.25rem, 0.625vw + 0.016rem, 0.5rem);--wp--preset--spacing--16:  clamp(0.5rem, 1.25vw + 0.031rem, 1rem);--wp--preset--spacing--24: clamp(1rem, 1.25vw + 0.531rem, 1.5rem);--wp--preset--spacing--32: clamp(1.5rem, 1.25vw + 1.031rem, 2rem);--wp--preset--spacing--48: clamp(2.5rem, 1.25vw + 2.031rem, 3rem);--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);--wp--custom--gap--row: 1.5rem;--wp--custom--gap--inline: clamp(1rem, 1.25vw + 0.531rem, 1.5rem);--wp--custom--gap--block: clamp(1rem, 1.25vw + 0.531rem, 1.5rem);--wp--custom--gap--button: 0.5rem;--wp--custom--padding--inline: clamp(1rem, -1.1429rem + 5.7143vw, 4rem);--wp--custom--padding--block: clamp(6rem, 0.6rem + 14.4vw, 15rem);--wp--custom--margin--inline: clamp(1rem, 1.25vw + 0.531rem, 1.5rem);--wp--custom--margin--block: clamp(6rem, 0.6rem + 14.4vw, 15rem);--wp--custom--transition: all 0.3s cubic-bezier(0.23,1,0.32,1);}:root { --wp--style--global--content-size: 100%;--wp--style--global--wide-size: 100%; }:where(body) { margin: 0; }.wp-site-blocks { padding-top: var(--wp--style--root--padding-top); padding-bottom: var(--wp--style--root--padding-bottom); }.has-global-padding { padding-right: var(--wp--style--root--padding-right); padding-left: var(--wp--style--root--padding-left); }.has-global-padding > .alignfull { margin-right: calc(var(--wp--style--root--padding-right) * -1); margin-left: calc(var(--wp--style--root--padding-left) * -1); }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) { padding-right: 0; padding-left: 0; }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) > .alignfull { margin-left: 0; margin-right: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: var(--wp--preset--spacing--24); margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: var(--wp--preset--spacing--24); }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: var(--wp--preset--spacing--24);margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: var(--wp--preset--spacing--24);margin-block-end: 0;}:root :where(.is-layout-flex){gap: var(--wp--preset--spacing--24);}:root :where(.is-layout-grid){gap: var(--wp--preset--spacing--24);}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: var(--wp--preset--color--white);color: var(--wp--preset--color--dark-gray);font-family: var(--wp--preset--font-family--aeonik-regular);font-size: var(--wp--preset--font-size--body);font-style: normal;font-weight: 500;line-height: 1.5;--wp--style--root--padding-top: 0px;--wp--style--root--padding-right: var(--wp--custom--padding--inline);--wp--style--root--padding-bottom: 0px;--wp--style--root--padding-left: var(--wp--custom--padding--inline);}a:where(:not(.wp-element-button)){color: var(--wp--preset--color--black);text-decoration: none;}:root :where(a:where(:not(.wp-element-button)):hover){text-decoration: underline;}h1{color: var(--wp--preset--color--black);font-family: var(--wp--preset--font-family--aeonik-medium);font-size: var(--wp--preset--font-size--headline-1);font-weight: 400;letter-spacing: -0.02em;line-height: 1;}h2{color: var(--wp--preset--color--black);font-family: var(--wp--preset--font-family--aeonik-medium);font-size: var(--wp--preset--font-size--headline-2);font-weight: 400;letter-spacing: -0.02em;line-height: 1;}h3{color: var(--wp--preset--color--black);font-family: var(--wp--preset--font-family--aeonik-medium);font-size: var(--wp--preset--font-size--headline-3);font-weight: 400;letter-spacing: -0.01em;line-height: 1.1;}h4{color: var(--wp--preset--color--black);font-family: var(--wp--preset--font-family--aeonik-medium);font-size: var(--wp--preset--font-size--headline-4);font-weight: 400;line-height: 1.1;}h5{color: var(--wp--preset--color--black);font-family: var(--wp--preset--font-family--aeonik-medium);font-size: var(--wp--preset--font-size--headline-5);font-weight: 500;line-height: 1.2;}h6{color: var(--wp--preset--color--black);font-family: var(--wp--preset--font-family--aeonik-medium);font-size: var(--wp--preset--font-size--headline-6);font-weight: 500;line-height: 1.2;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: var(--wp--preset--font-size--body);font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: 1.3;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-color{color: var(--wp--preset--color--primary) !important;}.has-light-gray-color{color: var(--wp--preset--color--light-gray) !important;}.has-dark-gray-color{color: var(--wp--preset--color--dark-gray) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-background-color{background-color: var(--wp--preset--color--primary) !important;}.has-light-gray-background-color{background-color: var(--wp--preset--color--light-gray) !important;}.has-dark-gray-background-color{background-color: var(--wp--preset--color--dark-gray) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-primary-border-color{border-color: var(--wp--preset--color--primary) !important;}.has-light-gray-border-color{border-color: var(--wp--preset--color--light-gray) !important;}.has-dark-gray-border-color{border-color: var(--wp--preset--color--dark-gray) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-hero-gradient-background{background: var(--wp--preset--gradient--hero) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-body-font-size{font-size: var(--wp--preset--font-size--body) !important;}.has-headline-6-font-size{font-size: var(--wp--preset--font-size--headline-6) !important;}.has-headline-5-font-size{font-size: var(--wp--preset--font-size--headline-5) !important;}.has-headline-4-font-size{font-size: var(--wp--preset--font-size--headline-4) !important;}.has-headline-3-font-size{font-size: var(--wp--preset--font-size--headline-3) !important;}.has-headline-2-font-size{font-size: var(--wp--preset--font-size--headline-2) !important;}.has-headline-1-font-size{font-size: var(--wp--preset--font-size--headline-1) !important;}.has-aeonik-regular-font-family{font-family: var(--wp--preset--font-family--aeonik-regular) !important;}.has-aeonik-medium-font-family{font-family: var(--wp--preset--font-family--aeonik-medium) !important;}
+:root :where(.wp-block-button .wp-block-button__link){font-size: var(--wp--preset--font-size--body);font-weight: 400;letter-spacing: 0.03em;line-height: 1.5;}
+:root :where(.wp-block-buttons){font-size: var(--wp--preset--font-size--body);font-weight: 500;line-height: 1;}
+:root :where(.wp-block-group){margin-top: 0;margin-bottom: var(--wp--custom--margin--block);}
+:root :where(.wp-block-post-content){margin-top: 0;margin-bottom: 0;}
+/*# sourceURL=global-styles-inline-css */
+
+
+.wp-container-core-group-is-layout-3759ec3e{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:stretch;}.wp-container-core-group-is-layout-8d8bf754{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:flex-start;}.wp-container-content-2f7b4afd{grid-column:span 2;grid-row:span 1;}.wp-container-core-group-is-layout-fc9f69e7{flex-wrap:nowrap;justify-content:flex-start;}.wp-container-content-34765f0c{grid-column:span 2;}.wp-container-core-group-is-layout-6c531013{flex-wrap:nowrap;}.wp-container-core-buttons-is-layout-d445cf74{justify-content:flex-end;}.wp-container-core-group-is-layout-17124a9a{flex-wrap:nowrap;justify-content:flex-end;}.wp-container-core-group-is-layout-f926e261{grid-template-columns:repeat(6, minmax(0, 1fr));}.wp-container-core-group-is-layout-eeb91d56{flex-wrap:nowrap;justify-content:space-between;}.wp-container-content-1b8dee80{grid-column:span 1;}.wp-container-content-7c75c719{grid-column:span 1;grid-row:span 1;}.wp-container-core-group-is-layout-b757edec{grid-template-columns:repeat(2, minmax(0, 1fr));}.wp-elements-7e4cdcf2aedfaf8f3a7f833671fbbbb8 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-4d3d6017126673585d3be3f270deb1cd a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-container-core-group-is-layout-fe9cc265{flex-direction:column;align-items:flex-start;}.wp-container-epb-buttons-is-layout-2da2e680{gap:var(--wp--preset--spacing--24);}.wp-container-core-group-is-layout-dc93423a{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:flex-start;}.wp-elements-79e05fc6f98767e092e19a7a9589ff27 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-e4b9c64dbf05d7cb59f604402dbde1e3 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-container-core-group-is-layout-4383d167 > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width:1200px;margin-left:auto !important;margin-right:auto !important;}.wp-container-core-group-is-layout-4383d167 > .alignwide{max-width:1200px;}.wp-container-core-group-is-layout-4383d167 .alignfull{max-width:none;}.wp-container-core-group-is-layout-d0660b35{flex-direction:column;align-items:flex-start;}.wp-elements-006dd4b493c10c3330ceaa32ce5b34a7 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--primary);}.wp-elements-47be5e99da5d12ec620a290396408802 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-0eb200075bd05b338fccf9b7011e7394 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-224e50390383d53409a66e88dfb732af a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-8201a289b7b9374dfeed6c5dff220e35 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-56dd9d9f5d8eda7750878bfc88b19fbf a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-15e33ffea1ae954325a222b07e9e1e70 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-container-core-group-is-layout-d572cf77{gap:var(--wp--preset--spacing--16);flex-direction:column;align-items:flex-start;}.wp-container-core-group-is-layout-62465fae{flex-direction:column;align-items:flex-start;}.wp-container-core-group-is-layout-5db4f147{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:flex-start;justify-content:flex-start;}.wp-elements-a2778acf11be1e6a4a6d48d88a8a5b6d a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-container-core-group-is-layout-687f7861{grid-template-columns:repeat(1, minmax(0, 1fr));gap:var(--wp--preset--spacing--48);}.wp-container-epb-large-buttons-is-layout-d7af6e26{gap:0;}.wp-container-core-group-is-layout-57615de7{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:flex-start;}.wp-container-core-group-is-layout-cb4a4627{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:stretch;}.wp-elements-5f0819d165a070295cae8990bc2e7154 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-75322923a3d1b62ebd7771730907fdc7 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-container-core-group-is-layout-05b43539{flex-direction:column;align-items:flex-start;}.wp-container-core-group-is-layout-48ea02e6{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:flex-start;justify-content:flex-start;}.wp-container-core-group-is-layout-9eac6cb9{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:flex-start;justify-content:flex-start;}.wp-container-core-group-is-layout-e442554e{flex-direction:column;align-items:stretch;justify-content:center;}.wp-elements-58bb122b8df6c8b5d270fa3b626bd8ae a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-2afd5c3b1a0daf000d0cd28156dfbe44 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-241777683c53d2f62106b1d8aee7b3f4 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-container-core-group-is-layout-c29f24d0{gap:var(--wp--preset--spacing--08);flex-direction:column;align-items:flex-start;}.wp-container-epb-accordion-item-is-layout-fe9cc265{flex-direction:column;align-items:flex-start;}.wp-container-epb-accordion-is-layout-4b827052{gap:0;flex-direction:column;align-items:flex-start;}.wp-container-epb-buttons-is-layout-d7af6e26{gap:0;}.wp-container-core-group-is-layout-353c4f5a{flex-direction:column;align-items:stretch;}.wp-elements-df54e86eb9feeb7772466915cf0d0f75 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-964d6fe09ec0c78cf26f390907e6771d a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-f8d9164713cbe112770c4d1bc6a6939d a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-661c53b43ce73b8ac17f7cbcff24a5ef a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-6008b4274bc7054cf3300fd226e72e62 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-764ec7f59ebd2a032bd11f403a77f5ff a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-container-content-6388d5dc{flex-basis:100px;}.wp-elements-cb45ac741515d68432bd775a1cfdf5e2 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--light-gray);}.wp-elements-10af28c9f2ad7b74cc4cae1c5f0a0b51 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-0c10ab44ff0fb56ff47fdeda6aa123bc a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-4eec93f537fd6654038ea15b2da31f3c a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-elements-be080faf7e36e6f430ca0515473649b3 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-container-core-group-is-layout-4b827052{gap:0;flex-direction:column;align-items:flex-start;}.wp-container-content-64aeeb98{grid-column:span 1;grid-row:span 1;}.wp-elements-baedd7c02863780d80481ef93cb5b9e4 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-container-core-navigation-is-layout-c29f24d0{gap:var(--wp--preset--spacing--08);flex-direction:column;align-items:flex-start;}.wp-elements-7e7590a7f455069745494d64dbec81f0 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-container-core-group-is-layout-cd17dafe{grid-template-columns:repeat(1, minmax(0, 1fr));gap:var(--wp--preset--spacing--48);}.wp-elements-60937ae86cca0a25a80a7124854326e2 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--light-gray);}.wp-elements-5f437cb865eba2efb65d418d8899586a a:where(:not(.wp-element-button)){color:var(--wp--preset--color--dark-gray);}.wp-container-core-group-is-layout-bf33f5dd{gap:var(--wp--preset--spacing--48);flex-direction:column;align-items:center;}.wp-container-core-group-is-layout-156ae7b9{gap:0;flex-direction:column;align-items:stretch;}
+/*# sourceURL=core-block-supports-inline-css */
+
+
+
+		.skip-link.screen-reader-text {
+			border: 0;
+			clip-path: inset(50%);
+			height: 1px;
+			margin: -1px;
+			overflow: hidden;
+			padding: 0;
+			position: absolute !important;
+			width: 1px;
+			word-wrap: normal !important;
+		}
+
+		.skip-link.screen-reader-text:focus {
+			background-color: #eee;
+			clip-path: none;
+			color: #444;
+			display: block;
+			font-size: 1em;
+			height: auto;
+			left: 5px;
+			line-height: normal;
+			padding: 15px 23px 14px;
+			text-decoration: none;
+			top: 5px;
+			width: auto;
+			z-index: 100000;
+		}
+/*# sourceURL=wp-block-template-skip-link-inline-css */
+
+
+@font-face{font-family:Aeonik;font-style:normal;font-weight:400;font-display:fallback;src:url('https://energy-park.co.uk/wp-content/themes/energy-park/assets/fonts/aeonik/aeonik-regular.woff2') format('woff2');}
+@font-face{font-family:Aeonik;font-style:normal;font-weight:500;font-display:fallback;src:url('https://energy-park.co.uk/wp-content/themes/energy-park/assets/fonts/aeonik/aeonik-medium.woff2') format('woff2');}
+
+  </style>
+  
+</head>
+<body>
+<div class="wp-block-group alignfull hero-home is-vertical is-layout-flex wp-container-core-group-is-layout-fe9cc265 wp-block-group-is-layout-flex">
+<div class="wp-block-cover alignfull hero-video-mask"><video class="wp-block-cover__video-background intrinsic-ignore" autoplay muted loop playsinline src="http://energy-park.co.uk/wp-content/uploads/2025/10/EP-FW-Colour-corrected.mp4" data-object-fit="cover"></video><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim wp-block-cover__gradient-background has-background-gradient has-hero-gradient-background"></span><div class="wp-block-cover__inner-container has-global-padding is-layout-constrained wp-block-cover-is-layout-constrained">
+<p class="has-text-align-center has-large-font-size"></p>
+</div>
+</body>
+</html>

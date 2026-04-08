@@ -1,0 +1,18 @@
+{
+  "slug": "windsurf",
+  "url": "https://windsurf.com/",
+  "title": "Reply Logo",
+  "description": "Windsurf is the world&#x27;s most advanced AI coding assistant for developers and enterprises. Windsurf Editor — the first AI-native IDE that keeps developers in flow.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/437ef407b738d419.css",
+    "/_next/static/css/6c460c8239fe2f52.css",
+    "/_next/static/css/da77e4132d082ef9.css",
+    "/_next/static/css/0d4e1145a140db82.css",
+    "/_next/static/css/2ce7746b590f26bd.css"
+  ],
+  "navbarHtmlSize": 4506
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "popp-ai",
+  "url": "https://www.joinpopp.com/",
+  "title": "Popp | Generate more revenue per recruiter",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--swiper-theme-color:#007aff",
+    "--swiper-preloader-color:#fff",
+    "--swiper-preloader-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 188
+}

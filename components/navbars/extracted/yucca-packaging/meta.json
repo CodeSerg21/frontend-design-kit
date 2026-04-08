@@ -1,0 +1,34 @@
+{
+  "slug": "yucca-packaging",
+  "url": "https://yucca.co.za/about/",
+  "title": "About us | Yucca Packaging",
+  "description": "Learn more about Yucca Packaging and what drives us to support your packaging journey.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Koh+Santepheap:wght@400;700&display=swap"
+  ],
+  "colorVars": [
+    "--wp--preset--color--black: #000000",
+    "--wp--preset--color--cyan-bluish-gray: #abb8c3",
+    "--wp--preset--color--white: #ffffff",
+    "--wp--preset--color--pale-pink: #f78da7",
+    "--wp--preset--color--vivid-red: #cf2e2e",
+    "--wp--preset--color--luminous-vivid-orange: #ff6900",
+    "--wp--preset--color--luminous-vivid-amber: #fcb900",
+    "--wp--preset--color--light-green-cyan: #7bdcb5",
+    "--wp--preset--color--vivid-green-cyan: #00d084",
+    "--wp--preset--color--pale-cyan-blue: #8ed1fc",
+    "--wp--preset--color--vivid-cyan-blue: #0693e3",
+    "--wp--preset--color--vivid-purple: #9b51e0"
+  ],
+  "cssLinks": [
+    "https://yucca.co.za/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=10.5.2",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=10.5.2",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=10.5.2",
+    "https://yucca.co.za/wp-content/themes/yucca/dist/style.css?ver=6.9.4",
+    "https://yucca.co.za/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-10.5.2"
+  ],
+  "navbarHtmlSize": 39735
+}

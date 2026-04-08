@@ -1,0 +1,17 @@
+<section class="hero is-home"><div class="code w-embed"><style>
+/* Headline focus */
+#home strong {
+--stop-1: var(--color--teal-800);
+--stop-2: var(--color--teal-800);
+background-image: linear-gradient(0deg, var(--stop-1), var(--stop-2) 64%);
+background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+/* Player */
+@media screen and (min-width: 992px) {
+.home-grid {
+	grid-template-columns: 1fr calc(100vh - 11rem);
+}
+}
+</style></div>

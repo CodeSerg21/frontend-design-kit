@@ -1,0 +1,26 @@
+{
+  "slug": "kunzi",
+  "url": "https://www.kunzi.it/",
+  "title": "Home | I migliori prodotti per casa, cucina e outdoor | Künzi Group",
+  "description": "Una storia infinita dal 1936 ad oggi. Vendiamo i migliori articoli per la casa, cucina, outdoor e professionali. Visita il nostro  ecommerce.",
+  "hasNavbar": true,
+  "type": "static",
+  "style": "dark",
+  "features": [
+    "logo",
+    "cta-button"
+  ],
+  "fontLinks": [
+    "https://fonts.googleapis.com",
+    "https://fonts.gstatic.com",
+    "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap"
+  ],
+  "colorVars": [],
+  "cssLinks": [
+    "https://www.kunzigroup.com/hubfs/hub_generated/template_assets/1/52139744476/1772029898206/template_main.min.css",
+    "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap",
+    "https://www.kunzigroup.com/hubfs/hub_generated/template_assets/1/52139630019/1744276376565/template_modules.min.css",
+    "https://www.kunzigroup.com/hubfs/hub_generated/module_assets/1/52139829239/1759243657176/module_Dmep_-_2021_-_Navigation_--_Hover_Drop_Nav.min.css"
+  ],
+  "navbarHtmlSize": 12333
+}

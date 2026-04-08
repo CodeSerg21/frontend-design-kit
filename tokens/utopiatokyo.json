@@ -1,0 +1,57 @@
+{
+  "source": "utopiatokyo.com",
+  "extracted": "2026-04-08",
+  "framework": "Custom (no visible framework), state-machine driven",
+  "fonts": {
+    "primary": {
+      "family": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New",
+      "role": "System monospace stack - cyberpunk hacker aesthetic"
+    },
+    "accent": {
+      "family": "Zpix",
+      "role": "Pixel monospace for radar labels and special elements"
+    }
+  },
+  "colors": {
+    "brand-red": "#FF1919",
+    "dark-bg-primary": "#14171F",
+    "dark-bg-deep": "#050508",
+    "light-text": "#e2e2e2",
+    "warm-text": "#EBE8E0",
+    "cyan-glitch": "#00f3ff",
+    "gray-rgb": "129, 127, 127",
+    "tint-rgb": "40, 40, 40"
+  },
+  "spacing": {
+    "container-padding": "0.625em",
+    "masks-list-item": { "width": "2.5em", "height": "3.5em" },
+    "masks-grid-height": "90vh",
+    "note": "Uses Osmo scaling system for responsive spacing"
+  },
+  "animations": {
+    "default-easing": "cubic-bezier(0.625, 0.05, 0, 1)",
+    "slide-easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "durations": { "default": "0.6s", "half": "0.3s", "double": "1.2s" },
+    "glitch": {
+      "type": "RGB channel shifts + clip-path slicing + scanlines",
+      "animations": ["glitch-anim", "glitch-scan"]
+    },
+    "border-scale": "scaleX(0) → scaleX(1) on state changes",
+    "eyebrow-slide": "translateX(-100%) → translateX(0%)",
+    "radar-ring": "stroke-dasharray animation (radar-travel)",
+    "reduced-motion": "All animations disabled via @media (prefers-reduced-motion: reduce)"
+  },
+  "interactions": {
+    "mask-states": ["selected", "hovered", "inactive"],
+    "view-modes": ["grid", "list", "modal"],
+    "radar-chart": {
+      "attributes": ["Strength", "Agility", "Vitality", "Intellect", "Spirit", "Ferocity"],
+      "points": 60,
+      "note": "Per-mask stats visualization with animated stroke"
+    }
+  },
+  "masks": [
+    "Samurai", "Hannya", "Oni", "Tengu", "Okame",
+    "Plus 9 more (14 total with bilingual English/Japanese names)"
+  ]
+}

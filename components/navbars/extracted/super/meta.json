@@ -1,0 +1,19 @@
+{
+  "slug": "super",
+  "url": "https://super.work/",
+  "title": "Super | AI search and ready-to-use assistants on your team data",
+  "description": "Super syncs the data from all your company stack and gives your team the recipes and tools to get instant value from AI.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/assets/static/style-360e9e1f.Br5X9r26.css",
+    "/assets/static/renderer_style-9c443a6a.CMW7APrd.css",
+    "/assets/static/renderer_font-sizes-d41c1a23.BIb8WPxZ.css",
+    "/assets/static/renderer_line-heights-62858599.BlgCtAzr.css",
+    "/assets/static/renderer_display-f4eb1c8b.fwqIYlY_.css",
+    "/assets/static/style-dfdc016a.DCjSYZ7L.css"
+  ],
+  "navbarHtmlSize": 10385
+}

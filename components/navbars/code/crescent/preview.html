@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>crescent - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+
+  /* Make text look crisper and more legible in all browsers */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Focus state style for keyboard navigation for the focusable elements */
+  *[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+    outline: 0.125rem solid #4d65ff;
+    outline-offset: 0.125rem;
+  }
+
+  /* Set color style to inherit */
+  .inherit-color * {
+    color: inherit;
+  }
+
+  /* Get rid of top margin on first element in any rich text element */
+  .w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+    margin-top: 0 !important;
+  }
+
+  /* Get rid of bottom margin on last element in any rich text element */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0 !important;
+  }
+
+
+  /* Make sure containers never lose their center alignment */
+  .container-medium,.container-small, .container-large {
+    margin-right: auto !important;
+    margin-left: auto !important;
+  }
+
+  /* 
+  Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+  Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+  Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+  */
+  /*
+  a,
+  .w-input,
+  .w-select,
+  .w-tab-link,
+  .w-nav-link,
+  .w-dropdown-btn,
+  .w-dropdown-toggle,
+  .w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+  }
+  */
+
+  /* Apply "..." after 3 lines of text */
+  .text-style-3lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  /* Apply "..." after 2 lines of text */
+  .text-style-2lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  /* These classes are never overwritten */
+  .hide {
+    display: none !important;
+  }
+
+  @media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+  }
+
+  .margin-0 {
+    margin: 0rem !important;
+  }
+
+  .padding-0 {
+    padding: 0rem !important;
+  }
+
+  .spacing-clean {
+    padding: 0rem !important;
+    margin: 0rem !important;
+  }
+
+  .margin-top {
+    margin-right: 0rem !important;
+    margin-bottom: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-top {
+    padding-right: 0rem !important;
+    padding-bottom: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+  .margin-right {
+    margin-top: 0rem !important;
+    margin-bottom: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-right {
+    padding-top: 0rem !important;
+    padding-bottom: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+  .margin-bottom {
+    margin-top: 0rem !important;
+    margin-right: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-bottom {
+    padding-top: 0rem !important;
+    padding-right: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+  .margin-left {
+    margin-top: 0rem !important;
+    margin-right: 0rem !important;
+    margin-bottom: 0rem !important;
+  }
+
+  .padding-left {
+    padding-top: 0rem !important;
+    padding-right: 0rem !important;
+    padding-bottom: 0rem !important;
+  }
+
+  .margin-horizontal {
+    margin-top: 0rem !important;
+    margin-bottom: 0rem !important;
+  }
+
+  .padding-horizontal {
+    padding-top: 0rem !important;
+    padding-bottom: 0rem !important;
+  }
+
+  .margin-vertical {
+    margin-right: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-vertical {
+    padding-right: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+
+
+
+  html { font-size: 16px; }
+  @media (min-width: 240px) {
+    html {font-size: calc(10px + 8 * ((100vw - 240px) / 239));}
+  }
+  @media (min-width: 767px) {
+    html {font-size: calc(12px + 4 * ((100vw - 768px) / 223));}
+  }
+  @media (min-width: 992px) {
+    html {font-size: calc(10px + 6 * ((100vw - 992px) / 448));}
+  }
+  @media (min-width: 1440px) {
+    html {font-size: 16px;}
+  }
+
+
+
+  :root {
+    --nav-background-color: inherit;
+    --nav-border-color: inherit;
+    --nav-text-color: inherit;
+    --nav-transition: 300ms ease;
+  }
+
+
+  .nav-wrapper {
+    transition:
+      backdrop-filter var(--nav-transition),
+      box-shadow var(--nav-transition),
+      border-radius var(--nav-transition),
+      background-color var(--nav-transition),
+      border var(--nav-transition);
+  }
+
+  .nav-brand,
+  .nav-link {
+    transition: color var(--nav-transition);
+  }
+
+
+
+
+
+
+  .nav.is-light {
+    --nav-background-color: #f8f7f420;
+    --nav-border-color: #00000010;
+    --nav-text-color: #242424;
+  }
+
+  .nav.is-dark {
+    --nav-background-color: #00000010;
+    --nav-border-color: 1px solid #ffffff10;
+    --nav-text-color: #fff;
+  }
+
+  .nav:has(.w-dropdown-toggle.w--open) {
+    .nav-brand,
+    .nav-link {
+      color: #242424 !important;
+    }
+  }
+
+  .nav-dropdown:not(:has(.w--open)) {
+    .nav-link {
+      z-index: 5 !important;
+    }
+
+    z-index: 5 !important;
+  }
+
+  .nav-dropdown:has(.w--open) {
+    .nav-link {
+      z-index: 2;
+    }
+
+    z-index: 2;
+  }
+
+  .nav.is-light,
+  .nav.is-dark {
+    .nav-brand,
+    .nav-link,
+    .mobile-dropdown-icon{
+      color: var(--nav-text-color);
+    }
+  }
+
+  @media (min-width: 767px) {
+    .nav.is-light,
+    .nav.is-dark {
+      .nav_wrapper {
+        backdrop-filter: blur(35px);
+        box-shadow: var(--shadow-lg);
+        border-radius: 0.5rem;
+        background-color: var(--nav-background-color);
+        border: 1px solid var(--nav-border-color);
+      }
+    }
+  }
+
+  .mobile-dropdown:has(.w--open) .mobile-dropdown-icon {
+    border-color: #00000020;
+    color: #242424;
+
+    .dropdown-icon-line.is-1,
+    .dropdown-icon-line.is-3 {
+      transform: translateY(0) rotateZ(-45deg);
+    }
+
+    .dropdown-icon-line.is-2 {
+      transform: rotateZ(45deg);
+    }
+  }
+
+
+
+
+  .tab-link .progress-bar_fill {
+    height: 100%;
+    width: 0%;
+    transition: height 100ms ease;
+  }
+
+  .tab-link.w--current .progress-bar_fill {
+    height: 100%;
+    width: 100%;
+    transition: height 20s linear;
+  }
+
+  @media (min-width: 991px) {
+    .tab-link .progress-bar_fill {
+      height: 0%;
+      width: 100%;
+    }
+
+    .tab-link.w--current .progress-bar_fill {
+      height: 100%;
+      width: 100%;
+    }
+
+    .tab-link .tab-link_content {
+      max-height: 0rem;
+      transition: max-height 300ms ease;
+    }
+
+    .tab-link.w--current .tab-link_content {
+      max-height: 20rem;
+    }
+
+  }
+
+
+
+
+  .tab-link.w--current .tab-link-header,
+  .tab-link.w--current .tab-link_content{
+    opacity: 1;
+  }
+
+
+  .tabs-menu::-webkit-scrollbar {
+    width: 0.25rem;
+    height: 1rem;
+  }
+  /*track*/
+  .tabs-menu::-webkit-scrollbar-track {
+    background:rgba(255, 255, 255, 0.125);
+  }
+  /*thumb*/
+  .tabs-menu::-webkit-scrollbar-thumb {
+    background: var(--purple-400);
+  }
+
+
+  .home-slider_component,
+  .swiper.is-case,
+  .swiper.is-stat {
+    .swiper-slide {
+      opacity: 0 !important;
+      transition: opacity 0.5s ease;
+    }
+
+    .swiper-slide.swiper-slide-active {
+      opacity: 1 !important;
+    }
+  } 
+
+
+  .footer-bottom_links-right:hover .footer-link:not(:hover) {
+    opacity: 0.5;
+  }
+
+
+  .cus-nav_link {
+    .background-image,
+    .story-logo_light {
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .story-logo_dark,
+    .story-logo_light {
+      transition: opacity 0.2s ease;
+    }
+  }
+
+  .cus-nav_link:hover {
+    .text-color-gray-400 {
+      color: white;
+    }
+    color: white;
+    .background-image,
+    .story-logo_light {
+      opacity: 1;
+    }
+
+    .story-logo_dark {
+      opacity: 0;
+    }
+  }
+
+
+  /* Chrome, Safari, Edge, Opera */
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* Firefox */
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+
+
+  .modal-form,
+  .form{
+    display: flex !important;
+  }
+
+
+  .w-form-done{
+    display: none !important;
+  }
+
+
+  /* Ensure the wrapper has real height (set one of these patterns) */
+  .div-lottie { width: 100%; /* pick one of the following height strategies */ }
+  /* If your JSON is designed for a fixed aspect: */
+  .div-lottie { aspect-ratio: 16 / 9; }
+  /* OR if you know the px height you want on mobile: */
+  /* .div-lottie { height: 220px; } */
+
+  /* Make sure the inline SVG fills the box */
+  .div-lottie svg { width: 100%; height: 100%; display: block; }
+
+
+  :root {
+    --clip-initial-state: polygon(0% 0%, 0% 0%, 0% 100%, 0% 100%);
+    --clip-end-state: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+
+  .progress-line.is-reveal {
+    transition: clip-path 1s linear;
+    clip-path: var(--clip-initial-state);
+  }
+
+  .swiper-slide.is-titles.swiper-slide-active {
+    .progress-line.is-reveal {
+      transition: clip-path 10s linear;
+      clip-path: var(--clip-end-state);
+    }
+  }
+
+  .swiper.is-titles {
+    .swiper-slide {
+      opacity: 0 !important;
+      transition: opacity 0.5s ease;
+    }
+
+    .swiper-slide.swiper-slide-active {
+      opacity: 1 !important;
+    }
+  }
+
+
+  .dash-bottom:has(.accordion-toggle.w--open){
+    border-color: transparent !important;
+  }
+
+
+  .accordion {
+    --dropdown-duration: 300ms ease;
+    transition:
+      background-color var(--dropdown-duration),
+      padding var(--dropdown-duration);
+
+    .accordion-toggle {
+      transition: padding var(--dropdown-duration);
+    }
+
+    .accordion-content {
+      transition: max-height var(--dropdown-duration);
+    }
+  }
+
+
+  .accordion:has(.w--open) {
+    background-color: #fff;
+    padding-bottom: 1.5rem;
+
+    .accordion-toggle_icon-wrapper {
+      background-color: #F7F7F7;
+      border-color: #F7F7F7;
+    }
+
+    .accordion-toggle-icon {
+      transform: rotateZ(-45deg);
+    }
+
+    .accordion-toggle {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+
+    .accordion-content {
+      max-height: 200rem;
+    }
+  }
+
+  </style>
+  
+</head>
+<body>
+<header data-section-theme="default" class="section"><div class="background-image"><img src="https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup.webp" loading="eager" sizes="(max-width: 5000px) 100vw, 5000px" srcset="https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup-p-500.webp 500w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup-p-800.webp 800w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup-p-1080.webp 1080w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup-p-1600.webp 1600w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup-p-2000.webp 2000w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup-p-2600.webp 2600w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup-p-3200.webp 3200w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c0d6a3fe6c057b481996_crescent-product-mockup.webp 5000w" alt="" class="desktop-bg-img"/><img src="https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile.webp" loading="eager" sizes="(max-width: 3500px) 100vw, 3500px" srcset="https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile-p-500.webp 500w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile-p-800.webp 800w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile-p-1080.webp 1080w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile-p-1600.webp 1600w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile-p-2000.webp 2000w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile-p-2600.webp 2600w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile-p-3200.webp 3200w, https://cdn.prod.website-files.com/67daa2ba2b671853be3265a0/6841c10a9d8d4badd4a5e508_crescent-mockup-mobile.webp 3500w" alt="" class="mobile-bg-img"/><div class="hero-overlay"></div></div><div class="position-relative"><div class="padding-global"><div class="padding_home-hero"><div class="container-1362px"><div class="home-hero_layout"><div class="margin-bottom margin-24px"><div class="margin-bottom margin-16px"><div class="max-width-624px"><div class="text-color-white"><h1 class="heading-64px">Modern business finance starts here.</h1></div></div></div><div class="max-width-468px"><p class="text-size-18px text-color-white text-weight-medium">Earn up to <span class="apy-rate">3.00</span>% APY* and access millions in aggregate FDIC insurance across network banks.<sup>†</sup> High-yield banking, bill pay, and a whole lot more.</p></div></div><div class="margin-bottom margin-48px"><div class="margin-bottom margin-20px"><div class="max-width-426px"><a href="/book-a-demo" class="unset-link w-inline-block"><div class="button button"><div>Book a free demo</div></div></a></div></div><div class="flex-gap-16px center-mobile"><div class="flex-gap-6px"><div class="icon-1x1-16px"><div class="icon-embed w-embed"><svg width="100%" height="100%" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 2.625C5.47919 2.625 2.625 5.47919 2.625 9C2.625 12.5208 5.47919 15.375 9 15.375C12.5208 15.375 15.375 12.5208 15.375 9C15.375 5.47919 12.5208 2.625 9 2.625ZM1.5 9C1.5 4.85787 4.85787 1.5 9 1.5C13.1421 1.5 16.5 4.85787 16.5 9C16.5 13.1421 13.1421 16.5 9 16.5C4.85787 16.5 1.5 13.1421 1.5 9ZM11.6062 6.68965C11.8466 6.88637 11.8821 7.24076 11.6854 7.4812L8.31035 11.6062C8.20972 11.7292 8.06175 11.8039 7.90302 11.8118C7.7443 11.8197 7.58963 11.7601 7.47725 11.6477L5.97725 10.1477C5.75758 9.92808 5.75758 9.57192 5.97725 9.35225C6.19692 9.13258 6.55308 9.13258 6.77275 9.35225L7.83324 10.4127L10.8146 6.7688C11.0114 6.52837 11.3658 6.49293 11.6062 6.68965Z" fill="white" fill-opacity="0.666667"/>
+</svg></div></div><div class="opacity-66"><div class="mono-caption text-color-white">FDIC Insured<sup>†</sup></div></div></div><div class="flex-gap-6px"><div class="icon-1x1-16px"><div class="icon-embed w-embed"><svg width="100%" height="100%" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 2.625C5.47919 2.625 2.625 5.47919 2.625 9C2.625 12.5208 5.47919 15.375 9 15.375C12.5208 15.375 15.375 12.5208 15.375 9C15.375 5.47919 12.5208 2.625 9 2.625ZM1.5 9C1.5 4.85787 4.85787 1.5 9 1.5C13.1421 1.5 16.5 4.85787 16.5 9C16.5 13.1421 13.1421 16.5 9 16.5C4.85787 16.5 1.5 13.1421 1.5 9ZM11.6062 6.68965C11.8466 6.88637 11.8821 7.24076 11.6854 7.4812L8.31035 11.6062C8.20972 11.7292 8.06175 11.8039 7.90302 11.8118C7.7443 11.8197 7.58963 11.7601 7.47725 11.6477L5.97725 10.1477C5.75758 9.92808 5.75758 9.57192 5.97725 9.35225C6.19692 9.13258 6.55308 9.13258 6.77275 9.35225L7.83324 10.4127L10.8146 6.7688C11.0114 6.52837 11.3658 6.49293 11.6062 6.68965Z" fill="white" fill-opacity="0.666667"/>
+</svg></div></div><div class="opacity-66"><div class="mono-caption text-color-white">No monthly service charge</div></div></div><div class="flex-gap-6px"><div class="icon-1x1-16px"><div class="icon-embed w-embed"><svg width="100%" height="100%" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 2.625C5.47919 2.625 2.625 5.47919 2.625 9C2.625 12.5208 5.47919 15.375 9 15.375C12.5208 15.375 15.375 12.5208 15.375 9C15.375 5.47919 12.5208 2.625 9 2.625ZM1.5 9C1.5 4.85787 4.85787 1.5 9 1.5C13.1421 1.5 16.5 4.85787 16.5 9C16.5 13.1421 13.1421 16.5 9 16.5C4.85787 16.5 1.5 13.1421 1.5 9ZM11.6062 6.68965C11.8466 6.88637 11.8821 7.24076 11.6854 7.4812L8.31035 11.6062C8.20972 11.7292 8.06175 11.8039 7.90302 11.8118C7.7443 11.8197 7.58963 11.7601 7.47725 11.6477L5.97725 10.1477C5.75758 9.92808 5.75758 9.57192 5.97725 9.35225C6.19692 9.13258 6.55308 9.13258 6.77275 9.35225L7.83324 10.4127L10.8146 6.7688C11.0114 6.52837 11.3658 6.49293 11.6062 6.68965Z" fill="white" fill-opacity="0.666667"/>
+</svg></div></div><div class="opacity-66"><div class="mono-caption text-color-white">Simple finance controls</div></div></div></div></div><div class="max-width-524px"><div class="opacity-50"><div class="margin-8px margin-bottom"><p class="text-size-10px text-color-white">* This account is an interest-bearing deposit account that earns interest based on a tiered rate structure. The interest rates and corresponding Annual Percentage Yields (APYs) are effective as of 9/19/2025 and determined by the balance maintained in the account each day. Interest is compounded daily and credited monthly. Interest rates may change at any time at our discretion. See the <a href="/rates" target="_blank">Rate Sheet</a> for the tiered rates.</p></div><p class="text-size-10px text-color-white">Crescent Financial Inc. is a financial technology company, not a bank or FDIC-insured depository institution. Banking services are provided by Grasshopper Bank, N.A.; Member FDIC. The FDIC’s deposit insurance coverage only protects against the failure of an FDIC-insured bank.<br/>‍<br/><sup>†</sup>Subject to the terms of the applicable ICS Deposit Placement Agreement, Grasshopper Bank, N.A. will place deposits at FDIC-insured institutions through IntraFi’s ICS service. A list identifying IntraFi network banks appears at <a href="https://www.intrafi.com/network-banks" target="_blank" class="text-style-link">https://www.intrafi.com/network-banks</a>. Certain conditions must be satisfied for “pass-through” FDIC deposit insurance coverage to apply. To meet the conditions for pass-through FDIC deposit insurance, deposit accounts at FDIC-insured banks in IntraFi’s network that hold deposits placed using an IntraFi service are titled, and deposit account records are maintained, in accordance with FDIC regulations for pass-through coverage.</p></div></div></div></div></div></div></div></header>
+</body>
+</html>

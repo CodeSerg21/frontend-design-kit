@@ -1,0 +1,10 @@
+{
+  "slug": "brainfish",
+  "url": "https://www.brainfishai.com/",
+  "title": "Brainfish | AI Knowledge for your Product",
+  "heroHtmlSize": 1025,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+  ]
+}

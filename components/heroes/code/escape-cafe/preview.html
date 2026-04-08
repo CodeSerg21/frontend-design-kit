@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>escape-cafe - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+
+      @font-face {
+        font-family: 'Garaje';
+        src: url("//escape.cafe/cdn/shop/t/13/assets/../assets/garaje-bold-webfont.woff?v=12420") format('woff'),
+          url("//escape.cafe/cdn/shop/t/13/assets/../assets/garaje-bold-webfont.woff2?v=12420") format('woff2');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'Molitor';
+        src: url("//escape.cafe/cdn/shop/t/13/assets/../assets/molitor-displayregular-webfont.woff?v=12420") format('woff'),
+          url("//escape.cafe/cdn/shop/t/13/assets/../assets/molitor-displayregular-webfont.woff2?v=12420") format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'Molitor';
+        src: url("//escape.cafe/cdn/shop/t/13/assets/../assets/molitor-displaybold-webfont.woff?v=12420") format('woff'),
+          url("//escape.cafe/cdn/shop/t/13/assets/../assets/molitor-displaybold-webfont.woff2?v=12420") format('woff2');
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'TWK Lausanne';
+        src: url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-200-webfont.woff?v=12420") format('woff'),
+          url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-200-webfont.woff2?v=12420") format('woff2');
+        font-weight: 200;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'TWK Lausanne';
+        src: url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-300-webfont.woff?v=12420") format('woff'),
+          url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-300-webfont.woff2?v=12420") format('woff2');
+        font-weight: 300;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'TWK Lausanne';
+        src: url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-350-webfont.woff?v=12420") format('woff'),
+          url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-350-webfont.woff2?v=12420") format('woff2');
+        font-weight: 350;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'TWK Lausanne';
+        src: url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-400-webfont.woff?v=12420") format('woff'),
+          url("//escape.cafe/cdn/shop/t/13/assets/../assets/twklausanne-400-webfont.woff2?v=12420") format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        --font-body-family: "TWK Lausanne", sans-serif;
+        --font-body-style: normal;
+        --font-body-weight: 400;
+
+        --font-heading-family: Assistant, sans-serif;
+        --font-heading-style: normal;
+        --font-heading-weight: 400;
+
+        --font-body-scale: 1.0;
+        --font-heading-scale: 1.0;
+
+        --color-base-text: 18, 18, 18;
+        --color-shadow: 18, 18, 18;
+        --color-base-background-1: 255, 255, 255;
+        --color-base-background-2: 243, 243, 243;
+        --color-base-solid-button-labels: 255, 255, 255;
+        --color-base-outline-button-labels: 18, 18, 18;
+        --color-base-accent-1: 18, 18, 18;
+        --color-base-accent-2: 51, 79, 180;
+        --payment-terms-background-color: #ffffff;
+
+        --gradient-base-background-1: #ffffff;
+        --gradient-base-background-2: #f3f3f3;
+        --gradient-base-accent-1: #121212;
+        --gradient-base-accent-2: #334fb4;
+
+        --media-padding: px;
+        --media-border-opacity: 0.05;
+        --media-border-width: 1px;
+        --media-radius: 0px;
+        --media-shadow-opacity: 0.0;
+        --media-shadow-horizontal-offset: 0px;
+        --media-shadow-vertical-offset: 4px;
+        --media-shadow-blur-radius: 5px;
+        --media-shadow-visible: 0;
+
+        --page-width: 120rem;
+        --page-width-margin: 0rem;
+
+        --card-image-padding: 0.0rem;
+        --card-corner-radius: 0.0rem;
+        --card-text-alignment: left;
+        --card-border-width: 0.0rem;
+        --card-border-opacity: 0.1;
+        --card-shadow-opacity: 0.0;
+        --card-shadow-horizontal-offset: 0.0rem;
+        --card-shadow-vertical-offset: 0.4rem;
+        --card-shadow-blur-radius: 0.5rem;
+
+        --badge-corner-radius: 4.0rem;
+
+        --popup-border-width: 1px;
+        --popup-border-opacity: 0.1;
+        --popup-corner-radius: 0px;
+        --popup-shadow-opacity: 0.0;
+        --popup-shadow-horizontal-offset: 0px;
+        --popup-shadow-vertical-offset: 4px;
+        --popup-shadow-blur-radius: 5px;
+
+        --drawer-border-width: 1px;
+        --drawer-border-opacity: 0.1;
+        --drawer-shadow-opacity: 0.0;
+        --drawer-shadow-horizontal-offset: 0px;
+        --drawer-shadow-vertical-offset: 4px;
+        --drawer-shadow-blur-radius: 5px;
+
+        --spacing-sections-desktop: 0px;
+        --spacing-sections-mobile: 0px;
+
+        --grid-desktop-vertical-spacing: 8px;
+        --grid-desktop-horizontal-spacing: 8px;
+        --grid-mobile-vertical-spacing: 4px;
+        --grid-mobile-horizontal-spacing: 4px;
+
+        --text-boxes-border-opacity: 0.1;
+        --text-boxes-border-width: 0px;
+        --text-boxes-radius: 0px;
+        --text-boxes-shadow-opacity: 0.0;
+        --text-boxes-shadow-horizontal-offset: 0px;
+        --text-boxes-shadow-vertical-offset: 4px;
+        --text-boxes-shadow-blur-radius: 5px;
+
+        --buttons-radius: 0px;
+        --buttons-radius-outset: 0px;
+        --buttons-border-width: 1px;
+        --buttons-border-opacity: 1.0;
+        --buttons-shadow-opacity: 0.0;
+        --buttons-shadow-horizontal-offset: 0px;
+        --buttons-shadow-vertical-offset: 4px;
+        --buttons-shadow-blur-radius: 5px;
+        --buttons-border-offset: 0px;
+
+        --inputs-radius: 0px;
+        --inputs-border-width: 1px;
+        --inputs-border-opacity: 0.55;
+        --inputs-shadow-opacity: 0.0;
+        --inputs-shadow-horizontal-offset: 0px;
+        --inputs-margin-offset: 0px;
+        --inputs-shadow-vertical-offset: 4px;
+        --inputs-shadow-blur-radius: 5px;
+        --inputs-radius-outset: 0px;
+
+        --variant-pills-radius: 40px;
+        --variant-pills-border-width: 1px;
+        --variant-pills-border-opacity: 0.55;
+        --variant-pills-shadow-opacity: 0.0;
+        --variant-pills-shadow-horizontal-offset: 0px;
+        --variant-pills-shadow-vertical-offset: 4px;
+        --variant-pills-shadow-blur-radius: 5px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: inherit;
+      }
+
+      html {
+        box-sizing: border-box;
+        font-size: calc(var(--font-body-scale) * 62.5%);
+        height: 100%;
+      }
+
+      body {
+        display: grid;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-columns: 100%;
+        min-height: 100%;
+        margin: 0;
+        font-size: 1.5rem;
+        letter-spacing: 0.06rem;
+        line-height: calc(1 + 0.8 / var(--font-body-scale));
+        font-family: var(--font-body-family);
+        font-style: var(--font-body-style);
+        font-weight: var(--font-body-weight);
+      }
+
+      @media screen and (min-width: 750px) {
+        body {
+          font-size: 1.6rem;
+        }
+      }
+    
+
+  .drawer {
+    visibility: hidden;
+  }
+
+
+
+  .menu-drawer-container {
+    display: flex;
+  }
+
+  .list-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .list-menu--inline {
+    display: inline-flex;
+    flex-wrap: wrap;
+  }
+
+  summary.list-menu__item {
+    padding-right: 2.7rem;
+  }
+
+  .list-menu__item {
+    display: flex;
+    align-items: center;
+  }
+
+  .list-menu__item--link {
+    text-decoration: none;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    line-height: calc(1 + 0.8 / var(--font-body-scale));
+  }
+
+  @media screen and (min-width: 750px) {
+    .list-menu__item--link {
+      padding-bottom: 0.5rem;
+      padding-top: 0.5rem;
+    }
+  }
+
+.upez-btn--small {--color-1: #151515;
+--color-2: rgb(245, 244, 242);
+--button-vertical-spacing: 7px;
+--button-horizontal-spacing: 21px;
+--button-font-size: 14px;
+--button-font-weight: 700;
+--button-radius: 7px;}
+        .upez-btn--small {
+            position: relative;
+            overflow: hidden;
+            transition: background .2s ease 0s;
+            text-decoration: none;
+            text-align: center;
+            white-space: normal;
+            font-size: var(--button-font-size);
+            font-weight: var(--button-font-weight);
+            display: inline-block;
+            padding: var(--button-vertical-spacing) var(--button-horizontal-spacing);
+            margin: 0;
+            width: auto;
+            min-width: 90px;
+            vertical-align: middle;
+            font-family: inherit;
+            cursor: pointer;
+            border: 1px solid transparent;
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            border-radius: var(--button-radius);
+            color: var(--color-2);
+            background: var(--color-1);
+        }
+        .upez-btn--small::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 150%;
+            width: 200%;
+            height: 100%;
+            transform: skew(-20deg);
+            background-image: linear-gradient(90deg,transparent,hsla(0,0%,100%,.25),transparent);
+        }
+        .upez-btn--small:hover:after {
+            animation: shine .75s cubic-bezier(.01,.56,1,1);
+        }
+        @keyframes shine{
+            to {
+                left:-200%;
+            }
+        }
+.upez-btn--checkout {--color-1: #151515;
+--color-2: rgb(245, 244, 242);
+--button-vertical-spacing: 18px;
+--button-horizontal-spacing: 20px;
+--button-font-size: 19px;
+--button-font-weight: 700;
+--button-radius: 8px;
+--button-letter-spacing: undefinedpx;}
+.upez-btn--checkout {
+    position: relative;
+    overflow: hidden;
+    transition: background .2s ease 0s;
+    text-decoration: none;
+    text-align: center;
+    white-space: normal;
+    font-size: var(--button-font-size);
+    font-weight: var(--button-font-weight);
+    letter-spacing: var(--button-letter-spacing);
+    display: inline-block;
+    padding: var(--button-vertical-spacing) var(--button-horizontal-spacing);
+    margin: 0;
+    width: auto;
+    min-width: auto;
+    min-height: auto;
+    vertical-align: middle;
+    font-family: inherit;
+    cursor: pointer;
+    border: 1px solid transparent;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border-radius: var(--button-radius);
+    color: var(--color-2);
+    background: var(--color-1);
+}
+.upez-btn--checkout::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 150%;
+    width: 200%;
+    height: 100%;
+    transform: skew(-20deg);
+    background-image: linear-gradient(90deg,transparent,hsla(0,0%,100%,.25),transparent);
+}
+.upez-btn--checkout:hover:after {
+    animation: shine .75s cubic-bezier(.01,.56,1,1);
+}
+@keyframes shine{
+    to {
+        left:-200%;
+    }
+}
+
+.upez-btn--checkout:disabled {
+    filter: saturate(0) contrast(0.5);
+    cursor: not-allowed;
+}
+.upez-btn--checkout:disabled::after {
+    transition: none;
+}
+.upez-btn--underline-text {--color-1: black;
+--button-font-size: 15px;
+--button-font-weight: 500;}.upez-btn--underline-text,
+        .upez-btn--underline-text *,
+        .upez-btn--underline-text :after,
+        .upez-btn--underline-text :before,
+        .upez-btn--underline-text:after,
+        .upez-btn--underline-text:before {  border: 0 solid;
+          box-sizing: border-box;
+        }
+        .upez-btn--underline-text {
+          -webkit-tap-highlight-color: transparent;
+          -webkit-appearance: button;
+          background-image: none;
+          cursor: pointer;
+          margin: 0;
+          font-size: var(--button-font-size);
+          font-weight: var(--button-font-weight);
+          padding: 0;
+          border-radius: 0;
+          color: var(--color-1);
+          background-color: transparent;
+          font-family: inherit;
+          position: relative;
+        }
+        .upez-btn--underline-text.with-upez-loader {
+          --uib-color: var(--color-1);
+        }
+        .upez-btn--underline-text:before {
+          content: '';
+          position: absolute;
+          bottom: 0px;
+          left: 0;
+          border-bottom: 1px solid var(--color-1);
+          width: 100%;
+          opacity: 0.4;
+        }
+        .upez-btn--underline-text:after {
+          content: '';
+          position: absolute;
+          bottom: 0px;
+          left: 0;
+          border-bottom: 1px solid var(--color-1);
+          width: 0%;
+          transition: width .3s;
+        }
+        .upez-btn--underline-text:hover:after, .upez-btn--underline-text:focus:after {
+          width: 100%;
+        }
+        .upez-btn--underline-text:disabled {
+          cursor: default;
+        }
+        .upez-btn--underline-text:-moz-focusring {
+          outline: auto;
+        }
+        .upez-btn--underline-text svg {
+          display: block;
+          vertical-align: middle;
+        }
+        .upez-btn--underline-text [hidden] {
+          display: none;
+        }
+        .upez-btn--underline-text {
+          border: 0px solid transparent;
+          box-sizing: border-box;
+          display: block;
+          position: relative;
+          line-height: 1;
+        }
+        
+
+  :root {
+    --upez-cart-drawer-width: 450px;
+  }
+
+
+  </style>
+  
+</head>
+<body>
+<section id="shopify-section-template--21408966246612__home_hero" class="shopify-section section">
+
+<home-hero class="homeHero js-section" data-theme="light">
+  <div class="homeHero__wrapper js-homeHero-wrapper">
+    <div class="media-filter homeHero__media"><div class="inner js-homeHero-img">
+        <img src="//escape.cafe/cdn/shop/files/ESCAPE.CAFE_HOME_HERO_2.jpg?v=1773068393&amp;width=1500" alt="Package of Ciele x ESCAPE “Le réchauffement / The Warmup” hot chocolate mix on snow beside a tipped paper cup." srcset="//escape.cafe/cdn/shop/files/ESCAPE.CAFE_HOME_HERO_2.jpg?v=1773068393&amp;width=375 375w, //escape.cafe/cdn/shop/files/ESCAPE.CAFE_HOME_HERO_2.jpg?v=1773068393&amp;width=550 550w, //escape.cafe/cdn/shop/files/ESCAPE.CAFE_HOME_HERO_2.jpg?v=1773068393&amp;width=750 750w, //escape.cafe/cdn/shop/files/ESCAPE.CAFE_HOME_HERO_2.jpg?v=1773068393&amp;width=1100 1100w, //escape.cafe/cdn/shop/files/ESCAPE.CAFE_HOME_HERO_2.jpg?v=1773068393&amp;width=1500 1500w" width="1920" height="2410.0000000000005" loading="eager" fetchpriority="high" sizes="100vw">
+      </div>
+</body>
+</html>

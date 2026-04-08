@@ -1,0 +1,12 @@
+{
+  "slug": "clerk-dashboard",
+  "category": "heroes",
+  "url": "https://dashboard.clerk.com",
+  "title": "Dashboard | Clerk.com",
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "htmlSize": 167,
+  "codeSize": 369,
+  "generatedAt": "2026-04-05T16:55:31.141Z"
+}

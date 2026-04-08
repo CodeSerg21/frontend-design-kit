@@ -1,0 +1,203 @@
+ 
+  body {
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+    -webkit-font-smoothing: antialiased;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior-y: none;
+  }
+
+  /*Text Selection Color*/
+  ::selection, ::target-text  {
+    background: var(--text-selection--background);
+    color: var(--text-selection--text);
+    text-shadow: none;
+  }
+  ::-moz-selection {
+    background: var(--text-selection--background);
+    color: var(--text-selection--text);
+    text-shadow: none;
+  }
+  
+  /*Reset apple form styles*/
+  input, textarea, select { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; border-radius: 0; 
+    background-image: none; 
+    caret-color: var(--text--primary);
+  }
+
+
+  :root {
+    /* Custom variables go here. */
+    interpolate-size: allow-keywords;
+  }
+  ::before, ::after {
+    box-sizing: border-box;
+  }
+  html {
+    background-color: var(--background--primary);
+  }
+
+  textarea { field-sizing: content; }
+
+  section, header, footer, .page-main, .page-wrapper, .container {
+    position: relative;
+  }
+
+  /* Remove top margin on rich text first child */
+  .w-richtext>:first-child { margin-top: 0; }
+
+  /* Remove bottom margin of rich text last child */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child { margin-bottom: 0; }
+
+  a:not([class]) { text-decoration: underline; }
+
+  svg {
+    max-width: 100%;
+  }
+
+  img::selection {
+    background: transparent;
+  }
+
+  video {
+    width: 100%;
+    object-fit: cover;
+  }
+  video.wf-empty {
+    padding: 0;
+  }
+  /* Hide an object on the canvas but keep it's order in the DOM. Great for making an invisible space in a grid or flexbox. */
+  .u-invisible {
+    visibility: hidden;
+  }
+  .u-clamp-1, .u-clamp-2, .u-clamp-3 {
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    overflow: clip;
+    display: -webkit-box;
+  }
+  .u-clamp-2 { -webkit-line-clamp: 2; line-clamp: 2; }
+  .u-clamp-3 { -webkit-line-clamp: 3; line-clamp: 3; }
+
+  /* Changes the color of the default Webflow lightbox color */
+  .w-lightbox-backdrop {
+    background:  rgba(10, 2, 122, 0.8) !important;
+  }
+
+  .w-checkbox-input--inputType-custom.w--redirected-focus,
+  .w-form-formradioinput--inputType-custom.w--redirected-focus {
+    box-shadow: none;
+  }
+
+  .navigation a.nav-text {
+    position: relative;
+    &:before {
+      content: '';
+      position: absolute;
+      width: 0.25rem;
+      height: 0.25rem;
+      background: transparent;
+      left:0;
+      top: 50%;
+      transform: translate(-.5rem, -50%) scale(0);
+      border-radius: 50%;
+      transition: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-property: transform background;
+    }
+    &.w--current:before {
+      transform: translate(-.5rem, -50%) scale(1);
+      background: currentColor;
+    }
+    &:hover:before {
+      transform: translate(-.5rem, -50%) scale(1);
+      background: currentColor;
+    }
+  }
+
+  [data-cms-section]:not(:has(.w-dyn-item)) {
+    display: none; 
+  }
+
+  @media (prefers-color-scheme: light) {
+    option {
+      color: black;
+    }
+  }
+  .input-group:first-child {
+  	border-top: none;
+  }
+
+
+  @media screen and (min-width: 62rem) {
+    .projects_grid.cc-home {
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+      .project_item {
+        grid-column: span 5;
+      }
+      .project_item:nth-child(3n+1) {
+        grid-column: span 7;
+      }
+    }
+  }
+  @media screen and (min-width: 48rem) {
+    .case_gallery-1-2>div:first-child {
+      grid-column: span 2;
+    }
+  }
+  
+  @media screen and (max-width: 48rem) {
+  	.case_link>.u-overflow-hidden {
+    	aspect-ratio: 3 / 4;
+    }
+  }
+
+  /* Mobile Landscape */
+  @media screen and (max-width: 767px) {
+  }
+
+  /* Mobile Portrait */
+  @media screen and (max-width: 479px) {
+  }
+
+  /* Hover effects media query where hover effects only work on devices that CAN hover */
+  @media (hover: hover) {
+    ::-webkit-scrollbar {
+      display: none;
+      height: 0;
+      width: 0;
+    }
+    .btn-link::after {
+      transform-origin: right;
+      transform: scaleX(0);
+      transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+      background-color: currentColor;
+      bottom: -0.0625em;
+      content: "";
+      height: 0.0625em;
+      left: 0;
+      position: absolute;
+      width: 100%;
+    }
+
+    .btn-link:hover::after, a:hover .btn-link::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .case_link {
+      img {
+        transition: 1.2s transform cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      &:hover {
+        img {
+          transform: scale(1.025);
+        }
+      }
+    }
+  }

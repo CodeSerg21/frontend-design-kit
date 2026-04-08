@@ -1,0 +1,10 @@
+{
+  "slug": "webyansh",
+  "url": "https://www.webyansh.com",
+  "title": "Webflow Agency for Design &amp; Development | Expert Webflow Team",
+  "heroHtmlSize": 622,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/lenis@1.2.3/dist/lenis.css"
+  ]
+}

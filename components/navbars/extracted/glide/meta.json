@@ -1,0 +1,15 @@
+{
+  "slug": "glide",
+  "url": "https://www.glideapps.com/",
+  "title": "No Code App Builder: Create Custom, AI-Powered Apps | Glide",
+  "description": "Glide makes it easy to build and deploy powerful custom apps powered by AI with no code. Create your first app by trying Glide for free.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/0itqpvzipnc8z.css",
+    "/_next/static/chunks/0r5hepnnld7qb.css"
+  ],
+  "navbarHtmlSize": 84
+}

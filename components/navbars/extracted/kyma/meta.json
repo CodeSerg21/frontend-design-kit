@@ -1,0 +1,25 @@
+{
+  "slug": "kyma",
+  "url": "https://kyma.framer.ai/",
+  "title": "KYMA - AI Automation Agency Template for Framer",
+  "description": "Professional Framer template for AI automation agencies. Includes interactive ROI calculator, case studies, pricing tables, blog system, and advanced animations. Perfect for automation consultants and SaaS companies. Ready to customize and deploy.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-e5145d68-ee3f-43dc-8638-41389fb43644:#9c9c9c26",
+    "--token-f277370d-904c-4e87-88c6-49451f154e33:#d1ff00",
+    "--token-d33926f3-e1ef-47a7-a2fc-872ea608e7c8:#050505",
+    "--token-33c8dbd0-eb94-4e90-8099-e7a3fee4ad2f:#f4f4e8",
+    "--token-82d92470-f077-4c9d-9673-709d01132847:#686868",
+    "--token-1486dbb4-cc20-4852-a20d-db81362153cb:#bcbcbc",
+    "--token-08d07ee3-fce8-41f2-9d02-9c41009dd49d:#3d3d3d",
+    "--token-6e62038c-0066-4a2a-9fbd-3ca05d5d5284:#1c1e19",
+    "--token-27d215b1-9859-4ed9-910b-49be7f89fc94:#fff",
+    "--token-52433e3c-3bdd-4e8f-b4eb-8bd6681644d3:#ffffed",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 2164
+}

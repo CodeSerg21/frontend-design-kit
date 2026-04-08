@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cake-equity - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="240ed3fd-5f73-40cc-6105-ce4494848846"] {opacity:0;}}@media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="240ed3fd-5f73-40cc-6105-ce4494848846"] {opacity:0;}}
+ .eesel-widget-v2 { background: white; } 
+
+  /* ── Scope + reset ── */
+  .hpc-widget {
+    --lemon:      #e7ff6e;
+    --berry:      #99cefe;
+    --tangerine:  #ffa360;
+    --plum:       #7e78ff;
+    --blackberry: #18161a;
+    --card-bg:    #1e1b22;
+    --insight-bg: #2a2630;
+    --text:       #ffffff;
+    --text-muted: #9e99ab;
+    --pill-bg:    rgba(126,120,255,0.18);
+    --bar-bg:     rgba(255,255,255,0.08);
+
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .hpc-widget *, .hpc-widget *::before, .hpc-widget *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* ── Card ── */
+  .hpc-widget .card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* ── Header row ── */
+  .hpc-widget .card-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hpc-widget .card-label {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  .hpc-widget .proactive-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--pill-bg);
+    border: 1px solid rgba(126,120,255,0.3);
+    border-radius: 999px;
+    padding: 4px 10px 4px 8px;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--plum);
+    white-space: nowrap;
+  }
+
+  .hpc-widget .proactive-pill-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--plum);
+    flex-shrink: 0;
+    animation: hpc-pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes hpc-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: 0.5; transform: scale(0.75); }
+  }
+
+  /* ── Equity rows ── */
+  .hpc-widget .eq-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hpc-widget .eq-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hpc-widget .eq-face {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blackberry);
+    letter-spacing: -0.02em;
+  }
+
+  .hpc-widget .eq-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    width: 80px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hpc-widget .eq-bar-wrap {
+    flex: 1;
+    height: 8px;
+    background: var(--bar-bg);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .hpc-widget .eq-bar {
+    height: 100%;
+    border-radius: 999px;
+    animation: hpc-grow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes hpc-grow {
+    from { width: 0 !important; }
+  }
+
+  .hpc-widget .eq-pct {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    width: 30px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  /* ── Insight card ── */
+  .hpc-widget .insight-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--insight-bg);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+
+  .hpc-widget .insight-icon {
+    font-size: 16px;
+    line-height: 1;
+    color: var(--plum);
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .hpc-widget .insight-text {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--text-muted);
+  }
+
+  .hpc-widget .insight-text strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 3px;
+  }
+
+
+
+.track-horizontal {
+  position: absolute;
+  white-space: nowrap;
+  will-change: transform;
+  animation: marquee-horizontal 40s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+
+  
+.marquee-track {
+  position: absolute;
+  will-change: transform;
+  animation: marquee-horizontal 40s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media only screen and (min-width: 992px) {
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+}
+
+
+.marquee-track {
+  position: absolute;
+  will-change: transform;
+  animation: marquee-horizontal 40s linear infinite;
+  /* manipulate the speed of the marquee by changing "40s" line above*/
+}
+
+@keyframes marquee-horizontal {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media only screen and (min-width: 992px) {
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+}
+
+
+
+.w-lightbox-frame, .w-lightbox-embed {
+width: 85vw;
+height: 85vh;
+}
+
+
+
+
+.w-lightbox-frame, .w-lightbox-embed {
+width: 85vw;
+height: 85vh;
+}
+
+
+
+
+.w-lightbox-frame, .w-lightbox-embed {
+width: 85vw;
+height: 85vh;
+}
+
+
+  </style>
+  
+</head>
+<body>
+<nav role="navigation" class="navbar-menu w-nav-menu"><div class="menu-wrapper"><div data-hover="true" data-delay="0" class="nav-menu-dropdown w-dropdown"><div class="nav-menu_link-wrap w-dropdown-toggle"><div class="nav-dropdown-inner"><div class="nav-link">Product</div><div class="nav-dropdown-icon w-icon-dropdown-toggle"></div></div><div class="absolute-border"></div></div><nav class="nav-dropdown w-dropdown-list"><div class="nav-container for-dropdown"><div class="nav-heading"><div class="text-block-150">Product features</div><div class="spacer-with-line _100"></div></div><div class="nav-dropdown-grid prod"><div id="w-node-_68398d18-e42e-b232-ddf0-074fa91d96c4-fdf522db" class="nav-grid-column"><div class="nav-grid-column-item"><a href="/features/cap-table" class="w-inline-block"><div class="div-block-539"><div class="nav-menu-text main">Cap Table</div><div class="mega-menu-link-subtext">Keep your cap table clean, updated, and investor-ready.</div></div></a><div class="spacer-with-line"></div><a href="/features/scenario-modeling" class="nav-menu-product-item w-inline-block"><div>Scenario Modeling</div></a><a href="/features/founder-vesting" class="nav-menu-product-item w-inline-block"><div>Founder Vesting</div></a><a href="/features/warrants" class="nav-menu-product-item w-inline-block"><div>Warrants</div></a><a href="/features/audit-log" class="nav-menu-product-item w-inline-block"><div>Audit Log</div></a></div></div><div id="w-node-c5c4367d-f25b-8e3d-0cd8-8cd0ec463918-fdf522db" class="nav-grid-column"><div class="nav-grid-column-item equity-incentive"><a href="/features/equity-incentives" class="w-inline-block"><div class="div-block-539 equity-incentives"><div class="nav-menu-text main">Equity Incentives</div><div class="mega-menu-link-subtext">Grant, manage, and explain equity so teams actually value it.</div></div></a><div class="spacer-with-line"></div><a href="/features/stock-options" class="nav-menu-product-item w-inline-block"><div>Stock Options (ISO, NSO)</div></a><a href="/features/restricted-stocks" class="nav-menu-product-item w-inline-block"><div>Restricted Stocks (RSU, RSA)</div></a><a href="/features/equity-benchmarking" class="nav-menu-product-item w-inline-block"><div>Equity Benchmarking</div></a><a href="/features/employee-motivation" class="nav-menu-product-item w-inline-block"><div>Employee App</div></a></div></div><div id="w-node-_122550f0-9904-f8d1-cfd2-e1ec872710a0-fdf522db" class="nav-grid-column"><div class="nav-grid-column-item fundraise"><a href="/features/capital-raise" class="w-inline-block"><div class="div-block-539"><div class="nav-menu-text main">Capital Raise</div><div class="mega-menu-link-subtext">Track your SAFEs and notes, and keep your stakeholders aligned.</div></div></a><div class="spacer-with-line"></div><a href="/features/safe" class="nav-menu-product-item w-inline-block"><div>SAFEs</div></a><a href="/features/convertible-notes" class="nav-menu-product-item w-inline-block"><div>Convertible notes</div></a><a href="/features/investor-relations" class="nav-menu-product-item w-inline-block"><div>Investor Relations</div></a></div></div><div id="w-node-f6c62467-1030-615c-78ce-25f33c12e178-fdf522db" class="nav-grid-column"><div class="nav-grid-column-item compliance"><a href="/features/compliance" class="w-inline-block"><div class="div-block-539"><div class="nav-menu-text main">Compliance</div><div class="mega-menu-link-subtext">Stay on top of your equity requirements and deadlines.</div></div></a><div class="spacer-with-line"></div><a href="/features/409a" class="nav-menu-product-item w-inline-block"><div>409A Valuation</div></a><a href="/features/qsbs" class="nav-menu-product-item w-inline-block"><div>QSBS</div><div class="feature-text">New</div></a><a href="/features/stock-based-compensation-reporting" class="nav-menu-product-item w-inline-block"><div>ASC 718 </div></a><a href="/features/83b" class="nav-menu-product-item w-inline-block"><div>83(b) Election</div></a><a href="/features/form-3921" class="nav-menu-product-item w-inline-block"><div>Form 3921</div></a></div></div></div><div><div class="div-block-447"><a href="/switch" class="mega-menu-feature-link-block-copy-copy w-inline-block"><div class="nav-menu-text">Switch to Cake</div><div class="feature-text nav">Free migration</div></a><a href="/product-tour" class="mega-menu-feature-link-block-copy-copy prod-demo w-inline-block"><div class="nav-menu-text">Product Tour</div></a><a href="https://help.cakeequity.com/" class="mega-menu-feature-link-block-copy-copy help-center w-inline-block"><div class="nav-menu-text">Help Center</div></a></div></div></div></nav>
+</body>
+</html>

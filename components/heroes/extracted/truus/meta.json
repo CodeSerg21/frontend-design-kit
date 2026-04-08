@@ -1,0 +1,10 @@
+{
+  "slug": "truus",
+  "url": "https://truus.co/",
+  "title": "Truus - We make advertising for the new mainstream",
+  "heroHtmlSize": 20773,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/flickity@2.3.0/css/flickity.min.css"
+  ]
+}

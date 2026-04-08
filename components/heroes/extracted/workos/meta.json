@@ -1,0 +1,10 @@
+{
+  "slug": "workos",
+  "url": "https://workos.com",
+  "title": "WorkOS — Your app, Enterprise Ready.",
+  "heroHtmlSize": 260,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+  ]
+}

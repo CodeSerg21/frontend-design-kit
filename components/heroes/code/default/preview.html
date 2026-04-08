@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>default - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Set color style to inherit */
+.inherit-color * {
+    color: inherit;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 1 lines of text */
+.text-style-1line {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* Customer Stories Grid */
+
+@media (min-width: 992px) {
+	.customer-stories-cms-item:nth-child(1),
+	.customer-stories-cms-item:nth-child(2) {
+	  grid-column: span 3; /* First item spans 3 columns */
+	  grid-row: span 1; /* Spans 1 row */
+	}
+
+	.customer-stories-cms-item:nth-child(3),
+	.customer-stories-cms-item:nth-child(4),
+	.customer-stories-cms-item:nth-child(5) {
+	  grid-column: span 2; /* These items span 2 columns */
+	  grid-row: span 1; /* Spans 1 row */
+	}
+}
+@media (min-width: 768px) and (max-width: 991px) {
+	.customer-stories-cms-item:nth-child(1) {
+	  grid-column: span 2; /* First item spans 3 columns */
+	  grid-row: span 1; /* Spans 1 row */
+	}
+}
+
+
+/* Customer Stories Grid - Hover */
+
+.customer_callout.is--metrics-testimonial.is--grid:hover .customer-callout-logo,
+.customer_callout.is--text-metric:hover .customer-callout-logo,
+.customer_callout.is--testimonial.is--grid:hover .customer-callout-logo {
+	filter: grayscale(1) invert(1);
+}
+.customer_callout.is--metrics-testimonial.is--grid:hover .button-black,
+.customer_callout.is--text-metric:hover .button-black,
+.customer_callout.is--testimonial.is--grid:hover .button-black{
+  background-color: white;
+  color: black;
+}
+
+.customer_callout.is--cover:hover .button-white{
+  background-color: black;
+  color: white;
+}
+
+.customer_callout.is--text-metric-testimonial:hover .button-black{
+  background-color: white;
+  color: black;
+}
+
+/* Customer Stories Grid - Types */
+
+.customer-stories-cms-item .customer_callout.is--metrics-testimonial.is--grid,
+.customer-stories-cms-item .customer_callout.is--testimonial.is--grid,
+.customer-stories-cms-item .customer_callout.is--text-metric,
+.customer-stories-cms-item .customer_callout.is--cover,
+.customer-stories-cms-item .customer_callout.is--text-metric-testimonial {
+  display: none;
+}
+.customer-stories-cms-item:nth-child(1) .customer_callout.is--testimonial.is--grid {
+  display: flex;
+}
+.customer-stories-cms-item:nth-child(2) .customer_callout.is--metrics-testimonial.is--grid {
+  display: flex;
+}
+.customer-stories-cms-item:nth-child(3) .customer_callout.is--text-metric {
+  display: flex;
+}
+.customer-stories-cms-item:nth-child(4) .customer_callout.is--cover {
+  display: flex;
+}
+.customer-stories-cms-item:nth-child(5) .customer_callout.is--text-metric-testimonial {
+  display: flex;
+}
+
+/* Customer Stories Grid Primary
+
+.customer-stories-item .customer_callout.is--1,
+.customer-stories-item .customer_callout.is--2,
+.customer-stories-item .customer_callout.is--3,
+.customer-stories-item .customer_callout.is--4,
+.customer-stories-item .customer_callout.is--5 {
+  display: none;
+}
+.customer-stories-item:nth-child(5n+1) .customer_callout.is--1 {
+  display: flex;
+}
+.customer-stories-item:nth-child(5n+2) .customer_callout.is--2 {
+  display: flex;
+}
+.customer-stories-item:nth-child(5n+3) .customer_callout.is--3 {
+  display: flex;
+}
+.customer-stories-item:nth-child(5n+4) .customer_callout.is--4 {
+  display: flex;
+}
+.customer-stories-item:nth-child(5n+5) .customer_callout.is--5 {
+  display: flex;
+}
+.customer_callout.is--1:hover .button-black{
+  background-color: #5757F8;
+  color: white;
+}
+*/
+
+/* Custom Hovers */
+.customer_callout.is--metrics:hover .button-black {
+  background-color: #5757F8;
+  color: white;
+}
+.customer_callout.is--testimonial:hover .button-black {
+  background-color: #5757F8;
+  color: white;
+}
+.resource-item:hover .button-black {
+  background-color: #5757F8;
+  color: white;
+}
+.solution-item:hover .button-black {
+  background-color: #5757F8;
+  color: white;
+}
+.integration-item:hover .button-grey {
+  background-color: #202020;
+  color: white;
+}
+.key-feature-item:hover .button-black {
+  background-color: #5757F8;
+  color: white;
+}
+.customer-story-callout-large:hover .button-white {
+  background-color: #5757F8;
+  color: white;
+}
+.partner-item:hover .button-white {
+  background-color: #202020;
+  color: white;
+}
+@media (min-width: 992px) {
+	.nav_dropdown:hover .nav_menu_link {
+  	background-color: #202020;
+	  color: white;
+	}
+}
+.dropdown-link:hover .dropdown-button {
+  opacity: 1;
+}
+.solution-item.is--alt:hover .button-text {
+  background-color: #202020;
+  color: white;
+}
+
+/* Stacked Grid */
+.stacked-grid-item .customer_callout.is--cover,
+.stacked-grid-item .customer_callout.is--testimonial.is--grid {
+  display: none;
+}
+.stacked-grid-item:nth-child(1) .customer_callout.is--cover {
+  display: flex;
+}
+.stacked-grid-item:nth-child(2) .customer_callout.is--testimonial.is--grid {
+  display: flex;
+}
+
+/* Customer Stories Logo Callout */
+/*.customer-stories-logo-item .static-logo-callout {
+  display: none;
+}
+.customer-stories-logo-item:nth-child(9) .static-logo-callout {
+  display: flex;
+}
+.customer-stories-logo-item:nth-child(9) .logo_callout {
+  display: none;
+}*/
+
+@media (min-width: 992px) {
+	.static-logo-callout {
+		grid-column: 3 / 5 !important;
+	  grid-row: 2 / 4 !important;
+	}
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+	.static-logo-callout {
+		grid-column: 2 / 4 !important;
+	  grid-row: 3 / 5 !important;
+	}
+}
+
+@media (min-width: 0px) and (max-width: 767px) {
+	.static-logo-callout {
+		grid-column: 1 / 3 !important;
+	  grid-row: 6 / 8 !important;
+	}
+}
+
+.customer_callout-overlay {
+    opacity: 0;
+    transition: opacity 0.3s ease; /* Adjust timing as needed */
+}
+
+.customer_callout.is--5:hover .customer_callout-overlay {
+    opacity: 1;
+}
+
+
+@media (min-width: 0px) and (min-width: 991px) {
+	.nav_dropdown:hover .dropdown_component{
+		display: block;
+	}
+}
+
+.tooltip-wrapper {
+    z-index: 9999;
+    pointer-events: none;
+  }
+
+  .tooltip_element-wrapper:hover .tooltip-wrapper {
+    pointer-events: auto;
+  }
+  
+  .tooltip-icon::after {
+  content: "\00a0";
+}
+
+  </style>
+  
+</head>
+<body>
+<section class="section_hero is--home is-new"><div class="dots-rive is-home is-new-home" data-rive-url="https://cdn.prod.website-files.com/678f40d4dda051e3ab65643c/67b39c526a14ad41c4210a6a_NEWdefault_hex.riv" data-rive-state-machine="State Machine 1" data-rive-artboard="magnet grid " data-rive-autoplay="true" data-rive-is-touch-scroll-enabled="true" data-rive-automatically-handle-events="false" data-rive-fit="cover" data-rive-alignment="topCenter" data-animation-type="rive"><canvas style="height:100%;width:100%"></canvas></div>
+</body>
+</html>

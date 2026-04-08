@@ -1,0 +1,14 @@
+{
+  "slug": "daylit",
+  "url": "https://www.daylit.com/",
+  "title": "AI Agents for Account Receivables | Daylit",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 7045
+}

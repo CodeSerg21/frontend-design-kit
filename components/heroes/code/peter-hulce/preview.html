@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>peter-hulce - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+
+.w-webflow-badge {
+  display: none !important;
+}
+
+
+
+/* Make text look crisper and more legible in all browsers */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* 
+Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+*/
+/*
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+*/
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+
+h1, .heading-style-h1 {
+	font-size: calc(1rem + 5.5vw);
+}
+
+@media screen and (max-width: 991px) {
+	h1, .heading-style-h1 {
+    font-size: calc(1rem + 8.1vw);
+	}
+}
+
+@media screen and (max-width: 767px) {
+	h1, .heading-style-h1 {
+    font-size: calc(1rem + 7.5vw);
+	}
+}
+
+@media screen and (max-width: 479px) {
+	h1, .heading-style-h1 {
+    font-size: calc(1rem + 11vw);
+	}
+}
+
+
+@media screen and (min-width: 1520px) {
+	.circle-text-scroll {
+    font-size: 1.6rem;
+	}
+}
+
+
+.work-image-radius-wrapper { 
+-webkit-mask-image: -webkit-radial-gradient(white, black); 
+}
+
+
+::selection {
+	background: #ffbb5d;
+}
+  
+  
+.form-area {
+	resize: vertical;
+}
+  
+  
+a {
+	text-underline-offset: .25rem;
+  text-decoration-thickness: .1rem;
+}
+
+
+a:hover {
+  text-decoration-thickness: 1px;
+}
+
+
+.logo-random-item {
+  display: none;
+}
+
+
+.logo-random-item.show {
+  display: block;
+}
+
+
+.long-shadow {
+  box-shadow:
+    2.2px 1.7px 2.2px rgba(0, 0, 0, 0.008),
+    5.3px 4px 5.3px rgba(0, 0, 0, 0.012),
+    10px 7.5px 10px rgba(0, 0, 0, 0.015),
+    17.9px 13.4px 17.9px rgba(0, 0, 0, 0.018),
+    33.4px 25.1px 33.4px rgba(0, 0, 0, 0.022),
+    80px 60px 80px rgba(0, 0, 0, 0.03)
+  ;
+}
+
+.checkbox-tag-input:checked + .checkbox-tag-label, 
+input[type="radio"]:checked + .checkbox-tag-label {
+    color: #000000;
+    background-color: var(--orange) !important;
+    border-color: var(--orange);
+}
+
+
+.click-s_wrapper {
+    -webkit-backdrop-filter: blur(16px) !important;;
+    backdrop-filter: blur(16px) !important;
+}
+
+.certified {
+    cursor: text;
+    background-image: url(https://cdn.prod.website-files.com/6014b5d7a30490fc7d1fc808/68598993d096aa716bec46b7_icon-premium.svg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    min-width: .75em;
+    display: inline;
+    position: relative;
+}
+
+.certified-2 {
+    cursor: text;
+    background-image: url(https://cdn.prod.website-files.com/6014b5d7a30490fc7d1fc808/685989cdf607f67b3e08cd55_icon-premium-2.svg);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    min-width: .75em;
+    display: inline;
+    position: relative;
+}
+
+/* Initial SVG setup */
+.icon-1x1-medium svg *,
+.icon-1x1-large-2 svg *,
+.icon-1x1-xlarge svg * {
+    stroke-dasharray: ; /* Adjust to match the length of the path */
+    stroke-dashoffset: 0; /* Start fully visible */
+    transition: stroke-dashoffset 1s ease, stroke-width 1s ease;
+}
+
+.card:hover rect:nth-of-type(1),
+.home-features-item:hover rect:nth-of-type(1),
+.service-item:hover rect:nth-of-type(1) {
+  stroke-dashoffset: 288 !important; 
+}
+
+.card:hover rect:nth-of-type(2),
+.home-features-item:hover rect:nth-of-type(2),
+.service-item:hover rect:nth-of-type(2) {
+  stroke-dashoffset: 374 !important; 
+}
+
+.card:hover rect:nth-of-type(3),
+.home-features-item:hover rect:nth-of-type(3),
+.service-item:hover rect:nth-of-type(3) {
+  stroke-dashoffset: 454 !important; 
+}
+
+.card:hover polyline,
+.home-features-item:hover polyline,
+.service-item:hover polyline {
+  stroke-dashoffset: 134 !important; 
+}
+
+.card:hover line,
+.home-features-item:hover line,
+.service-item:hover line {
+  stroke-dashoffset: 210 !important;
+}
+
+.card:hover circle,
+.home-features-item:hover circle,
+.service-item:hover circle {
+  stroke-dashoffset: 140 !important; 
+}
+
+.card:hover path,
+.home-features-item:hover path,
+.service-item:hover path {
+  stroke-dashoffset: 700 !important; 
+}
+
+
+.section_home-why .card:hover rect {
+  stroke-dashoffset: 720 !important;
+}
+
+.section_home-why .card:hover polyline {
+  stroke-dashoffset: 300 !important;
+}
+
+.section_home-why .card:hover path {
+  stroke-dashoffset: 440 !important;
+}
+
+.section_home-why .card:hover line {
+  stroke-dashoffset: 90 !important;
+}
+
+.section_home-why .card:hover #star path {
+  stroke-dashoffset: 568 !important;
+}
+
+.card-highlight {
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    opacity: 0;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    transition-property: opacity;
+    background-image: radial-gradient(400px at var(--cursor-x) var(--cursor-y), rgba(255, 255, 255, 0.4), transparent);
+    border-radius: 24px;
+    pointer-events: none;
+}
+
+.card_item:hover .card-highlight {
+  opacity: .5;
+}
+
+.card_items:hover .card-bg::before {
+  opacity: 1;
+}
+
+.card-bg {
+    position: absolute;
+    left: -1px;
+    top: -1px;
+    right: -1px;
+    bottom: -1px;
+    z-index: 1;
+    border-radius: 25px;
+    background-image: linear-gradient(135deg, var(--_theme---border), var(--_theme---border));
+}
+
+.card-bg::before {
+    content: "";
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    opacity: 0;
+    transition-duration: 400ms;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    transition-property: opacity;
+    background-image: radial-gradient(480px at var(--cursor-x) var(--cursor-y), var(--_theme---text-50), transparent 40%);
+    background-size: auto;
+    background-origin: padding-box;
+    z-index: 1;
+    border-radius: 24px;
+}
+
+@media screen and (max-width: 767px) {
+  .card-bg {
+    border-radius: 17px;
+	}
+  .card-bg::before {
+    border-radius: 16px;
+	}
+}
+
+svg {
+  stroke-width: 8 !important;
+} 
+
+.u-theme-dark .word-circle {
+  filter: invert(100%);
+}
+
+
+.glass {
+    transition: opacity 0.26s ease-out;
+    filter: drop-shadow(-8px -10px 46px #0000005f);
+    backdrop-filter: brightness(1.1) 
+        blur(2px)
+        url(#displacementFilter);
+}
+
+.glass::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    border-radius: 28px;
+    -webkit-box-shadow: inset 2px 2px 0px -2px rgba(255, 255, 255, 0.7), 
+                        inset 0 0 3px 1px rgba(255, 255, 255, 0.7);
+    box-shadow: inset 6px 6px 0px -6px rgba(255, 255, 255, 0.7), 
+                inset 0 0 8px 1px rgba(255, 255, 255, 0.7);
+}
+
+
+@media screen and (max-width: 767px) {
+	.brand-wrapper {
+		margin: auto !important;
+	}
+  .button.is-nav {
+    display: none;
+  }
+}
+
+
+.logo-ticker-wrapper {
+    -webkit-animation: logoloop 800s linear infinite;
+    -moz-animation: logoloop 800s linear infinite;
+    -o-animation: logoloop 800s linear infinite;
+}
+
+@media screen and (max-width: 479px) {
+    .logo-ticker-wrapper {
+      -webkit-animation: logoloop 800s linear infinite;
+      -moz-animation: logoloop 800s linear infinite;
+      -o-animation: logoloop 800s linear infinite;
+  }
+}
+
+
+
+@-webkit-keyframes logoloop {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  @-moz-keyframes logoloop {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-100%);¡
+    }
+  }
+
+  @-o-keyframes logoloop {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  @keyframes logoloop {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+
+.swiper-slide {
+  height: auto !important;
+}
+
+  </style>
+  
+</head>
+<body>
+<section class="section_home-solution"><div class="padding-global"><div class="container-large"><div class="padding-section-large"><div><div id="w-node-_4c638c7a-68cf-d1ed-b52d-4cad05cdda42-edd5b524" class="solution-item is-alt"><div id="w-node-_4c638c7a-68cf-d1ed-b52d-4cad05cdda43-edd5b524" class="scroll-reveal_trigger"></div><div class="align-center max-width-medium-large"><h2 class="text-align-center">Webflow building as it should be</h2></div><div class="card_items problem_items"><div class="card_item is-scroll-reveal"><div class="card-bg"></div><div class="card"><div class="icon-1x1-medium w-embed"><svg aria-hidden="true" role="img" stroke-width="10" stroke="currentColor" fill="none" stroke-linecap="square" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<rect class="rect" stroke-dasharray="144" x="71.666748" y="48.333313" width="23.3332039" height="46.6666741"/>
+<rect class="rect" stroke-dasharray="187" x="5" y="48.333313" width="46.6667001" height="46.6666741"/>
+<rect class="rect" stroke-dasharray="227" x="5" y="5" width="90" height="23.3333333"/>
+</svg></div><h3><span class="text-style-strikethrough">Careless</span><br/>Clean website design</h3></div><div class="scroll-reveal_trigger"></div><div class="card-highlight"></div></div><div class="card_item is-scroll-reveal"><div class="card-bg"></div><div class="card"><div class="icon-1x1-medium w-embed"><svg aria-hidden="true" role="img" stroke-width="10" stroke="currentColor" fill="none" stroke-linecap="butt" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<polyline stroke-dasharray="67" points="30.6427808 73.5681641 7.0749505 50.0003262 30.6427885 26.432496"/>
+<polyline stroke-dasharray="67" points="69.3551168 26.4324921 92.922947 50.0003301 69.3551091 73.5681603"/>
+<line stroke-dasharray="105" x1="38.6415582" y1="101.2545675" x2="61.3584418" y2="-1.2585692"/>
+</svg></div><h3><span class="text-style-strikethrough">Clunky</span><br/>Clear website development</h3></div><div class="scroll-reveal_trigger"></div><div class="card-highlight"></div></div><div data-w-id="4c638c7a-68cf-d1ed-b52d-4cad05cdda61" class="card_item is-scroll-reveal"><div class="card-bg"></div><div class="card"><div class="icon-1x1-medium w-embed"><svg aria-hidden="true" role="img" stroke-width="10" stroke="currentColor" fill="none" stroke-linecap="square" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<circle stroke-dasharray="70" cx="50" cy="50" r="11.0776367"/>
+<path stroke-dasharray="350" d="M6.5902504,38.5698016l8.3374124.1803161c6.9755549.1508627,11.4092153-7.412414,7.8700681-13.4253636l-4.183434-7.1075817,19.5583803-11.3621724,4.1182644,7.1962578c3.4589279,6.0441327,12.203769,5.9608118,15.5469023-.1481309l3.8571041-7.0481269,19.687078,11.3621724-4.1834651,7.1076346c-3.5391406,6.0129384.8944967,13.5762039,7.870039,13.4253642l8.3411497-.1803696v22.8603967l-8.3900574-.1826959c-6.9651114-.1516673-11.4011055,7.3904465-7.8838218,13.4041387l4.2461556,7.2598842-19.687078,11.2334747-3.8571041-7.0481269c-3.3431334-6.1089428-12.0879744-6.1922636-15.5469023-.1481309l-4.1182644,7.1962578-19.5583803-11.2334747,4.2461245-7.2598311c3.5172904-6.0137036-.9187271-13.5558286-7.8838511-13.4041381l-8.38632.1826422v-22.8603967Z"/>
+</svg></div><h3><span class="text-style-strikethrough">Complicated</span><br/>Concise website support</h3></div><div class="scroll-reveal_trigger"></div><div class="card-highlight"></div></div></div></div><div class="button-group is-center"><a data-w-id="199706d9-89b9-d443-f7d9-8710dc5a4cf4" data-wf-native-id-path="199706d9-89b9-d443-f7d9-8710dc5a4cf4" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="199706d9-89b9-d443-f7d9-8710dc5a4cf4" href="/contact" class="button w-inline-block"><div class="button-text-span">Start project</div><div class="button-icon-span">→</div></a></div></div></div></div></div></section>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "slug": "trucknroll",
+  "url": "https://trucknroll.com/",
+  "title": "Entertainment logistics - Truck'N Roll",
+  "description": "Truck’n Roll® is a logistics compagnie built for the fast, demanding world of live entertainment. For over three decades, we’ve been trusted to move the gear behind the biggest tours across North America.",
+  "hasSection": true,
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/dist/main-DRDZlMXm.css",
+    "/dist/main-DNytOK0W.css"
+  ],
+  "sectionHtmlSize": 4434
+}

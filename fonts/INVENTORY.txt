@@ -1,0 +1,22 @@
+AWWWARDS FREE FONTS COLLECTION
+===============================
+Downloaded: 2026-04-08
+Source: https://www.awwwards.com/awwwards/collections/free-fonts/
+
+GOOGLE FONTS (Variable TTF):
+  Inter, Geist, Bebas Neue, Hanken Grotesk, Spectral (7 weights),
+  Archivo Narrow, Aleo, Bitter, Trispace, Oranienbaum
+
+FONTSHARE (Full packages - OTF/TTF/WOFF2):
+  Satoshi, Clash Display, Cabinet Grotesk, Ranade, Chillax,
+  General Sans, Switzer, Boska, Erode, Zodiak, Gambetta,
+  Supreme, Sentient, Plein, Sora, Work Sans, Epilogue,
+  Melodrama, Panchang, Alpino, Array, Nippo, Tanker,
+  Bespoke Sans/Serif/Slab/Stencil, Jet Brains Mono,
+  Archivo, Author, Outfit, Manrope, Space Grotesk,
+  Azeret Mono, Pilcrow Rounded, Hind, Khand, Stardom,
+  Sharpie, Telma, Synonym
+
+OTHER: Linux Libertine
+
+TOTAL: ~52 font families, 1,804 font files, 234MB

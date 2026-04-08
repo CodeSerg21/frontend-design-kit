@@ -1,0 +1,15 @@
+{
+  "slug": "reflexai",
+  "url": "https://www.reflexai.com/",
+  "title": "ReflexAI | Contact Center Simulations &amp; QA",
+  "description": "ReflexAI helps teams train, perform, and improve in the moments that matter most",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/7035615078774a6f.css",
+    "/_next/static/chunks/3a62fa707cb144d3.css"
+  ],
+  "navbarHtmlSize": 127774
+}

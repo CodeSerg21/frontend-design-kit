@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>distributional - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .anti-flicker, .anti-flicker * {visibility: hidden !important; opacity: 0 !important;}
+[data-wf-hidden-variation], [data-wf-hidden-variation] * {
+        display: none !important;
+      }
+ 
+  /*Text Selection Color*/
+  ::selection {
+    background: var(--_color---primary--primary);
+    color: var(--_color---neutral--white);
+  }
+  ::-moz-selection {
+    background: var(--_color---primary--primary);
+    color: var(--_color---neutral--white);
+  }
+
+  /*Reset apple form styles*/
+  input, textarea, select { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; border-radius: 0; 
+    background-image: none; 
+  }
+
+
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+
+  /* Apply font smoothing */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+  }
+
+  /* Rich text modifiers */
+  .w-richtext>:first-child {
+    margin-top: 0;
+  }
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0;
+  }
+  .rich-text h1, .rich-text h2, .rich-text h3, .rich-text h4 {
+    text-wrap: balance;
+  }
+
+  /* Row/col gap modifiers */
+  .row.row-gap-0 .col {
+    margin: 0;
+    padding: 0;
+  }
+  .row.row-gap-md .col {
+    padding-left: calc(var(--_layout---grid--gap-md) / 2);
+    padding-right: calc(var(--_layout---grid--gap-md) / 2);
+  }
+  .row.row-gap-sm .col {
+    padding-left: calc(var(--_layout---grid--gap-sm) / 2);
+    padding-right: calc(var(--_layout---grid--gap-sm) / 2);
+  }
+
+  /* Line clamp modifiers */
+  .u-text-clamp-1 {
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+  }
+  .u-text-clamp-2 {
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .u-text-clamp-3 {
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  /* Build mode modifiers */
+	.slot.cc-column .btn {
+  	align-self: flex-start;
+  }
+  .slot.cc-column .accordion-item {
+  	margin: 0;
+  }
+
+  /* Modal mods */
+  dialog.modal[open] {
+    animation: fadein 400ms ease-out forwards;
+  }
+  dialog.modal::backdrop {
+    background: color-mix(in srgb, var(--_color---neutral--black) 80%, transparent);
+  }
+  @keyframes fadein{
+    0%{
+      opacity:0;
+    }
+    100%{
+      opacity:1;
+    }
+  }
+  
+/* -------------- STYLE FOR BUTTONS -------------- */
+/* Common styles for all pseudo-element squares */
+.btn::before,
+.btn::after,
+.btn .btn-corners::before,
+.btn .btn-corners::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: var(--_color---neutral--white);
+  transition: transform 0.3s cubic-bezier(0.47, 0, 0.53, 1);
+}
+
+/* Change button pseudo-elements' color for inverted nav */
+.nav[data-wf--nav--color-mode="invert"] .btn::before,
+.nav[data-wf--nav--color-mode="invert"] .btn::after,
+.nav[data-wf--nav--color-mode="invert"] .btn .btn-corners::before,
+.nav[data-wf--nav--color-mode="invert"] .btn .btn-corners::after {
+  background: var(--_color---neutral--mid-gray);
+}
+
+/* Change button pseudo-elements' color for secondary button */
+.btn[data-wf--button--variant="secondary"]::before,
+.btn[data-wf--button--variant="secondary"]::after,
+.btn[data-wf--button--variant="secondary"] .btn-corners::before,
+.btn[data-wf--button--variant="secondary"] .btn-corners::after {
+  background: var(--_color---neutral--mid-gray);
+}
+
+/* Change button pseudo-elements' color for white button */
+.btn[data-wf--button--variant="white"]::before,
+.btn[data-wf--button--variant="white"]::after,
+.btn[data-wf--button--variant="white"] .btn-corners::before,
+.btn[data-wf--button--variant="white"] .btn-corners::after {
+  background: var(--_color---neutral--light-gray);
+}
+
+/* Assign each pseudo-element to a different corner */
+.btn::before { top: -2px; left: -2px; }
+.btn::after { top: -2px; right: -2px; }
+.btn .btn-corners::before { bottom: -2px; right: -2px; }
+.btn .btn-corners::after { bottom: -2px; left: -2px; }
+
+/* Move squares relative to button width and height */
+.btn:hover::before {
+  transform: translateX(var(--btn-width)); /* Move to the right */
+}
+.btn:hover::after {
+  transform: translateY(var(--btn-height)); /* Move to the bottom */
+}
+.btn:hover .btn-corners::before {
+  transform: translateX(calc(-1 * var(--btn-width))); /* Move to the left */
+}
+.btn:hover .btn-corners::after {
+  transform: translateY(calc(-1 * var(--btn-height))); /* Move to the top */
+}
+
+/* -------------- STYLE FOR NAV DROPDOWNS -------------- */
+/* Common styles for all pseudo-element squares */
+.nav-dropdown_content::before,
+.nav-dropdown_content::after,
+.nav-dropdown_content .nav-dropdown_content-corners::before,
+.nav-dropdown_content .nav-dropdown_content-corners::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: var(--_color---secondary--blue);
+}
+
+/* Assign each pseudo-element to a different corner */
+.nav-dropdown_content::before { top: -2px; left: -2px; }
+.nav-dropdown_content::after { top: -2px; right: -2px; }
+.nav-dropdown_content .nav-dropdown_content-corners::before { bottom: -2px; right: -2px; }
+.nav-dropdown_content .nav-dropdown_content-corners::after { bottom: -2px; left: -2px; }
+
+/* ---------- VERTICAL LINES BEFORE & AFTER CONTAINER ---------- */
+.section:not(.cc-no-line-before)::before,
+.section:not(.cc-no-line-after)::after,
+.nav:not(.cc-no-line-before)::before,
+.nav:not(.cc-no-line-after)::after {
+  content: "";
+  position: absolute;
+  z-index: 20;
+  pointer-events: none;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background-color: var(--_color---neutral--dark-gray);
+}
+
+/* LIGHT LINES FOR INVERT NAV */
+.nav[data-wf--nav--color-mode="invert"]:not(.cc-no-line-before)::before,
+.nav[data-wf--nav--color-mode="invert"]:not(.cc-no-line-after)::after {
+	background-color: var(--_color---neutral--light-gray);
+}
+
+/* Positioning the lines relative to the content width */
+.section:not(.cc-no-line-before)::before,
+.nav:not(.cc-no-line-before)::before {
+  left: calc(50% - min(43.75rem, 44%) - var(--_layout---grid--gap-main) / 2);
+}
+
+.section:not(.cc-no-line-after)::after,
+.nav:not(.cc-no-line-after)::after {
+  right: calc(50% - min(43.75rem, 44%) - var(--_layout---grid--gap-main) / 2);
+}
+
+.section.cc-vertical-white::before,
+.section.cc-vertical-white::after {
+  background-color: #3232331a;
+}
+
+
+/* Top-left and top-right dots */
+.form-inline_group::before,
+.form-inline_group::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  width: 2px;
+  height: 2px;
+  background: var(--_color---neutral--white);
+}
+
+.form-inline_group::before {
+  top: -1px;
+  left: -1px;
+}
+
+.form-inline_group::after {
+  top: -1px;
+  right: -1px;
+}
+
+/* Bottom-left and bottom-right dots using a child input's pseudo-elements */
+.form_dots::before,
+.form_dots::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  width: 2px;
+  height: 2px;
+  background: var(--_color---neutral--white);
+}
+
+.form_dots::before {
+  bottom: -1px;
+  left: -1px;
+}
+
+.form_dots::after {
+  bottom: -1px;
+  right: -1px;
+}
+
+/* Vertical Lines */
+.cc-hero {
+  position: relative;
+}
+
+.container.cc-vertical-lines {
+  position: relative; /* Ensures the pseudo-elements are positioned relative to this container */
+}
+
+.container.cc-vertical-lines::before,
+.container.cc-vertical-lines::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background-color: #323232;
+}
+
+.container.cc-vertical-lines::before {
+  left: 0px; /* Adjust based on padding/margin */
+}
+
+.container.cc-vertical-lines::after {
+  right: 0px; /* Adjust based on padding/margin */
+}
+
+[data-pixel] {
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--_color---secondary--blue);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  width: 100%;
+  height: 100%;
+}
+
+
+
+  
+  /* When a nav dropdown is open.. */
+  /* ..Rotate narrow */
+  .nav-link.w--open .nav-dropdown_arrow {
+    transform: rotate(180deg)
+  }
+  /* ..Show overlay on desktop */
+  @media (min-width: 992px) {
+    .nav-menu:has(.nav-link.w--open) .nav-dropdown_overlay {
+      display: block;
+    }
+  }
+
+  /* Lock body scroll when mobile nav is open */
+  body:has( .w-nav-button.w--open) {
+    overflow: hidden;
+  }
+
+  /* Nav CTA wrapper mode when nav menu hidden */
+  @media (min-width: 992px) {
+    .nav-menu + .nav-cta-wrapper {
+      margin-left: 0;
+    }
+  }
+
+
+
+/* This will hide elements with .your-body-class if .wf-doc is not on the <html> element */
+html:not(.wf-doc) .flowappz-hide-popup {
+    display: none;
+}
+.w--redirected-checked{
+	background-size:11px;
+}
+
+/* Custom scrollbar styles for elements with the attribute */
+[custom-scrollbar="true"]::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+[custom-scrollbar="true"]::-webkit-scrollbar-track {
+  background-color: #f2f2f2;
+  border-radius: 6px;
+}
+
+[custom-scrollbar="true"]::-webkit-scrollbar-thumb {
+  background-color: #141414;
+  border-radius: 6px;
+  border: 2px solid #f0f0f0; /* Add padding around the thumb */
+}
+
+[custom-scrollbar="true"]::-webkit-scrollbar-thumb:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+/* This will hide elements with .your-body-class if .wf-doc is not on the <html> element */
+html:not(.wf-doc) .flowappz-hide-popup {
+    display: none;
+}
+.w--redirected-checked{
+	background-size:11px;
+}
+
+
+[custom-scrollbar="true"]::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+[custom-scrollbar="true"]::-webkit-scrollbar-track {
+  background-color: #f2f2f2;
+  border-radius: 6px;
+}
+
+[custom-scrollbar="true"]::-webkit-scrollbar-thumb {
+  background-color: #141414;
+  border-radius: 6px;
+  border: 2px solid #f0f0f0;
+}
+
+
+
+  </style>
+  
+</head>
+<body>
+<nav role="navigation" class="nav-menu w-nav-menu"><div class="nav-dropdown_overlay"></div><div class="nav-menu_container"><a data-wf-native-id-path="fa750f49-8b37-9693-581c-9e8d6902800c:2bb3e920-91be-def7-1509-d38c2b3acc13" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="2bb3e920-91be-def7-1509-d38c2b3acc13" data-wf-component-context="%5B%7B%22componentId%22%3A%222bb3e920-91be-def7-1509-d38c2b3acc09%22%2C%22instanceId%22%3A%22fa750f49-8b37-9693-581c-9e8d6902800c%22%7D%5D" href="/product" class="nav-link w-nav-link">Product</a><link rel="prefetch" href="/product"/><a data-wf-native-id-path="fa750f49-8b37-9693-581c-9e8d6902800c:52cf68ab-c8c6-0b9c-5d34-67e2f80cdc65" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="52cf68ab-c8c6-0b9c-5d34-67e2f80cdc65" data-wf-component-context="%5B%7B%22componentId%22%3A%222bb3e920-91be-def7-1509-d38c2b3acc09%22%2C%22instanceId%22%3A%22fa750f49-8b37-9693-581c-9e8d6902800c%22%7D%5D" href="https://docs.dbnl.com/" target="_blank" class="nav-link w-nav-link">Docs</a><div data-hover="true" data-delay="0" class="nav-dropdown w-dropdown"><div data-wf-native-id-path="fa750f49-8b37-9693-581c-9e8d6902800c:2bb3e920-91be-def7-1509-d38c2b3acc16" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="2bb3e920-91be-def7-1509-d38c2b3acc16" data-wf-component-context="%5B%7B%22componentId%22%3A%222bb3e920-91be-def7-1509-d38c2b3acc09%22%2C%22instanceId%22%3A%22fa750f49-8b37-9693-581c-9e8d6902800c%22%7D%5D" class="nav-link cc-dropdown-btn w-dropdown-toggle"><div>resources</div><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="none" class="nav-dropdown_arrow"><path d="M16.293 9.29297L12 13.586L7.70697 9.29297L6.29297 10.707L12 16.414L17.707 10.707L16.293 9.29297Z" fill="currentColor"></path></svg></div><nav class="nav-dropdown_content w-dropdown-list"><a data-gsap="nav-link" data-wf-native-id-path="fa750f49-8b37-9693-581c-9e8d6902800c:51f8edb5-89cc-64d7-1306-11b92546b3e5" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="51f8edb5-89cc-64d7-1306-11b92546b3e5" data-wf-component-context="%5B%7B%22componentId%22%3A%222bb3e920-91be-def7-1509-d38c2b3acc09%22%2C%22instanceId%22%3A%22fa750f49-8b37-9693-581c-9e8d6902800c%22%7D%5D" href="/resources/blog" class="nav-link cc-dropdown-link w-inline-block"><div data-gsap="active-dot" class="active-dot"></div><div data-gsap="link-text">Blog</div></a><link rel="prefetch" href="/resources/blog"/><a data-gsap="nav-link" data-wf-native-id-path="fa750f49-8b37-9693-581c-9e8d6902800c:37710194-11f2-7af1-4768-9848f2418e13" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="37710194-11f2-7af1-4768-9848f2418e13" data-wf-component-context="%5B%7B%22componentId%22%3A%222bb3e920-91be-def7-1509-d38c2b3acc09%22%2C%22instanceId%22%3A%22fa750f49-8b37-9693-581c-9e8d6902800c%22%7D%5D" href="/resources/video" class="nav-link cc-dropdown-link w-inline-block"><div data-gsap="active-dot" class="active-dot"></div><div data-gsap="link-text">Video</div></a><link rel="prefetch" href="/resources/video"/><a data-gsap="nav-link" data-wf-native-id-path="fa750f49-8b37-9693-581c-9e8d6902800c:05489be0-0c8b-6496-b846-23d1d21fa3d3" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="05489be0-0c8b-6496-b846-23d1d21fa3d3" data-wf-component-context="%5B%7B%22componentId%22%3A%222bb3e920-91be-def7-1509-d38c2b3acc09%22%2C%22instanceId%22%3A%22fa750f49-8b37-9693-581c-9e8d6902800c%22%7D%5D" href="/resources/papers" class="nav-link cc-dropdown-link w-inline-block"><div data-gsap="active-dot" class="active-dot"></div><div data-gsap="link-text">Papers</div></a><link rel="prefetch" href="/resources/papers"/><a data-gsap="nav-link" data-wf-native-id-path="fa750f49-8b37-9693-581c-9e8d6902800c:559b5644-b5bb-6e98-b66d-997a1b7be95d" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="559b5644-b5bb-6e98-b66d-997a1b7be95d" data-wf-component-context="%5B%7B%22componentId%22%3A%222bb3e920-91be-def7-1509-d38c2b3acc09%22%2C%22instanceId%22%3A%22fa750f49-8b37-9693-581c-9e8d6902800c%22%7D%5D" href="/contact" class="nav-link cc-dropdown-link w-inline-block"><div data-gsap="active-dot" class="active-dot"></div><div data-gsap="link-text">Contact</div></a><link rel="prefetch" href="/contact"/><span class="nav-dropdown_content-corners"></span></nav>
+</body>
+</html>

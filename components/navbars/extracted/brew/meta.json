@@ -1,0 +1,19 @@
+{
+  "slug": "brew",
+  "url": "https://brew.new/",
+  "title": "Brew - AI Email Marketing Platform | Generate Emails in Seconds | Brew",
+  "description": "Create stunning, on-brand marketing emails with AI. Brew is the first ESP with a built-in AI email marketing agency. Start free.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--shimmer-color:#ffffff",
+    "--base-gradient-color:#000",
+    "--base-gradient-color:#ffffff"
+  ],
+  "cssLinks": [
+    "/_next/static/chunks/2473c16c0c2f6b5f.css?dpl=dpl_5uwHQnKBMT6vLvJAjwUTkxgSwBzr",
+    "/_next/static/chunks/10326014d9500cc0.css?dpl=dpl_5uwHQnKBMT6vLvJAjwUTkxgSwBzr"
+  ],
+  "navbarHtmlSize": 7034
+}

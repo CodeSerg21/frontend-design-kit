@@ -1,0 +1,16 @@
+{
+  "slug": "mikis-art",
+  "url": "https://photography.framer.photos/",
+  "title": "Miki&apos;s Art - Capturing Timeless Moments | Photography Portfolio",
+  "description": "Discover Miki&apos;s Art, a stunning photography portfolio showcasing breathtaking landscapes, captivating portraits, and timeless moments. Explore our gallery to experience the beauty and artistry of professional photography.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--framer-text-color: #000",
+    "--framer-link-text-color: #0099ff",
+    "--framer-text-color: #333333"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 1950
+}

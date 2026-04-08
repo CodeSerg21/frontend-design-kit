@@ -1,0 +1,25 @@
+{
+  "slug": "drinksom",
+  "url": "https://www.drinksom.eu/",
+  "title": "SOM | Modern Elixir From Ancient Core",
+  "description": "Functional daily elixir for peak mental focus and physical stamina. Crafted from natural origins to deliver high-level cognitive performance.",
+  "hasSection": true,
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "fontLinks": [
+    "/fonts/ABCDiatype-Regular.woff2",
+    "/fonts/ABCDiatypeMono-Regular.woff2",
+    "/fonts/Druk-Heavy.woff2",
+    "/fonts/DrukWide-Heavy.woff2",
+    "/fonts/ABCDiatype-Regular.woff2",
+    "/fonts/ABCDiatypeMono-Regular.woff2",
+    "/fonts/Druk-Heavy.woff2",
+    "/fonts/DrukWide-Heavy.woff2"
+  ],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/a4656566251e57bd.css"
+  ],
+  "sectionHtmlSize": 5964
+}

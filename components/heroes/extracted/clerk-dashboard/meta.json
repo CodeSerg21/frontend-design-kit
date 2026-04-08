@@ -1,0 +1,11 @@
+{
+  "slug": "clerk-dashboard",
+  "url": "https://dashboard.clerk.com",
+  "title": "Dashboard | Clerk.com",
+  "heroHtmlSize": 167,
+  "fontLinks": [],
+  "cssLinks": [
+    "/_next/static/chunks/17kgx96c0ng6b.css?dpl=dpl_46KnDgWTnfJq6w6VK4oo8bSZwfMD",
+    "/_next/static/chunks/0g0-cpwu8_wn8.css?dpl=dpl_46KnDgWTnfJq6w6VK4oo8bSZwfMD"
+  ]
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ditto-words - navbars | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+  [text-split] {opacity: 0;}
+  html.w-editor [text-split] {opacity: 1;}
+
+
+
+  @media (min-width: 992px) and (max-width: 1160px) {
+    .itto {
+      display: none !important;
+    }
+  }
+
+
+  body {
+    font-feature-settings: "ss07" 1;
+  }
+
+
+
+  .is-dimmed{
+    color: var(--beige) !important; /* This will change the text color to a dimmed gray */
+     transition: color 0.4s ease; /* Keep this to ensure smooth transition to un-dimmed */
+  }
+  
+  .is-dimmed-text {
+    color: var(--graphite) !important; /* This will change the text color to a dimmed gray */
+  }
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 1rem));
+  }
+}
+
+.scroll {
+  animation: scroll 60s linear infinite;
+}
+
+.marquee-image {
+  -webkit-transform: translateZ(0);
+}
+
+  </style>
+  
+</head>
+<body>
+<nav role="navigation" class="nav-menu w-nav-menu"><a href="/product" class="nav-link w-nav-link">Product</a><div data-hover="true" data-delay="300" data-w-id="d3a16dd1-6549-9fd1-8337-5729d685aaff" class="nav-dropdown w-dropdown"><div class="nav-link first w-dropdown-toggle"><div>Solutions</div><div class="dropdown-arrow w-embed"><svg width="auto" height="auto" viewBox="0 0 8 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 4L4 9L0 4H3V0H5V4H8Z" fill="currentColor"/>
+</svg></div></div><nav class="dropdown-list w-dropdown-list"><div class="product-dropdown-grid"><div><div class="dropdown-subnav-heading">Tailored to your needs</div><div class="dropdown-subnav-links-container"><a href="/roles/for-content-designers" class="solutions-dropdown-link nav-red w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-red"><div class="nav-icon-embed w-embed"><svg width="11" height="18" viewBox="0 0 11 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M1.75 3.5H0.25V0.5H1.75C3.21902 0.5 4.54711 1.10335 5.5 2.07576C6.45289 1.10335 7.78098 0.5 9.25 0.5H10.75V3.5H9.25C8.00736 3.5 7 4.50736 7 5.75V13.25C7 14.4926 8.00736 15.5 9.25 15.5H10.75V18.5H9.25C7.78098 18.5 6.45289 17.8966 5.5 16.9242C4.54711 17.8966 3.21902 18.5 1.75 18.5H0.25V15.5H1.75C2.99264 15.5 4 14.4926 4 13.25V5.75C4 4.50736 2.99264 3.5 1.75 3.5Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">For Content Designers</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/roles/for-developers" class="solutions-dropdown-link nav-sky w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-sky"><div class="nav-icon-embed w-embed"><svg width="18" height="18" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M10.8713 8.75011L3.06068 16.5608L0.939357 14.4395L6.6287 8.75011L0.939358 3.06077L3.06068 0.939453L10.8713 8.75011Z" fill="currentColor"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M17.75 18.5H8V15.5H17.75V18.5Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">For Developers</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/roles/for-localization-managers" class="solutions-dropdown-link nav-pink w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-pink"><div class="nav-icon-embed w-embed"><svg width="19" height="18" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="9.5" cy="3.5" r="3" transform="rotate(90 9.5 3.5)" fill="currentColor"/>
+<circle cx="9.5" cy="15.5" r="3" transform="rotate(90 9.5 15.5)" fill="currentColor"/>
+<circle cx="15.5" cy="9.5" r="3" transform="rotate(-180 15.5 9.5)" fill="currentColor"/>
+<circle cx="3.5" cy="9.5" r="3" transform="rotate(-180 3.5 9.5)" fill="currentColor"/>
+</svg></div></div><div class="text-black">For Localization Managers</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/roles/for-product-designers" class="solutions-dropdown-link nav-purple w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-purple"><div class="nav-icon-embed w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+  <path d="M2.43945 2.62158C2.86173 2.19931 3.49417 2.06774 4.0498 2.28662L16.0498 7.01416C16.6155 7.23709 16.991 7.7792 17 8.38721C17.009 8.99525 16.6498 9.54903 16.0908 9.78857L11.5518 11.7339L9.60645 16.2729C9.3669 16.8319 8.81313 17.1911 8.20508 17.1821C7.59707 17.1731 7.05496 16.7977 6.83203 16.2319L2.10449 4.23193C1.88561 3.6763 2.01718 3.04386 2.43945 2.62158Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+</svg></div></div><div class="text-black">For Product Designers</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a></div></div><div><div class="dropdown-subnav-heading">Trusted across use cases</div><div class="dropdown-subnav-links-container"><a href="/product-pages/build" class="solutions-dropdown-link nav-purple w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-purple"><div class="nav-icon-embed w-embed"><svg width="18" height="16" viewBox="0 0 18 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.4443 3.5H8.03711V0.5H17.3153V9.77817H14.3153V5.87169L4.49264 15.6943H0.25L12.4443 3.5Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">Build a Reusable Text Library</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/product-pages/manage-reviews" class="solutions-dropdown-link nav-blue w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-blue"><div class="nav-icon-embed w-embed"><svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M15.5 5.25C15.5 4.00735 14.4927 3 13.25 3H5.75C4.50736 3 3.5 4.00736 3.5 5.25V9.18262C3.5 10.4253 4.50735 11.4326 5.75 11.4326H11.8779L11.9922 11.4375C12.2581 11.4579 12.5144 11.549 12.7344 11.7021L15.5 13.6279V5.25ZM18.5 16.5C18.5 17.0587 18.1895 17.5715 17.6943 17.8301C17.1992 18.0886 16.601 18.0497 16.1426 17.7305L11.4062 14.4326H5.75C2.85051 14.4326 0.5 12.0822 0.5 9.18262V5.25C0.5 2.3505 2.8505 0 5.75 0H13.25C16.1495 0 18.5 2.35051 18.5 5.25V16.5Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">Centralize Copy Reviews</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/product-pages/ai-content-system" class="solutions-dropdown-link nav-lichen w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-lichen"><div class="nav-icon-embed w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+  <path d="M14.9189 10.1338C15.0299 10.1521 15.1369 10.1887 15.2363 10.2412L15.3799 10.332L15.5059 10.4453C15.5833 10.527 15.6468 10.6206 15.6943 10.7227L15.7539 10.8818L15.7578 10.8994L16.2383 12.7607L18.1006 13.2412L18.1143 13.2451C18.2794 13.2907 18.4305 13.3757 18.5537 13.4922L18.667 13.6182L18.7588 13.7617C18.8381 13.9113 18.8799 14.0789 18.8799 14.25C18.8799 14.4782 18.8052 14.7003 18.667 14.8818C18.5288 15.0633 18.3342 15.1942 18.1143 15.2549C18.1097 15.2561 18.1052 15.2576 18.1006 15.2588L16.2383 15.7383L15.7578 17.6006C15.7563 17.6063 15.7545 17.6124 15.7529 17.6182C15.6916 17.8373 15.5602 18.0305 15.3789 18.168C15.1977 18.3054 14.9765 18.3799 14.749 18.3799C14.5216 18.3798 14.3003 18.3054 14.1191 18.168C13.9379 18.0305 13.8064 17.8372 13.7451 17.6182C13.7435 17.6124 13.7417 17.6063 13.7402 17.6006L13.2598 15.7383L11.3984 15.2588C11.3916 15.257 11.3847 15.2549 11.3779 15.2529C11.1599 15.191 10.9678 15.0597 10.8311 14.8789C10.7284 14.743 10.661 14.5844 10.6338 14.418L10.6201 14.25L10.6338 14.0811C10.6611 13.915 10.7286 13.7567 10.8311 13.6211C10.9678 13.4403 11.1599 13.309 11.3779 13.2471C11.3847 13.2452 11.3916 13.243 11.3984 13.2412L13.2598 12.7607L13.7412 10.8994L13.7461 10.8818C13.8074 10.6629 13.938 10.4695 14.1191 10.332C14.3004 10.1945 14.5225 10.1201 14.75 10.1201L14.9189 10.1338ZM5.99902 0.120117C6.18398 0.120117 6.36544 0.165413 6.52734 0.250977L6.68262 0.349609L6.81934 0.472656C6.90326 0.561181 6.97197 0.662842 7.02344 0.773438L7.08789 0.945312L7.0918 0.962891L7.88281 4.03027L7.89453 4.05957C7.89981 4.06886 7.90645 4.07734 7.91406 4.08496C7.92918 4.10008 7.94806 4.11084 7.96875 4.11621L11.0361 4.90723L11.0508 4.91113C11.2592 4.9687 11.4461 5.08438 11.5898 5.24414L11.6494 5.31543L11.7021 5.3916C11.8179 5.57275 11.8799 5.78374 11.8799 6C11.8799 6.24724 11.7992 6.48784 11.6494 6.68457C11.4997 6.88123 11.2891 7.02305 11.0508 7.08887C11.046 7.09018 11.0409 7.09154 11.0361 7.09277L7.96875 7.88379C7.94806 7.88916 7.92918 7.89992 7.91406 7.91504C7.90645 7.92266 7.89981 7.93114 7.89453 7.94043L7.88281 7.96973L7.0918 11.0371C7.09029 11.0429 7.08854 11.0489 7.08691 11.0547C7.02043 11.2921 6.87807 11.5014 6.68164 11.6504C6.48524 11.7993 6.24552 11.8798 5.99902 11.8799C5.75256 11.8799 5.51281 11.7993 5.31641 11.6504C5.12 11.5014 4.97763 11.2921 4.91113 11.0547C4.90952 11.0489 4.90775 11.0429 4.90625 11.0371L4.11523 7.96973C4.10987 7.94901 4.09912 7.93017 4.08398 7.91504C4.06884 7.89991 4.05003 7.88914 4.0293 7.88379L0.961914 7.09277C0.955056 7.091 0.948219 7.08885 0.941406 7.08691C0.70502 7.0198 0.49685 6.87763 0.348633 6.68164C0.237449 6.53451 0.164274 6.36282 0.134766 6.18262L0.120117 6L0.134766 5.81738C0.164274 5.63718 0.237448 5.46549 0.348633 5.31836C0.49685 5.12237 0.70502 4.9802 0.941406 4.91309L0.961914 4.90723L4.0293 4.11621L4.05859 4.10352C4.06772 4.09832 4.07646 4.09242 4.08398 4.08496C4.09914 4.06981 4.10987 4.05005 4.11523 4.0293L4.90625 0.962891C4.90775 0.957065 4.90951 0.951106 4.91113 0.945312C4.97761 0.707882 5.11996 0.498624 5.31641 0.349609L5.47168 0.250977C5.63342 0.165545 5.81428 0.120173 5.99902 0.120117Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">Build an AI Content System</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/product-pages/design-sync" class="solutions-dropdown-link nav-lavender w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-lavender"><div class="nav-icon-embed w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+  <path d="M6.5 3.5H12.5V0.5H15.5V3.5H18.5V6.5H15.5V12.5H18.5V15.5H15.5V18.5H12.5V15.5H6.5V18.5H3.5V15.5H0.5V12.5H3.5V6.5H0.5V3.5H3.5V0.5H6.5V3.5ZM6.5 12.5H12.5V6.5H6.5V12.5Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">Keep Designs in Sync</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/product-pages/integrate" class="solutions-dropdown-link nav-yellow w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-yellow"><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="23" height="17" viewBox="0 0 23 17" fill="none">
+  <path d="M10.0605 2.81055L4.37109 8.5L10.0605 14.1895L7.93945 16.3105L0.128906 8.5L7.93945 0.689453L10.0605 2.81055ZM22.8711 8.5L15.0605 16.3105L12.9395 14.1895L18.6289 8.5L12.9395 2.81055L15.0605 0.689453L22.8711 8.5Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">Integrate with Engineering</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a><a href="/product-pages/localize" class="solutions-dropdown-link nav-green-2 w-inline-block"><div class="solutions-link-content"><div class="solutions-icon-container icon-green-2"><div class="nav-icon-embed w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+  <path d="M13.25 0.5C16.1495 0.5 18.5 2.8505 18.5 5.75V7.25H15.5V5.75C15.5 4.50736 14.4926 3.5 13.25 3.5H11V15.5H14.375V18.5H4.625V15.5H8V3.5H5.75C4.50736 3.5 3.5 4.50736 3.5 5.75V7.25H0.5V5.75C0.5 2.85051 2.8505 0.5 5.75 0.5H13.25Z" fill="currentColor"/>
+</svg></div></div><div class="text-black">Localize Product Copy</div></div><div class="solutions-arrow w-embed"><svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.52321 0.518555L11.75 5.50002L5.52321 10.4815V6.74539H0.541748L0.541748 4.25465L5.52321 4.25465L5.52321 0.518555Z" fill="black"/>
+</svg></div></a></div></div></div></nav>
+</body>
+</html>

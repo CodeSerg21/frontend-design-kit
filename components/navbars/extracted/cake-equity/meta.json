@@ -1,0 +1,22 @@
+{
+  "slug": "cake-equity",
+  "url": "https://www.cakeequity.com/",
+  "title": "Cake Equity | Cap Table and Equity Management Software for Startups",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--lemon:      #e7ff6e",
+    "--berry:      #99cefe",
+    "--tangerine:  #ffa360",
+    "--plum:       #7e78ff",
+    "--blackberry: #18161a",
+    "--card-bg:    #1e1b22",
+    "--insight-bg: #2a2630",
+    "--text:       #ffffff",
+    "--text-muted: #9e99ab"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 4639
+}

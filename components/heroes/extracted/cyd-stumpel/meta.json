@@ -1,0 +1,25 @@
+{
+  "slug": "cyd-stumpel",
+  "url": "https://cydstumpel.nl/",
+  "title": "Cyd Stumpel | Portfolio Cyd Stumpel",
+  "heroHtmlSize": 759,
+  "fontLinks": [],
+  "cssLinks": [
+    "//cydstumpel.nl/wp-content/themes/portfolio-2026/assets/view-transitions.css?v=4812",
+    "//cydstumpel.nl/wp-content/themes/portfolio-2026/assets/main.css?v=4812",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/homepage-header/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/about-header/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/selected-work/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/text-with-meta/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/text-with-media/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/media-row/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/link-list/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/archive/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/author-block/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/post-archive/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/latest-blog-posts/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/cards/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/two-column-text/style.css?ver=1771537347",
+    "https://cydstumpel.nl/wp-content/themes/portfolio-2026/includes/components/acf-blocks/results/style.css?ver=1771537347"
+  ]
+}

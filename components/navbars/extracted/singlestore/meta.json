@@ -1,0 +1,33 @@
+{
+  "slug": "singlestore",
+  "url": "https://www.singlestore.com/",
+  "title": "SingleStore | The Performance You Need for Enterprise AI",
+  "description": "SingleStore delivers the performance you need for enterprise AI. We combine transactional (OLTP) and analytical (OLAP) processing, multi-model data support (vectors, full-text, JSON, time-series, etc.) and real-time analytics all in one platform.",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [
+    "--sui-component-button-background-color:#0000",
+    "--sui-component-button-border-color:#0000",
+    "--sui-color-base-neutral-1-on-light:#fff",
+    "--sui-color-base-neutral-1-on-dark:#141414",
+    "--sui-color-base-neutral-2-on-light:#fafafa",
+    "--sui-color-base-neutral-2-on-dark:#1b1b1b",
+    "--sui-color-base-neutral-3-on-light:#f5f5f5",
+    "--sui-color-base-neutral-3-on-dark:#222",
+    "--sui-color-base-neutral-4-on-light:#ededed",
+    "--sui-color-base-neutral-4-on-dark:#2a2a2a",
+    "--sui-color-base-neutral-5-on-light:#e6e6e6",
+    "--sui-color-base-neutral-5-on-dark:#2e2e2e",
+    "--sui-color-base-neutral-6-on-light:#d6d6d6",
+    "--sui-color-base-neutral-6-on-dark:#363636",
+    "--sui-color-base-neutral-7-on-light:#bdbdbd",
+    "--sui-color-base-neutral-7-on-dark:#3d3d3d",
+    "--sui-color-base-neutral-8-on-light:#a3a3a3",
+    "--sui-color-base-neutral-8-on-dark:#4b4b4b",
+    "--sui-color-base-neutral-9-on-light:#858585",
+    "--sui-color-base-neutral-9-on-dark:#707070"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 9520
+}

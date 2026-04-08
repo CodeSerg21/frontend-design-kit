@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mesh-architects - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    @media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee434"] {-webkit-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee436"] {-webkit-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee439"] {-webkit-transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-50%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="cfeebcc6-b364-eb70-581f-610fd7eee432"] {border-color:rgb(0,0,0);}html.w-mod-js:not(.w-mod-ix) [data-w-id="81d943cb-4fd7-c4b9-db56-b106297dfc68"] {display:none;opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="65c0a7f5-f88e-67e6-ee44-606576422b3a"] {opacity:1;}}
+
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+html.lenis-locked,
+body.lenis-locked {
+  overflow: hidden;
+}
+  
+
+
+
+/* Wizardry Fluid Settings */
+body { 
+  min-height: 0vw;
+  font-size: calc(0.8241758241758241vw + 0.301510989010989em);
+}
+@media screen and (min-width:1356px) {
+ body { font-size: 1em; }
+}
+@media screen and (max-width:991px) {
+ body { font-size: 1em; }
+}
+
+a {color: inherit;}
+/* Max Font Size */
+@media screen and (min-width:1560px) {
+ body {font-size: 1em;}
+}
+::selection {
+	background: #1a1a1a;
+  color: #f7f2e0;
+  text-shadow: none;
+}
+img::selection, svg::selection {
+	background: transparent !important;
+}
+
+/* PAGE LOADER */
+.show-loader .page-load {
+	display: block;
+}
+.show-loader .page-load_section {
+	display: flex;
+}
+
+/* SET VARIABLES */
+:root {
+  --transition-speed: 500ms;
+  --dark: #1a1a1a;
+  --light: #f7f2e0;
+}
+/* SET TRANSITION */
+.transition body {
+  transition: color var(--transition-speed), background-color var(--transition-speed) !important;
+  transition-timing-function: ease;
+}
+.transition * {
+  transition: border-color var(--transition-speed), background-color var(--transition-speed) !important;
+  transition-timing-function: ease;
+}
+.transition .toggle_fill {
+  transition: transform 200ms, background-color var(--transition-speed) !important;
+  transition-timing-function: ease;
+}
+/* SET STYLES */
+.dark-mode :is(body, .toggle_fill, .page-load_section, .menu-bg) {
+	background-color: var(--dark);
+  color: var(--light);
+}
+.dark-mode :is(.link-block-menu, .project-name, .project-category) {
+  color: var(--light);
+}
+.dark-mode :is(.button, .toggle, .contact-container, .contact-container, .line-full-width, .button-link, .line-full-width-stage) {
+	background-color: var(--light);
+  color: var(--dark);
+}
+.dark-mode .newsletter-field {
+	border-color: var(--light);
+}
+.dark-mode .f-form-back-button, .is--#2 {
+	background-color: var(--dark);
+  color: var(--light);
+  border-color: var(--light);
+  color: var(--dark);
+}
+.dark-mode .footer-middle, .container-is-footer, .c-cms-tabs-item, .c-cms-tabs {
+	border-color: var(--light);
+}
+.dark-mode .contact-link {
+	border-color: var(--dark);
+}
+.dark-mode .nav {
+	border-color: var(--light);
+}
+.dark-mode .menu-button {
+  background-color: var(--light);
+  color: var(--dark);
+}
+.dark-mode .colour--is-pale {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-orange {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-clay {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-brown {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-blue {
+  background-color: var(--dark);
+}
+.dark-mode .colour--is-green {
+  background-color: var(--dark);
+}
+.dark-mode .divider-line {
+  background-color: var(--light);
+}
+.dark-mode .dot {
+  background-color: var(--light);
+}
+.dark-mode .fs_accordion-1_icon-services {
+  background-color: var(--light);
+}
+.dark-mode .fs_accordion-1_icon-team {
+  background-color: var(--light);
+}
+.dark-mode .right-arrow {
+  color: var(--light);
+}
+.dark-mode .left-arrow {
+  color: var(--light);
+}
+.dark-mode .read-more-link {
+  border-color: var(--light);
+}
+.dark-mode .contact-details-block {
+  color: var(--light);
+}
+.dark-mode .contact-link {
+  border-color: var(--light);
+}
+.dark-mode .submit-button {
+  background-color: var(--light);
+  border-color: var(--light);
+}
+.dark-mode .gallery-filter-link {
+  color: var(--dark);
+}
+.dark-mode .dropdown-toggle {
+  color: var(--light);
+  border-color: var(--light);
+}
+
+.dark-mode .toggle_fill {
+  transform: translateX(1.55em);
+}
+.dark-mode *::selection {
+	background: var(--light);
+  color: var(--dark);
+}
+
+
+
+
+/* On Desktop */
+@media only screen and (min-width: 992px) {
+  .case-studies .grid_item:nth-child(8n+1) {width: 25%;}
+  .case-studies .grid_item:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies .grid_item:nth-child(8n+2) {width: 58%;}
+  .case-studies .grid_item:nth-child(8n+3) {width: 50%;}
+  .case-studies .grid_item:nth-child(8n+4) {width: 33%;}
+  .case-studies .grid_item:nth-child(8n+5) {width: 57%;}
+  .case-studies .grid_item:nth-child(8n+6) {width: 32%;}
+  .case-studies .grid_item:nth-child(8n+7) {width: 49%;}
+  .case-studies .grid_item:nth-child(8n+8) {width: 27%;}
+}
+
+/* On Tablet */
+@media only screen and (min-width: 768px) and (max-width: 991px)  {
+  .case-studies .grid_item:nth-child(8n+1) {width: 25%;}
+  .case-studies .grid_item:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies .grid_item:nth-child(8n+2) {width: 58%;}
+  .case-studies .grid_item:nth-child(8n+3) {width: 50%;}
+  .case-studies .grid_item:nth-child(8n+4) {width: 33%;}
+  .case-studies .grid_item:nth-child(8n+5) {width: 57%;}
+  .case-studies .grid_item:nth-child(8n+6) {width: 32%;}
+  .case-studies .grid_item:nth-child(8n+7) {width: 49%;}
+  .case-studies .grid_item:nth-child(8n+8) {width: 27%;}
+}
+
+
+/* On Desktop */
+@media only screen and (min-width: 992px) {
+  .case-studies-second .grid_item-second:nth-child(8n+1) {width: 41%;}
+  .case-studies-second .grid_item-second:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies-second .grid_item-second:nth-child(8n+2) {width: 25%;}
+   .case-studies-second .grid_item-second:nth-child(8n+2) .featured-project-link {padding-top: 125%;}
+
+}
+
+/* On Tablet */
+@media only screen and (min-width: 768px) and (max-width: 991px)  {
+  .case-studies-second .grid_item-second:nth-child(8n+1) {width: 25%;}
+  .case-studies-second .grid_item-second:nth-child(8n+1) .featured-project-link {padding-top: 125%;}
+  
+  .case-studies-second .grid_item:nth-child(8n+2) {width: 58%;}
+
+}
+
+
+/* Prevent scrolling when Webflow nav menu is open */
+body.w--nav-menu-open {
+  overflow: hidden;
+  height: 100vh;
+  touch-action: none;
+}
+
+  </style>
+  
+</head>
+<body>
+<section class="section is-hero"><div class="container is-hero-slider home with-banner"><div class="hero-logotype"><div class="logotype w-embed"><svg width="100%" height="100%" viewBox="0 0 699 271" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M393.45 122.53C375.1 134.1 354.04 143.92 329.55 141.13C313.2 139.26 301.63 131.73 301.34 116.74L399.87 118.32V116.74C399.87 68.84 374.22 39.75 324.56 39.75C274.9 39.75 245.51 70.31 245.51 117.92C245.51 165.53 277.6 191.17 329.26 193.73C358.14 195.16 379.24 184.99 393.52 174.91L393.46 122.54L393.45 122.53ZM340.5 103.01L301.61 104.51C301.43 92.29 309.1 85.15 322.9 84.62C336.99 84.08 344.89 90.62 345.07 102.84L340.5 103.02M530.25 97.5C530.25 97.5 526.26 94.66 518.62 90.89C504.91 84.12 488.01 78.67 468.37 78.43C457.2 78.29 453.38 80.72 453.38 83.84C453.38 87.95 456.02 89.42 465.72 91.19L495.11 95.89C527.73 101.18 540.95 117.05 540.95 143.49C540.95 174.34 515.38 193.74 471.01 193.74C426.64 193.74 404.01 174.92 404.01 174.92V122.55C404.01 122.55 411.27 130.61 425.89 139.07C439.09 146.7 456.36 151.34 471.59 152.48C485.95 153.55 491.87 152.61 491.87 147.32C491.87 142.03 488.93 140.56 471.01 137.92L451.32 134.69C418.11 129.4 402.54 114.12 402.54 87.67C402.54 58.28 428.4 39.77 471.89 39.77C488.45 39.77 504.58 42.41 518.46 47.31C522.61 48.77 526.55 50.44 530.24 52.3V97.52M239.81 120.33V190.23H180.45V121.8C180.45 103.88 176.04 96.53 165.76 96.53C154.89 96.53 149.6 104.46 149.6 120.33V190.23H90.2V121.8C90.2 103.88 85.79 96.53 75.51 96.53C64.64 96.53 59.35 104.46 59.35 120.33V190.23H0V43.27H53.36L44.8 126.76H51.19C51.19 126.76 55.34 77.59 69.54 57.4C78.84 44.18 91.52 40.03 102.78 39.76C103.19 39.76 103.61 39.74 104.03 39.74C142.93 39.74 138.79 90.44 135.06 126.76H141.45C141.45 126.76 145.6 77.59 159.8 57.4C169.1 44.18 181.78 40.03 193.04 39.76C193.45 39.76 193.87 39.74 194.29 39.74C208.02 39.74 217.63 43.88 224.36 50.44C226.67 52.74 228.76 55.43 230.65 58.55C241.25 76.55 239.83 103.38 239.83 120.3L239.81 120.33ZM650.93 39.79C682.67 39.79 698.83 59.75 698.83 98.84V190.23H638.37V121.8C638.37 103.88 633.96 96.53 623.68 96.53C612.81 96.53 607.52 104.46 607.52 120.33V190.23H548.16V0H605.96L592.96 126.77H599.35C599.35 126.77 603.5 77.6 617.7 57.41C627 44.19 639.68 40.04 650.94 39.77L650.93 39.79ZM371.14 228.61C361.46 228.61 354.13 234.63 353.48 242.69H360.8C361.04 238.54 365.2 234.96 370.89 234.96C377.24 234.96 380.82 238.38 380.82 243.34C380.82 244.8 379.92 245.78 378.05 245.78H369.5C359.82 245.78 353.55 250.66 353.55 258.56C353.55 265.88 359.08 270.93 367.46 270.93C373.65 270.93 378.85 268 380.81 263.61V270.28H388.7V243.83C388.7 234.72 381.7 228.61 371.12 228.61H371.14ZM380.83 252.29C380.83 259.86 376.52 264.66 369.03 264.66C364.48 264.66 361.38 262.14 361.38 258.39C361.38 254.07 364.88 251.31 370.25 251.31H380.83V252.29ZM414.6 229.26H419.56V236.09H413.62C406.13 236.09 403.69 242.77 403.69 251.71V270.27H395.8V229.26H403.69V237.15C405.56 231.7 408.82 229.26 414.6 229.26ZM428.19 249.77C428.19 257.66 432.34 264.01 440.48 264.01C446.1 264.01 450.25 261.08 451.55 256.44H459.36C458.06 265.07 450.73 270.92 440.32 270.92C427.38 270.92 419.97 261.07 419.97 249.76C419.97 238.45 427.38 228.6 440.32 228.6C449.92 228.6 458.22 234.3 459.36 243.57H451.47C450.74 238.93 446.02 235.51 440.49 235.51C432.27 235.51 428.2 241.86 428.2 249.75L428.19 249.77ZM501.59 245.05V270.28H493.7V246.6C493.7 240.09 489.87 235.69 484.1 235.69C477.67 235.69 473.12 240.9 473.12 248.06V270.28H465.23V212.1H473.12V236.51C475.32 231.38 480.2 228.62 486.31 228.62C495.58 228.62 501.6 235.29 501.6 245.06L501.59 245.05ZM509.65 229.26H517.54V270.27H509.65V229.26ZM509.16 212.01H518.11V222.26H509.16V212.01ZM538.13 229.26H550.26V236.09H538.13V256.27C538.13 260.67 540.49 263.11 544.48 263.11H550.26V270.27H543.83C535.53 270.27 530.24 265.22 530.24 256.84V236.09H521.86V229.26H530.24V216.4H538.13V229.26ZM572.23 264.17C565.07 264.17 560.02 258.88 559.37 251.15H590.7C590.78 250.42 590.86 249.11 590.86 248.06C590.86 237.64 584.11 228.61 571.41 228.61C558.71 228.61 551.64 238.05 551.64 249.52C551.64 260.99 559.53 270.92 572.23 270.92C582.32 270.92 589.73 265.38 591.19 256.92H583.29C582.15 261.56 578.25 264.16 572.23 264.16V264.17ZM571.42 234.96C578.17 234.96 582.4 239.11 582.89 245.38H559.62C560.84 238.54 564.99 234.96 571.42 234.96ZM602.75 249.77C602.75 257.66 606.9 264.01 615.04 264.01C620.65 264.01 624.8 261.08 626.1 256.44H633.91C632.61 265.07 625.28 270.92 614.87 270.92C601.93 270.92 594.53 261.07 594.53 249.76C594.53 238.45 601.94 228.6 614.87 228.6C624.47 228.6 632.77 234.3 633.91 243.57H626.02C625.29 238.93 620.57 235.51 615.04 235.51C606.82 235.51 602.75 241.86 602.75 249.75V249.77ZM651.41 229.26H663.54V236.09H651.41V256.27C651.41 260.67 653.77 263.11 657.76 263.11H663.54V270.27H657.11C648.81 270.27 643.52 265.22 643.52 256.84V236.09H635.14V229.26H643.52V216.4H651.41V229.26ZM698.85 258.64C698.85 266.13 692.75 270.93 683.47 270.93C674.19 270.93 667.44 265.56 666.87 256.93H674.28C674.77 261.65 678.19 264.34 683.47 264.34C688.19 264.34 691.2 261.82 691.2 258.81C691.2 247.9 667.93 257.91 667.93 240.42C667.93 233.34 673.95 228.62 682.5 228.62C691.78 228.62 698.12 233.75 698.53 241.48H691.12C690.55 236.76 685.99 234.89 682.49 234.89C678.26 234.89 675.41 237 675.41 240.18C675.41 250.35 698.85 239.94 698.85 258.65V258.64Z" fill="#F77346"/>
+</svg></div>
+</body>
+</html>

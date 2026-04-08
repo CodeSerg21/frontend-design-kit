@@ -1,0 +1,22 @@
+{
+  "slug": "aether-studio",
+  "url": "https://aetherstudio.framer.website/",
+  "title": "Aether Studio",
+  "description": "Discover Aether Architecture Studio: crafting innovative, sustainable, and timeless designs that transform spaces into inspiring experiences. Explore our portfolio of residential, commercial, and urban projects.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-fa7c3595-4593-4204-9694-611908f784c4:#fff",
+    "--token-4ca92add-47da-42e8-aa11-0b16f80e39a9:#0a0a0a",
+    "--token-de7e80fa-94af-4548-8664-001f39780d1d:#8f8f8f",
+    "--token-783adc0e-06b0-4cdd-b975-eddc5e314718:#757575",
+    "--token-d5de34c6-62ad-4f5f-a809-11e242b88799:#303030",
+    "--token-aae89490-14bc-4dc9-841a-d41f1003d1a9:#cfcfcf",
+    "--token-e0e6349c-3e5b-4581-bcb0-400b1265e7fe:#ababab",
+    "--framer-text-color:#000",
+    "--framer-link-text-color:#09f"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 7590
+}

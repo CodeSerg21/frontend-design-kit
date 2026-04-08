@@ -1,0 +1,33 @@
+{
+  "slug": "awwwards",
+  "url": "https://www.awwwards.com/",
+  "title": "Awwwards - Website Awards - Best Web Design Trends",
+  "description": "Awwwards are the Website Awards that recognize and promote the talent and effort of the best developers, designers and web agencies in the world.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--nf-bg-1: #ededed",
+    "--nf-bg-2: #f8f8f8",
+    "--nf-bg-3: #fff",
+    "--nf-bg-count: #FF9667",
+    "--color-primary: #222",
+    "--color-link: #222",
+    "--color-white: #fff",
+    "--color-orange: #FA5D29",
+    "--color-errors: #FA5D29",
+    "--color-blue: #49B3FC",
+    "--color-featured: #f8f0ee",
+    "--color-red: #FA5D29",
+    "--color-connect: #FF602C",
+    "--color-connect-2: #FFAE94",
+    "--color-connect-3: #FFC5B1",
+    "--color-inspire: #AAEEC4",
+    "--color-inspire-2: #C8E4D3",
+    "--color-inspire-3: #E2F4E9",
+    "--color-awards: #502bd8",
+    "--color-awards-2: #6749d1"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 21220
+}

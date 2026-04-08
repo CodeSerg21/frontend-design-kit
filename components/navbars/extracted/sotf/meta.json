@@ -1,0 +1,16 @@
+{
+  "slug": "sotf",
+  "url": "https://www.sotf.com/",
+  "title": "Attention Required! | Cloudflare",
+  "description": "",
+  "hasNavbar": true,
+  "type": "static",
+  "style": "light",
+  "features": [],
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/cdn-cgi/styles/cf.errors.css"
+  ],
+  "navbarHtmlSize": 264
+}

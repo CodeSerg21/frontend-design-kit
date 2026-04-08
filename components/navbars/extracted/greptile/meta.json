@@ -1,0 +1,16 @@
+{
+  "slug": "greptile",
+  "url": "https://www.greptile.com/",
+  "title": "AI Code Review | Greptile | Merge 4X Faster, Catch 3X More Bugs",
+  "description": "AI Code Reviews that understand your entire codebase. Automate PR reviews, catch bugs faster, improve code quality with AI-driven analysis. Try Greptile free!",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/7b74d01797abf468.css",
+    "/_next/static/chunks/7fc9789cf7b1a5f8.css",
+    "/_next/static/chunks/38858941465e3e45.css"
+  ],
+  "navbarHtmlSize": 56265
+}

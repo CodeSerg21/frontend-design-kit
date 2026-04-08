@@ -1,0 +1,17 @@
+{
+  "slug": "superpower",
+  "url": "https://www.superpower.com",
+  "title": "Superpower | Unlock your new health intelligence | Biomarker Testing",
+  "description": "",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/plyr@3/dist/plyr.css",
+    "https://superpower-website.b-cdn.net/global/plyr-video-card-9.css?v=1",
+    "https://cdn.jsdelivr.net/npm/intl-tel-input@19.5.6/build/css/intlTelInput.css",
+    "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+  ],
+  "navbarHtmlSize": 17741
+}

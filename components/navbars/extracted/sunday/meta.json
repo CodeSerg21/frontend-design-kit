@@ -1,0 +1,17 @@
+{
+  "slug": "sunday",
+  "url": "https://www.sunday.ai/",
+  "title": "Sunday Robotics | The helpful robotics company",
+  "description": "Say hello to Memo. Built for busy households, Memo works 24/7 to make your life lighter. Hand off your endless to-do’s, so you can focus on what really matters.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/aff7dfd584b9ee34.css?dpl=dpl_9rJ4nqS1a239kXTAQQKmP5WPBJMn",
+    "/_next/static/css/13e7e6ab504d5b67.css?dpl=dpl_9rJ4nqS1a239kXTAQQKmP5WPBJMn",
+    "/_next/static/css/c3bda8d6a6251124.css?dpl=dpl_9rJ4nqS1a239kXTAQQKmP5WPBJMn",
+    "/_next/static/css/ea7d800c8a680295.css?dpl=dpl_9rJ4nqS1a239kXTAQQKmP5WPBJMn"
+  ],
+  "navbarHtmlSize": 12732
+}

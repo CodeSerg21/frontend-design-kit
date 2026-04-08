@@ -1,0 +1,29 @@
+{
+  "slug": "spacer",
+  "url": "https://spacer.framer.ai/",
+  "title": "Spacer® • Build Momentum",
+  "description": "A results-driven studio that blends cinematic design with measurable business outcomes.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-f58630e6-0c1a-46cb-84b0-0fd0a86e5858:#fff",
+    "--token-00023585-dc18-427c-ad7c-0f0560fa0876:#0a0a0a",
+    "--token-8d49a71a-ca4f-496c-9825-2c64fef468ee:#60646c",
+    "--token-1d620a0c-fc7f-4fb6-aadf-6e687b237aba:#cbd1d8",
+    "--token-537c10ca-716a-462f-a8bd-78d4d7dcfb2f:#f6f6f6",
+    "--token-703900ec-ab8b-4a51-b866-847dd7fa6706:#eee",
+    "--token-4b09f3ee-8202-4caf-99ae-2e94c1c9a845:#232324",
+    "--token-fa41a2d9-3bda-45d1-8daa-a23f4c64153e:#000",
+    "--token-1ea56b9d-7c6f-4697-8fa4-523c1fab6f07:#fafafa",
+    "--token-ccb4a19a-a77d-4b96-a052-135df25bd70f:#000c",
+    "--token-971481b6-b87e-4aa1-809d-701a54ab7d43:#000",
+    "--token-43c2f527-9c1c-44a1-8fc4-406ddaccab18:#fff0",
+    "--token-9e92eafd-428a-4d51-91e9-bb5924bff77e:#ffffff26",
+    "--token-892e0105-b327-456a-8966-6249d8733ef4:#ffffffe6",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 7852
+}

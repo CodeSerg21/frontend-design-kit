@@ -1,0 +1,29 @@
+{
+  "slug": "surferseo",
+  "url": "https://surferseo.com/",
+  "title": "Surfer: SEO Content Optimization Platform",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--brand--sunny-orange: #ff5b49",
+    "--swatches--brand--orange--main: #ff5b49",
+    "--brand--ocean-violet: #783afb",
+    "--swatches--brand--violet--main: #783afb",
+    "--neutral--pearl-white: #f8f9fa",
+    "--neutral--gray-white: #ebedef",
+    "--neutral--artificial-gray-light: #dac2fb",
+    "--neutral--artificial-gray: #221e28",
+    "--neutral--artificial-gray-dark: #0c0a10",
+    "--swatches--neutral--white: #ffffff",
+    "--swatches--neutral--gray-lighter: #f4f4f5",
+    "--swatches--neutral--gray-light: #e4e4e7",
+    "--swatches--neutral--gray: #71717b",
+    "--swatches--neutral--gray-dark: #18181b",
+    "--swatches--neutral--gray-darker: #09090b",
+    "--swatches--neutral--black: #000000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 63471
+}

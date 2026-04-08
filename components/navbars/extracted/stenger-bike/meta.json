@@ -1,0 +1,18 @@
+{
+  "slug": "stenger-bike",
+  "url": "https://stenger-bike.de",
+  "title": "Stenger Bike – Ihre Leidenschaft fürs Radfahren",
+  "description": "Bei Stenger Bike finden Sie hochwertige und außergewöhnliche Fahrräder und E-Bikes von Top-Marken wie Specialized, Trek, Orbea, Ghost, Haibike, Cannondale usw.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--twt-link-color: #ffffff",
+    "--twt-link-color-hover: #ffffff",
+    "--twt-link-color: #000000"
+  ],
+  "cssLinks": [
+    "https://stenger-bike.de/theme/91cfacc3070b2f3c8c3d64819757eb5e/css/all.css?1770995059"
+  ],
+  "navbarHtmlSize": 15419
+}

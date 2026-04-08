@@ -1,0 +1,12 @@
+{
+  "slug": "def",
+  "url": "https://www.defprojetos.com/",
+  "title": "DEF",
+  "heroHtmlSize": 3309,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/5.0.19/fancybox/fancybox.min.css",
+    "https://www.defprojetos.com/build/assets/utils-fb968eb2.css",
+    "https://www.defprojetos.com/build/assets/app-be44a3b6.css"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "stack-vc",
+  "url": "https://www.stack.vc/",
+  "title": "Stack Asset Management",
+  "heroHtmlSize": 4994,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://unpkg.com/lenis@1.1.20/dist/lenis.css"
+  ]
+}

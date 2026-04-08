@@ -1,0 +1,32 @@
+{
+  "slug": "brandigo",
+  "url": "https://brandigo.framer.website/",
+  "title": "Brandigo – Bold Marketing Agency",
+  "description": "Discover Brandigo, a bold marketing agency helping businesses grow with creative strategies, impactful campaigns, and measurable results.",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-75b573a1-d464-4968-aa6b-0357172bcd86:#f8286a",
+    "--token-21a3cb92-4a95-4a69-9fd6-8db91c5dc181:#1b1b1b",
+    "--token-eb1c2ac0-df61-44fa-bf47-8b8b7fb5abe3:#fff",
+    "--token-db4e5ff5-4a7d-444b-8ac2-306bcfa0f4b0:#f5f5f5",
+    "--token-bf548a36-3c1e-4054-b103-df1838e26c18:#eee",
+    "--token-6d35db16-1dd5-47d7-b407-5017627f90c5:#000",
+    "--token-800fa202-563c-4a13-a10a-7aa0e4189c53:#222",
+    "--token-1194b923-0c9f-45c6-86db-8a130c4e9ee5:#ddd",
+    "--token-2cfbb01e-b1c6-4d10-a2dd-612f30fc2ca2:#fff",
+    "--token-4bfb54ee-560b-48f9-96d1-ab2846a67e4d:#eee",
+    "--token-ba50ac89-0b5f-49e5-99bc-87bf4d1f5d20:#000",
+    "--token-74b1d9e2-943f-434e-afcc-f9926edb8b76:#fff",
+    "--token-e48da636-342e-4578-9484-4c8deaee2659:#1b1b1b",
+    "--token-bfd84088-7e98-46d3-a308-d079457d4f21:#2f2f2f",
+    "--token-89e5e8fe-73b5-45de-92dd-919b19132cfc:#666",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#000",
+    "--framer-text-color:#111",
+    "--framer-link-text-color:#ffffffbf"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 2277
+}

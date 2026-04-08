@@ -1,0 +1,14 @@
+{
+  "slug": "squint",
+  "url": "https://www.squint.ai/",
+  "title": "Manufacturing Intelligence | AI for Industrial Operations | Squint",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://squint-ettrics.netlify.app/css/home-v2/nav.css"
+  ],
+  "navbarHtmlSize": 2392
+}

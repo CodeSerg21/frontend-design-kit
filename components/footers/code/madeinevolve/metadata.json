@@ -1,0 +1,16 @@
+{
+  "slug": "madeinevolve",
+  "category": "footers",
+  "url": "https://madeinevolve.com/",
+  "title": "Evolve | Direction, Tech, Marketing",
+  "type": "multi-column",
+  "style": "light",
+  "features": [
+    "newsletter",
+    "social-links",
+    "copyright"
+  ],
+  "htmlSize": 6188,
+  "codeSize": 2519,
+  "generatedAt": "2026-04-05T16:55:43.481Z"
+}

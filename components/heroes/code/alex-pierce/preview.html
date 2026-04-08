@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>alex-pierce - heroes | Component Library</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    
+        
+        
+        #awwwards {
+        animation: award-notice .1s linear;
+        fill: #361900;
+        animation-delay: 3.2s;
+        animation-fill-mode: forwards;
+        overflow: hidden;
+        }
+        
+    @keyframes award-notice {
+        0% {
+            display: block;
+        opacity: 1;
+        }
+        75% {
+            display: block;
+            opacity: 0;
+        }
+        100% {
+          /*display: none!important;*/
+            transform: translateX(100%) translateY(-50%)  scale(.8);
+        opacity: 0;
+        }
+    }
+        
+@media only screen 
+  and (max-device-width: 767px) { 	  
+        #awwwards {
+        display: none !important;
+        animation: none;
+        }
+}
+        
+    
+  </style>
+  
+</head>
+<body>
+<div class="homehero" >
+			
+			<div class="marquee-wrapper" id="scene2">
+                <a href="#" data-featherlight="#navigation" class="hero-link menu-open" onclick="playAudio2()">
+				<div class="designer marquee-title marquee-title1 animated bounceInRight"> 
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+					<span class="marquee-title-text">Designer</span>
+				</div>
+</body>
+</html>

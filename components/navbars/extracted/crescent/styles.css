@@ -1,0 +1,509 @@
+
+
+  /* Make text look crisper and more legible in all browsers */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Focus state style for keyboard navigation for the focusable elements */
+  *[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+    outline: 0.125rem solid #4d65ff;
+    outline-offset: 0.125rem;
+  }
+
+  /* Set color style to inherit */
+  .inherit-color * {
+    color: inherit;
+  }
+
+  /* Get rid of top margin on first element in any rich text element */
+  .w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+    margin-top: 0 !important;
+  }
+
+  /* Get rid of bottom margin on last element in any rich text element */
+  .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+    margin-bottom: 0 !important;
+  }
+
+
+  /* Make sure containers never lose their center alignment */
+  .container-medium,.container-small, .container-large {
+    margin-right: auto !important;
+    margin-left: auto !important;
+  }
+
+  /* 
+  Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+  Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+  Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+  */
+  /*
+  a,
+  .w-input,
+  .w-select,
+  .w-tab-link,
+  .w-nav-link,
+  .w-dropdown-btn,
+  .w-dropdown-toggle,
+  .w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+  }
+  */
+
+  /* Apply "..." after 3 lines of text */
+  .text-style-3lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  /* Apply "..." after 2 lines of text */
+  .text-style-2lines {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  /* These classes are never overwritten */
+  .hide {
+    display: none !important;
+  }
+
+  @media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+  }
+
+  .margin-0 {
+    margin: 0rem !important;
+  }
+
+  .padding-0 {
+    padding: 0rem !important;
+  }
+
+  .spacing-clean {
+    padding: 0rem !important;
+    margin: 0rem !important;
+  }
+
+  .margin-top {
+    margin-right: 0rem !important;
+    margin-bottom: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-top {
+    padding-right: 0rem !important;
+    padding-bottom: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+  .margin-right {
+    margin-top: 0rem !important;
+    margin-bottom: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-right {
+    padding-top: 0rem !important;
+    padding-bottom: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+  .margin-bottom {
+    margin-top: 0rem !important;
+    margin-right: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-bottom {
+    padding-top: 0rem !important;
+    padding-right: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+  .margin-left {
+    margin-top: 0rem !important;
+    margin-right: 0rem !important;
+    margin-bottom: 0rem !important;
+  }
+
+  .padding-left {
+    padding-top: 0rem !important;
+    padding-right: 0rem !important;
+    padding-bottom: 0rem !important;
+  }
+
+  .margin-horizontal {
+    margin-top: 0rem !important;
+    margin-bottom: 0rem !important;
+  }
+
+  .padding-horizontal {
+    padding-top: 0rem !important;
+    padding-bottom: 0rem !important;
+  }
+
+  .margin-vertical {
+    margin-right: 0rem !important;
+    margin-left: 0rem !important;
+  }
+
+  .padding-vertical {
+    padding-right: 0rem !important;
+    padding-left: 0rem !important;
+  }
+
+
+
+
+  html { font-size: 16px; }
+  @media (min-width: 240px) {
+    html {font-size: calc(10px + 8 * ((100vw - 240px) / 239));}
+  }
+  @media (min-width: 767px) {
+    html {font-size: calc(12px + 4 * ((100vw - 768px) / 223));}
+  }
+  @media (min-width: 992px) {
+    html {font-size: calc(10px + 6 * ((100vw - 992px) / 448));}
+  }
+  @media (min-width: 1440px) {
+    html {font-size: 16px;}
+  }
+
+
+
+  :root {
+    --nav-background-color: inherit;
+    --nav-border-color: inherit;
+    --nav-text-color: inherit;
+    --nav-transition: 300ms ease;
+  }
+
+
+  .nav-wrapper {
+    transition:
+      backdrop-filter var(--nav-transition),
+      box-shadow var(--nav-transition),
+      border-radius var(--nav-transition),
+      background-color var(--nav-transition),
+      border var(--nav-transition);
+  }
+
+  .nav-brand,
+  .nav-link {
+    transition: color var(--nav-transition);
+  }
+
+
+
+
+
+
+  .nav.is-light {
+    --nav-background-color: #f8f7f420;
+    --nav-border-color: #00000010;
+    --nav-text-color: #242424;
+  }
+
+  .nav.is-dark {
+    --nav-background-color: #00000010;
+    --nav-border-color: 1px solid #ffffff10;
+    --nav-text-color: #fff;
+  }
+
+  .nav:has(.w-dropdown-toggle.w--open) {
+    .nav-brand,
+    .nav-link {
+      color: #242424 !important;
+    }
+  }
+
+  .nav-dropdown:not(:has(.w--open)) {
+    .nav-link {
+      z-index: 5 !important;
+    }
+
+    z-index: 5 !important;
+  }
+
+  .nav-dropdown:has(.w--open) {
+    .nav-link {
+      z-index: 2;
+    }
+
+    z-index: 2;
+  }
+
+  .nav.is-light,
+  .nav.is-dark {
+    .nav-brand,
+    .nav-link,
+    .mobile-dropdown-icon{
+      color: var(--nav-text-color);
+    }
+  }
+
+  @media (min-width: 767px) {
+    .nav.is-light,
+    .nav.is-dark {
+      .nav_wrapper {
+        backdrop-filter: blur(35px);
+        box-shadow: var(--shadow-lg);
+        border-radius: 0.5rem;
+        background-color: var(--nav-background-color);
+        border: 1px solid var(--nav-border-color);
+      }
+    }
+  }
+
+  .mobile-dropdown:has(.w--open) .mobile-dropdown-icon {
+    border-color: #00000020;
+    color: #242424;
+
+    .dropdown-icon-line.is-1,
+    .dropdown-icon-line.is-3 {
+      transform: translateY(0) rotateZ(-45deg);
+    }
+
+    .dropdown-icon-line.is-2 {
+      transform: rotateZ(45deg);
+    }
+  }
+
+
+
+
+  .tab-link .progress-bar_fill {
+    height: 100%;
+    width: 0%;
+    transition: height 100ms ease;
+  }
+
+  .tab-link.w--current .progress-bar_fill {
+    height: 100%;
+    width: 100%;
+    transition: height 20s linear;
+  }
+
+  @media (min-width: 991px) {
+    .tab-link .progress-bar_fill {
+      height: 0%;
+      width: 100%;
+    }
+
+    .tab-link.w--current .progress-bar_fill {
+      height: 100%;
+      width: 100%;
+    }
+
+    .tab-link .tab-link_content {
+      max-height: 0rem;
+      transition: max-height 300ms ease;
+    }
+
+    .tab-link.w--current .tab-link_content {
+      max-height: 20rem;
+    }
+
+  }
+
+
+
+
+  .tab-link.w--current .tab-link-header,
+  .tab-link.w--current .tab-link_content{
+    opacity: 1;
+  }
+
+
+  .tabs-menu::-webkit-scrollbar {
+    width: 0.25rem;
+    height: 1rem;
+  }
+  /*track*/
+  .tabs-menu::-webkit-scrollbar-track {
+    background:rgba(255, 255, 255, 0.125);
+  }
+  /*thumb*/
+  .tabs-menu::-webkit-scrollbar-thumb {
+    background: var(--purple-400);
+  }
+
+
+  .home-slider_component,
+  .swiper.is-case,
+  .swiper.is-stat {
+    .swiper-slide {
+      opacity: 0 !important;
+      transition: opacity 0.5s ease;
+    }
+
+    .swiper-slide.swiper-slide-active {
+      opacity: 1 !important;
+    }
+  } 
+
+
+  .footer-bottom_links-right:hover .footer-link:not(:hover) {
+    opacity: 0.5;
+  }
+
+
+  .cus-nav_link {
+    .background-image,
+    .story-logo_light {
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .story-logo_dark,
+    .story-logo_light {
+      transition: opacity 0.2s ease;
+    }
+  }
+
+  .cus-nav_link:hover {
+    .text-color-gray-400 {
+      color: white;
+    }
+    color: white;
+    .background-image,
+    .story-logo_light {
+      opacity: 1;
+    }
+
+    .story-logo_dark {
+      opacity: 0;
+    }
+  }
+
+
+  /* Chrome, Safari, Edge, Opera */
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* Firefox */
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+
+
+  .modal-form,
+  .form{
+    display: flex !important;
+  }
+
+
+  .w-form-done{
+    display: none !important;
+  }
+
+
+  /* Ensure the wrapper has real height (set one of these patterns) */
+  .div-lottie { width: 100%; /* pick one of the following height strategies */ }
+  /* If your JSON is designed for a fixed aspect: */
+  .div-lottie { aspect-ratio: 16 / 9; }
+  /* OR if you know the px height you want on mobile: */
+  /* .div-lottie { height: 220px; } */
+
+  /* Make sure the inline SVG fills the box */
+  .div-lottie svg { width: 100%; height: 100%; display: block; }
+
+
+  :root {
+    --clip-initial-state: polygon(0% 0%, 0% 0%, 0% 100%, 0% 100%);
+    --clip-end-state: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+
+  .progress-line.is-reveal {
+    transition: clip-path 1s linear;
+    clip-path: var(--clip-initial-state);
+  }
+
+  .swiper-slide.is-titles.swiper-slide-active {
+    .progress-line.is-reveal {
+      transition: clip-path 10s linear;
+      clip-path: var(--clip-end-state);
+    }
+  }
+
+  .swiper.is-titles {
+    .swiper-slide {
+      opacity: 0 !important;
+      transition: opacity 0.5s ease;
+    }
+
+    .swiper-slide.swiper-slide-active {
+      opacity: 1 !important;
+    }
+  }
+
+
+  .dash-bottom:has(.accordion-toggle.w--open){
+    border-color: transparent !important;
+  }
+
+
+  .accordion {
+    --dropdown-duration: 300ms ease;
+    transition:
+      background-color var(--dropdown-duration),
+      padding var(--dropdown-duration);
+
+    .accordion-toggle {
+      transition: padding var(--dropdown-duration);
+    }
+
+    .accordion-content {
+      transition: max-height var(--dropdown-duration);
+    }
+  }
+
+
+  .accordion:has(.w--open) {
+    background-color: #fff;
+    padding-bottom: 1.5rem;
+
+    .accordion-toggle_icon-wrapper {
+      background-color: #F7F7F7;
+      border-color: #F7F7F7;
+    }
+
+    .accordion-toggle-icon {
+      transform: rotateZ(-45deg);
+    }
+
+    .accordion-toggle {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+
+    .accordion-content {
+      max-height: 200rem;
+    }
+  }

@@ -1,0 +1,14 @@
+{
+  "slug": "truus",
+  "url": "https://truus.co/",
+  "title": "Truus - We make advertising for the new mainstream",
+  "description": "",
+  "hasHeader": true,
+  "hasNav": false,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/flickity@2.3.0/css/flickity.min.css"
+  ],
+  "navbarHtmlSize": 16975
+}

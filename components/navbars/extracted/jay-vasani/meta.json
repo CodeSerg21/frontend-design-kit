@@ -1,0 +1,25 @@
+{
+  "slug": "jay-vasani",
+  "url": "https://jayvasani.framer.website/",
+  "title": "Jay Vasani • UX &amp; Product Designer",
+  "description": "Xolio is Jay Vasani who is Product Designer and Graphics Designer",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-c46abb9d-0d10-414f-ba99-89efb980d54d:#fff",
+    "--token-d3164dbb-164d-4c40-a765-b9e50ed00c8a:#fff9",
+    "--token-f2130d30-5051-414b-bbfe-2f8dcb0cab5e:#000",
+    "--token-3680e070-9a5f-4ccc-acdc-6b7bf653175a:#161616",
+    "--token-24f27aa8-9496-4d3e-bf0e-429bb69788c2:#0a0a0a",
+    "--token-4695e61d-48ec-4e1b-ae93-f5b8f9dc2f6c:#292929",
+    "--token-781785ff-3fb9-46a3-a843-f145774bb0f0:#ff462e",
+    "--token-85c207e0-0c8d-45a2-878e-e9d371a5b61d:#14c700",
+    "--token-8e61e3d2-1dd0-41a8-bd22-a11f7dedb984:#009dff",
+    "--token-e4ce6541-81b8-4420-b356-a0eaf8a75ea2:#0f0f0f",
+    "--framer-link-text-color:#09f",
+    "--framer-text-color:#000"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 4559
+}

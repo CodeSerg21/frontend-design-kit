@@ -1,0 +1,27 @@
+{
+  "slug": "zayla",
+  "url": "https://zaylamonroe.framer.website/",
+  "title": "Zayla",
+  "description": "An independent creative Designer &amp; Developer based in Netherlands",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-14e749ce-cefe-4a5f-a9b1-7917f3a0a2b4:#fff",
+    "--token-e588564b-e537-4574-aed4-924fc588e49b:#fd321c",
+    "--token-379eb44a-574d-4e7e-86ef-071ba3f67cd2:#ff8a00",
+    "--token-dde8ba55-92cd-4ec0-93c4-dc8e62990c23:#121212",
+    "--token-e94c71f6-e016-4df0-8199-393a40ab67a6:#2d2d2d4d",
+    "--token-b91ab410-b53c-457c-8d1b-e7f55877c893:#000",
+    "--token-3a32f316-bac1-4bcf-9a34-2ae12b2baa9b:#fff3",
+    "--token-d0408ca1-c824-46eb-93e7-12d383d3341b:#1f1f1f",
+    "--token-45944251-ef1a-4d54-a3cc-05ff5942933f:#bfbbbb",
+    "--token-963bb4cf-7aa8-41d8-8e0e-28e2e3ae2e0b:#8f8f8f",
+    "--token-d957a9c7-a5e2-41de-82c4-8cd3441f0da7:#ffffff1a",
+    "--token-f35b5a2b-fc47-4284-8984-7e11e8a3c287:#fff9",
+    "--framer-text-color:#000",
+    "--framer-link-text-color:#09f"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 19632
+}

@@ -1,0 +1,48 @@
+{
+  "source": "corentinbernadou.com",
+  "extracted": "2026-04-08",
+  "framework": "Vite + GSAP + Three.js (Rubik's cube), Lenis smooth scroll",
+  "note": "Site is fully JS-rendered. Static HTML is a shell. The Rubik's cube is a Three.js 3D element used as the main interactive/navigation piece.",
+  "fonts": {
+    "primary": {
+      "family": "H",
+      "file": "/fonts/H.woff2",
+      "format": "woff2-variations (variable font)",
+      "weight-range": "100-900",
+      "role": "Custom variable font - single font handles all weights"
+    }
+  },
+  "colors": {
+    "background": "#070304",
+    "accent-orange": "#ff4401",
+    "body-text": "#6d6d6d",
+    "muted-gray-1": "#CACACA",
+    "muted-gray-2": "#767676",
+    "muted-gray-3": "#858585"
+  },
+  "typography": {
+    "fluid-base": "calc(100vw / 1512 * 10)",
+    "breakpoints": { "tablet": "768px", "desktop": "1024px", "wide": "1920px" },
+    "gutter": "3rem"
+  },
+  "animations": {
+    "library": "GSAP + Lenis",
+    "pulse": "Opacity blink for availability dot",
+    "marquee": "nw-marquee ticker animation",
+    "three-js-cube": "Interactive 3D Rubik's cube - likely used as project navigator"
+  },
+  "layout": {
+    "nav": "Fixed header: left availability dot (pulse), center nav (Featured Works / Archive / About), right locale time",
+    "works": "Vertical list of 6 featured works with hover preview + orange rule lines",
+    "editorial-reference": "Issue N°003 / Coll. 2026 / Ref. EDI-032026-R02",
+    "status": "Available April 2026"
+  },
+  "projects": [
+    "Moving Portraits",
+    "Issey Miyake SS25",
+    "Studies in Motion",
+    "Ruby Campbell",
+    "Shaped by Earth",
+    "Echoes in Light"
+  ]
+}

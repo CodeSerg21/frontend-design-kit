@@ -1,0 +1,11 @@
+
+        :root {
+          --font-body: 'neue', 'neue Fallback', var(--font-system), var(--font-system), sans-serif;
+          --font-mono: 'JetBrains Mono', var(--font-system), var(--font-system), monospace;
+        }
+        
+
+          body {
+            background-color: #000;
+          }
+        

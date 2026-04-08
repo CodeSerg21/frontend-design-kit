@@ -1,0 +1,11 @@
+{
+  "slug": "commure",
+  "url": "https://www.commure.com/",
+  "title": "Commure - The AI-Native Enterprise RCM &amp; Ambient Platform",
+  "heroHtmlSize": 127,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "https://cdn.jsdelivr.net/npm/odometer@0.4.8/themes/odometer-theme-default.css"
+  ]
+}

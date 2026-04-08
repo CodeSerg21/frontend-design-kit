@@ -1,0 +1,33 @@
+{
+  "slug": "andrematt",
+  "url": "https://andermatt-realestate.ch/",
+  "title": "Home - Andermatt",
+  "heroHtmlSize": 1926,
+  "fontLinks": [],
+  "cssLinks": [
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/main.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/six-blocks.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/Header.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/Burger.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/ContactFormTrigger.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/LanguageSwitcher.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/Logo.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/BurgerMenu.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/SmoothScroll.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/HeroHeader.css?ver=6.9.4",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/AnchorLink.css?ver=6.9.4",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/TextAndMedia.css?ver=6.9.4",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/TextBlock.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/MediaBlock.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/TextAndCarousel.css?ver=6.9.4",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/Carousel.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/ScrollableMedia.css?ver=6.9.4",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/BackgroundColourSwitcher.css?ver=6.9.4",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/PageSubNav.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/ContactFormPanel.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/VideoOverlay.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/Video.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/Footer.css?ver=1774877541",
+    "https://andermatt-realestate.ch/wp-content/themes/andermatt-real-estate/dist/Marquee.css?ver=1774877541"
+  ]
+}

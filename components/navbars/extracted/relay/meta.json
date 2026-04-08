@@ -1,0 +1,18 @@
+{
+  "slug": "relay",
+  "url": "https://www.angellist.com/",
+  "title": "AngelList – Build, Lead, Invest",
+  "description": "AngelList builds the infrastructure that powers the startup economy—providing investors and innovators with the tools to grow.",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/chunks/b53286a31ae9facb.css",
+    "/_next/static/chunks/b7f4f94de144df22.css",
+    "/_next/static/chunks/ec400057014c6521.css",
+    "/_next/static/chunks/305a7d07f358eb28.css",
+    "/_next/static/chunks/ec06b801a5d0753c.css"
+  ],
+  "navbarHtmlSize": 12242
+}

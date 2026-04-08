@@ -1,0 +1,28 @@
+
+    .graph-cards-container {
+      --container-scale: 0.78;
+      --container-translate-y: 10%;
+      --left-card-left: -3%;
+      --left-card-top: 35%;
+      --left-card-rotate: -12deg;
+      --center-card-left: 50%;
+      --center-card-top: 10%;
+      --right-card-right: -3%;
+      --right-card-top: 32%;
+      --right-card-rotate: 8deg;
+    }
+    @media (min-width: 768px) {
+      .graph-cards-container {
+        --container-scale: 1;
+        --container-translate-y: 0;
+        --left-card-left: 20%;
+        --left-card-top: 30%;
+        --left-card-rotate: -12deg;
+        --center-card-left: 50%;
+        --center-card-top: 10%;
+        --right-card-right: 18%;
+        --right-card-top: 28%;
+        --right-card-rotate: 8deg;
+      }
+    }
+  

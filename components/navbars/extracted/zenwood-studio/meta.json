@@ -1,0 +1,28 @@
+{
+  "slug": "zenwood-studio",
+  "url": "https://zenwood.studio/",
+  "title": "Zenwood Studio - Web Design &amp; Branding Studio",
+  "description": "Designing and building cool websites that wow visitors and win customers",
+  "hasHeader": true,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [
+    "--token-e93ad026-bcfd-461b-9ea2-4f6f411a8646:#fbf9f8",
+    "--token-86888b41-42dd-497b-bfde-2818b9691689:#c7c4c2",
+    "--token-2e1ca72a-7eb4-48c4-a0e1-ab8595846480:#95908d",
+    "--token-1be525d7-0d78-468a-a913-bd630d77b4b3:#000",
+    "--token-35093c93-433b-47dd-a53e-3f2b45d08043:#17805e",
+    "--token-a68a39c1-6632-4131-9bf2-1d8404fe20d7:#f7f7f7",
+    "--token-950f0641-10de-47e5-867d-9fb715cd9dbb:#171717",
+    "--token-f9c4e205-be9f-47de-8a8d-90db8b5ee3ad:#2b2b2b",
+    "--selection-background-color:#17805e66",
+    "--framer-link-text-color:#09f",
+    "--border-color:#e0732f40",
+    "--border-color:#96908d80",
+    "--framer-text-color:#000",
+    "--framer-input-focused-border-color:#1a1c1f80",
+    "--framer-input-focused-border-color:#04724d99"
+  ],
+  "cssLinks": [],
+  "navbarHtmlSize": 23673
+}

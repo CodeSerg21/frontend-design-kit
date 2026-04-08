@@ -1,0 +1,15 @@
+{
+  "slug": "featurebase",
+  "url": "https://www.featurebase.app/",
+  "title": "Featurebase – Modern Support &amp; Feedback Platform",
+  "description": "Streamline feedback collection, support your customers, and announce product updates — all with one tool",
+  "hasHeader": false,
+  "hasNav": true,
+  "fontLinks": [],
+  "colorVars": [],
+  "cssLinks": [
+    "/_next/static/css/da12273974361ec5.css",
+    "/_next/static/css/aed74ade78aea7cf.css"
+  ],
+  "navbarHtmlSize": 3750
+}
